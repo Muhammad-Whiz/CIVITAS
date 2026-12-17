@@ -152,6 +152,21 @@
   "districtMapMethod": "point-in-polygon vs HDX COD-AB adm3 boundaries (UN OCHA)"
  },
  {
+  "id": "Q3311426",
+  "name": "Ghazi Tehsil",
+  "type": "village",
+  "region": "KP",
+  "district": "Haripur",
+  "lat": 34,
+  "lng": 72.65,
+  "population": 145367,
+  "populationYear": "2017",
+  "popConfidence": "medium",
+  "coordSource": "Wikidata P625 (autopilot cycle)",
+  "popSource": "Wikidata P1082 with point-in-time qualifier",
+  "districtMapMethod": "point-in-polygon vs HDX COD-AB adm3 boundaries (UN OCHA)"
+ },
+ {
   "id": "pbs-nowshera",
   "name": "Nowshera",
   "type": "city",
@@ -363,6 +378,21 @@
   "districtMapMethod": "point-in-polygon vs HDX COD-AB adm3 boundaries (UN OCHA)"
  },
  {
+  "id": "Q2582559",
+  "name": "Batkhela",
+  "type": "village",
+  "region": "KP",
+  "district": "Malakand",
+  "lat": 34.62,
+  "lng": 71.97,
+  "population": 50688,
+  "populationYear": "2017",
+  "popConfidence": "medium",
+  "coordSource": "Wikidata P625 (autopilot cycle)",
+  "popSource": "Wikidata P1082 with point-in-time qualifier",
+  "districtMapMethod": "point-in-polygon vs HDX COD-AB adm3 boundaries (UN OCHA)"
+ },
+ {
   "id": "Q520821",
   "name": "Haripur",
   "type": "city",
@@ -539,6 +569,21 @@
   "populationYear": null,
   "popConfidence": "medium",
   "coordSource": "Wikidata P625 (retrieved 2026-12-17)",
+  "popSource": "Wikidata P1082 with point-in-time qualifier",
+  "districtMapMethod": "point-in-polygon vs HDX COD-AB adm3 boundaries (UN OCHA)"
+ },
+ {
+  "id": "Q48805100",
+  "name": "Dagai, Buner",
+  "type": "village",
+  "region": "KP",
+  "district": "Buner",
+  "lat": 34.1903,
+  "lng": 72.5048,
+  "population": 12506,
+  "populationYear": null,
+  "popConfidence": "medium",
+  "coordSource": "Wikidata P625 (autopilot cycle)",
   "popSource": "Wikidata P1082 with point-in-time qualifier",
   "districtMapMethod": "point-in-polygon vs HDX COD-AB adm3 boundaries (UN OCHA)"
  },
