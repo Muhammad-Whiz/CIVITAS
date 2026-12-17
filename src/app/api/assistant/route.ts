@@ -53,6 +53,18 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ reply });
   } catch (e) {
     console.error("assistant error:", e);
-    return NextResponse.json({ error: `Analyst backend error: ${e instanceof Error ? e.message : "unknown"}` }, { status: 500 });
+    const msg = e instanceof Error ? e.message : "unknown";
+    // The z-ai inference gateway is only reachable from the primary deployment environment.
+    // On other hosts (e.g. public serverless), degrade gracefully with an honest message.
+    if (/fetch failed|ENOTFOUND|ECONNREFUSED|not found or invalid/i.test(msg)) {
+      return NextResponse.json(
+        {
+          reply:
+            "The AI inference gateway is not reachable from this deployment environment, so I cannot process questions here. The full AI Analyst runs in the primary CIVITAS deployment environment. Every other module (map, politics, districts, infrastructure, plans, research) works fully from the static verified dataset in this deployment.",
+        },
+        { status: 200 }
+      );
+    }
+    return NextResponse.json({ error: `Analyst backend error: ${msg}` }, { status: 500 });
   }
 }
