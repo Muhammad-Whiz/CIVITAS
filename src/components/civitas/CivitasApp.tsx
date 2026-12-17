@@ -178,8 +178,8 @@ function Overview({ go }: { go: (t: TabId) => void }) {
         <div className="mt-4 grid md:grid-cols-3 gap-4 text-[12.5px]">
           <div className="border border-[#26302a] rounded-lg p-4">
             <div className="font-data text-[10px] text-[#7d8a7f] uppercase tracking-wider">Khyber Pakhtunkhwa</div>
-            <div className="mt-1.5 text-[#edf2ec] font-medium">PTI — 93 of 115 general seats</div>
-            <p className="mt-1.5 text-[#9aa69b] leading-snug">Won on independent tickets (8 Feb 2024), 38.4% vote. Two-thirds majority. Next election due 2029.</p>
+            <div className="mt-1.5 text-[#edf2ec] font-medium">Under Governor&apos;s Rule since 11 Oct 2026</div>
+            <p className="mt-1.5 text-[#9aa69b] leading-snug">PTI still holds 93 of 115 general seats (won on independent tickets, 8 Feb 2024). The federal government removed CM Sohail Afridi; Governor Faisal Karim Kundi rules as constitutional administrator. Next election due 2029.</p>
           </div>
           <div className="border border-[#26302a] rounded-lg p-4">
             <div className="font-data text-[10px] text-[#7d8a7f] uppercase tracking-wider">Gilgit-Baltistan</div>

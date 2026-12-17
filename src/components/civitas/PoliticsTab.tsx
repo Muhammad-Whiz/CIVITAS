@@ -88,7 +88,7 @@ export default function PoliticsTab() {
           </dl>
           <p className="mt-3 text-[11.5px] text-[#9aa69b] leading-snug">
             PTI candidates were barred from using the party symbol and contested on independent tickets, later joining PTI.
-            The party holds a two-thirds majority in the 145-seat house (with reserved seats). Next election due 2029.
+            The party holds a two-thirds majority in the 145-seat house (with reserved seats). <b className="text-[#edf2ec]">As of 17 Dec 2026 the province is under Governor&apos;s Rule</b> — the federal government removed CM Sohail Afridi on 11 Oct 2026; Governor Faisal Karim Kundi (PPP) rules as constitutional administrator. Next election due 2029.
           </p>
           <div className="mt-2 font-data text-[10px] text-[#5f6d60]">source: {kp.source} · confidence: {kp.confidence}</div>
         </ElectionCard>
