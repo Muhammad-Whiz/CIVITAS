@@ -5,11 +5,14 @@ import { fetchJson, fmtNum, fmtPop, type RegionRow } from "@/lib/civitas";
 
 const MapTab = lazy(() => import("./MapTab"));
 const PoliticsTab = lazy(() => import("./PoliticsTab"));
+const PartyGrowthTab = lazy(() => import("./PartyGrowthTab"));
+const CitiesTab = lazy(() => import("./CitiesTab"));
 const DistrictsTab = lazy(() => import("./DistrictsTab"));
 const InfraTab = lazy(() => import("./InfraTab"));
 const PlansTab = lazy(() => import("./PlansTab"));
 const ResearchTab = lazy(() => import("./ResearchTab"));
 const AnalystTab = lazy(() => import("./AnalystTab"));
+import AuditTab from "./AuditTab";
 const DocumentsTab = lazy(() => import("./DocumentsTab"));
 
 type TimelineRow = { date: string; event: string; location: string; consequence: string; source: string; confidence: string };
@@ -18,11 +21,14 @@ const TABS = [
   { id: "overview", label: "Overview", hint: "Regional intelligence baseline" },
   { id: "map", label: "Live Map", hint: "District GIS + election layer" },
   { id: "politics", label: "Politics", hint: "Who governs where" },
+  { id: "party-growth", label: "Party Growth", hint: "Win-people playbooks + opportunity index" },
+  { id: "cities", label: "Cities", hint: "158-settlement intelligence register" },
   { id: "districts", label: "Districts", hint: "60 district profiles" },
   { id: "infra", label: "Infrastructure", hint: "Assets & budgets" },
   { id: "plans", label: "Plans", hint: "6-month & 5-year programmes" },
   { id: "research", label: "Research", hint: "2,000-task register" },
   { id: "analyst", label: "AI Analyst", hint: "Ask the dataset" },
+  { id: "audit", label: "Audit", hint: "Live machine-generated audit report" },
   { id: "documents", label: "Documents", hint: "Source PDFs & registers" },
 ] as const;
 
@@ -108,8 +114,8 @@ function Overview({ go }: { go: (t: TabId) => void }) {
   return (
     <div className="space-y-8">
       {/* Hero */}
-      <section className="grid-texture border border-[#26302a] rounded-2xl overflow-hidden">
-        <div className="px-6 sm:px-10 py-10 sm:py-14">
+      <section className="grid-texture border border-[#26302a] rounded-2xl overflow-hidden relative">
+        <div className="px-6 sm:px-10 py-10 sm:py-14 relative">
           <div className="font-data text-[11px] tracking-[0.3em] text-[#d6ad58] uppercase mb-4">
             Northern Pakistan Intelligence, Development &amp; Public Service Initiative
           </div>
@@ -117,6 +123,7 @@ function Overview({ go }: { go: (t: TabId) => void }) {
             Understand the North.<br />
             <span className="text-[#d6ad58]">Then transform it.</span>
           </h1>
+          <div className="pointer-events-none absolute -top-24 right-0 w-[420px] h-[420px] rounded-full opacity-[0.13]" style={{ background: "radial-gradient(circle, #d6ad58 0%, transparent 65%)" }} aria-hidden />
           <p className="mt-5 max-w-2xl text-[14px] leading-relaxed text-[#9aa69b]">
             CIVITAS is an evidence-based intelligence platform covering Khyber Pakhtunkhwa, Gilgit-Baltistan and Azad
             Jammu &amp; Kashmir — every figure carries a source, a reference year and a confidence level. Nothing here is
@@ -126,11 +133,14 @@ function Overview({ go }: { go: (t: TabId) => void }) {
             <button onClick={() => go("map")} className="px-4 py-2.5 rounded-lg bg-[#d6ad58] text-[#10160f] text-[13px] font-semibold hover:bg-[#e0be73] transition-colors">
               Open the live map
             </button>
-            <button onClick={() => go("politics")} className="px-4 py-2.5 rounded-lg border border-[#3a463d] text-[13px] font-medium text-[#edf2ec] hover:bg-[#1a221c] transition-colors">
-              Who governs where
+            <button onClick={() => go("party-growth")} className="px-4 py-2.5 rounded-lg border border-[#3a463d] text-[13px] font-medium text-[#edf2ec] hover:bg-[#1a221c] transition-colors">
+              Party growth planner
             </button>
-            <button onClick={() => go("research")} className="px-4 py-2.5 rounded-lg border border-[#3a463d] text-[13px] font-medium text-[#edf2ec] hover:bg-[#1a221c] transition-colors">
-              2,000-task research register
+            <button onClick={() => go("cities")} className="px-4 py-2.5 rounded-lg border border-[#3a463d] text-[13px] font-medium text-[#edf2ec] hover:bg-[#1a221c] transition-colors">
+              158 settlements
+            </button>
+            <button onClick={() => go("audit")} className="px-4 py-2.5 rounded-lg border border-[#3a463d] text-[13px] font-medium text-[#edf2ec] hover:bg-[#1a221c] transition-colors">
+              Audit report
             </button>
           </div>
         </div>
@@ -259,11 +269,14 @@ export default function CivitasApp() {
           {tab === "overview" && <Overview go={setTab} />}
           {tab === "map" && <MapTab />}
           {tab === "politics" && <PoliticsTab />}
+          {tab === "party-growth" && <PartyGrowthTab />}
+          {tab === "cities" && <CitiesTab />}
           {tab === "districts" && <DistrictsTab />}
           {tab === "infra" && <InfraTab />}
           {tab === "plans" && <PlansTab />}
           {tab === "research" && <ResearchTab />}
           {tab === "analyst" && <AnalystTab />}
+          {tab === "audit" && <AuditTab />}
           {tab === "documents" && <DocumentsTab />}
         </Suspense>
       </main>
