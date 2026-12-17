@@ -53,6 +53,7 @@ def clean(key):
     return data
 
 regions = clean('Regions')
+regions = [r for r in regions if r.get('Region') and r.get('Status')]
 kp_divisions = clean('KP_Divisions')
 kp_districts = clean('KP_Districts')
 gb_districts = clean('GB_Districts')
@@ -160,6 +161,7 @@ elections = {
             {'party': 'ANP', 'seats_won': 2, 'votes': 695738, 'vote_pct': 8.46},
         ],
         'districts': kp_dist_results,
+        'status_dec2026': "Governor's rule imposed 11 Oct 2026: federal government removed CM Sohail Afridi (PTI); Governor Faisal Karim Kundi rules as constitutional administrator. PTI retains 93/115 seats; next election due 2029.",
         'source': 'ECP gazette via Wikipedia "2024 Khyber Pakhtunkhwa provincial election"; cross-checked user register (over 85 seats) - verified 93 of 115 general',
         'confidence': 'high',
     },
@@ -491,8 +493,9 @@ timeline = [
     {'date': '2024-09-13', 'event': 'Suki Kinari HPP (884 MW) commissioned', 'location': 'Kunhar River, Mansehra/Kaghan', 'consequence': 'CPEC energy flagship; ~3 billion kWh in first year', 'source': 'CPEC official / PPIB (user core dataset)', 'confidence': 'high'},
     {'date': '2025-10', 'event': 'KP cabinet approves new districts: Central Dir, Upper Swat, Paharpur', 'location': 'KP', 'consequence': 'KP district count reaches 40; administrative load redistribution', 'source': 'User core dataset (KP White Paper trace); KP govt notifications', 'confidence': 'high'},
     {'date': '2025-11', 'event': 'GB Assembly term expires - election delayed', 'location': 'GB', 'consequence': 'Caretaker arrangement; next election pending as of Dec 2026', 'source': 'Assembly dissolution rules; no election results page found (retrieved 2026-12-17) - recorded as PENDING', 'confidence': 'medium'},
-    {'date': '2026-07-27', 'event': 'AJK general election (polling 27 Jul - 10 Aug)', 'location': 'AJK', 'consequence': 'PML(N) sweeps 31/53 seats (44.46% vote); PTI boycotted; PPP 14', 'source': 'Wikipedia AJK 2026 results (retrieved live 2026-12-17)', 'confidence': 'high'},
     {'date': '2026-06', 'event': 'KP budget FY2026-27: outlay PKR 2,170bn; development PKR 524.3bn', 'location': 'KP', 'consequence': 'Largest KP budget on record; allocations (NOT audited expenditure)', 'source': 'KP Assembly White Paper 2026-27 (user core dataset)', 'confidence': 'high'},
+    {'date': '2026-07-27', 'event': 'AJK general election (polling 27 Jul - 10 Aug)', 'location': 'AJK', 'consequence': 'PML(N) sweeps 31/53 seats (44.46% vote); PTI boycotted; PPP 14', 'source': 'Wikipedia AJK 2026 results (retrieved live 2026-12-17)', 'confidence': 'high'},
+    {'date': '2026-10-11', 'event': "Governor's rule imposed in KP - CM Sohail Afridi removed", 'location': 'KP', 'consequence': 'Federal government removed the PTI CM; Governor Faisal Karim Kundi (PPP, 35th governor since 4 May 2024) rules as constitutional administrator; PTI retains 93/115 seats', 'source': 'Wikipedia biographies of Sohail Afridi and Faisal Karim Kundi (retrieved live 2026-12-17)', 'confidence': 'high'},
 ]
 json.dump(timeline, open(f'{OUT}/timeline.json', 'w'), indent=1, ensure_ascii=False)
 
