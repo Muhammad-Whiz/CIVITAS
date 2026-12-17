@@ -3,6 +3,11 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "standalone",
   reactStrictMode: true,
+  // Bundle the AI SDK config (written at build time from env, never committed) into the
+  // /api/assistant serverless function so the SDK can read it at runtime.
+  outputFileTracingIncludes: {
+    "/api/assistant": ["./.z-ai-config"],
+  },
   images: {
     // sharp doesn't run on Cloudflare Workers; CF edge cache handles static assets.
     // For production image optimization, use Cloudflare Images.
