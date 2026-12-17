@@ -22,7 +22,7 @@ const TABS = [
   { id: "map", label: "Live Map", hint: "District GIS + election layer" },
   { id: "politics", label: "Politics", hint: "Who governs where" },
   { id: "party-growth", label: "Party Growth", hint: "Win-people playbooks + opportunity index" },
-  { id: "cities", label: "Cities", hint: "158-settlement intelligence register" },
+  { id: "cities", label: "Cities", hint: "214-settlement intelligence register" },
   { id: "districts", label: "Districts", hint: "60 district profiles" },
   { id: "infra", label: "Infrastructure", hint: "Assets & budgets" },
   { id: "plans", label: "Plans", hint: "6-month & 5-year programmes" },
@@ -137,7 +137,7 @@ function Overview({ go }: { go: (t: TabId) => void }) {
               Party growth planner
             </button>
             <button onClick={() => go("cities")} className="px-4 py-2.5 rounded-lg border border-[#3a463d] text-[13px] font-medium text-[#edf2ec] hover:bg-[#1a221c] transition-colors">
-              158 settlements
+              214 settlements
             </button>
             <button onClick={() => go("audit")} className="px-4 py-2.5 rounded-lg border border-[#3a463d] text-[13px] font-medium text-[#edf2ec] hover:bg-[#1a221c] transition-colors">
               Audit report
@@ -182,7 +182,7 @@ function Overview({ go }: { go: (t: TabId) => void }) {
       {/* Election snapshot */}
       <section aria-label="Political snapshot" className="border border-[#26302a] rounded-xl bg-[#121814] p-5 sm:p-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <h2 className="font-display text-2xl">Political reality check — as of 17 Dec 2026</h2>
+          <h2 className="font-display text-2xl">Political reality check — as of 18 Dec 2026</h2>
           <button onClick={() => go("politics")} className="text-[12px] text-[#d6ad58] hover:underline font-data">full electoral dossier →</button>
         </div>
         <div className="mt-4 grid md:grid-cols-3 gap-4 text-[12.5px]">
@@ -193,8 +193,8 @@ function Overview({ go }: { go: (t: TabId) => void }) {
           </div>
           <div className="border border-[#26302a] rounded-lg p-4">
             <div className="font-data text-[10px] text-[#7d8a7f] uppercase tracking-wider">Gilgit-Baltistan</div>
-            <div className="mt-1.5 text-[#edf2ec] font-medium">Assembly dissolved — election pending</div>
-            <p className="mt-1.5 text-[#9aa69b] leading-snug">Last election: PTI 22/33 (Nov 2020). Term expired Nov 2025; caretaker arrangement. No 2026 results published as of retrieval — recorded as pending, not fabricated.</p>
+            <div className="mt-1.5 text-[#edf2ec] font-medium">PPP government — CM Amjad Hussain since Jul 2026</div>
+            <p className="mt-1.5 text-[#9aa69b] leading-snug">Verified 18 Dec 2026: the 7 Jun 2026 election gave PPP 15/33 (PML(N) 9, IPP 7); turnout 57.69% of 960,496 registered. PTI fell from 22 seats (2020) to one PTI-backed independent.</p>
           </div>
           <div className="border border-[#26302a] rounded-lg p-4">
             <div className="font-data text-[10px] text-[#7d8a7f] uppercase tracking-wider">Azad Jammu &amp; Kashmir</div>
@@ -203,7 +203,7 @@ function Overview({ go }: { go: (t: TabId) => void }) {
           </div>
         </div>
         <div className="mt-4 font-data text-[10.5px] text-[#5f6d60]">
-          Sources: ECP gazette results via Wikipedia (retrieved live 17 Dec 2026) · {ptiDistricts} of 36 KP districts won outright by PTI-backed candidates at district level
+          Sources: ECP gazette results via Wikipedia (retrieved live 17–18 Dec 2026) · {ptiDistricts} of 36 KP districts won outright by PTI-backed candidates at district level
         </div>
       </section>
 

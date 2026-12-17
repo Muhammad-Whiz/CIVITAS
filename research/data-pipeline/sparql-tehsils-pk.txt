@@ -1,0 +1,7 @@
+SELECT DISTINCT ?c ?cLabel ?coord WHERE {
+  ?c wdt:P31 wd:Q18670606 ;
+     wdt:P17 wd:Q843 ;
+     wdt:P625 ?coord .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+LIMIT 1200

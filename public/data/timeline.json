@@ -131,9 +131,9 @@
   "date": "2025-11",
   "event": "GB Assembly term expires - election delayed",
   "location": "GB",
-  "consequence": "Caretaker arrangement; next election pending as of Dec 2026",
-  "source": "Assembly dissolution rules; no election results page found (retrieved 2026-12-17) - recorded as PENDING",
-  "confidence": "medium"
+  "consequence": "Caretaker arrangement: Justice (retd) Yar Muhammad appointed CM 24 Nov 2025 (oath 26 Nov); election was ultimately HELD 7 Jun 2026 — this entry corrected in the 2026-12-18 verification cycle",
+  "source": "Wikipedia '2026 GB Assembly election' (caretaker section, retrieved 2026-12-18)",
+  "confidence": "high"
  },
  {
   "date": "2026-06",
@@ -158,5 +158,45 @@
   "consequence": "Federal government removed the PTI CM; Governor Faisal Karim Kundi (PPP, 35th governor since 4 May 2024) rules as constitutional administrator; PTI retains 93/115 seats",
   "source": "Wikipedia biographies of Sohail Afridi and Faisal Karim Kundi (retrieved live 2026-12-17)",
   "confidence": "high"
+ },
+ {
+  "date": "2026-04-11",
+  "event": "GB election schedule announced: poll set for 7 June 2026",
+  "location": "GB",
+  "consequence": "Ended 5-month schedule vacuum after the 24 Jan 2026 postponement",
+  "source": "Wikipedia '2026 Gilgit-Baltistan Assembly election' (retrieved 2026-12-18)",
+  "confidence": "high"
+ },
+ {
+  "date": "2026-06-07",
+  "event": "GB Assembly election held — 4th Assembly, 33 seats; turnout 57.69% of 960,496 registered (554,066 cast)",
+  "location": "GB",
+  "consequence": "PPP 15, PML(N) 9, IPP 7, MWM 1, PTI-backed independents 1; re-polling in some constituencies 12 Jul 2026",
+  "source": "Wikipedia '2026 Gilgit-Baltistan Assembly election' (retrieved live 2026-12-18)",
+  "confidence": "high"
+ },
+ {
+  "date": "2026-07-06",
+  "event": "Amjad Hussain (PPP) becomes GB Chief Minister",
+  "location": "GB",
+  "consequence": "PPP returns to power in GB after PTI's 2020-2025 term; Governor Syed Mehdi Shah administered oath; elected CM 22 Jun 2026 per Dawn",
+  "source": "Wikipedia CM-of-GB page citing Dawn 2026-06-22; Dawn/Daily Meezan oath reports (retrieved 2026-12-18)",
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-08",
+  "event": "Parliament approves two-month extension of Governor's Rule in KP",
+  "location": "KP",
+  "consequence": "Governor's rule (imposed 11 Oct 2026, CM Sohail Afridi removed) extended to 11 Feb 2027; one further extension possible up to 11 Apr 2027 under Article 234",
+  "source": "Pakistan Matters; Daily Insight Hub; nepalnews syndication (retrieved 2026-12-18)",
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-12-09",
+  "event": "JAAC six-month sit-in in AJK formally ends",
+  "location": "AJK",
+  "consequence": "Announcement by JKJAAC leader Umar Nazir Kashmiri; protest movement began 7 Jun 2026; Al Jazeera reports apparent calm masks lingering tensions; AJK govt had reinstated 177 cases against JAAC members on 11 Jun",
+  "source": "Al Jazeera analysis 15 Dec 2026; Wikipedia '2026 Azad Kashmir protests'; The Current (retrieved 2026-12-18)",
+  "confidence": "medium"
  }
 ]

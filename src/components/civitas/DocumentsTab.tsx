@@ -56,7 +56,7 @@ export default function DocumentsTab() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
           {[
             ["/data/geo/northern_districts.geojson", "Northern districts (60)", "HDX COD-AB + joined census/election data"],
-            ["/data/geo/cities.geojson", "Cities & settlements (59)", "OSM-derived coordinates"],
+            ["/data/geo/cities.geojson", "Cities & settlements (214)", "Wikidata P625 + PBS 2023 coordinates"],
             ["/data/geo/infra.geojson", "Infrastructure landmarks", "Verified asset points"],
             ["/data/tasks.csv", "2,000-task register (CSV)", "Spreadsheet-compatible export"],
           ].map(([href, title, desc]) => (

@@ -1,0 +1,11 @@
+SELECT DISTINCT ?c ?cLabel ?coord ?pop ?popDate ?type WHERE {
+  ?c wdt:P17 wd:Q843 ; wdt:P625 ?coord .
+  { ?c wdt:P31/wdt:P279* wd:Q515 . BIND(wd:Q515 AS ?type) }
+  UNION
+  { ?c wdt:P31/wdt:P279* wd:Q3957 . BIND(wd:Q3957 AS ?type) }
+  UNION
+  { ?c wdt:P31/wdt:P279* wd:Q1187811 . BIND(wd:Q1187811 AS ?type) }
+  OPTIONAL { ?c p:P1082 ?popSt . ?popSt ps:P1082 ?pop . OPTIONAL { ?popSt pq:P585 ?popDate } }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+LIMIT 6000

@@ -141,5 +141,12 @@
  },
  {
   "ID": "Rule: every 'pending' cell elsewhere in this workbook maps to an ID here. Nothing is invented to fill these gaps (master directive Part 14)."
+ },
+ {
+  "ID": "PENDING-ECP-FORM45-DISTRICT-TURNOUT",
+  "Missing item": "Per-district 2024 turnout from ECP Form-45 (polling-station level)",
+  "Why it matters": "Politics tab shows constituency-aggregate turnout; Form-45 station-level sums give official district turnout denominators",
+  "How to obtain": "Kaggle 'Forms-45 Pakistan General Elections 2024' station rows (needs authenticated download); ECP archive ecp.gov.pk/general-elections-2024; FAFEN/ANFREL cross-check (national turnout 47.6% in 2024)",
+  "Priority": "MEDIUM - queued for a later cycle (recorded 2026-12-18)"
  }
 ]

@@ -241,14 +241,37 @@ export default function PartyGrowthTab() {
           <p className="mt-1.5 text-[#9aa69b] leading-snug">Dominated by one bloc — growth here is defensive for PTI, alliance arithmetic for everyone else.</p>
         </div>
         <div className="border border-[#26302a] rounded-xl bg-[#121814] p-4">
-          <div className="font-data text-[10px] text-[#7d8a7f] uppercase">GB · assembly dissolved, election pending</div>
-          <div className="mt-1.5 font-display text-lg text-[#edf2ec]">Last: PTI 22 / 33 (2020)</div>
-          <p className="mt-1.5 text-[#9aa69b] leading-snug">An open contest with no incumbent — the highest-leverage opening in the region.</p>
+          <div className="font-data text-[10px] text-[#7d8a7f] uppercase">GB · PPP government since Jul 2026</div>
+          <div className="mt-1.5 font-display text-lg text-[#edf2ec]">PPP 15 / 33 (Jun 2026) · CM Amjad Hussain</div>
+          <p className="mt-1.5 text-[#9aa69b] leading-snug">PTI&apos;s incumbency collapsed 22 → 1 while turnout rose 48.12% → 57.69% — organisation and consolidation beat an absent party.</p>
         </div>
         <div className="border border-[#26302a] rounded-xl bg-[#121814] p-4">
           <div className="font-data text-[10px] text-[#7d8a7f] uppercase">AJK · after Jul–Aug 2026 election</div>
           <div className="mt-1.5 font-display text-lg text-[#edf2ec]">PML(N) 31 / 53 · PPP 14</div>
           <p className="mt-1.5 text-[#9aa69b] leading-snug">{el.ajk_2026.key_change.slice(0, 160)} Growth requires rebuilding from boycott damage.</p>
+        </div>
+      </section>
+
+      {/* Verified shifts — evidence base */}
+      <section className="border border-[#26302a] rounded-xl bg-[#121814] p-5">
+        <h2 className="font-display text-xl">Verified shifts — the 2026 evidence base</h2>
+        <p className="text-[11.5px] text-[#7d8a7f] mt-0.5 mb-4">Real, sourced movements in party fortune. Each row is a lesson the plays above operationalise. Sources: Wikipedia election pages (GB 2026, AJK 2026), Al Jazeera 15 Dec 2026 — retrieved 18 Dec 2026.</p>
+        <div className="grid md:grid-cols-3 gap-3">
+          <div className="border border-[#26302a] rounded-lg p-4">
+            <div className="font-data text-[10px] text-[#d6ad58] uppercase tracking-wider">GB · Jun 2026 · verified</div>
+            <div className="mt-1.5 text-[13.5px] font-medium text-[#edf2ec]">PTI 22 → 1; PPP 5 → 15</div>
+            <p className="mt-1.5 text-[11.5px] text-[#9aa69b] leading-snug">A five-month caretaker gap did not suppress the vote — turnout climbed to 57.69%. A party that stops showing up loses an entire assembly in one cycle, even with no incumbent to run against it. PML(N) + IPP consolidated the anti-incumbent bloc (31/33 combined).</p>
+          </div>
+          <div className="border border-[#26302a] rounded-lg p-4">
+            <div className="font-data text-[10px] text-[#d6ad58] uppercase tracking-wider">AJK · Jul–Aug 2026 · verified</div>
+            <div className="mt-1.5 text-[13.5px] font-medium text-[#edf2ec]">Boycott cost PTI everything: PML(N) 7 → 31</div>
+            <p className="mt-1.5 text-[11.5px] text-[#9aa69b] leading-snug">Boycotting cedes the field: seats flow to whoever contests. Play 11 (winback desks) and Play 12 (alliance arithmetic) exist because of this result — grievance channels must stay open inside the assembly, not outside it.</p>
+          </div>
+          <div className="border border-[#26302a] rounded-lg p-4">
+            <div className="font-data text-[10px] text-[#d6ad58] uppercase tracking-wider">KP &amp; AJK streets · Oct–Dec 2026 · verified</div>
+            <div className="mt-1.5 text-[13.5px] font-medium text-[#edf2ec]">Governor&apos;s rule extended to 11 Feb 2027; JAAC sit-in ended 9 Dec</div>
+            <p className="mt-1.5 text-[11.5px] text-[#9aa69b] leading-snug">Six months of organised grievance (JAAC, from 7 Jun) forced an agenda onto Islamabad — then ended in a negotiated stand-down with tensions lingering. Movements convert to power only when paired with service delivery and legal organisation (Plays 1–3).</p>
+          </div>
         </div>
       </section>
 

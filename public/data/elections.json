@@ -1,8 +1,8 @@
 {
  "meta": {
-  "retrieved": "2026-12-17",
+  "retrieved": "2026-12-17 (initial) + 2026-12-18 (GB 2026 verification cycle)",
   "retrieval_method": "Live web retrieval (Wikipedia tables citing ECP / official results; GB 2020 page, AJK 2021 page, AJK 2026 page, KP 2024 provincial election page)",
-  "note": "PTI contested 2024 KP general election on independent tickets (bat symbol barred). AJK 2026: PTI boycotted. District-level seats are aggregated by ECP district of constituency."
+  "note": "PTI contested 2024 KP general election on independent tickets (bat symbol barred). AJK 2026: PTI boycotted. District-level seats are aggregated by ECP district of constituency. GB 2026: election verified as HELD on 7 Jun 2026 (re-polling 12 Jul); caretaker period Nov 2025 - Jun 2026 confirmed."
  },
  "kp_2024_general": {
   "date": "2024-02-08",
@@ -548,7 +548,7 @@
     "seats_won": 3
    }
   ],
-  "status_dec2026": "Assembly term expired Nov 2025; next election listed as due 2026 (delayed). Caretaker arrangement in effect per assembly-dissolution rules. Election status as of 17 Dec 2026: no results page found - recorded as PENDING, not fabricated.",
+  "status_dec2026": "Superseded: the 4th GB Assembly election was held 7 Jun 2026 (see gb_2026). Retained for longitudinal comparison — PTI's 2020 majority (22/33) collapsed to 1 PTI-backed independent seat in 2026.",
   "source": "Wikipedia \"2020 Gilgit-Baltistan Assembly election\" infobox (ECP/GB results)",
   "confidence": "high"
  },
@@ -635,6 +635,43 @@
   "postponed": "One Poonch-Sudhnoti constituency postponed (38 of 39 general seats returned at extraction time)",
   "key_change": "PML-N +23 seats vs 2021; PPP -15; PTI 32 seats -> 0 via boycott",
   "source": "Wikipedia \"2026 Azad Kashmiri general election\" results table, retrieved live 2026-12-17",
+  "confidence": "high"
+ },
+ "gb_2026": {
+  "date": "2026-06-07 (re-polling in some constituencies 2026-07-12)",
+  "assembly": "Gilgit-Baltistan Assembly (4th)",
+  "total_seats": 33,
+  "majority_needed": 17,
+  "registered_voters": 960496,
+  "turnout_pct": 57.69,
+  "ballots_cast": 554066,
+  "parties": [
+   {
+    "party": "PPP",
+    "seats_won": 15,
+    "cm": true
+   },
+   {
+    "party": "PML (N)",
+    "seats_won": 9
+   },
+   {
+    "party": "IPP",
+    "seats_won": 7
+   },
+   {
+    "party": "MWM",
+    "seats_won": 1
+   },
+   {
+    "party": "PTI-backed independents",
+    "seats_won": 1
+   }
+  ],
+  "caretaker_period": "Poll originally scheduled 24 Jan 2026, postponed (weather/budget); caretaker CM Justice (retd) Yar Muhammad appointed 24 Nov 2025, oath 26 Nov 2025, 12-minister cabinet sworn in 6 Jan 2026; fresh schedule announced 11 Apr 2026",
+  "government_formed": "PPP's Amjad Hussain elected CM 22 Jun 2026 (Dawn); Wikipedia infobox lists incumbent since 6 Jul 2026; Governor Syed Mehdi Shah administered the oath",
+  "status_dec2026": "PPP governs with 15/33; PML(N) 9 + IPP 7 give the declared coalition bloc 31 seats. PTI fell from 22 seats (2020) to 1 PTI-backed independent (2026).",
+  "source": "Wikipedia '2026 Gilgit-Baltistan Assembly election' (retrieved live 2026-12-18); 'Chief Minister of Gilgit-Baltistan' Wikipedia page citing Dawn 2026-06-22; Dawn + Daily Meezan oath reports",
   "confidence": "high"
  }
 }

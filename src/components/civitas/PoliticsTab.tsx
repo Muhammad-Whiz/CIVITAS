@@ -8,6 +8,7 @@ type DistrictSeat = { division: string; district: string; seats: number; PTI: nu
 type Elections = {
   kp_2024_general: { date: string; contested_seats: number; total_seats: number; registered_voters: number; turnout_pct: number; parties: PartyRow[]; districts: DistrictSeat[]; source: string; confidence: string };
   gb_2020: { date: string; total_seats: number; registered_voters: number; turnout_pct: number; parties: PartyRow[]; status_dec2026: string; source: string };
+  gb_2026?: { date: string; assembly: string; total_seats: number; registered_voters: number; turnout_pct: number; ballots_cast: number; parties: PartyRow[]; caretaker_period: string; government_formed: string; status_dec2026: string; source: string; confidence: string };
   ajk_2021: { date: string; total_seats: number; registered_voters: number; turnout_pct: number; parties: PartyRow[]; source: string };
   ajk_2026: { date: string; total_seats: number; parties: PartyRow[]; postponed: string; key_change: string; source: string; registered_turnout_note: string };
   meta: { retrieved: string; retrieval_method: string; note: string };
@@ -71,7 +72,7 @@ export default function PoliticsTab() {
       <header>
         <h1 className="font-display text-3xl">Political geography — who holds power</h1>
         <p className="mt-2 text-[13px] text-[#9aa69b] max-w-3xl leading-relaxed">
-          Verified aggregate results from the Election Commission of Pakistan, retrieved live on 17 Dec 2026. This module
+          Verified aggregate results from the Election Commission of Pakistan, retrieved live on 17–18 Dec 2026. This module
           shows institutional power, not predictions. It never profiles individuals — constituency results and party seat
           counts are public records.
         </p>
@@ -88,7 +89,7 @@ export default function PoliticsTab() {
           </dl>
           <p className="mt-3 text-[11.5px] text-[#9aa69b] leading-snug">
             PTI candidates were barred from using the party symbol and contested on independent tickets, later joining PTI.
-            The party holds a two-thirds majority in the 145-seat house (with reserved seats). <b className="text-[#edf2ec]">As of 17 Dec 2026 the province is under Governor&apos;s Rule</b> — the federal government removed CM Sohail Afridi on 11 Oct 2026; Governor Faisal Karim Kundi (PPP) rules as constitutional administrator. Next election due 2029.
+            The party holds a two-thirds majority in the 145-seat house (with reserved seats). <b className="text-[#edf2ec]">As of 18 Dec 2026 the province is under Governor&apos;s Rule</b> — the federal government removed CM Sohail Afridi on 11 Oct 2026; Governor Faisal Karim Kundi (PPP) rules as constitutional administrator. On 8 Dec 2026 parliament approved a two-month extension running to 11 Feb 2027, with one further extension possible to 11 Apr 2027 under Article 234. Next election due 2029.
           </p>
           <div className="mt-2 font-data text-[10px] text-[#5f6d60]">source: {kp.source} · confidence: {kp.confidence}</div>
         </ElectionCard>
@@ -116,7 +117,22 @@ export default function PoliticsTab() {
           <div className="mt-2 font-data text-[10px] text-[#5f6d60]">source: {el.ajk_2021.source}</div>
         </ElectionCard>
 
-        <ElectionCard subtitle="Gilgit-Baltistan · 15 Nov 2020" title="GB Assembly — PTI 22 / 33 (term expired)">
+        {el.gb_2026 ? (
+        <ElectionCard subtitle="Gilgit-Baltistan · 7 Jun 2026" title="GB 4th Assembly — PPP 15 / 33">
+          <SeatBar rows={el.gb_2026!.parties} total={33} />
+          <dl className="mt-4 grid grid-cols-3 gap-2 text-center">
+            <div className="border border-[#26302a] rounded-lg py-2"><dt className="text-[10px] text-[#7d8a7f]">Registered</dt><dd className="font-data text-[13px]">{el.gb_2026!.registered_voters.toLocaleString()}</dd></div>
+            <div className="border border-[#26302a] rounded-lg py-2"><dt className="text-[10px] text-[#7d8a7f]">Turnout</dt><dd className="font-data text-[13px]">{el.gb_2026!.turnout_pct}%</dd></div>
+            <div className="border border-[#26302a] rounded-lg py-2"><dt className="text-[10px] text-[#7d8a7f]">Majority line</dt><dd className="font-data text-[13px]">17 seats</dd></div>
+          </dl>
+          <p className="mt-3 text-[11.5px] text-[#9aa69b] leading-snug">
+            <b className="text-[#edf2ec]">Verified 18 Dec 2026:</b> the election was held on 7 June 2026 after a weather postponement of the original 24 January date (fresh schedule announced 11 Apr 2026; re-polling 12 Jul). PPP&apos;s Amjad Hussain is Chief Minister — elected 22 Jun 2026 (Dawn), in office since 6 Jul 2026. PTI collapsed from 22 seats in 2020 to a single PTI-backed independent.
+          </p>
+          <div className="mt-2 font-data text-[10px] text-[#5f6d60]">source: {el.gb_2026!.source} · confidence: {el.gb_2026!.confidence}</div>
+        </ElectionCard>
+        ) : null}
+
+        <ElectionCard subtitle="Gilgit-Baltistan · 15 Nov 2020" title="GB Assembly — PTI 22 / 33 (superseded)">
           <SeatBar rows={el.gb_2020.parties} total={33} />
           <p className="mt-3 text-[11.5px] text-[#9aa69b] leading-snug">{el.gb_2020.status_dec2026}</p>
           <div className="mt-2 font-data text-[10px] text-[#5f6d60]">source: {el.gb_2020.source} · turnout 48.12% of 745,362 registered</div>
