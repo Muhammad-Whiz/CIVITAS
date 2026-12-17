@@ -3,9 +3,6 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "standalone",
   reactStrictMode: true,
-  // ESLint runs as a separate `bun run lint` step (sandbox RAM is limited;
-  // running it inside `next build` OOM-kills the build).
-  eslint: { ignoreDuringBuilds: true },
   images: {
     // sharp doesn't run on Cloudflare Workers; CF edge cache handles static assets.
     // For production image optimization, use Cloudflare Images.

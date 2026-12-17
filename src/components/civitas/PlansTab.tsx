@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { fetchJson } from "@/lib/civitas";
 
-type TimelineRow = { date: string; event: string; location: string; consequence: string; confidence: string };
+type TimelineRow = { date: string; event: string; location: string; consequence: string; source: string; confidence: string };
 
 type PlanItem = {
   n: string; title: string; problem: string; evidence: string; intervention: string;
