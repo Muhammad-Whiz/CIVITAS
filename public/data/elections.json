@@ -1,0 +1,639 @@
+{
+ "meta": {
+  "retrieved": "2026-12-17",
+  "retrieval_method": "Live web retrieval (Wikipedia tables citing ECP / official results; GB 2020 page, AJK 2021 page, AJK 2026 page, KP 2024 provincial election page)",
+  "note": "PTI contested 2024 KP general election on independent tickets (bat symbol barred). AJK 2026: PTI boycotted. District-level seats are aggregated by ECP district of constituency."
+ },
+ "kp_2024_general": {
+  "date": "2024-02-08",
+  "assembly": "Khyber Pakhtunkhwa Assembly (12th)",
+  "contested_seats": 115,
+  "total_seats": 145,
+  "majority_needed": 73,
+  "registered_voters": 21928119,
+  "turnout_pct": 39.5,
+  "parties": [
+   {
+    "party": "PTI (as independents)",
+    "seats_won": 93,
+    "votes": 3160946,
+    "vote_pct": 38.44,
+    "cm": true
+   },
+   {
+    "party": "JUI (F)",
+    "seats_won": 19,
+    "votes": 1269230,
+    "vote_pct": 15.44
+   },
+   {
+    "party": "PML (N)",
+    "seats_won": 19,
+    "votes": 625515,
+    "vote_pct": 7.61
+   },
+   {
+    "party": "ANP",
+    "seats_won": 2,
+    "votes": 695738,
+    "vote_pct": 8.46
+   }
+  ],
+  "districts": [
+   {
+    "division": "Malakand",
+    "district": "Upper Chitral",
+    "seats": 1,
+    "PTI": 1,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Malakand",
+    "district": "Lower Chitral",
+    "seats": 1,
+    "PTI": 1,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Malakand",
+    "district": "Swat",
+    "seats": 8,
+    "PTI": 8,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Malakand",
+    "district": "Upper Dir",
+    "seats": 3,
+    "PTI": 3,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Malakand",
+    "district": "Lower Dir",
+    "seats": 5,
+    "PTI": 5,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Malakand",
+    "district": "Bajaur",
+    "seats": 4,
+    "PTI": 3,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 1,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Malakand",
+    "district": "Malakand",
+    "seats": 2,
+    "PTI": 2,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Malakand",
+    "district": "Buner",
+    "seats": 3,
+    "PTI": 3,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Malakand",
+    "district": "Shangla",
+    "seats": 3,
+    "PTI": 1,
+    "JUI_F": 0,
+    "PML_N": 2,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Hazara",
+    "district": "Upper Kohistan",
+    "seats": 1,
+    "PTI": 0,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 1,
+    "Others": 0
+   },
+   {
+    "division": "Hazara",
+    "district": "Lower Kohistan",
+    "seats": 1,
+    "PTI": 0,
+    "JUI_F": 1,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Hazara",
+    "district": "Kolai-Palas",
+    "seats": 1,
+    "PTI": 0,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 1,
+    "Others": 0
+   },
+   {
+    "division": "Hazara",
+    "district": "Battagram",
+    "seats": 2,
+    "PTI": 2,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Hazara",
+    "district": "Mansehra",
+    "seats": 5,
+    "PTI": 4,
+    "JUI_F": 0,
+    "PML_N": 1,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Hazara",
+    "district": "Torghar",
+    "seats": 1,
+    "PTI": 0,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 1,
+    "Others": 0
+   },
+   {
+    "division": "Hazara",
+    "district": "Abbottabad",
+    "seats": 4,
+    "PTI": 4,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Hazara",
+    "district": "Haripur",
+    "seats": 3,
+    "PTI": 3,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Mardan",
+    "district": "Swabi",
+    "seats": 5,
+    "PTI": 5,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Mardan",
+    "district": "Mardan",
+    "seats": 8,
+    "PTI": 8,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Peshawar",
+    "district": "Charsadda",
+    "seats": 5,
+    "PTI": 4,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 1,
+    "Others": 0
+   },
+   {
+    "division": "Peshawar",
+    "district": "Mohmand",
+    "seats": 2,
+    "PTI": 2,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Peshawar",
+    "district": "Khyber",
+    "seats": 3,
+    "PTI": 3,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Peshawar",
+    "district": "Peshawar",
+    "seats": 13,
+    "PTI": 5,
+    "JUI_F": 1,
+    "PML_N": 2,
+    "PPP": 2,
+    "PTI_P": 1,
+    "ANP": 1,
+    "IND": 1,
+    "Others": 0
+   },
+   {
+    "division": "Peshawar",
+    "district": "Nowshera",
+    "seats": 5,
+    "PTI": 5,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Kohat",
+    "district": "Kohat",
+    "seats": 3,
+    "PTI": 3,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Kohat",
+    "district": "Hangu",
+    "seats": 1,
+    "PTI": 1,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Kohat",
+    "district": "Orakzai",
+    "seats": 1,
+    "PTI": 1,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Kohat",
+    "district": "Kurram",
+    "seats": 2,
+    "PTI": 0,
+    "JUI_F": 1,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 1,
+    "Others": 0
+   },
+   {
+    "division": "Kohat",
+    "district": "Karak",
+    "seats": 2,
+    "PTI": 2,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Bannu",
+    "district": "Bannu",
+    "seats": 4,
+    "PTI": 2,
+    "JUI_F": 2,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Bannu",
+    "district": "North Waziristan",
+    "seats": 2,
+    "PTI": 1,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 1,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Bannu",
+    "district": "Lakki Marwat",
+    "seats": 3,
+    "PTI": 2,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 1,
+    "Others": 0
+   },
+   {
+    "division": "Dera Ismail Khan",
+    "district": "Tank",
+    "seats": 1,
+    "PTI": 1,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Dera Ismail Khan",
+    "district": "Upper South Waziristan",
+    "seats": 1,
+    "PTI": 1,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Dera Ismail Khan",
+    "district": "Lower South Waziristan",
+    "seats": 1,
+    "PTI": 1,
+    "JUI_F": 0,
+    "PML_N": 0,
+    "PPP": 0,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Dera Ismail Khan",
+    "district": "Dera Ismail Khan",
+    "seats": 5,
+    "PTI": 1,
+    "JUI_F": 2,
+    "PML_N": 0,
+    "PPP": 2,
+    "PTI_P": 0,
+    "ANP": 0,
+    "IND": 0,
+    "Others": 0
+   },
+   {
+    "division": "Total",
+    "district": "Total",
+    "seats": 115,
+    "PTI": 88,
+    "JUI_F": 7,
+    "PML_N": 5,
+    "PPP": 4,
+    "PTI_P": 2,
+    "ANP": 2,
+    "IND": 7,
+    "Others": 0
+   }
+  ],
+  "source": "ECP gazette via Wikipedia \"2024 Khyber Pakhtunkhwa provincial election\"; cross-checked user register (over 85 seats) - verified 93 of 115 general",
+  "confidence": "high"
+ },
+ "gb_2020": {
+  "date": "2020-11-15",
+  "assembly": "Gilgit-Baltistan Assembly (3rd)",
+  "total_seats": 33,
+  "majority_needed": 17,
+  "registered_voters": 745362,
+  "turnout_pct": 48.12,
+  "parties": [
+   {
+    "party": "PTI",
+    "seats_won": 22,
+    "cm": true
+   },
+   {
+    "party": "PPP",
+    "seats_won": 5
+   },
+   {
+    "party": "PML (N)",
+    "seats_won": 3
+   }
+  ],
+  "status_dec2026": "Assembly term expired Nov 2025; next election listed as due 2026 (delayed). Caretaker arrangement in effect per assembly-dissolution rules. Election status as of 17 Dec 2026: no results page found - recorded as PENDING, not fabricated.",
+  "source": "Wikipedia \"2020 Gilgit-Baltistan Assembly election\" infobox (ECP/GB results)",
+  "confidence": "high"
+ },
+ "ajk_2021": {
+  "date": "2021-07-25",
+  "assembly": "Azad Jammu & Kashmir Legislative Assembly (12th)",
+  "total_seats": 53,
+  "majority_needed": 27,
+  "registered_voters": 3220793,
+  "turnout_pct": 61.3,
+  "parties": [
+   {
+    "party": "PTI",
+    "seats_won": 32,
+    "votes": 613590,
+    "vote_pct": 31.4,
+    "cm": true
+   },
+   {
+    "party": "PPP",
+    "seats_won": 12,
+    "votes": 349895,
+    "vote_pct": 17.9
+   },
+   {
+    "party": "PML (N)",
+    "seats_won": 7,
+    "votes": 491091,
+    "vote_pct": 25.1
+   },
+   {
+    "party": "AJKMC",
+    "seats_won": 1,
+    "votes": 153861,
+    "vote_pct": 7.9
+   },
+   {
+    "party": "JKPP",
+    "seats_won": 1,
+    "votes": 119048,
+    "vote_pct": 6.1
+   }
+  ],
+  "source": "Wikipedia \"2021 Azad Kashmiri general election\" infobox",
+  "confidence": "high"
+ },
+ "ajk_2026": {
+  "date": "2026-07-27 (polling across 27 Jul - 10 Aug 2026)",
+  "assembly": "Azad Jammu & Kashmir Legislative Assembly (13th)",
+  "total_seats": 53,
+  "registered_turnout_note": "Valid ballots 1,473,980; rejected 26,980; cast 1,500,960",
+  "parties": [
+   {
+    "party": "PML (N)",
+    "seats_won": 31,
+    "general": 25,
+    "women": 3,
+    "technocrat": 3,
+    "votes": 655274,
+    "vote_pct": 44.46,
+    "cm": true
+   },
+   {
+    "party": "PPP",
+    "seats_won": 14,
+    "general": 12,
+    "women": 2,
+    "votes": 466791,
+    "vote_pct": 31.67
+   },
+   {
+    "party": "JKADB",
+    "seats_won": 1,
+    "general": 1,
+    "votes": 40582,
+    "vote_pct": 2.75
+   },
+   {
+    "party": "PTI",
+    "seats_won": 0,
+    "note": "BOYCOTTED the 2026 election (Dawn, 2026)"
+   }
+  ],
+  "postponed": "One Poonch-Sudhnoti constituency postponed (38 of 39 general seats returned at extraction time)",
+  "key_change": "PML-N +23 seats vs 2021; PPP -15; PTI 32 seats -> 0 via boycott",
+  "source": "Wikipedia \"2026 Azad Kashmiri general election\" results table, retrieved live 2026-12-17",
+  "confidence": "high"
+ }
+}

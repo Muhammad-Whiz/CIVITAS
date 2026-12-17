@@ -1,0 +1,145 @@
+[
+ {
+  "ID": "M-01",
+  "Missing item": "2023 census rows for Buner, Shangla, Malakand, Lower Dir, Upper Dir, Central Dir, Lower Chitral, Bajaur, Upper Swat",
+  "Why it matters": "9 of KP's 40 districts lack verified 2023 population/density in this dataset",
+  "How to obtain": "PBS Provincial Census Report 2023 - KP PDF (pbs.gov.pk), district tables",
+  "Priority": "Critical"
+ },
+ {
+  "ID": "M-02",
+  "Missing item": "Peshawar District 2023 conflict (4,333,770 vs 4,758,762)",
+  "Why it matters": "Largest district denominator; affects every per-capita indicator",
+  "How to obtain": "Open PBS provincial report PDF; cite the exact table",
+  "Priority": "Critical"
+ },
+ {
+  "ID": "M-03",
+  "Missing item": "GB and AJK city/town-level 2023 populations",
+  "Why it matters": "City intelligence profiles cannot compute urban indicators",
+  "How to obtain": "GB at a Glance 2024 tables; AJK Statistical Year Book newer edition",
+  "Priority": "Critical"
+ },
+ {
+  "ID": "M-04",
+  "Missing item": "GB and AJK literacy rates (2023)",
+  "Why it matters": "Education scorecards",
+  "How to obtain": "GB P&D; AJK education dept / census materials",
+  "Priority": "High"
+ },
+ {
+  "ID": "M-05",
+  "Missing item": "GB official tourist arrival counts (recent year)",
+  "Why it matters": "Tourism opportunity sizing for GB",
+  "How to obtain": "GB Tourism Dept / DMO publications",
+  "Priority": "High"
+ },
+ {
+  "ID": "M-06",
+  "Missing item": "KP tourist arrival 2025 official report (full-year)",
+  "Why it matters": "Trend after 2024 peak (20.6m) and 2025 dip (12.8m per Dawn)",
+  "How to obtain": "KP Culture & Tourism Authority annual statistics",
+  "Priority": "High"
+ },
+ {
+  "ID": "M-07",
+  "Missing item": "MPI/poverty headcount for GB and AJK (recent)",
+  "Why it matters": "Equity weighting in prioritisation formula",
+  "How to obtain": "Planning Commission/UNDP MPI update; World Bank poverty assessments",
+  "Priority": "High"
+ },
+ {
+  "ID": "M-08",
+  "Missing item": "Actual expenditure vs allocations for FY2024-25/2025-26 (all three governments)",
+  "Why it matters": "Budget credibility metrics (allocation-to-spending ratio)",
+  "How to obtain": "Audited financial statements; AG audit reports; finance dept outturn tables",
+  "Priority": "Critical"
+ },
+ {
+  "ID": "M-09",
+  "Missing item": "Contractor disclosures for major northern projects",
+  "Why it matters": "Project health scoring (accountability chain)",
+  "How to obtain": "PPRA procurement portals; department tender awards",
+  "Priority": "High"
+ },
+ {
+  "ID": "M-10",
+  "Missing item": "Facility inventories: hospitals, BHUs, RHCs, schools, colleges per district",
+  "Why it matters": "Infrastructure scorecards; gap maps",
+  "How to obtain": "KP/GB/AJK health & education dept MIS; PMDC/HEC lists; field verification",
+  "Priority": "Critical"
+ },
+ {
+  "ID": "M-11",
+  "Missing item": "Union council / village lists per district",
+  "Why it matters": "Administrative hierarchy completion",
+  "How to obtain": "ECP delimitation notifications; LG dept records",
+  "Priority": "High"
+ },
+ {
+  "ID": "M-12",
+  "Missing item": "SCO telecom coverage & shutdown records (GB/AJK)",
+  "Why it matters": "Digital connectivity scorecard",
+  "How to obtain": "SCO/PTA publications; shutdown trackers (e.g., NetBlocks reporting)",
+  "Priority": "High"
+ },
+ {
+  "ID": "M-13",
+  "Missing item": "Skardu international status sequence (2021 announcements order)",
+  "Why it matters": "Accuracy of airport profile",
+  "How to obtain": "CACO/PIA press releases; contemporary reporting",
+  "Priority": "Low"
+ },
+ {
+  "ID": "M-14",
+  "Missing item": "AJK FY2026-27 official budget document",
+  "Why it matters": "Replaces medium-confidence news figure",
+  "How to obtain": "AJK Finance Dept budget documents",
+  "Priority": "High"
+ },
+ {
+  "ID": "M-15",
+  "Missing item": "Golen Gol & other KP hydel plant output records",
+  "Why it matters": "Operational-output audits (design vs actual)",
+  "How to obtain": "PEDO/NEPRA generation data",
+  "Priority": "Medium"
+ },
+ {
+  "ID": "M-16",
+  "Missing item": "KP provincial area official figure (vs computed 101,741 km2)",
+  "Why it matters": "Denominator hygiene",
+  "How to obtain": "PBS Pakistan Statistical Year Book / Survey of Pakistan",
+  "Priority": "Medium"
+ },
+ {
+  "ID": "M-17",
+  "Missing item": "Village/neighborhood council completion status KP LG (2021-22 tier)",
+  "Why it matters": "Local governance assessment",
+  "How to obtain": "KP LG Dept; ECP notifications",
+  "Priority": "Medium"
+ },
+ {
+  "ID": "M-18",
+  "Missing item": "Water & sanitation coverage (WASH) per district",
+  "Why it matters": "Water/sanitation scorecards",
+  "How to obtain": "PCRIR/UNICEF WASH data; PHED MIS",
+  "Priority": "Critical"
+ },
+ {
+  "ID": "M-19",
+  "Missing item": "IDP displacement figures for ex-FATA operations (historical, aggregated)",
+  "Why it matters": "Historical displacement & reconstruction chapter",
+  "How to obtain": "UNHCR/FDMA/NDMA archives",
+  "Priority": "Medium"
+ },
+ {
+  "ID": "M-20",
+  "Missing item": "2017-vs-2023 growth rates for GB districts (need 1998/2017 baselines)",
+  "Why it matters": "Scenario modelling inputs",
+  "How to obtain": "GB P&D historical tables; 1998 census",
+  "Priority": "Medium"
+ },
+ {
+  "ID": "Rule: every 'pending' cell elsewhere in this workbook maps to an ID here. Nothing is invented to fill these gaps (master directive Part 14)."
+ }
+]

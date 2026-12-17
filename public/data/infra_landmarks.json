@@ -1,0 +1,124 @@
+[
+ {
+  "Asset": "Suki Kinari HPP",
+  "Type": "Hydropower 884 MW",
+  "Location": "Kunhar River, Mansehra/Kaghan, KP",
+  "Status": "Operational",
+  "Verified facts": "Commissioned 13 Sep 2024; commercial operations 14 Sep 2024; ~USD 1.9bn; design output 3,212 GWh/yr; 3 billion kWh generated in first year",
+  "Source": "CPEC official project page (cpec.gov.pk); PPIB; Wikipedia",
+  "Confidence": "high",
+  "Last verified": "2026-11-26"
+ },
+ {
+  "Asset": "Dasu HPP Stage 1",
+  "Type": "Hydropower 2,160 MW (of 4,320 MW total)",
+  "Location": "Indus River, Upper Kohistan, KP",
+  "Status": "Under construction",
+  "Verified facts": "RCC works on main dam to begin Q2 2026; 20.4 km KKH relocation (CPEC standard) to open Jun 2026",
+  "Source": "WAPDA official statements",
+  "Confidence": "high",
+  "Last verified": "2026-11-26"
+ },
+ {
+  "Asset": "Diamer-Bhasha Dam",
+  "Type": "Dam + hydropower 4,500 MW; 272 m RCC (world's tallest RCC); 8.1 MAF reservoir",
+  "Location": "Indus River, Diamer GB / KP border",
+  "Status": "Under construction",
+  "Verified facts": "Completion target 2029 stated by federal minister; reported dam-part physical progress ~19.95% vs planned 57.78% and financial progress ~39.67% (June 2025 review - medium confidence, re-verify)",
+  "Source": "WAPDA; Wikipedia; ministerial review reporting",
+  "Confidence": "medium-high",
+  "Last verified": "2026-11-26"
+ },
+ {
+  "Asset": "Lowari Tunnel",
+  "Type": "Road tunnel (2 tubes, 10.4 km combined)",
+  "Location": "Dir-Chitral, under Lowari Pass (KP)",
+  "Status": "Operational",
+  "Verified facts": "Provides year-round Dir-Chitral link; combined length 10.4 km",
+  "Source": "Wikipedia (Lowari Tunnel)",
+  "Confidence": "high",
+  "Last verified": "2026-11-26"
+ },
+ {
+  "Asset": "Swat Motorway (M-16) Phase 1",
+  "Type": "Motorway",
+  "Location": "Nowshera-Chakdara, KP",
+  "Status": "Operational",
+  "Verified facts": "Opened for traffic 3 June 2019; reduced Nowshera-Chakdara travel time; ~80 km",
+  "Source": "Wikipedia M-16 page; AARoads wiki",
+  "Confidence": "high",
+  "Last verified": "2026-11-26"
+ },
+ {
+  "Asset": "Swat Motorway (M-16) Phase 2",
+  "Type": "Motorway (PPP)",
+  "Location": "Chakdara onward toward Swat/Kalam corridor",
+  "Status": "Construction restarted",
+  "Verified facts": "~80 km planned under public-private partnership; works started, stopped, restarted (status must be field-verified)",
+  "Source": "Wikipedia; AARoads; news",
+  "Confidence": "medium",
+  "Last verified": "2026-11-26"
+ },
+ {
+  "Asset": "KKH Attabad realignment",
+  "Type": "Highway realignment + 5 tunnels (7.12 km total)",
+  "Location": "Hunza, GB (KKH N-35)",
+  "Status": "Operational",
+  "Verified facts": "24 km realignment around Attabad lake; inaugurated 14 Sep 2015; ~USD 275m",
+  "Source": "Wikipedia Attabad Lake; Pamir Times (27 Jun 2015)",
+  "Confidence": "high",
+  "Last verified": "2026-11-26"
+ },
+ {
+  "Asset": "Hassanabad bridge",
+  "Type": "KKH river bridge",
+  "Location": "Hunza, GB",
+  "Status": "Destroyed (2022); replacement works reported",
+  "Verified facts": "Destroyed 7 May 2022 by Shisper glacier GLOF during record heat wave; severed KKH link to China border for weeks",
+  "Source": "FloodList (8 May 2022); SPRC; Phys.org (16 May 2022)",
+  "Confidence": "high",
+  "Last verified": "2026-11-26"
+ },
+ {
+  "Asset": "Skardu International Airport",
+  "Type": "Airport",
+  "Location": "Skardu, GB",
+  "Status": "Operational (international)",
+  "Verified facts": "Upgraded to international status 2021; first international flight from Dubai reported Aug 2021; new terminal reported Dec 2021 - exact sequence of announcements needs re-verification",
+  "Source": "News reports (Dawn/APP-era coverage aggregates)",
+  "Confidence": "medium",
+  "Last verified": "2026-11-26"
+ },
+ {
+  "Asset": "GLOF-II project",
+  "Type": "Disaster risk reduction (UNDP + Green Climate Fund)",
+  "Location": "GB and KP",
+  "Status": "Closing (completion date 31 Dec 2025 per GCF record)",
+  "Verified facts": "Pakistan has 3,044 glacial lakes in GB & KP; 33 assessed hazardous; over 7.1 million people exposed; project builds early-warning infrastructure, 250+ stations target per GCF doc",
+  "Source": "UNDP adaptation portal; Green Climate Fund FP018",
+  "Confidence": "high",
+  "Last verified": "2026-11-26"
+ },
+ {
+  "Asset": "KP hydropower potential",
+  "Type": "Energy endowment",
+  "Location": "KP-wide",
+  "Status": "Assessment",
+  "Verified facts": "KP government claims >30,000 MW potential, ~50% of national hydel potential; 1,985 MW of identified projects with completed feasibilities under PEDO",
+  "Source": "KP Board of Investment & Trade (kpboit.gov.pk)",
+  "Confidence": "medium (official claim; site-specific verification needed)",
+  "Last verified": "2026-11-26"
+ },
+ {
+  "Asset": "Pakistan installed hydropower",
+  "Type": "Energy system context",
+  "Location": "National",
+  "Status": "~10,681 MW installed (25.4% of 42,131 MW total) per university compilation of NEPRA data",
+  "Verified facts": "Stanford PH240 compilation (Dec 2024)",
+  "Source": "medium",
+  "Confidence": "2026-11-26"
+ },
+ {
+  "Asset": "Status discipline: 'Operational' = commissioning/output evidence found; 'Under construction' = official progress evidence; a mapped or announced facility without evidence is NOT listed here."
+ }
+]

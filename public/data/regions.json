@@ -1,0 +1,44 @@
+[
+ {
+  "Region": "Khyber Pakhtunkhwa",
+  "Status": "Province (ex-FATA merged May 2018, 25th Amendment)",
+  "Population": 40856097,
+  "Pop. reference year": "2023 census",
+  "Area (km2)": 101741,
+  "Divisions": 7,
+  "Districts": "40 (as of Oct 2025)",
+  "Capital": "Peshawar",
+  "Literacy": "51% (2023)",
+  "Notes": "Area = sum of 7 division areas (PBS 2023); districts created 2022-2025: Upper/Lower SW (2022), Allai (Jan 2023), Central Dir, Upper Swat & Paharpur (Oct 2025)",
+  "Confidence": "high"
+ },
+ {
+  "Region": "Gilgit-Baltistan",
+  "Status": "Self-governing territory (administered; not a province)",
+  "Population": 1709049,
+  "Pop. reference year": "2023 (GB P&D Dept count)",
+  "Area (km2)": 72496,
+  "Divisions": 3,
+  "Districts": "10 notified (4 more announced 2019, not yet established)",
+  "Capital": "Gilgit",
+  "Literacy": "pending verification",
+  "Notes": "GB conducted its own 2023 count; figure also appears in 2023 census materials. New districts announced 2019: Darel, Tangir, Gupis-Yasin, Roundu.",
+  "Confidence": "high"
+ },
+ {
+  "Region": "Azad Jammu & Kashmir",
+  "Status": "Self-governing territory (administered; not a province)",
+  "Population": 4333467,
+  "Pop. reference year": "2023 census figure",
+  "Area (km2)": 13297,
+  "Divisions": "2 (Muzaffarabad, Poonch) per common division; verify",
+  "Districts": "10 (since 2009)",
+  "Capital": "Muzaffarabad",
+  "Literacy": "pending verification",
+  "Notes": "AJK 2017 census (own): 4,045,367. 2023 figure from 2023 census materials (AJK excluded from provincial enumeration, counted separately).",
+  "Confidence": "high"
+ },
+ {
+  "Region": "Population totals: Pakistan 2023 census national total 247,541,947 (provinces + ICT 241.49m, with AJK and GB counted/reported separately and summed to the national figure)."
+ }
+]

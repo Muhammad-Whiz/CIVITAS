@@ -1,0 +1,376 @@
+[
+ {
+  "District": "Abbottabad",
+  "Headquarters": "Abbottabad",
+  "Division": "Hazara",
+  "Area (km2)": 1967,
+  "Population (2023)": 1419072,
+  "Density (/km2)": 721.6,
+  "Literacy % (2023)": 77.34,
+  "Confidence": "high"
+ },
+ {
+  "District": "Allai",
+  "Headquarters": "Allai Valley",
+  "Division": "Hazara",
+  "Area (km2)": 804,
+  "Population (2023)": 218149,
+  "Density (/km2)": 271.33,
+  "Literacy % (2023)": 25.71,
+  "Confidence": "high"
+ },
+ {
+  "District": "Battagram",
+  "Headquarters": "Battagram",
+  "Division": "Hazara",
+  "Area (km2)": 497,
+  "Population (2023)": 335984,
+  "Density (/km2)": 676.02,
+  "Literacy % (2023)": 31.2,
+  "Confidence": "high"
+ },
+ {
+  "District": "Haripur",
+  "Headquarters": "Haripur",
+  "Division": "Hazara",
+  "Area (km2)": 1725,
+  "Population (2023)": 1174783,
+  "Density (/km2)": 681.3,
+  "Literacy % (2023)": 74.88,
+  "Confidence": "high"
+ },
+ {
+  "District": "Kolai Palas",
+  "Headquarters": "Kolai",
+  "Division": "Hazara",
+  "Area (km2)": 1410,
+  "Population (2023)": 280162,
+  "Density (/km2)": 198.7,
+  "Literacy % (2023)": 18.8,
+  "Confidence": "high"
+ },
+ {
+  "District": "Torghar",
+  "Headquarters": "Judba",
+  "Division": "Hazara",
+  "Area (km2)": 454,
+  "Population (2023)": 200445,
+  "Density (/km2)": 441.6,
+  "Literacy % (2023)": 29.74,
+  "Confidence": "high"
+ },
+ {
+  "District": "Upper Kohistan",
+  "Headquarters": "Dasu",
+  "Division": "Hazara",
+  "Area (km2)": 5440,
+  "Population (2023)": 422947,
+  "Density (/km2)": 77.8,
+  "Literacy % (2023)": 19.05,
+  "Confidence": "high"
+ },
+ {
+  "District": "Lower Kohistan",
+  "Headquarters": "Pattan",
+  "Division": "Hazara",
+  "Area (km2)": 642,
+  "Population (2023)": 340017,
+  "Density (/km2)": 529.5,
+  "Literacy % (2023)": 22.05,
+  "Confidence": "high"
+ },
+ {
+  "District": "Mansehra",
+  "Headquarters": "Mansehra",
+  "Division": "Hazara",
+  "Area (km2)": 4125,
+  "Population (2023)": 1797177,
+  "Density (/km2)": 435.6,
+  "Literacy % (2023)": 63.79,
+  "Confidence": "high"
+ },
+ {
+  "District": "Hangu",
+  "Headquarters": "Hangu",
+  "Division": "Kohat",
+  "Area (km2)": 1097,
+  "Population (2023)": 528902,
+  "Density (/km2)": 482.3,
+  "Literacy % (2023)": 43.15,
+  "Confidence": "high"
+ },
+ {
+  "District": "Karak",
+  "Headquarters": "Karak",
+  "Division": "Kohat",
+  "Area (km2)": 3372,
+  "Population (2023)": 815878,
+  "Density (/km2)": 241.9,
+  "Literacy % (2023)": 65.36,
+  "Confidence": "high"
+ },
+ {
+  "District": "Kohat",
+  "Headquarters": "Kohat",
+  "Division": "Kohat",
+  "Area (km2)": 2991,
+  "Population (2023)": 1234661,
+  "Density (/km2)": 412.9,
+  "Literacy % (2023)": 58.55,
+  "Confidence": "high"
+ },
+ {
+  "District": "Kurram",
+  "Headquarters": "Parachinar",
+  "Division": "Kohat",
+  "Area (km2)": 3380,
+  "Population (2023)": 785434,
+  "Density (/km2)": 232.4,
+  "Literacy % (2023)": 35.22,
+  "Confidence": "high"
+ },
+ {
+  "District": "Orakzai",
+  "Headquarters": "Kalaya",
+  "Division": "Kohat",
+  "Area (km2)": 1538,
+  "Population (2023)": 387561,
+  "Density (/km2)": 252,
+  "Literacy % (2023)": 33.57,
+  "Confidence": "high"
+ },
+ {
+  "District": "Bannu",
+  "Headquarters": "Bannu",
+  "Division": "Bannu",
+  "Area (km2)": 1972,
+  "Population (2023)": 1357890,
+  "Density (/km2)": 688.6,
+  "Literacy % (2023)": 41.75,
+  "Confidence": "high"
+ },
+ {
+  "District": "Lakki Marwat",
+  "Headquarters": "Lakki Marwat",
+  "Division": "Bannu",
+  "Area (km2)": 3296,
+  "Population (2023)": 1040856,
+  "Density (/km2)": 315.8,
+  "Literacy % (2023)": 48.47,
+  "Confidence": "high"
+ },
+ {
+  "District": "North Waziristan",
+  "Headquarters": "Miranshah",
+  "Division": "Bannu",
+  "Area (km2)": 4707,
+  "Population (2023)": 693332,
+  "Density (/km2)": 147.3,
+  "Literacy % (2023)": 32.82,
+  "Confidence": "high"
+ },
+ {
+  "District": "Khyber",
+  "Headquarters": "Landi Kotal",
+  "Division": "Peshawar",
+  "Area (km2)": 2576,
+  "Population (2023)": 1146267,
+  "Density (/km2)": 445,
+  "Literacy % (2023)": 38.45,
+  "Confidence": "high"
+ },
+ {
+  "District": "Mohmand",
+  "Headquarters": "Ghalanai",
+  "Division": "Peshawar",
+  "Area (km2)": 2296,
+  "Population (2023)": 553933,
+  "Density (/km2)": 241.2,
+  "Literacy % (2023)": 31.28,
+  "Confidence": "high"
+ },
+ {
+  "District": "Nowshera",
+  "Headquarters": "Nowshera",
+  "Division": "Peshawar",
+  "Area (km2)": 1748,
+  "Population (2023)": 1740705,
+  "Density (/km2)": 995.8,
+  "Literacy % (2023)": 56.78,
+  "Confidence": "high"
+ },
+ {
+  "District": "Peshawar",
+  "Headquarters": "Peshawar",
+  "Division": "Peshawar",
+  "Area (km2)": 1518,
+  "Population (2023)": 4758762,
+  "Density (/km2)": 3135.6,
+  "Literacy % (2023)": 53.28,
+  "Confidence": "high (see conflict note)"
+ },
+ {
+  "District": "Charsadda",
+  "Headquarters": "Charsadda",
+  "Division": "Peshawar",
+  "Area (km2)": 996,
+  "Population (2023)": 1835504,
+  "Density (/km2)": 1843.1,
+  "Literacy % (2023)": 53.94,
+  "Confidence": "high"
+ },
+ {
+  "District": "Dera Ismail Khan",
+  "Headquarters": "Dera Ismail Khan",
+  "Division": "Dera Ismail Khan",
+  "Area (km2)": 7677,
+  "Population (2023)": 1423344,
+  "Density (/km2)": 185.4,
+  "Literacy % (2023)": 35.67,
+  "Confidence": "high"
+ },
+ {
+  "District": "Upper South Waziristan",
+  "Headquarters": "Spinkai",
+  "Division": "Dera Ismail Khan",
+  "Area (km2)": 2815,
+  "Population (2023)": 367364,
+  "Density (/km2)": 130.5,
+  "Literacy % (2023)": 38.27,
+  "Confidence": "high"
+ },
+ {
+  "District": "Lower South Waziristan",
+  "Headquarters": "Wana",
+  "Division": "Dera Ismail Khan",
+  "Area (km2)": 3805,
+  "Population (2023)": 307851,
+  "Density (/km2)": 80.9,
+  "Literacy % (2023)": 20.96,
+  "Confidence": "high"
+ },
+ {
+  "District": "Tank",
+  "Headquarters": "Tank",
+  "Division": "Dera Ismail Khan",
+  "Area (km2)": 2900,
+  "Population (2023)": 470293,
+  "Density (/km2)": 162.2,
+  "Literacy % (2023)": 40.67,
+  "Confidence": "high"
+ },
+ {
+  "District": "Paharpur",
+  "Headquarters": "Paharpur",
+  "Division": "Dera Ismail Khan",
+  "Area (km2)": 1657,
+  "Population (2023)": 406467,
+  "Density (/km2)": 245.3,
+  "Literacy % (2023)": 48.86,
+  "Confidence": "high"
+ },
+ {
+  "District": "Mardan",
+  "Headquarters": "Mardan",
+  "Division": "Mardan",
+  "Area (km2)": 1632,
+  "Population (2023)": 2744898,
+  "Density (/km2)": 1681.4,
+  "Literacy % (2023)": 55.79,
+  "Confidence": "high"
+ },
+ {
+  "District": "Swabi",
+  "Headquarters": "Swabi",
+  "Division": "Mardan",
+  "Area (km2)": 1543,
+  "Population (2023)": 1894600,
+  "Density (/km2)": 1228,
+  "Literacy % (2023)": 58.48,
+  "Confidence": "high"
+ },
+ {
+  "District": "Upper Chitral",
+  "Headquarters": "pending verification",
+  "Division": "Malakand",
+  "Population (2023)": 169240,
+  "Confidence": "high (infobox only)"
+ },
+ {
+  "District": "Swat",
+  "Headquarters": "Saidu Sharif / Mingora",
+  "Division": "Malakand",
+  "Area (km2)": 5337,
+  "Population (2023)": 2687384,
+  "Confidence": "medium (secondary sources; 2017 census 2,309,570)"
+ },
+ {
+  "District": "Upper Swat",
+  "Headquarters": "pending verification",
+  "Division": "Malakand",
+  "Confidence": "pending - created Oct 2025"
+ },
+ {
+  "District": "Buner",
+  "Headquarters": "Daggar",
+  "Division": "Malakand",
+  "Confidence": "pending"
+ },
+ {
+  "District": "Shangla",
+  "Headquarters": "Alpuri",
+  "Division": "Malakand",
+  "Confidence": "pending"
+ },
+ {
+  "District": "Malakand",
+  "Headquarters": "Batkhela (verify)",
+  "Division": "Malakand",
+  "Confidence": "pending"
+ },
+ {
+  "District": "Lower Dir",
+  "Headquarters": "Timergara",
+  "Division": "Malakand",
+  "Confidence": "pending"
+ },
+ {
+  "District": "Upper Dir",
+  "Headquarters": "Dir town",
+  "Division": "Malakand",
+  "Confidence": "pending"
+ },
+ {
+  "District": "Central Dir",
+  "Headquarters": "pending verification",
+  "Division": "Malakand",
+  "Confidence": "pending - new district"
+ },
+ {
+  "District": "Lower Chitral",
+  "Headquarters": "Chitral town",
+  "Division": "Malakand",
+  "Confidence": "pending"
+ },
+ {
+  "District": "Bajaur",
+  "Headquarters": "Khar (verify)",
+  "Division": "Malakand",
+  "Confidence": "pending"
+ },
+ {
+  "District": "Source: PBS Census 2023 district tables as compiled on the 'List of districts in Khyber Pakhtunkhwa' reference page (cites pbs.gov.pk). Accessed 2026-11-26."
+ },
+ {
+  "District": "HQ names marked 'pending verification' were not captured from a verified source in this pass - do not use without checking (Workstream 01 tasks cover this)."
+ },
+ {
+  "District": "CONFLICT: reference infobox gives Peshawar District 2023 population 4,333,770 while the table gives 4,758,762 - both attributed to PBS; scope of the two figures differs (verify against the PBS provincial report PDF, Document queue P1)."
+ },
+ {
+  "District": "KP now has 40 districts (as of Oct 2025): Upper Swat and Paharpur created Oct 2025; Allai Jan 2023; Upper/Lower South Waziristan 2022; Upper/Lower Chitral 2018; Kohistan split 2014/2017."
+ },
+ {
+  "District": "Ex-FATA merged districts: Bajaur, Khyber, Kurram, Mohmand, North Waziristan, Orakzai, South Waziristan (25th Amendment, 31 May 2018)."
+ }
+]

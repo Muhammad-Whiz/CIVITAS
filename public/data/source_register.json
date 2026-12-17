@@ -1,0 +1,341 @@
+[
+ {
+  "Source": "PBS Provincial Census Report 2023 - KP",
+  "Organisation": "Pakistan Bureau of Statistics",
+  "URL / locator": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Provincial-Census-Report-2023-KP.pdf",
+  "Used for": "KP 40.85m (2023) vs 30.50m (2017), growth 2.38%",
+  "Type": "primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "PBS National Census Report 2023",
+  "Organisation": "Pakistan Bureau of Statistics",
+  "URL / locator": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/National-Census-Report-2023.pdf",
+  "Used for": "7th census (digital) national results",
+  "Type": "primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "2023 Pakistani census (reference compilation)",
+  "Organisation": "Wikipedia (citing PBS)",
+  "URL / locator": "https://en.wikipedia.org/wiki/2023_Pakistani_census",
+  "Used for": "National 247,541,947; Punjab 127.7m; GB 1,709,049; AJK 4,333,467",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Divisions of Khyber Pakhtunkhwa",
+  "Organisation": "Wikipedia (citing PBS, kp.gov.pk)",
+  "URL / locator": "https://en.wikipedia.org/wiki/Divisions_of_Khyber_Pakhtunkhwa",
+  "Used for": "7 divisions: populations, areas, densities, literacy",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "List of districts in Khyber Pakhtunkhwa",
+  "Organisation": "Wikipedia (citing PBS)",
+  "URL / locator": "https://en.wikipedia.org/wiki/Districts_of_Khyber_Pakhtunkhwa",
+  "Used for": "40 districts; district 2023 rows; district history & splits; Peshawar conflict",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Districts of Gilgit-Baltistan",
+  "Organisation": "Wikipedia (citing GB P&D 'GB at a Glance 2024')",
+  "URL / locator": "https://en.wikipedia.org/wiki/Districts_of_Gilgit-Baltistan",
+  "Used for": "GB 10 districts, 2023 counts, divisions; new-district status",
+  "Type": "secondary of primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Districts of Azad Kashmir",
+  "Organisation": "Wikipedia (citing AJK Statistical Year Book 2019)",
+  "URL / locator": "https://en.wikipedia.org/wiki/List_of_districts_in_Azad_Kashmir",
+  "Used for": "AJK 10 districts, 2017 census populations",
+  "Type": "secondary of primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "KP White Paper 2026-27",
+  "Organisation": "KP Assembly (pakp.gov.pk)",
+  "URL / locator": "https://www.pakp.gov.pk/wp-content/uploads/2026/06/White-Paper-2026-27.pdf",
+  "Used for": "KP FY2026-27 outlay Rs2,170bn; development Rs524.3bn; NMD allocations",
+  "Type": "primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "KP Finance FY2026-27 budget paper",
+  "Organisation": "KP Finance Department (finance.gkp.pk)",
+  "URL / locator": "https://www.finance.gkp.pk/attachments/32f380004d1511f18d15f17d1820efcd/download",
+  "Used for": "FY2025-26 revised dev outlay Rs444bn; expenditures Rs988bn by March",
+  "Type": "primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "AJK ADP FY2025-26 news",
+  "Organisation": "Dawn",
+  "URL / locator": "https://www.dawn.com/news/1917994",
+  "Used for": "AJK ADP FY2025-26 Rs49bn incl Rs1bn foreign; 52% ongoing",
+  "Type": "secondary of official",
+  "Confidence": "high"
+ },
+ {
+  "Source": "GB Budget 2025-26 presentation",
+  "Organisation": "GB Finance Department (via document host)",
+  "URL / locator": "https://www.scribd.com/presentation/891522975/Budget-2025-26-Presentation",
+  "Used for": "GB FY2025-26 total outlay Rs146.875bn",
+  "Type": "secondary of official",
+  "Confidence": "medium"
+ },
+ {
+  "Source": "GB FY2026-27 budget reports",
+  "Organisation": "Ibex Media Network (social) / news",
+  "URL / locator": "https://www.facebook.com/ibexmedianetwork/posts/1526616086149991",
+  "Used for": "GB FY2026-27 Rs218bn approved; ADP Rs63.5bn; federal Rs37.92bn proposed",
+  "Type": "secondary",
+  "Confidence": "medium"
+ },
+ {
+  "Source": "AJK FY2026-27 budget reporting",
+  "Organisation": "AJK Finance Ministry figures as reported",
+  "URL / locator": "(aggregated news snippet)",
+  "Used for": "FY2026-27 outlay Rs286bn vs revised Rs262.165bn FY2025-26",
+  "Type": "secondary",
+  "Confidence": "medium"
+ },
+ {
+  "Source": "KP tourist arrivals (2024/2025)",
+  "Organisation": "Dawn (4 Jan 2026, citing KP CT&A dept)",
+  "URL / locator": "https://www.dawn.com/news/1964905",
+  "Used for": "KP domestic tourists 2024: 20,618,162; 2025: 12,769,930",
+  "Type": "secondary of official",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Suki Kinari project page",
+  "Organisation": "CPEC Secretariat (cpec.gov.pk)",
+  "URL / locator": "https://cpec.gov.pk/project-details/15",
+  "Used for": "884 MW; completed 13 Sep 2024; operational",
+  "Type": "primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Suki Kinari first-year output",
+  "Organisation": "PPIB (ppib.gov.pk)",
+  "URL / locator": "https://www.ppib.gov.pk/news/Suki2025.html",
+  "Used for": "3 billion kWh in first year of commercial operations",
+  "Type": "primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Dasu HPP progress",
+  "Organisation": "WAPDA (official statements)",
+  "URL / locator": "https://x.com/WAPDA_1975 (statement via search)",
+  "Used for": "RCC dam works from Q2 2026; 20.4 km KKH relocation opens Jun 2026",
+  "Type": "primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Diamer-Bhasha Dam",
+  "Organisation": "Wikipedia (citing WAPDA/news)",
+  "URL / locator": "https://en.wikipedia.org/wiki/Diamer-Bhasha_Dam",
+  "Used for": "4,500 MW; 272 m RCC; 8 MAF reservoir; long-term challenges",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Diamer-Bhasha progress review",
+  "Organisation": "Pamir Times (via social post)",
+  "URL / locator": "(ministerial review reporting)",
+  "Used for": "Dam-part physical ~19.95% vs planned 57.78% (Jun 2025); 2029 target",
+  "Type": "secondary",
+  "Confidence": "medium"
+ },
+ {
+  "Source": "Lowari Tunnel",
+  "Organisation": "Wikipedia",
+  "URL / locator": "https://en.wikipedia.org/wiki/Lowari_Tunnel",
+  "Used for": "Two tunnels, 10.4 km combined; Dir-Chitral year-round link",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "M-16 motorway (Swat Motorway)",
+  "Organisation": "Wikipedia / AARoads wiki",
+  "URL / locator": "https://en.wikipedia.org/wiki/M-16_motorway_(Pakistan)",
+  "Used for": "Phase 1 opened 3 Jun 2019 (Nowshera-Chakdara); Phase 2 80 km PPP restarted",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Hassanabad bridge collapse",
+  "Organisation": "FloodList; SPRC; Phys.org",
+  "URL / locator": "https://floodlist.com/asia/pakistan-glof-floods-gilgit-baltistan-may-2022",
+  "Used for": "7 May 2022 GLOF from Shisper destroyed KKH Hassanabad bridge",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "2022 Pakistan floods",
+  "Organisation": "Wikipedia (citing NDMA/PDNA)",
+  "URL / locator": "https://en.wikipedia.org/wiki/2022_Pakistan_floods",
+  "Used for": "1,739 deaths; 897,014 houses destroyed; 1,391,467 damaged; ~USD 40bn damage estimate range",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Pakistan Floods 2022 PDNA",
+  "Organisation": "GoP + ADB + EU + WB + UN",
+  "URL / locator": "(PDNA document via search record)",
+  "Used for": "Damage PKR 3.2tn (USD 14.9bn); losses PKR 3.3tn (USD 15.2bn)",
+  "Type": "primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Floods humanitarian overview",
+  "Organisation": "UN/academic humanitarian analysis",
+  "URL / locator": "(humanitarian role paper)",
+  "Used for": "33m affected; 7.9m displaced; ~USD 30bn combined losses+damages",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "KP monsoon 2023 sitrep",
+  "Organisation": "UN OCHA Pakistan",
+  "URL / locator": "(SitRep No.19, Aug 2023)",
+  "Used for": "KP: 211 deaths, 294 injured, ~4,000 houses damaged (from 25 Jun)",
+  "Type": "primary (UN)",
+  "Confidence": "medium-high"
+ },
+ {
+  "Source": "2005 Kashmir earthquake",
+  "Organisation": "UNESCAP; EERI; Wikipedia",
+  "URL / locator": "https://www.unescap.org/sites/default/files/item3_2005%20Pakistn%20earthquake%20recovery%20ppt_0.pdf",
+  "Used for": "Mw 7.6; >73,000 deaths; ~19,000 students; ERRA created",
+  "Type": "primary + secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Attabad Lake",
+  "Organisation": "Wikipedia; Pamir Times",
+  "URL / locator": "https://en.wikipedia.org/wiki/Attabad_Lake",
+  "Used for": "2010 landslide dam; 24 km KKH realignment + 5 tunnels (7.12 km) inaugurated 14 Sep 2015; ~USD 275m",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "GLOF-II project",
+  "Organisation": "UNDP Adaptation portal; Green Climate Fund FP018",
+  "URL / locator": "https://www.adaptation-undp.org/projects/scaling-glacial-lake-outburst-flood-risk-reduction-northern-pakistan",
+  "Used for": "3,044 glacial lakes; 33 hazardous; 7.1m exposed; completion 31 Dec 2025",
+  "Type": "primary (UN)",
+  "Confidence": "high"
+ },
+ {
+  "Source": "KP hydel potential",
+  "Organisation": "KP Board of Investment & Trade",
+  "URL / locator": "https://kpboit.gov.pk/hydel-power-generation",
+  "Used for": ">30,000 MW potential claim; 1,985 MW feasible projects under PEDO",
+  "Type": "primary (official claim)",
+  "Confidence": "medium"
+ },
+ {
+  "Source": "Multidimensional Poverty in Pakistan",
+  "Organisation": "Planning Commission / UNDP / OPHI",
+  "URL / locator": "https://pc.gov.pk/uploads/report/Multidimensional-Poverty-in-Pakistan.pdf",
+  "Used for": "National MPI headcount 38.8% (2014-15); KP 48% (PIDE)",
+  "Type": "primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "Annual Plan 2026-27",
+  "Organisation": "Planning Commission (pc.gov.pk)",
+  "URL / locator": "https://pc.gov.pk/uploads/annualplan/Annual-Plan-2026-27.pdf",
+  "Used for": "National development outlay Rs770bn (FY2026-27)",
+  "Type": "primary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "2024 general election",
+  "Organisation": "Wikipedia; Dawn; House of Commons Library",
+  "URL / locator": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+  "Used for": "PTI-backed independents 92-93 NA seats; KP >85/115 general PA seats",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "2020 GB Assembly election",
+  "Organisation": "Wikipedia; ECGB final notification",
+  "URL / locator": "https://en.wikipedia.org/wiki/2020_Gilgit-Baltistan_Assembly_election",
+  "Used for": "PTI 22/33 incl reserved; PPP 5; PML-N 3",
+  "Type": "secondary + primary notification",
+  "Confidence": "high"
+ },
+ {
+  "Source": "2021 AJK election",
+  "Organisation": "Wikipedia; pakistanelections.pk",
+  "URL / locator": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+  "Used for": "PTI 26; PPP 11; PML-N 6; MC 1; JKPPP 1 (32/53 with reserved)",
+  "Type": "secondary",
+  "Confidence": "high"
+ },
+ {
+  "Source": "KP LG elections 2021-22",
+  "Organisation": "ECP; Wikipedia; Dawn",
+  "URL / locator": "https://ecp.gov.pk/lg-kp-2021-2022",
+  "Used for": "JUI-F 23 tehsil chairs; PTI 16; village councils incomplete",
+  "Type": "primary + secondary",
+  "Confidence": "medium-high"
+ },
+ {
+  "Source": "PIPS Pakistan Security Report 2024",
+  "Organisation": "Pak Institute for Peace Studies (via archives/EUAA)",
+  "URL / locator": "(PIPS report; EUAA citing)",
+  "Used for": "521 attacks (+23%); 852 deaths; 621 militants killed in ops",
+  "Type": "secondary of primary",
+  "Confidence": "medium-high"
+ },
+ {
+  "Source": "CRSS conflict report",
+  "Organisation": "Center for Research and Security Studies",
+  "URL / locator": "https://crss.pk/three-quarters-of-2025-nearly-as-violent-as-entire-2024",
+  "Used for": "2024: 1,022 terror-attack deaths + 505 operation deaths; KP ~71%",
+  "Type": "secondary",
+  "Confidence": "medium"
+ },
+ {
+  "Source": "EUAA Pakistan security situation",
+  "Organisation": "EU Agency for Asylum",
+  "URL / locator": "https://www.euaa.europa.eu/pakistan-country-focus/4-security-situation",
+  "Used for": "Post-Nov 2024 surge; abductions 3 to 47 (2024-2025)",
+  "Type": "secondary of primary",
+  "Confidence": "medium"
+ },
+ {
+  "Source": "KP literacy 2023",
+  "Organisation": "MacroPakistani (census compilation); KP Bureau of Statistics",
+  "URL / locator": "https://macropakistani.substack.com/p/literacy-and-out-of-school-children",
+  "Used for": "KP 51% (2023); males 65%, females 37%",
+  "Type": "secondary of official",
+  "Confidence": "medium-high"
+ },
+ {
+  "Source": "Mingora-Saidu Sharif Master Plan 2024-2042",
+  "Organisation": "KP Urban Policy Unit (urbanpolicyunit.gkp.pk)",
+  "URL / locator": "https://urbanpolicyunit.gkp.pk/wp-content/uploads/2025/05/2.-MingoraSaidu-Sharif-City-Final-Master-Plan-2024-2042.pdf",
+  "Used for": "Mingora MC 322,861 (2017); metro area 794,368 (2023); Swat district 2017 2,309,570",
+  "Type": "primary (govt plan)",
+  "Confidence": "high"
+ },
+ {
+  "Source": "geoBoundaries PAK ADM2",
+  "Organisation": "geoBoundaries.org",
+  "URL / locator": "https://www.geoboundaries.org/api/current/gbOpen/PAK/ADM2/",
+  "Used for": "126 districts, 2019 vintage, Public Domain; DOWNLOADED & used for Stage 1 map",
+  "Type": "primary dataset",
+  "Confidence": "high"
+ },
+ {
+  "Source": "All sources accessed 26 Nov 2026. Secondary sources used for discovery were cross-checked against each other; primary documents were opened where reachable."
+ }
+]

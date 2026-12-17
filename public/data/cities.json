@@ -1,0 +1,68 @@
+[
+ {
+  "City": "Peshawar",
+  "Region": "KP",
+  "Population (2023)": 1905975,
+  "Confidence": "high",
+  "Notes": "Municipal corporation area; district population 4.76m"
+ },
+ {
+  "City": "Mardan",
+  "Region": "KP",
+  "Population (2023)": 368302,
+  "Confidence": "high"
+ },
+ {
+  "City": "Mingora",
+  "Region": "KP",
+  "Population (2023)": 361112,
+  "Confidence": "high",
+  "Notes": "Mingora-Saidu Sharif metropolitan area (4 census NCs): 794,368 (2023, PBS via Mingora-Saidu Sharif Master Plan 2024-2042)"
+ },
+ {
+  "City": "Kohat",
+  "Region": "KP",
+  "Population (2023)": 235880,
+  "Confidence": "high"
+ },
+ {
+  "City": "Abbottabad",
+  "Region": "KP",
+  "Population (2023)": 234395,
+  "Confidence": "high"
+ },
+ {
+  "City": "Dera Ismail Khan",
+  "Region": "KP",
+  "Population (2023)": 220575,
+  "Confidence": "high"
+ },
+ {
+  "City": "Swabi",
+  "Region": "KP",
+  "Population (2023)": 156496,
+  "Confidence": "high"
+ },
+ {
+  "City": "Nowshera",
+  "Region": "KP",
+  "Population (2023)": 122953,
+  "Confidence": "high"
+ },
+ {
+  "City": "Charsadda",
+  "Region": "KP",
+  "Population (2023)": 120170,
+  "Confidence": "high"
+ },
+ {
+  "City": "Gilgit",
+  "Region": "GB",
+  "Population (2023)": "pending verification",
+  "Confidence": "-",
+  "Notes": "No GB/AJK cities appear in the >=100k census city table; city-level figures gap (Missing Data Register)"
+ },
+ {
+  "City": "Source: 'List of most populous cities in Pakistan' reference page citing PBS 2023 census city results. Accessed 2026-11-26."
+ }
+]

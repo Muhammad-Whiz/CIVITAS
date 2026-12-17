@@ -1,0 +1,161 @@
+[
+ {
+  "Government": "KP",
+  "Fiscal year": "FY2026-27",
+  "Item": "Total budget outlay",
+  "Value (PKR billion)": 2170,
+  "Source": "KP Assembly White Paper 2026-27 (pakp.gov.pk)",
+  "Pub. date": "Jun 2026",
+  "Confidence": "high"
+ },
+ {
+  "Government": "KP",
+  "Fiscal year": "FY2026-27",
+  "Item": "Total development outlay",
+  "Value (PKR billion)": 524.3,
+  "Source": "KP White Paper 2026-27 (Table 19)",
+  "Pub. date": "Jun 2026",
+  "Confidence": "high"
+ },
+ {
+  "Government": "KP",
+  "Fiscal year": "FY2026-27",
+  "Item": "ADP (Provincial)",
+  "Value (PKR billion)": 264,
+  "Source": "KP budget documents",
+  "Pub. date": "Jun 2026",
+  "Confidence": "high"
+ },
+ {
+  "Government": "KP",
+  "Fiscal year": "FY2026-27",
+  "Item": "ADP (Devolved)",
+  "Value (PKR billion)": 52.8,
+  "Source": "KP budget documents",
+  "Pub. date": "Jun 2026",
+  "Confidence": "high"
+ },
+ {
+  "Government": "KP",
+  "Fiscal year": "FY2026-27",
+  "Item": "Annual Investment Plan (AIP)",
+  "Value (PKR billion)": 52.3,
+  "Source": "KP budget documents",
+  "Pub. date": "Jun 2026",
+  "Confidence": "high"
+ },
+ {
+  "Government": "KP",
+  "Fiscal year": "FY2025-26",
+  "Item": "Development outlay - announced",
+  "Value (PKR billion)": 547,
+  "Source": "News reports of budget speech",
+  "Pub. date": "Jun 2025",
+  "Confidence": "medium"
+ },
+ {
+  "Government": "KP",
+  "Fiscal year": "FY2025-26",
+  "Item": "Development outlay - revised",
+  "Value (PKR billion)": 444,
+  "Source": "KP Finance Department FY2026-27 budget paper (mid-year review)",
+  "Pub. date": "2026",
+  "Confidence": "high"
+ },
+ {
+  "Government": "KP",
+  "Fiscal year": "FY2025-26",
+  "Item": "Expenditures booked by March 2026 (50% of budget)",
+  "Value (PKR billion)": 988,
+  "Source": "KP Finance Department FY2026-27 budget paper",
+  "Pub. date": "2026",
+  "Confidence": "high"
+ },
+ {
+  "Government": "KP",
+  "Fiscal year": "FY2026-27",
+  "Item": "Newly Merged Districts allocation - CONFLICT: 151.1 (Finance Division) vs 179.9 (White Paper)",
+  "Value (PKR billion)": "151.1 / 179.9",
+  "Source": "Finance Division post; KP White Paper",
+  "Pub. date": "Jun 2026",
+  "Confidence": "conflict - verify"
+ },
+ {
+  "Government": "GB",
+  "Fiscal year": "FY2025-26",
+  "Item": "Total budget outlay",
+  "Value (PKR billion)": 146.875,
+  "Source": "GB Budget 2025-26 presentation (GB Finance Dept)",
+  "Pub. date": "2025",
+  "Confidence": "medium"
+ },
+ {
+  "Government": "GB",
+  "Fiscal year": "FY2026-27",
+  "Item": "Total budget outlay (approved by cabinet)",
+  "Value (PKR billion)": 218,
+  "Source": "Ibex Media / news reports",
+  "Pub. date": "2026",
+  "Confidence": "medium"
+ },
+ {
+  "Government": "GB",
+  "Fiscal year": "FY2026-27",
+  "Item": "Annual Development Programme",
+  "Value (PKR billion)": 63.5,
+  "Source": "News reports (+10% vs prior year)",
+  "Pub. date": "2026",
+  "Confidence": "medium"
+ },
+ {
+  "Government": "GB",
+  "Fiscal year": "FY2026-27",
+  "Item": "Federal development outlay proposed for GB",
+  "Value (PKR billion)": 37.92,
+  "Source": "Federal budget reporting",
+  "Pub. date": "2026",
+  "Confidence": "medium"
+ },
+ {
+  "Government": "AJK",
+  "Fiscal year": "FY2025-26",
+  "Item": "Annual Development Programme (incl. Rs1bn foreign component; 52% ongoing)",
+  "Value (PKR billion)": 49,
+  "Source": "Dawn, 19 Jun 2025; AJK ADP 2025-26 document",
+  "Pub. date": "19 Jun 2025",
+  "Confidence": "high"
+ },
+ {
+  "Government": "AJK",
+  "Fiscal year": "FY2025-26",
+  "Item": "Total budget outlay (revised estimate)",
+  "Value (PKR billion)": 262.165,
+  "Source": "AJK Finance Ministry figures as reported",
+  "Pub. date": "2026",
+  "Confidence": "medium"
+ },
+ {
+  "Government": "AJK",
+  "Fiscal year": "FY2026-27",
+  "Item": "Total budget outlay (announced)",
+  "Value (PKR billion)": 286,
+  "Source": "AJK budget reporting (262.165 revised + 23.835 increase)",
+  "Pub. date": "29 Jun 2026",
+  "Confidence": "medium"
+ },
+ {
+  "Government": "Federal",
+  "Fiscal year": "FY2026-27",
+  "Item": "Total national development outlay (Annual Plan)",
+  "Value (PKR billion)": 770,
+  "Source": "Planning Commission Annual Plan 2026-27 (pc.gov.pk)",
+  "Pub. date": "5 Jun 2026",
+  "Confidence": "high"
+ },
+ {
+  "Government": "Rule: these are ALLOCATIONS/ANNOUNCEMENTS. Actual expenditure requires audited accounts and physical progress verification - Workstream 18 tasks cover this."
+ },
+ {
+  "Government": "CONFLICT flagged: AJK media also reported a 'record Rs310.20bn' FY2025-26 budget; does not reconcile with the 262.165bn revised figure - treat as unverified."
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "Dataset": "geoBoundaries gbOpen PAK ADM2",
+  "Provider": "geoBoundaries.org",
+  "Licence": "Public Domain (CC0-style)",
+  "Coverage / vintage": "126 districts, 2019 vintage",
+  "Access": "geoboundaries.org API (used; simplified GeoJSON downloaded)",
+  "Planned use": "District map + area computations (USED in Stage 1 map)",
+  "Limitations": "Pre-2021 bifurcations missing (Chitral, Kohistan, South Waziristan unsplit; no Upper Swat/Paharpur; AJK as single polygon)"
+ },
+ {
+  "Dataset": "HDX COD-AB Pakistan",
+  "Provider": "UN OCHA / field partners",
+  "Licence": "Common dataset licence - verify per file",
+  "Coverage / vintage": "Current admin layers (ADM1-ADM3+)",
+  "Access": "data.humdata.org/dataset/cod-ab-pak",
+  "Planned use": "Authoritative current boundaries incl. new districts",
+  "Limitations": "Download + licence verification pending (Task 02-xx)"
+ },
+ {
+  "Dataset": "OpenStreetMap Pakistan extract",
+  "Provider": "OSM community via Geofabrik",
+  "Licence": "ODbL 1.0",
+  "Coverage / vintage": "Continuously updated",
+  "Access": "download.geofabrik.de/asia/pakistan.html",
+  "Planned use": "Roads, settlements, facilities, bridges",
+  "Limitations": "Completeness varies by district; OSM ≠ inventory of operational facilities"
+ },
+ {
+  "Dataset": "HOT Tasking Manager data",
+  "Provider": "Humanitarian OpenStreetMap Team",
+  "Licence": "ODbL 1.0",
+  "Coverage / vintage": "Project areas only",
+  "Access": "tasks.hotosm.org",
+  "Planned use": "Post-disaster baseline mapping",
+  "Limitations": "Only where mapping projects exist"
+ },
+ {
+  "Dataset": "Pakistan Bureau of Statistics census & GIS",
+  "Provider": "PBS",
+  "Licence": "Government publication (cite PBS)",
+  "Coverage / vintage": "2023 census tables; digital census boundary resources",
+  "Access": "pbs.gov.pk",
+  "Planned use": "Population denominators for every indicator",
+  "Limitations": "GB/AJK enumeration scope differs from provinces; district splits lag"
+ },
+ {
+  "Dataset": "WorldPop 2020 constrained 100m counts",
+  "Provider": "WorldPop (Univ. Southampton)",
+  "Licence": "CC-BY 4.0",
+  "Coverage / vintage": "2020 modelled, 100 m grids",
+  "Access": "worldpop.org",
+  "Planned use": "Population distribution where census granularity is missing",
+  "Limitations": "Modelled estimate - not a census count; label as modelled"
+ },
+ {
+  "Dataset": "NASA SRTM DEM 30 m",
+  "Provider": "NASA/USGS",
+  "Licence": "Public domain",
+  "Coverage / vintage": "2000 acquisition",
+  "Access": "earthdata.nasa.gov",
+  "Planned use": "Elevation, slope, valley classification",
+  "Limitations": "Vegetation/urban bias; no post-2010 landscape changes"
+ },
+ {
+  "Dataset": "Copernicus DEM GLO-30",
+  "Provider": "ESA",
+  "Licence": "ESA open licence (attribution)",
+  "Coverage / vintage": "2011-2015 vintage, 30 m",
+  "Access": "Copernicus/Copernicus Data Space",
+  "Planned use": "Terrain, slope, floodplain modelling",
+  "Limitations": "Attribution required; newer landscape changes absent"
+ },
+ {
+  "Dataset": "USGS Landsat 8/9",
+  "Provider": "USGS/NASA",
+  "Licence": "Public domain",
+  "Coverage / vintage": "Ongoing, 30 m optical",
+  "Access": "earthexplorer.usgs.gov",
+  "Planned use": "Land cover change, flood extent, urban expansion",
+  "Limitations": "Cloud cover in monsoon season"
+ },
+ {
+  "Dataset": "Copernicus Sentinel-2",
+  "Provider": "ESA",
+  "Licence": "Open (attribution)",
+  "Coverage / vintage": "Ongoing, 10 m optical",
+  "Access": "Copernicus Data Space",
+  "Planned use": "Infrastructure change detection, GLOF lakes",
+  "Limitations": "Atmospheric interference"
+ },
+ {
+  "Dataset": "ICIMOD glacier & hazard datasets",
+  "Provider": "ICIMOD",
+  "Licence": "ICIMOD research licence (per dataset)",
+  "Coverage / vintage": "Hindu Kush-Karakoram-Himalaya",
+  "Access": "rds.icimod.org",
+  "Planned use": "Glacier inventories, GLOF hazard layers",
+  "Limitations": "Research-use terms must be checked per product"
+ },
+ {
+  "Dataset": "Survey of Pakistan topographic maps",
+  "Provider": "Government of Pakistan",
+  "Licence": "Official/restricted - licence check required",
+  "Coverage / vintage": "National topo series",
+  "Access": "surveyofpakistan.gov.pk",
+  "Planned use": "Reference base mapping",
+  "Limitations": "Usually NOT redistributable; use only within permitted terms"
+ },
+ {
+  "Dataset": "GRID3 population/settlement grids",
+  "Provider": "GRID3",
+  "Licence": "Open (per dataset) - Pakistan coverage to verify",
+  "Coverage / vintage": "Selected countries",
+  "Access": "grid3.org",
+  "Planned use": "Settlement-level population if available",
+  "Limitations": "Pakistan coverage must be confirmed before relying on it"
+ },
+ {
+  "Dataset": "World Bank geo data catalog",
+  "Provider": "World Bank",
+  "Licence": "Open (per dataset)",
+  "Coverage / vintage": "Global incl. Pakistan",
+  "Access": "datacatalog.worldbank.org",
+  "Planned use": "Roads, night lights, poverty gradients",
+  "Limitations": "Check each product's vintage"
+ },
+ {
+  "Dataset": "GB at a Glance 2024",
+  "Provider": "GB P&D Department (SRC)",
+  "Licence": "Government publication (cite GB P&D)",
+  "Coverage / vintage": "2023 statistics",
+  "Access": "gilgitbaltistan.gov.pk",
+  "Planned use": "GB district statistics anchor",
+  "Limitations": "Single-source government compendium; cross-check where possible"
+ },
+ {
+  "Dataset": "Licensing discipline: verify each dataset's terms before redistribution; attribute per licence; never bypass access controls (master directive Part 14)."
+ }
+]

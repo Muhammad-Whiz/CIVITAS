@@ -1,0 +1,77 @@
+[
+ {
+  "Division": "Bannu",
+  "Districts (count)": 3,
+  "Districts": "Bannu; Lakki Marwat; North Waziristan",
+  "Population (2023)": 3092078,
+  "Area (km2)": 9975,
+  "Density (/km2)": 309.98,
+  "Literacy % (2023)": 42.11
+ },
+ {
+  "Division": "Dera Ismail Khan",
+  "Districts (count)": 5,
+  "Districts": "Dera Ismail Khan; Upper South Waziristan; Lower South Waziristan; Paharpur; Tank",
+  "Population (2023)": 3188779,
+  "Area (km2)": 18854,
+  "Density (/km2)": 169.13,
+  "Literacy % (2023)": 41.73
+ },
+ {
+  "Division": "Hazara",
+  "Districts (count)": 9,
+  "Districts": "Abbottabad; Allai; Battagram; Haripur; Kolai-Palas; Lower Kohistan; Mansehra; Tor Ghar; Upper Kohistan",
+  "Population (2023)": 6188736,
+  "Area (km2)": 17064,
+  "Density (/km2)": 362.68,
+  "Literacy % (2023)": 60.95
+ },
+ {
+  "Division": "Kohat",
+  "Districts (count)": 5,
+  "Districts": "Hangu; Karak; Kohat; Kurram; Orakzai",
+  "Population (2023)": 3752436,
+  "Area (km2)": 12377,
+  "Density (/km2)": 303.18,
+  "Literacy % (2023)": 50.89
+ },
+ {
+  "Division": "Malakand",
+  "Districts (count)": 11,
+  "Districts": "Bajaur; Buner; Central Dir; Lower Chitral; Lower Dir; Malakand; Shangla; Swat; Upper Chitral; Upper Dir; Upper Swat",
+  "Population (2023)": 9959399,
+  "Area (km2)": 31162,
+  "Density (/km2)": 319.6,
+  "Literacy % (2023)": 47.51
+ },
+ {
+  "Division": "Mardan",
+  "Districts (count)": 2,
+  "Districts": "Mardan; Swabi",
+  "Population (2023)": 4639498,
+  "Area (km2)": 3175,
+  "Density (/km2)": 1461.26,
+  "Literacy % (2023)": 56.9
+ },
+ {
+  "Division": "Peshawar",
+  "Districts (count)": 5,
+  "Districts": "Charsadda; Khyber; Mohmand; Nowshera; Peshawar",
+  "Population (2023)": 10035171,
+  "Area (km2)": 9134,
+  "Density (/km2)": 1098.66,
+  "Literacy % (2023)": 51.32
+ },
+ {
+  "Division": "TOTAL",
+  "Districts (count)": 40,
+  "Population (2023)": 40856097,
+  "Area (km2)": 101741
+ },
+ {
+  "Division": "Source: PBS Census 2023 division tables (as compiled on the Divisions of Khyber Pakhtunkhwa reference page, cites pbs.gov.pk and kp.gov.pk). Accessed 2026-11-26."
+ },
+ {
+  "Division": "Check: division populations sum to 40,856,097 = KP provincial total (see Review sheet)."
+ }
+]

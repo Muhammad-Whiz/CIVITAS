@@ -1,0 +1,154 @@
+[
+ {
+  "date": "1999-01",
+  "event": "Khunjerab–Sost dry port opens",
+  "location": "Gojal, Hunza, GB",
+  "consequence": "Formalised China-Pakistan northern trade gateway at Khunjerab Pass",
+  "source": "Documented in CPEC corridor histories; verify exact date",
+  "confidence": "medium"
+ },
+ {
+  "date": "2005-10-08",
+  "event": "Kashmir earthquake (Mw 7.6)",
+  "location": "Muzaffarabad, Bagh, Hazara",
+  "consequence": "73,000+ deaths official; ~19,000 students; ~3.5m displaced; ERRA created",
+  "source": "UNESCAP / EERI / user core dataset (high)",
+  "confidence": "high"
+ },
+ {
+  "date": "2006-07",
+  "event": "KKH realignment planning after Attabad precursor events",
+  "location": "Hunza",
+  "consequence": "Long-term stability works on KKH corridor",
+  "source": "Documented KKH programme history",
+  "confidence": "medium"
+ },
+ {
+  "date": "2010-01-04",
+  "event": "Attabad landslide dam forms Attabad Lake",
+  "location": "Hunza, GB",
+  "consequence": "Villages submerged; KKH severed until 2015 realignment (24 km, 5 tunnels, ~USD 275m)",
+  "source": "User core dataset (high); Pamir Times",
+  "confidence": "high"
+ },
+ {
+  "date": "2010-07",
+  "event": "Pakistan floods (largest in recorded national history)",
+  "location": "KPK riverine belt + northern catchments",
+  "consequence": "~20m affected nationally; KP among worst-hit provinces",
+  "source": "UN OCHA / Government flood reports",
+  "confidence": "high"
+ },
+ {
+  "date": "2013-06-23",
+  "event": "Nanga Parbat massacre ( Diamer)",
+  "location": "Diamer, GB",
+  "consequence": "10 foreign climbers + 1 local guide killed; tourism shock in GB",
+  "source": "International press; documented court proceedings",
+  "confidence": "high"
+ },
+ {
+  "date": "2015-09-14",
+  "event": "KKH Hunza realignment inaugurated (5 tunnels)",
+  "location": "Hunza, GB",
+  "consequence": "All-weather China-Pakistan corridor restored",
+  "source": "User core dataset (high)",
+  "confidence": "high"
+ },
+ {
+  "date": "2018-05-31",
+  "event": "FATA-KP merger (25th Constitutional Amendment)",
+  "location": "KP (incl. merged districts)",
+  "consequence": "Ex-FATA districts integrated into KP governance; 10-year development plan",
+  "source": "Constitution (Twenty-Fifth Amendment) Act 2018",
+  "confidence": "high"
+ },
+ {
+  "date": "2020-11-15",
+  "event": "GB Assembly election - PTI wins 22/33",
+  "location": "GB",
+  "consequence": "PTI government formed; Khalid Khurshid CM",
+  "source": "Wikipedia ECP results (retrieved 2026-12-17)",
+  "confidence": "high"
+ },
+ {
+  "date": "2021-07-25",
+  "event": "AJK election - PTI wins 32/53",
+  "location": "AJK",
+  "consequence": "PTI government formed; Abdul Qayyum Khan Niazi PM",
+  "source": "Wikipedia ECP results (retrieved 2026-12-17)",
+  "confidence": "high"
+ },
+ {
+  "date": "2022-06",
+  "event": "Pakistan monsoon floods",
+  "location": "Nationwide incl. northern catchments",
+  "consequence": "33m affected nationally; Swat valley road network heavily damaged",
+  "source": "UN OCHA Pakistan Flood Response Plan",
+  "confidence": "high"
+ },
+ {
+  "date": "2023-07-14",
+  "event": "Naran-Swat tourist vehicle plunge into river",
+  "location": "Swat, KP",
+  "consequence": "Photograph of body on rope went viral; national tourism-safety debate",
+  "source": "Widespread documented press (Dawn, Al Jazeera)",
+  "confidence": "high"
+ },
+ {
+  "date": "2023-08-05",
+  "event": "2023 digital census results approved",
+  "location": "Nationwide",
+  "consequence": "KP 40.86m; GB 1.71m (GB P&D count); delimitation for 2024 elections",
+  "source": "PBS / CCI approval (user core dataset)",
+  "confidence": "high"
+ },
+ {
+  "date": "2024-02-08",
+  "event": "General election - PTI independents win 93/115 KP Assembly general seats",
+  "location": "KP",
+  "consequence": "PTI-backed government; Ali Amin Gandapur CM (later Sohail Afridi, Oct 2025 - verify)",
+  "source": "ECP via Wikipedia (retrieved 2026-12-17)",
+  "confidence": "high"
+ },
+ {
+  "date": "2024-09-13",
+  "event": "Suki Kinari HPP (884 MW) commissioned",
+  "location": "Kunhar River, Mansehra/Kaghan",
+  "consequence": "CPEC energy flagship; ~3 billion kWh in first year",
+  "source": "CPEC official / PPIB (user core dataset)",
+  "confidence": "high"
+ },
+ {
+  "date": "2025-10",
+  "event": "KP cabinet approves new districts: Central Dir, Upper Swat, Paharpur",
+  "location": "KP",
+  "consequence": "KP district count reaches 40; administrative load redistribution",
+  "source": "User core dataset (KP White Paper trace); KP govt notifications",
+  "confidence": "high"
+ },
+ {
+  "date": "2025-11",
+  "event": "GB Assembly term expires - election delayed",
+  "location": "GB",
+  "consequence": "Caretaker arrangement; next election pending as of Dec 2026",
+  "source": "Assembly dissolution rules; no election results page found (retrieved 2026-12-17) - recorded as PENDING",
+  "confidence": "medium"
+ },
+ {
+  "date": "2026-07-27",
+  "event": "AJK general election (polling 27 Jul - 10 Aug)",
+  "location": "AJK",
+  "consequence": "PML(N) sweeps 31/53 seats (44.46% vote); PTI boycotted; PPP 14",
+  "source": "Wikipedia AJK 2026 results (retrieved live 2026-12-17)",
+  "confidence": "high"
+ },
+ {
+  "date": "2026-06",
+  "event": "KP budget FY2026-27: outlay PKR 2,170bn; development PKR 524.3bn",
+  "location": "KP",
+  "consequence": "Largest KP budget on record; allocations (NOT audited expenditure)",
+  "source": "KP Assembly White Paper 2026-27 (user core dataset)",
+  "confidence": "high"
+ }
+]

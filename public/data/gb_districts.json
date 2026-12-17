@@ -1,0 +1,85 @@
+[
+ {
+  "District": "Ghanche",
+  "Division": "Baltistan",
+  "Headquarters": "Khaplu",
+  "Population (2023)": 157822,
+  "Confidence": "high"
+ },
+ {
+  "District": "Shigar",
+  "Division": "Baltistan",
+  "Headquarters": "Shigar",
+  "Population (2023)": 84608,
+  "Confidence": "high"
+ },
+ {
+  "District": "Kharmang",
+  "Division": "Baltistan",
+  "Headquarters": "pending verification",
+  "Population (2023)": 61304,
+  "Confidence": "high (pop) / pending (HQ)"
+ },
+ {
+  "District": "Skardu",
+  "Division": "Baltistan",
+  "Headquarters": "Skardu",
+  "Population (2023)": 278885,
+  "Confidence": "high"
+ },
+ {
+  "District": "Gilgit",
+  "Division": "Gilgit",
+  "Headquarters": "Gilgit",
+  "Population (2023)": 324552,
+  "Confidence": "high"
+ },
+ {
+  "District": "Ghizer",
+  "Division": "Gilgit",
+  "Headquarters": "Gahkuch",
+  "Population (2023)": 200069,
+  "Confidence": "high"
+ },
+ {
+  "District": "Hunza",
+  "Division": "Gilgit",
+  "Headquarters": "Aliabad",
+  "Population (2023)": 65497,
+  "Confidence": "high"
+ },
+ {
+  "District": "Nagar",
+  "Division": "Gilgit",
+  "Headquarters": "Nagar",
+  "Population (2023)": 87410,
+  "Confidence": "high"
+ },
+ {
+  "District": "Diamer",
+  "Division": "Diamer",
+  "Headquarters": "Chilas",
+  "Population (2023)": 337329,
+  "Confidence": "high"
+ },
+ {
+  "District": "Astore",
+  "Division": "Diamer",
+  "Headquarters": "Eidghah",
+  "Population (2023)": 111573,
+  "Confidence": "high"
+ },
+ {
+  "District": "TOTAL",
+  "Population (2023)": 1709049
+ },
+ {
+  "District": "Source: 'Gilgit-Baltistan at a Glance 2024', Planning & Development Department (SRC), Government of Gilgit-Baltistan, as compiled on the Districts of Gilgit-Baltistan reference page. Accessed 2026-11-26."
+ },
+ {
+  "District": "Four new districts announced June 2019 (Darel, Tangir, Gupis-Yasin, Roundu) - notified but not yet established as of 2024 (Dawn; Pamir Times). Population figures above are for the 10-district setup."
+ },
+ {
+  "District": "GB was NOT enumerated in Pakistan's 2017 census; the 2023 figure is the GB government's own count, which also appears in 2023 census materials."
+ }
+]

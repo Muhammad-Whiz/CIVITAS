@@ -1,0 +1,2282 @@
+[
+ {
+  "Source Name (as cited)": "S001",
+  "Type": "peer-reviewed journals",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS11, WS12, WS13, WS14, WS15"
+ },
+ {
+  "Source Name (as cited)": "S002",
+  "Type": "PBS 7th Population & Housing Census 2023 results",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS01, WS02, WS04"
+ },
+ {
+  "Source Name (as cited)": "S003",
+  "Type": "Peer-reviewed journals (e.g., Journal of Mountain Science)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS01, WS02, WS03, WS04, WS05"
+ },
+ {
+  "Source Name (as cited)": "S004",
+  "Type": "Election Commission of Pakistan (ecp.gov.pk)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://ecp.gov.pk",
+  "Tasks Citing": "WS01, WS04, WS05, WS06"
+ },
+ {
+  "Source Name (as cited)": "S005",
+  "Type": "UNOCHA ReliefWeb (reliefweb.int)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://reliefweb.int",
+  "Tasks Citing": "WS06, WS07, WS08, WS09, WS10"
+ },
+ {
+  "Source Name (as cited)": "S006",
+  "Type": "Survey of Pakistan",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS01, WS02, WS04, WS05"
+ },
+ {
+  "Source Name (as cited)": "S007",
+  "Type": "UNDP/OECD governance papers",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.undp.org",
+  "Tasks Citing": "WS16, WS17, WS18, WS19, WS20"
+ },
+ {
+  "Source Name (as cited)": "S008",
+  "Type": "KP Elementary & Secondary Education Department annual statistical reports",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS07, WS10"
+ },
+ {
+  "Source Name (as cited)": "S009",
+  "Type": "PSLM (Pakistan Social & Living Standards Measurement, PBS)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS11, WS12, WS13, WS14"
+ },
+ {
+  "Source Name (as cited)": "S010",
+  "Type": "NDMA (ndma.gov.pk)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://ndma.gov.pk",
+  "Tasks Citing": "WS02, WS03, WS05, WS07, WS08, WS09 ..."
+ },
+ {
+  "Source Name (as cited)": "S011",
+  "Type": "FAFEN (fafen.org) election observation reports",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://fafen.org",
+  "Tasks Citing": "WS06"
+ },
+ {
+  "Source Name (as cited)": "S012",
+  "Type": "GB government orders",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS06, WS08, WS09, WS10"
+ },
+ {
+  "Source Name (as cited)": "S013",
+  "Type": "KP Health Department EMIS/annual statistical reports",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS07, WS09"
+ },
+ {
+  "Source Name (as cited)": "S014",
+  "Type": "UNICEF/PBS MICS rounds",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.unicef.org",
+  "Tasks Citing": "WS07, WS09, WS10"
+ },
+ {
+  "Source Name (as cited)": "S015",
+  "Type": "KP Local Government department documents",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS11, WS12, WS13, WS15"
+ },
+ {
+  "Source Name (as cited)": "S016",
+  "Type": "WHO Pakistan situation reports",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS07, WS09"
+ },
+ {
+  "Source Name (as cited)": "S017",
+  "Type": "AJK Secretariat/official gazettes",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS06, WS07, WS08, WS09, WS10"
+ },
+ {
+  "Source Name (as cited)": "S018",
+  "Type": "PMD (pmd.gov.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://pmd.gov.pk",
+  "Tasks Citing": "WS02, WS03, WS17, WS19"
+ },
+ {
+  "Source Name (as cited)": "S019",
+  "Type": "KP Culture & Tourism Authority (kpcta.gov.pk)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://kpcta.gov.pk",
+  "Tasks Citing": "WS13, WS15"
+ },
+ {
+  "Source Name (as cited)": "S020",
+  "Type": "AKRSP (akrsp.org.pk) and AKDN publications",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://akrsp.org.pk",
+  "Tasks Citing": "WS11, WS12, WS13, WS14, WS15"
+ },
+ {
+  "Source Name (as cited)": "S021",
+  "Type": "Copernicus Data Space Ecosystem",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS01, WS02, WS03"
+ },
+ {
+  "Source Name (as cited)": "S022",
+  "Type": "NEPRA State of Industry Reports and generation licences",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://nepra.org.pk",
+  "Tasks Citing": "WS12"
+ },
+ {
+  "Source Name (as cited)": "S023",
+  "Type": "AEPAM Pakistan Education Statistics",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02, WS04, WS10"
+ },
+ {
+  "Source Name (as cited)": "S024",
+  "Type": "GB Tourism Department statements",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS13, WS15"
+ },
+ {
+  "Source Name (as cited)": "S025",
+  "Type": "KP Planning & Development Department",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://planning.kp.gov.pk",
+  "Tasks Citing": "WS01, WS03, WS05"
+ },
+ {
+  "Source Name (as cited)": "S026",
+  "Type": "UNICEF Pakistan WASH reports",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.unicef.org",
+  "Tasks Citing": "WS11, WS13"
+ },
+ {
+  "Source Name (as cited)": "S027",
+  "Type": "PDMA KP (pdma.kp.gov.pk)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://pdma.kp.gov.pk",
+  "Tasks Citing": "WS02, WS05, WS07, WS08, WS09, WS10"
+ },
+ {
+  "Source Name (as cited)": "S028",
+  "Type": "PILDAT (pildat.org)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://pildat.org",
+  "Tasks Citing": "WS06, WS07"
+ },
+ {
+  "Source Name (as cited)": "S029",
+  "Type": "World Bank project documents",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.worldbank.org",
+  "Tasks Citing": "WS07, WS08, WS09, WS10"
+ },
+ {
+  "Source Name (as cited)": "S030",
+  "Type": "ICIMOD (icimod.org)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://icimod.org",
+  "Tasks Citing": "WS02, WS03, WS05"
+ },
+ {
+  "Source Name (as cited)": "S031",
+  "Type": "NHA (nha.gov.pk) project documents",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://nha.gov.pk",
+  "Tasks Citing": "WS08"
+ },
+ {
+  "Source Name (as cited)": "S032",
+  "Type": "Pakistan Bureau of Statistics census 2023 housing tables",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.pbs.gov.pk",
+  "Tasks Citing": "WS12, WS13"
+ },
+ {
+  "Source Name (as cited)": "S033",
+  "Type": "KP Communications & Works Department records",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS08"
+ },
+ {
+  "Source Name (as cited)": "S034",
+  "Type": "Pakistan Agriculture Census",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS14"
+ },
+ {
+  "Source Name (as cited)": "S035",
+  "Type": "AJK P&D Department",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS01, WS04, WS05"
+ },
+ {
+  "Source Name (as cited)": "S036",
+  "Type": "PIPS Pakistan Security Reports (pakpips.com)",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://pakpips.com",
+  "Tasks Citing": "WS07"
+ },
+ {
+  "Source Name (as cited)": "S037",
+  "Type": "Peer-reviewed comparative public policy literature",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16, WS20"
+ },
+ {
+  "Source Name (as cited)": "S038",
+  "Type": "UNHCR (unhcr.org) displacement archives",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://unhcr.org",
+  "Tasks Citing": "WS07"
+ },
+ {
+  "Source Name (as cited)": "S039",
+  "Type": "WAPDA (wapda.gov.pk)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://wapda.gov.pk",
+  "Tasks Citing": "WS02, WS03, WS05, WS11, WS12"
+ },
+ {
+  "Source Name (as cited)": "S040",
+  "Type": "WSSC Swat municipal records",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16, WS17, WS19, WS20"
+ },
+ {
+  "Source Name (as cited)": "S041",
+  "Type": "World Bank Pakistan documents",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.worldbank.org",
+  "Tasks Citing": "WS16, WS17, WS18, WS19, WS20"
+ },
+ {
+  "Source Name (as cited)": "S042",
+  "Type": "PCRWR (pcrwr.gov.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://pcrwr.gov.pk",
+  "Tasks Citing": "WS02, WS03, WS04, WS11, WS14"
+ },
+ {
+  "Source Name (as cited)": "S043",
+  "Type": "Pakistan Bureau of Statistics (pbs.gov.pk)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://pbs.gov.pk",
+  "Tasks Citing": "WS01, WS04"
+ },
+ {
+  "Source Name (as cited)": "S044",
+  "Type": "Asian Development Bank project documents",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.adb.org",
+  "Tasks Citing": "WS07, WS08, WS10"
+ },
+ {
+  "Source Name (as cited)": "S045",
+  "Type": "HDX (data.humdata.org) COD-AB for Pakistan",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://data.humdata.org",
+  "Tasks Citing": "WS01, WS02"
+ },
+ {
+  "Source Name (as cited)": "S046",
+  "Type": "AKRSP publications (akrsp.org.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://akrsp.org.pk",
+  "Tasks Citing": "WS16, WS17, WS19, WS20"
+ },
+ {
+  "Source Name (as cited)": "S047",
+  "Type": "OpenStreetMap via Geofabrik extracts (download.geofabrik.de)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://download.geofabrik.de",
+  "Tasks Citing": "WS02, WS04"
+ },
+ {
+  "Source Name (as cited)": "S048",
+  "Type": "GB Finance Department",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS01, WS04, WS05"
+ },
+ {
+  "Source Name (as cited)": "S049",
+  "Type": "ERRA (erra.gov.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://erra.gov.pk",
+  "Tasks Citing": "WS05, WS07, WS09, WS10"
+ },
+ {
+  "Source Name (as cited)": "S050",
+  "Type": "HEC (hec.gov.pk) recognized institution lists",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://hec.gov.pk",
+  "Tasks Citing": "WS09, WS10"
+ },
+ {
+  "Source Name (as cited)": "S051",
+  "Type": "KP Finance Department budget documents (finance.kp.gov.pk)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://finance.kp.gov.pk",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S052",
+  "Type": "OCHA ReliefWeb (reliefweb.int)",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://reliefweb.int",
+  "Tasks Citing": "WS02, WS04, WS05"
+ },
+ {
+  "Source Name (as cited)": "S053",
+  "Type": "South Asia Terrorism Portal (satp.org) aggregate databases",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://satp.org",
+  "Tasks Citing": "WS07"
+ },
+ {
+  "Source Name (as cited)": "S054",
+  "Type": "GBDMA situation reports",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS08, WS09"
+ },
+ {
+  "Source Name (as cited)": "S055",
+  "Type": "KP Culture & Tourism Authority",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02, WS03, WS05"
+ },
+ {
+  "Source Name (as cited)": "S056",
+  "Type": "Pakistan Bureau of Statistics census publications",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.pbs.gov.pk",
+  "Tasks Citing": "WS16, WS17, WS19"
+ },
+ {
+  "Source Name (as cited)": "S057",
+  "Type": "AJK SDMA situation reports",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS07, WS08, WS09"
+ },
+ {
+  "Source Name (as cited)": "S058",
+  "Type": "GBDMA",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS05, WS11, WS12, WS13"
+ },
+ {
+  "Source Name (as cited)": "S059",
+  "Type": "ICIMOD publications (icimod.org)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://icimod.org",
+  "Tasks Citing": "WS19, WS20"
+ },
+ {
+  "Source Name (as cited)": "S060",
+  "Type": "KP Finance Department budget documents",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS05, WS06, WS08, WS09, WS10, WS17"
+ },
+ {
+  "Source Name (as cited)": "S061",
+  "Type": "KP e-procurement portal award disclosures",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17, WS18"
+ },
+ {
+  "Source Name (as cited)": "S062",
+  "Type": "NASA Earthdata/SRTM",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02, WS03"
+ },
+ {
+  "Source Name (as cited)": "S063",
+  "Type": "NDMA/PDMA/GBDMA/AJK SDMA documents",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://ndma.gov.pk",
+  "Tasks Citing": "WS17, WS19"
+ },
+ {
+  "Source Name (as cited)": "S064",
+  "Type": "PARC",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS14"
+ },
+ {
+  "Source Name (as cited)": "S065",
+  "Type": "PDMA KP situation reports (pdma.kp.gov.pk)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://pdma.kp.gov.pk",
+  "Tasks Citing": "WS11, WS13, WS14, WS15"
+ },
+ {
+  "Source Name (as cited)": "S066",
+  "Type": "PEDO documents",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS12"
+ },
+ {
+  "Source Name (as cited)": "S067",
+  "Type": "PTA (pta.gov.pk) industry indicators",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://pta.gov.pk",
+  "Tasks Citing": "WS12"
+ },
+ {
+  "Source Name (as cited)": "S068",
+  "Type": "SRSP publications (srsp.org.pk)",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://srsp.org.pk",
+  "Tasks Citing": "WS16, WS17, WS19"
+ },
+ {
+  "Source Name (as cited)": "S069",
+  "Type": "KP Citizen Portal documents",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS12, WS16, WS17"
+ },
+ {
+  "Source Name (as cited)": "S070",
+  "Type": "KP Finance Department budget documents (ADP scheme listings)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17, WS18"
+ },
+ {
+  "Source Name (as cited)": "S071",
+  "Type": "KP Local Government Act documents (published)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16, WS17, WS19, WS20"
+ },
+ {
+  "Source Name (as cited)": "S072",
+  "Type": "AKDN/Aga Khan Health Services facility publications",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.akdn.org",
+  "Tasks Citing": "WS07, WS09"
+ },
+ {
+  "Source Name (as cited)": "S073",
+  "Type": "Constitution of Pakistan",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS06, WS07"
+ },
+ {
+  "Source Name (as cited)": "S074",
+  "Type": "GB Finance Department budget documents",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17, WS18"
+ },
+ {
+  "Source Name (as cited)": "S075",
+  "Type": "Global Forest Watch",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS03, WS11, WS13, WS14"
+ },
+ {
+  "Source Name (as cited)": "S076",
+  "Type": "HydroSHEDS/HydroBASINS",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02, WS03"
+ },
+ {
+  "Source Name (as cited)": "S077",
+  "Type": "NDMA/PDMA documents",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://ndma.gov.pk",
+  "Tasks Citing": "WS18, WS19"
+ },
+ {
+  "Source Name (as cited)": "S078",
+  "Type": "PDHS 2017-18 (NIPS)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS09"
+ },
+ {
+  "Source Name (as cited)": "S079",
+  "Type": "PSLM (Pakistan Bureau of Statistics)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.pbs.gov.pk",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S080",
+  "Type": "TDCP AJK",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS15"
+ },
+ {
+  "Source Name (as cited)": "S081",
+  "Type": "UNICEF/Pakistan Bureau of Statistics MICS publications",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.pbs.gov.pk",
+  "Tasks Citing": "WS16, WS17"
+ },
+ {
+  "Source Name (as cited)": "S082",
+  "Type": "WSSC company reports",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS11, WS13"
+ },
+ {
+  "Source Name (as cited)": "S083",
+  "Type": "ECP delimitation gazettes 2023",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS06"
+ },
+ {
+  "Source Name (as cited)": "S084",
+  "Type": "Geological Survey of Pakistan",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02, WS03"
+ },
+ {
+  "Source Name (as cited)": "S085",
+  "Type": "HRW reports on Swat schools 2007-2009",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS07, WS10"
+ },
+ {
+  "Source Name (as cited)": "S086",
+  "Type": "JRC GHSL",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02, WS04"
+ },
+ {
+  "Source Name (as cited)": "S087",
+  "Type": "KP Forest Department",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS11, WS14"
+ },
+ {
+  "Source Name (as cited)": "S088",
+  "Type": "PSLM",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS04"
+ },
+ {
+  "Source Name (as cited)": "S089",
+  "Type": "Pakistan Bureau of Statistics publications",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.pbs.gov.pk",
+  "Tasks Citing": "WS08, WS09, WS10"
+ },
+ {
+  "Source Name (as cited)": "S090",
+  "Type": "Pakistan Medical Association statements",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS09"
+ },
+ {
+  "Source Name (as cited)": "S091",
+  "Type": "SRSP (srsp.org.pk) project documents",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://srsp.org.pk",
+  "Tasks Citing": "WS07, WS09, WS10"
+ },
+ {
+  "Source Name (as cited)": "S092",
+  "Type": "UNDP Pakistan and UNDP GLOF-II programme documents",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.undp.org",
+  "Tasks Citing": "WS02, WS03, WS04, WS05"
+ },
+ {
+  "Source Name (as cited)": "S093",
+  "Type": "KP TEVTA published training programme documents",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S094",
+  "Type": "UNDP GLOF programme documents (GLOF-II)",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "https://www.undp.org",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S095",
+  "Type": "USF (usf.org.pk) project lists",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://usf.org.pk",
+  "Tasks Citing": "WS12"
+ },
+ {
+  "Source Name (as cited)": "S096",
+  "Type": "WHO",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02, WS04"
+ },
+ {
+  "Source Name (as cited)": "S097",
+  "Type": "World Bank Open Data and project documents",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.worldbank.org",
+  "Tasks Citing": "WS04"
+ },
+ {
+  "Source Name (as cited)": "S098",
+  "Type": "AJK Finance Department budget documents",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17, WS18"
+ },
+ {
+  "Source Name (as cited)": "S099",
+  "Type": "ESA WorldCover",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02, WS03"
+ },
+ {
+  "Source Name (as cited)": "S100",
+  "Type": "HEC (hec.gov.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://hec.gov.pk",
+  "Tasks Citing": "WS02, WS05"
+ },
+ {
+  "Source Name (as cited)": "S101",
+  "Type": "Higher Education Commission recognized institution listings (hec.gov.pk)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://hec.gov.pk",
+  "Tasks Citing": "WS16, WS17, WS20"
+ },
+ {
+  "Source Name (as cited)": "S102",
+  "Type": "KP EPA documents",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17, WS19"
+ },
+ {
+  "Source Name (as cited)": "S103",
+  "Type": "KP Public Health Engineering Department scheme records",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17, WS18"
+ },
+ {
+  "Source Name (as cited)": "S104",
+  "Type": "NEPRA State of Industry Reports",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://nepra.org.pk",
+  "Tasks Citing": "WS02, WS04, WS05"
+ },
+ {
+  "Source Name (as cited)": "S105",
+  "Type": "NHA (nha.gov.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://nha.gov.pk",
+  "Tasks Citing": "WS02, WS05"
+ },
+ {
+  "Source Name (as cited)": "S106",
+  "Type": "NHA published road records (nha.gov.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://nha.gov.pk",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S107",
+  "Type": "PICSS annual reports",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS07"
+ },
+ {
+  "Source Name (as cited)": "S108",
+  "Type": "PTDC",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS15"
+ },
+ {
+  "Source Name (as cited)": "S109",
+  "Type": "Pakistan Civil Aviation Authority publications",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS08"
+ },
+ {
+  "Source Name (as cited)": "S110",
+  "Type": "Pakistan Customs published trade statistics",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS08"
+ },
+ {
+  "Source Name (as cited)": "S111",
+  "Type": "Peer-reviewed conservation literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S112",
+  "Type": "Peer-reviewed programme evaluation methodology literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17, WS18, WS20"
+ },
+ {
+  "Source Name (as cited)": "S113",
+  "Type": "Peer-reviewed survey methodology literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S114",
+  "Type": "Planning Commission PSDP documents (pc.gov.pk)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://pc.gov.pk",
+  "Tasks Citing": "WS18, WS19"
+ },
+ {
+  "Source Name (as cited)": "S115",
+  "Type": "RGI 7.0",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02, WS03"
+ },
+ {
+  "Source Name (as cited)": "S116",
+  "Type": "SBP publications (sbp.org.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://sbp.org.pk",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S117",
+  "Type": "SCO GB/AJK public documents",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS12"
+ },
+ {
+  "Source Name (as cited)": "S118",
+  "Type": "SRSP (srsp.org.pk)",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://srsp.org.pk",
+  "Tasks Citing": "WS11, WS12, WS14"
+ },
+ {
+  "Source Name (as cited)": "S119",
+  "Type": "UNHCR (unhcr.org) public datasets",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "https://unhcr.org",
+  "Tasks Citing": "WS04, WS05"
+ },
+ {
+  "Source Name (as cited)": "S120",
+  "Type": "ADB project documents (adb.org)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://adb.org",
+  "Tasks Citing": "WS18, WS19"
+ },
+ {
+  "Source Name (as cited)": "S121",
+  "Type": "AGP audit reports (agp.gov.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "https://agp.gov.pk",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S122",
+  "Type": "Aga Khan Rural Support Programme (akrsp.org.pk)",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://akrsp.org.pk",
+  "Tasks Citing": "WS03, WS04"
+ },
+ {
+  "Source Name (as cited)": "S123",
+  "Type": "Building Code of Pakistan (seismic provisions)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S124",
+  "Type": "FAO Pakistan",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "https://www.fao.org",
+  "Tasks Citing": "WS14"
+ },
+ {
+  "Source Name (as cited)": "S125",
+  "Type": "JICA project documents",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS11, WS14"
+ },
+ {
+  "Source Name (as cited)": "S126",
+  "Type": "JRC Global Flood Database",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02, WS19"
+ },
+ {
+  "Source Name (as cited)": "S127",
+  "Type": "KP Public Procurement Regulatory Authority (KPPRA) rules",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17, WS18"
+ },
+ {
+  "Source Name (as cited)": "S128",
+  "Type": "KP e-procurement portal",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S129",
+  "Type": "Khyber Pakhtunkhwa Water Act 2020 official text",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS11"
+ },
+ {
+  "Source Name (as cited)": "S130",
+  "Type": "NTDC",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS12"
+ },
+ {
+  "Source Name (as cited)": "S131",
+  "Type": "PDMA KP reports",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "https://pdma.kp.gov.pk",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S132",
+  "Type": "Pakistan Economic Survey",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.finance.gov.pk",
+  "Tasks Citing": "WS01, WS03, WS05"
+ },
+ {
+  "Source Name (as cited)": "S133",
+  "Type": "Peer-reviewed participatory development literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S134",
+  "Type": "Peer-reviewed survey research ethics literature",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S135",
+  "Type": "Societies Registration Act 1860 texts",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17, WS20"
+ },
+ {
+  "Source Name (as cited)": "S136",
+  "Type": "TransPeshawar/Peshawar BRT performance reports",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS08"
+ },
+ {
+  "Source Name (as cited)": "S137",
+  "Type": "UNICEF/PBS MICS",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.unicef.org",
+  "Tasks Citing": "WS04"
+ },
+ {
+  "Source Name (as cited)": "S138",
+  "Type": "World Bank project lists and documents",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.worldbank.org",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S139",
+  "Type": "BISE published results (Peshawar, Swat, Mardan, Abbottabad, Malakand)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS10"
+ },
+ {
+  "Source Name (as cited)": "S140",
+  "Type": "CHIRPS satellite precipitation estimates",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS03"
+ },
+ {
+  "Source Name (as cited)": "S141",
+  "Type": "CPEC Secretariat (cpec.gov.pk)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "https://cpec.gov.pk",
+  "Tasks Citing": "WS02, WS05"
+ },
+ {
+  "Source Name (as cited)": "S142",
+  "Type": "FAO",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.fao.org",
+  "Tasks Citing": "WS02, WS03"
+ },
+ {
+  "Source Name (as cited)": "S143",
+  "Type": "Gallup Pakistan published polls (gallup.com.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://gallup.com.pk",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S144",
+  "Type": "Government of KP post-merger documents (published)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S145",
+  "Type": "Green Climate Fund project database",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS18, WS19"
+ },
+ {
+  "Source Name (as cited)": "S146",
+  "Type": "ICRC published guidance on protecting civilian data",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS07"
+ },
+ {
+  "Source Name (as cited)": "S147",
+  "Type": "KP Health Department facility listings (published)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S148",
+  "Type": "KP Parent-Teacher Council grant process documentation",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S149",
+  "Type": "NDMA/PDMA/GBDMA documents",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "https://ndma.gov.pk",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S150",
+  "Type": "NH&MP",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS15"
+ },
+ {
+  "Source Name (as cited)": "S151",
+  "Type": "National Nutrition Survey 2018",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS09"
+ },
+ {
+  "Source Name (as cited)": "S152",
+  "Type": "PDHS (NIPS)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS04"
+ },
+ {
+  "Source Name (as cited)": "S153",
+  "Type": "PM&DC recognized institution lists",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS09"
+ },
+ {
+  "Source Name (as cited)": "S154",
+  "Type": "PSLM 2018-19 and 2019-20 district reports, Pakistan Bureau of Statistics",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.pbs.gov.pk",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S155",
+  "Type": "Pakistan Civil Aviation Authority",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS13, WS15"
+ },
+ {
+  "Source Name (as cited)": "S156",
+  "Type": "Pakistan Railways official publications",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS08"
+ },
+ {
+  "Source Name (as cited)": "S157",
+  "Type": "Peer-reviewed civic technology literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S158",
+  "Type": "Peer-reviewed climate literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S159",
+  "Type": "Peer-reviewed data governance literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16, WS20"
+ },
+ {
+  "Source Name (as cited)": "S160",
+  "Type": "Peer-reviewed disability measurement literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S161",
+  "Type": "Peer-reviewed earthquake engineering literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S162",
+  "Type": "Peer-reviewed humanitarian field security management literature",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S163",
+  "Type": "Peer-reviewed literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S164",
+  "Type": "Peer-reviewed literature on Himalayan state development trajectories",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S165",
+  "Type": "Peer-reviewed monitoring and verification literature",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S166",
+  "Type": "Peer-reviewed public investment management literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS18, WS20"
+ },
+ {
+  "Source Name (as cited)": "S167",
+  "Type": "Peer-reviewed survey sampling methodology literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S168",
+  "Type": "Peer-reviewed survey translation methodology literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S169",
+  "Type": "Rescue 1122 KP records",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS09"
+ },
+ {
+  "Source Name (as cited)": "S170",
+  "Type": "UNDP Pakistan National Human Development Report 2017",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.undp.org",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S171",
+  "Type": "UNESCO published media guidance",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.unesco.org",
+  "Tasks Citing": "WS07"
+ },
+ {
+  "Source Name (as cited)": "S172",
+  "Type": "USGS EarthExplorer/Landsat",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02"
+ },
+ {
+  "Source Name (as cited)": "S173",
+  "Type": "World Bank project lists (projects.worldbank.org)",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://projects.worldbank.org",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S174",
+  "Type": "AJK Planning and Development Department publications",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S175",
+  "Type": "AJK SDMA",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS05"
+ },
+ {
+  "Source Name (as cited)": "S176",
+  "Type": "AKRSP publications and archives (akrsp.org.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "https://akrsp.org.pk",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S177",
+  "Type": "Amnesty International published reports",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "https://www.amnesty.org",
+  "Tasks Citing": "WS07"
+ },
+ {
+  "Source Name (as cited)": "S178",
+  "Type": "Billion Trees project evaluations",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS14"
+ },
+ {
+  "Source Name (as cited)": "S179",
+  "Type": "CASA-1000 documents",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS12"
+ },
+ {
+  "Source Name (as cited)": "S180",
+  "Type": "CITES documentation",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S181",
+  "Type": "Copernicus Sentinel-1 and Sentinel-2 open imagery",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S182",
+  "Type": "FAFEN (fafen.org)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://fafen.org",
+  "Tasks Citing": "WS04"
+ },
+ {
+  "Source Name (as cited)": "S183",
+  "Type": "FAFEN election observation reports (fafen.org)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://fafen.org",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S184",
+  "Type": "Gallup Pakistan (gallup.com.pk)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://gallup.com.pk",
+  "Tasks Citing": "WS06"
+ },
+ {
+  "Source Name (as cited)": "S185",
+  "Type": "Global Snow Leopard and Ecosystem Protection Program (GSLEP) documents",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S186",
+  "Type": "Global Solar Atlas (globalsolaratlas.info)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://globalsolaratlas.info",
+  "Tasks Citing": "WS12"
+ },
+ {
+  "Source Name (as cited)": "S187",
+  "Type": "Government of Pakistan ministry mandates (published)",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S188",
+  "Type": "IDMC (internal-displacement.org) archives",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "https://internal-displacement.org",
+  "Tasks Citing": "WS07"
+ },
+ {
+  "Source Name (as cited)": "S189",
+  "Type": "IQAir",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS13"
+ },
+ {
+  "Source Name (as cited)": "S190",
+  "Type": "IQAir published data (iqair.com)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "https://iqair.com",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S191",
+  "Type": "JICA project databases",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S192",
+  "Type": "KP Finance Department budget and rules documents",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S193",
+  "Type": "KP NGO registration requirement documents",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S194",
+  "Type": "KP PPP policy documents",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S195",
+  "Type": "KP Planning and Development Department documents",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S196",
+  "Type": "KP local government department notifications",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS06"
+ },
+ {
+  "Source Name (as cited)": "S197",
+  "Type": "KPPRA procurement rules",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S198",
+  "Type": "Karakoram International University published research listings",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S199",
+  "Type": "KfW project information",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S200",
+  "Type": "Landmine & Cluster Munition Monitor annual reports",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS07"
+ },
+ {
+  "Source Name (as cited)": "S201",
+  "Type": "NASA MODIS flood products",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S202",
+  "Type": "NH&MP published road safety statistics",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS08"
+ },
+ {
+  "Source Name (as cited)": "S203",
+  "Type": "NetBlocks published reports",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS12"
+ },
+ {
+  "Source Name (as cited)": "S204",
+  "Type": "Ookla Speedtest Global Index",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS12"
+ },
+ {
+  "Source Name (as cited)": "S205",
+  "Type": "PEDO",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02"
+ },
+ {
+  "Source Name (as cited)": "S206",
+  "Type": "PILDAT governance and election reports (pildat.org)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "GB, AJK",
+  "Workstreams Citing": "https://pildat.org",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S207",
+  "Type": "PMD (pmd.gov.pk) public earthquake reports",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://pmd.gov.pk",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S208",
+  "Type": "PMD (pmd.gov.pk) publications",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "https://pmd.gov.pk",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S209",
+  "Type": "PMD (pmd.gov.pk) published weather norms",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "GB",
+  "Workstreams Citing": "https://pmd.gov.pk",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S210",
+  "Type": "PMD (pmd.gov.pk) seasonal outlooks",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://pmd.gov.pk",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S211",
+  "Type": "Pakistan Bureau of Statistics CPI publications",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.pbs.gov.pk",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S212",
+  "Type": "Pakistan Bureau of Statistics microdata documentation",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.pbs.gov.pk",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S213",
+  "Type": "Pakistan Customs",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "GB",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS14"
+ },
+ {
+  "Source Name (as cited)": "S214",
+  "Type": "Peer-reviewed accessibility auditing standards literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S215",
+  "Type": "Peer-reviewed comparative federalism literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S216",
+  "Type": "Peer-reviewed data management literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S217",
+  "Type": "Peer-reviewed diaspora studies literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S218",
+  "Type": "Peer-reviewed disaster risk literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S219",
+  "Type": "Peer-reviewed evaluation methodology literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S220",
+  "Type": "Peer-reviewed infrastructure asset management literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS18"
+ },
+ {
+  "Source Name (as cited)": "S221",
+  "Type": "Peer-reviewed labour market assessment literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S222",
+  "Type": "Peer-reviewed labour market intermediation literature",
+  "Reliability": "Media",
+  "Primary Coverage": "C",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S223",
+  "Type": "Peer-reviewed literature on afforestation survival rates in Pakistan",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S224",
+  "Type": "Peer-reviewed literature on county-level poverty alleviation in China",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S225",
+  "Type": "Peer-reviewed literature on post-2005 reconstruction",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S226",
+  "Type": "Peer-reviewed literature on volunteer programme management",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S227",
+  "Type": "Peer-reviewed monitoring system design literature",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S228",
+  "Type": "Peer-reviewed municipal waste characterization literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S229",
+  "Type": "Peer-reviewed municipal waste management literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S230",
+  "Type": "Peer-reviewed nonprofit finance literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S231",
+  "Type": "Peer-reviewed nonprofit revenue diversification literature",
+  "Reliability": "Government / Official",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S232",
+  "Type": "Peer-reviewed philanthropy literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S233",
+  "Type": "Peer-reviewed programme prioritization literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S234",
+  "Type": "Peer-reviewed research integrity literature",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S235",
+  "Type": "Peer-reviewed risk perception literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S236",
+  "Type": "Peer-reviewed survey costing methodology literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S237",
+  "Type": "Peer-reviewed survey quality assurance literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S238",
+  "Type": "Peer-reviewed tourism environmental impact literature",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS17"
+ },
+ {
+  "Source Name (as cited)": "S239",
+  "Type": "Published diaspora organization directories",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S240",
+  "Type": "Published foundation annual reports",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S241",
+  "Type": "Published legal guidance on trust registration in Pakistan",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S242",
+  "Type": "Rescue 1122 published service coverage records",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S243",
+  "Type": "SECP published licensing requirements (Section 42)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S244",
+  "Type": "SUPARCO",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS02"
+ },
+ {
+  "Source Name (as cited)": "S245",
+  "Type": "Sarhad Rural Support Programme (srsp.org.pk)",
+  "Reliability": "NGO / Research",
+  "Primary Coverage": "B",
+  "URL / Access Point": "KP, GB",
+  "Workstreams Citing": "https://srsp.org.pk",
+  "Tasks Citing": "WS03"
+ },
+ {
+  "Source Name (as cited)": "S246",
+  "Type": "Sehat Card Plus programme reports",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS09"
+ },
+ {
+  "Source Name (as cited)": "S247",
+  "Type": "USGS earthquake catalog",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS19"
+ },
+ {
+  "Source Name (as cited)": "S248",
+  "Type": "WFP",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.wfp.org",
+  "Tasks Citing": "WS04"
+ },
+ {
+  "Source Name (as cited)": "S249",
+  "Type": "WFP Pakistan food security reports",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP/GB/AJK (per tasks)",
+  "Workstreams Citing": "https://www.wfp.org",
+  "Tasks Citing": "WS14"
+ },
+ {
+  "Source Name (as cited)": "S250",
+  "Type": "World Bank Pakistan documents and project lists",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP",
+  "Workstreams Citing": "https://www.worldbank.org",
+  "Tasks Citing": "WS16"
+ },
+ {
+  "Source Name (as cited)": "S251",
+  "Type": "World Bank publications on Saemaul Undong",
+  "Reliability": "International Organization",
+  "Primary Coverage": "A",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://www.worldbank.org",
+  "Tasks Citing": "WS20"
+ },
+ {
+  "Source Name (as cited)": "S252",
+  "Type": "WorldPop (worldpop.org)",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "https://worldpop.org",
+  "Tasks Citing": "WS02"
+ },
+ {
+  "Source Name (as cited)": "S253",
+  "Type": "ZTBL annual reports",
+  "Reliability": "To Classify",
+  "Primary Coverage": "TBC",
+  "URL / Access Point": "KP, GB, AJK",
+  "Workstreams Citing": "To capture at first retrieval",
+  "Tasks Citing": "WS14"
+ },
+ {
+  "Source Name (as cited)": "Reliability: A = official primary (government / international organization); B = established research or NGO; C = media, corroborate before use; TBC = classify at first retrieval. URLs are access points; re-verify and record a retrieval date when a task first uses the source."
+ }
+]

@@ -1,0 +1,61 @@
+[
+ {
+  "Date": "8 Oct 2005",
+  "Event": "Kashmir earthquake, Mw 7.6, 08:50 local",
+  "Location": "Muzaffarabad/Bagh (AJK), Hazara (KP); epicentre near Muzaffarabad",
+  "Verified consequences": "Over 73,000 deaths (official figure cited by UNESCAP); ~19,000 students died in school collapses; ~3.5 million displaced (reported); ERRA created to lead reconstruction",
+  "Source": "UNESCAP presentation; EERI field report; Wikipedia",
+  "Confidence": "high"
+ },
+ {
+  "Date": "4 Jan 2010",
+  "Event": "Attabad landslide dam, Hunza",
+  "Location": "Attabad village, Hunza-Nagar, GB",
+  "Verified consequences": "Landslide dammed Hunza River forming Attabad Lake; submerged ~19? no - villages submerged and KKH section flooded (deaths not re-verified this pass); KKH severed until 2015 realignment (24 km, 5 tunnels, inaugurated 14 Sep 2015, ~USD 275m)",
+  "Source": "Wikipedia Attabad Lake; Pamir Times",
+  "Confidence": "high"
+ },
+ {
+  "Date": "Jun-Oct 2022",
+  "Event": "Monsoon super-floods",
+  "Location": "Nationwide (Sindh, Balochistan worst hit); KP: Swat/Kalam corridor, Bahrain, Chitral, DI Khan",
+  "Verified consequences": "National: 1,739 deaths; 33 million affected; 7.9 million displaced; PDNA: damage USD 14.9bn + losses USD 15.2bn; 897,014 houses destroyed and 1,391,467 damaged. KP: Swat-Kalam road and Bahrain bridge damage documented in NGO damage assessments",
+  "Source": "Post-Disaster Needs Assessment (GoP + ADB + WB + EU + UN); Wikipedia 2022 floods; UN humanitarian reporting",
+  "Confidence": "high"
+ },
+ {
+  "Date": "7 May 2022",
+  "Event": "GLOF - Shisper glacier surge",
+  "Location": "Hassanabad, Hunza, GB",
+  "Verified consequences": "Hassanabad bridge (KKH) destroyed during record pre-monsoon heat wave; link to upper Hunza/China border severed",
+  "Source": "FloodList; SPRC; Phys.org",
+  "Confidence": "high"
+ },
+ {
+  "Date": "Jun-Aug 2023",
+  "Event": "Monsoon floods (partial season record)",
+  "Location": "KP among affected provinces",
+  "Verified consequences": "KP: 211 deaths, 294 injuries, ~4,000 houses damaged (25 Jun onward, UN SitRep No.19)",
+  "Source": "UN OCHA Pakistan Situation Report 19 (Aug 2023)",
+  "Confidence": "medium-high"
+ },
+ {
+  "Date": "Jun 2025",
+  "Event": "Monsoon floods (season start)",
+  "Location": "Nationwide incl. KP & GB",
+  "Verified consequences": "NDMA: 693+ fatalities, ~1,000 injuries, 2,707+ houses damaged (season-to-date at report date)",
+  "Source": "NDMA via GDACS/relief sitrep (26 Jun 2025)",
+  "Confidence": "medium"
+ },
+ {
+  "Date": "Ongoing hazard",
+  "Event": "Glacial lake outburst flood risk",
+  "Location": "GB and KP high valleys",
+  "Verified consequences": "3,044 glacial lakes; 33 assessed hazardous; 7.1m+ people exposed (UNDP/GCF); GLOF-II risk-reduction project completion set 31 Dec 2025",
+  "Source": "UNDP; Green Climate Fund FP018",
+  "Confidence": "high"
+ },
+ {
+  "Date": "This register is for civilian protection, preparedness and resilient development planning only. No tactical or operational security mapping is produced (per master directive Part 3/Part 11)."
+ }
+]

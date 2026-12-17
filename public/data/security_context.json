@@ -1,0 +1,35 @@
+[
+ {
+  "Period": "2024",
+  "Aggregate finding": "PIPS recorded 521 militant attacks nationally in 2024 (+23% vs 2023) causing 852 deaths; 785 total conflict-violence incidents incl. 158 state operations; 621 militants killed in operations (vs 373 in 2023)",
+  "Source": "PIPS Pakistan Security Report 2024 (via SSR archives; EUAA country focus citing PIPS)",
+  "Confidence": "medium-high"
+ },
+ {
+  "Period": "2024",
+  "Aggregate finding": "KP bore the largest share of violence (CRSS: KP ~71% of 2024 violence deaths; national: 1,022 deaths in terror attacks + 505 in operations)",
+  "Source": "CRSS 'Three Quarters of 2025...' annual conflict report",
+  "Confidence": "medium"
+ },
+ {
+  "Period": "2024-2025",
+  "Aggregate finding": "Surge since Nov 2024; militant abductions rose 3 (2024) to 47 (2025), primarily TTP-affiliated, concentrated in KP",
+  "Source": "EUAA Pakistan Country Focus (citing PIPS/GTI)",
+  "Confidence": "medium"
+ },
+ {
+  "Period": "Historical",
+  "Aggregate finding": "Merged-district displacement: past military operations displaced large populations of ex-FATA (IDP figures to be sourced from UNHCR/NDMA records - Missing Data Register M-19)",
+  "Source": "UNHCR/government records - to verify",
+  "Confidence": "pending"
+ },
+ {
+  "Period": "Framework note",
+  "Aggregate finding": "This register supports civilian protection, preparedness, and resilient development only. It contains no operational detail, no targeting information, and must never be used for such purposes (master directive Parts 3, 11; supplementary directive sec. 12).",
+  "Source": "CIVITAS",
+  "Confidence": "-"
+ },
+ {
+  "Period": "All allegations about specific actors must remain out of scope unless verified by primary documents with attribution."
+ }
+]
