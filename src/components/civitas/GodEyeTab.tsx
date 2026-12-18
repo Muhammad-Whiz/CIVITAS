@@ -380,7 +380,7 @@ function CommandTab() {
       }
     }
     if (era === "all") {
-      const gs = data.eras
+      const gs: { era: ErasFile["eras"][number] | null; events: ErasFile["events"] }[] = data.eras
         .map((er) => ({ era: er, events: byEra.get(er.id) ?? [] }))
         .filter((g) => g.events.length > 0);
       if (unfiled.length > 0) gs.push({ era: null, events: unfiled });
@@ -852,7 +852,7 @@ function parseModelFormula(mf: unknown): ModelFormula | null {
   if (typeof mf === "object") obj = mf as Record<string, unknown>;
   else {
     try {
-      const p = JSON.parse(mf);
+      const p = JSON.parse(String(mf));
       if (p && typeof p === "object" && !Array.isArray(p)) obj = p as Record<string, unknown>;
     } catch {
       /* plain string formula */

@@ -1,0 +1,9 @@
+{
+  "name": "civitas-autopilot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "bun --hot index.ts",
+    "cycle": "bun run scripts/expand-cities.ts && bun run scripts/sync-push-deploy.ts"
+  }
+}

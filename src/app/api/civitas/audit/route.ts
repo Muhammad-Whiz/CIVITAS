@@ -3,40 +3,49 @@ import fs from "fs";
 import path from "path";
 
 // Server-side CIVITAS audit computation — keeps the 1.6MB task register off the client.
-export async function GET() {
+export async function GET(request: Request) {
   try {
     const dataDir = path.join(process.cwd(), "public", "data");
-    const readJson = <T,>(rel: string, fallback: T): T => {
+    // Vercel serverless functions do not bundle public/ assets, so fall back to
+    // fetching the same file from this deployment's static /data route.
+    const staticOrigin = new URL(request.url).origin;
+    const readJson = async <T,>(rel: string, fallback: T): Promise<T> => {
       try {
         return JSON.parse(fs.readFileSync(path.join(dataDir, rel), "utf8")) as T;
       } catch {
-        return fallback;
+        try {
+          const res = await fetch(`${staticOrigin}/data/${rel}`, { cache: "no-store" });
+          if (!res.ok) return fallback;
+          return (await res.json()) as T;
+        } catch {
+          return fallback;
+        }
       }
     };
 
     type City = { id: string; name: string; type: string; region: string; district: string; lat: number | null; lng: number | null; population: number | null; populationYear: string | null; popConfidence: string };
-    const cities = readJson<City[]>("cities.json", []);
+    const cities = await readJson<City[]>("cities.json", []);
     type Task = { "Task ID": string; "Workstream": string; Status: string; "Progress %": number; Priority: string };
-    const tasks = readJson<Task[]>("tasks.json", []);
-    const budgets = readJson<unknown[]>("budgets.json", []);
-    const timeline = readJson<unknown[]>("timeline.json", []);
-    const infra = readJson<unknown[]>("infra.json", []);
-    const elections = readJson<Record<string, unknown>>("elections.json", {});
-    const regions = readJson<unknown[]>("regions.json", []);
-    const districts = readJson<{ features: { properties: Record<string, unknown> }[] }>("geo/northern_districts.geojson", { features: [] });
-    const settlementsGeo = readJson<{ features: unknown[] }>("geo/cities.geojson", { features: [] });
+    const tasks = await readJson<Task[]>("tasks.json", []);
+    const budgets = await readJson<unknown[]>("budgets.json", []);
+    const timeline = await readJson<unknown[]>("timeline.json", []);
+    const infra = await readJson<unknown[]>("infra.json", []);
+    const elections = await readJson<Record<string, unknown>>("elections.json", {});
+    const regions = await readJson<unknown[]>("regions.json", []);
+    const districts = await readJson<{ features: { properties: Record<string, unknown> }[] }>("geo/northern_districts.geojson", { features: [] });
+    const settlementsGeo = await readJson<{ features: unknown[] }>("geo/cities.geojson", { features: [] });
     type EraFile = { meta: Record<string, unknown>; eras: unknown[]; events: { sources?: string[]; confidence?: string }[] };
     type FigureFile = { figures: { sources?: string[] }[] };
     type DossierFile = { districts: { problems?: { sources?: string[] }[]; winStrategy?: unknown[] }[] };
     type EmploymentFile = { officialStats: unknown[]; plans: unknown[]; meta: { modelFormula?: string | null } };
     type ForecastFile = { regions: Record<string, { forecast: unknown[] }> };
     type WatchFile = { incidents: { sources?: string[] }[] };
-    const eras = readJson<EraFile>("research_eras.json", { meta: {}, eras: [], events: [] });
-    const figures = readJson<FigureFile>("political_figures.json", { figures: [] });
-    const dossiers = readJson<DossierFile>("district_dossiers.json", { districts: [] });
-    const employment = readJson<EmploymentFile>("employment.json", { officialStats: [], plans: [], meta: {} });
-    const forecast = readJson<ForecastFile>("forecast.json", { regions: {} });
-    const watch = readJson<WatchFile>("illicit_watch.json", { incidents: [] });
+    const eras = await readJson<EraFile>("research_eras.json", { meta: {}, eras: [], events: [] });
+    const figures = await readJson<FigureFile>("political_figures.json", { figures: [] });
+    const dossiers = await readJson<DossierFile>("district_dossiers.json", { districts: [] });
+    const employment = await readJson<EmploymentFile>("employment.json", { officialStats: [], plans: [], meta: {} });
+    const forecast = await readJson<ForecastFile>("forecast.json", { regions: {} });
+    const watch = await readJson<WatchFile>("illicit_watch.json", { incidents: [] });
 
     const divine = {
       researchEvents: eras.events.length,
