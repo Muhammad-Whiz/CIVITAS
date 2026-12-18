@@ -1,7 +1,7 @@
 {
  "initialised": true,
  "engine": "sqlite (relational core mirroring prisma/schema.prisma)",
- "seededAt": "2026-12-18T11:51:23.518Z",
+ "seededAt": "2026-12-18T12:22:30.340Z",
  "settlements": {
   "matched": 214,
   "unmatched": 0
@@ -26,13 +26,13 @@
   "cv_population_stats": 157,
   "cv_positions": 80,
   "cv_project_finance": 0,
-  "cv_projects": 8,
+  "cv_projects": 10,
   "cv_regions": 3,
   "cv_settlements": 214,
   "cv_sources": 0,
-  "cv_survey_results": 1,
+  "cv_survey_results": 40,
   "cv_surveys": 2,
   "cv_tehsils": 0
  },
- "totalRows": 670
+ "totalRows": 711
 }

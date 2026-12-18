@@ -1,49 +1,218 @@
 {
-  "meta": {
-    "title": "Public Sentiment Intelligence — published surveys only",
-    "retrieved": "2026-12-18",
-    "honesty": "Aggregate community experience only. No individual voter dossiers, no psychological targeting. Social media engagement is never converted into a popularity percentage. Every survey carries methodology fields.",
-    "rules": [
-      "Survey must record: organisation, date, sample size, sampling method, geographic coverage, margin of error where applicable, limitations",
-      "Unpublished or unextracted findings stay unknown",
-      "Survey-based political approval is distinguished from election results"
-    ]
-  },
-  "surveys": [
+ "meta": {
+  "title": "Public Sentiment Intelligence — published surveys only",
+  "retrieved": "2026-12-18",
+  "honesty": "Aggregate community experience only. No individual voter dossiers, no psychological targeting. Social media engagement is never converted into a popularity percentage. Every survey carries methodology fields.",
+  "rules": [
+   "Survey must record: organisation, date, sample size, sampling method, geographic coverage, margin of error where applicable, limitations",
+   "Unpublished or unextracted findings stay unknown",
+   "Survey-based political approval is distinguished from election results"
+  ]
+ },
+ "surveys": [
+  {
+   "id": "gallup-kp-opinion",
+   "org": "Gallup Pakistan",
+   "title": "KP Public Opinion Survey",
+   "date": "fieldwork Feb-Mar 2025; analysis Apr-Jun 2025",
+   "sampleSize": 3000,
+   "marginError": "2-3% at 95% confidence",
+   "coverage": "Khyber Pakhtunkhwa residents (post-2024 election assessment, PTI-led provincial government window)",
+   "sectors": [
+    "health",
+    "education",
+    "infrastructure",
+    "corruption",
+    "governance"
+   ],
+   "source": "Gallup Pakistan — gallup.com.pk/post/38749 (page extracted 2026-12-18; original survey Feb-Mar 2025)",
+   "grade": "B",
+   "findings": [
     {
-      "id": "gallup-kp-opinion",
-      "org": "Gallup Pakistan",
-      "title": "KP Public Opinion Survey",
-      "date": "2025-2026 (fieldwork window per publication)",
-      "sampleSize": null,
-      "marginError": "2-3% at 95% confidence",
-      "coverage": "Khyber Pakhtunkhwa residents",
-      "sectors": ["health", "education", "infrastructure", "corruption", "governance"],
-      "source": "gallup.com.pk/post/38749 (retrieved 2026-12-18)",
-      "grade": "B",
-      "findings": [],
-      "unknowns": "Detailed sector findings pending page extraction — the survey's existence, methodology and sectors are verified; numeric results are deliberately left null until extracted."
+     "question": "Access: clean drinking water",
+     "value": "74% report access"
     },
     {
-      "id": "gallup-army-2025",
-      "org": "Gallup Pakistan",
-      "title": "National institution approval (Pakistan Army)",
-      "date": "2025",
-      "sampleSize": null,
-      "marginError": null,
-      "coverage": "Pakistan (national)",
-      "source": "Gallup Pakistan via The Diplomat, Jun 2025 (retrieved 2026-12-18)",
-      "grade": "C",
-      "findings": [
-        { "question": "Rating of Pakistan Army performance", "value": "97% good or very good (93% reported improved view after May 2025 events)" }
-      ],
-      "note": "National-level, included for context on institutional trust environment; not a KP/GB/AJK partisan measure."
+     "question": "Access: educational facilities available",
+     "value": "74%"
+    },
+    {
+     "question": "Access: healthcare",
+     "value": "63% — rural areas and South KP worst"
+    },
+    {
+     "question": "Gas unavailable",
+     "value": "66%"
+    },
+    {
+     "question": "Poor or no electricity access",
+     "value": "49%"
+    },
+    {
+     "question": "Youth spaces: lack parks",
+     "value": "77%"
+    },
+    {
+     "question": "Youth spaces: lack libraries",
+     "value": "81%"
+    },
+    {
+     "question": "Youth spaces: lack community centers",
+     "value": "70%"
+    },
+    {
+     "question": "PTI 13-year governance: road development acknowledged",
+     "value": "59%"
+    },
+    {
+     "question": "PTI 13-year: public transport improvement",
+     "value": "53%"
+    },
+    {
+     "question": "PTI 13-year: other infrastructure",
+     "value": "50%"
+    },
+    {
+     "question": "Since 2024 elections: new road projects reported",
+     "value": "43%"
+    },
+    {
+     "question": "Since 2024: public transport improvements",
+     "value": "37%"
+    },
+    {
+     "question": "Since 2024: general development",
+     "value": "40%"
+    },
+    {
+     "question": "PTI supporters saying no recent development in their area",
+     "value": "up to 49%"
+    },
+    {
+     "question": "Believe development funds misappropriated due to corruption",
+     "value": "52%"
+    },
+    {
+     "question": "Think funds were used properly",
+     "value": "32%"
+    },
+    {
+     "question": "Support formal investigations into alleged corruption in mega projects (incl. 62% of PTI voters)",
+     "value": "71%"
+    },
+    {
+     "question": "Believe corruption in government departments has increased",
+     "value": "48%"
+    },
+    {
+     "question": "Feel corruption more prevalent in KP than Punjab",
+     "value": "40%"
+    },
+    {
+     "question": "Report rising unemployment",
+     "value": "59%"
+    },
+    {
+     "question": "Say government failed to create job/business opportunities",
+     "value": "67%"
+    },
+    {
+     "question": "Not heard of BizHub / BKPAP / LACIP flagship programmes",
+     "value": "over 50%"
+    },
+    {
+     "question": "Believe personal connections, not merit, determine government jobs",
+     "value": "73%"
+    },
+    {
+     "question": "Satisfied with security",
+     "value": "58%"
+    },
+    {
+     "question": "Afraid of terrorism (South KP: 72%)",
+     "value": "57%"
+    },
+    {
+     "question": "Support police efforts on law and order",
+     "value": "58%"
+    },
+    {
+     "question": "Courts take too long to deliver justice",
+     "value": "70%"
+    },
+    {
+     "question": "Consider KP judiciary corrupt",
+     "value": "50%"
+    },
+    {
+     "question": "Court decisions politically influenced",
+     "value": "53%"
+    },
+    {
+     "question": "Support Jirga system (among aware)",
+     "value": "84%"
+    },
+    {
+     "question": "Believe Jirga decisions fair",
+     "value": "70%"
+    },
+    {
+     "question": "Youth included in decision-making and governance",
+     "value": "70%"
+    },
+    {
+     "question": "Satisfied with youth training/development programmes",
+     "value": "46-52%"
+    },
+    {
+     "question": "Sehat Card improved healthcare access (88% among PTI voters)",
+     "value": "83%"
+    },
+    {
+     "question": "CM Ali Amin Gandapur performing better than predecessors",
+     "value": "38%"
+    },
+    {
+     "question": "Favor Imran Khan replacing him as CM",
+     "value": "47%"
+    },
+    {
+     "question": "Say Punjab's CM performing better than KP's",
+     "value": "50%"
+    },
+    {
+     "question": "Favor stronger provincial-federal collaboration",
+     "value": "85%"
     }
-  ],
-  "coverageScores": {
-    "note": "Sentiment coverage for GB and AJK is thin: no properly sampled public survey with published methodology identified in this cycle.",
-    "kp": "one verified survey identified, findings pending extraction",
-    "gb": "none identified — unknown",
-    "ajk": "none identified — unknown"
+   ],
+   "unknowns": "Detailed sector findings pending page extraction — the survey's existence, methodology and sectors are verified; numeric results are deliberately left null until extracted.",
+   "methodology": "face-to-face interviews, province-wide KP; margin of error 2-3% at 95% confidence",
+   "limitations": "Province-wide aggregate; district-level splits not published in the summary page; perception measures (not administrative statistics); fieldwork predates Governor's Rule (11 Oct 2026)",
+   "type": "representative survey (probability-based, published methodology)"
+  },
+  {
+   "id": "gallup-army-2025",
+   "org": "Gallup Pakistan",
+   "title": "National institution approval (Pakistan Army)",
+   "date": "2025",
+   "sampleSize": null,
+   "marginError": null,
+   "coverage": "Pakistan (national)",
+   "source": "Gallup Pakistan via The Diplomat, Jun 2025 (retrieved 2026-12-18)",
+   "grade": "C",
+   "findings": [
+    {
+     "question": "Rating of Pakistan Army performance",
+     "value": "97% good or very good (93% reported improved view after May 2025 events)"
+    }
+   ],
+   "note": "National-level, included for context on institutional trust environment; not a KP/GB/AJK partisan measure."
   }
+ ],
+ "coverageScores": {
+  "note": "Sentiment coverage for GB and AJK is thin: no properly sampled public survey with published methodology identified in this cycle.",
+  "kp": "verified representative survey (n=3,000, Feb-Mar 2025) — 39 findings extracted with methodology",
+  "gb": "none identified — unknown",
+  "ajk": "none identified — unknown"
+ }
 }

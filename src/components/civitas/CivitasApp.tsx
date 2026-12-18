@@ -30,6 +30,7 @@ import LawSafetyModule from "./modules/LawSafetyModule";
 import SentimentModule from "./modules/SentimentModule";
 import ConstituenciesModule from "./modules/ConstituenciesModule";
 import ElectionsModule from "./modules/ElectionsModule";
+import CompareModule from "./modules/CompareModule";
 import GodEyeTab from "./GodEyeTab";
 import MapTab from "./MapTab";
 import AnalystTab from "./AnalystTab";
@@ -45,7 +46,7 @@ import PoliticsTab from "./PoliticsTab";
 export type ModuleId =
   | "overview" | "intel-eye" | "territory" | "districts" | "constituencies" | "elections"
   | "government" | "finance" | "development" | "health" | "education" | "economy"
-  | "law-safety" | "population" | "sentiment" | "map" | "analyst" | "research" | "audit";
+  | "law-safety" | "population" | "sentiment" | "map" | "analyst" | "compare" | "research" | "audit";
 
 const NAV: { group: string; items: { id: ModuleId; label: string; icon: React.ComponentType<{ size?: number | string; className?: string }>; dept: string }[] }[] = [
   {
@@ -54,6 +55,7 @@ const NAV: { group: string; items: { id: ModuleId; label: string; icon: React.Co
       { id: "overview", label: "Overview", icon: LayoutDashboard, dept: "HQ" },
       { id: "map", label: "Intelligence Map", icon: Map, dept: "GIS" },
       { id: "analyst", label: "Analyst", icon: Sparkles, dept: "AI" },
+      { id: "compare", label: "Compare & RCA", icon: ScrollText, dept: "06" },
     ],
   },
   {
@@ -112,6 +114,7 @@ const MODULE_TITLES: Record<ModuleId, { title: string; sub: string }> = {
   sentiment: { title: "Public Sentiment", sub: "Published surveys, methodology disclosed" },
   map: { title: "Intelligence Map", sub: "Unified geographic layers" },
   analyst: { title: "CIVITAS Analyst", sub: "Evidence-grounded research assistant" },
+  compare: { title: "Historical Comparison & Root Cause", sub: "Administration, district and cause-effect intelligence" },
   research: { title: "Research & Evidence", sub: "Sources, catalogue and documents" },
   audit: { title: "Data Integrity Audit", sub: "Coverage, verification and missing data" },
 };
@@ -197,6 +200,7 @@ export default function CivitasApp() {
       case "sentiment": return <SentimentModule />;
       case "map": return <MapModuleWrapped />;
       case "analyst": return <AnalystTab />;
+      case "compare": return <CompareModule regionFilter={regionFilter} />;
       case "research": return <ResearchWrapped />;
       case "audit": return <AuditTab />;
     }

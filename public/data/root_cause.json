@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "title": "Root Cause Analysis — evidence-grounded investigations",
+    "protocol": "Every record separates OBSERVED FACT / SUPPORTED FINDING / INVESTIGATIVE HYPOTHESIS / UNVERIFIED CLAIM / UNKNOWN. A cause is classified 'established' only when evidence supports it; otherwise it remains a hypothesis with declared confirm/refute data.",
+    "retrieved": "2026-12-18"
+  },
+  "investigations": [
+    {
+      "id": "RC-01",
+      "problem": "Healthcare access in mountain districts is constrained despite facilities existing on maps",
+      "geography": "Upper Swat/Kohistan belt, Chitral corridors, Hunza/Gojal, Neelum valley, GB valleys",
+      "historicalEvidence": [
+        "KP sanctioned beds 0.54 per 1,000 population (2020, ADB / KP Dept of Health) — grade B",
+        "Peshawar teaching-hospital bed figures (LRH 1,870; KTH 1,600) confirm tertiary concentration in the provincial capital — grade C",
+        "2005 Kashmir earthquake and 2022 floods destroyed/strained access corridors (timeline.json, grade B)",
+        "CIVITAS accessibility model (straight-line, disclosed limitation) flags settlements > 40 km from district HQ"
+      ],
+      "responsibleInstitutions": ["KP Health Department", "GB Health Department", "AJK Health Department", "District health administrations", "Communications & Works departments (access corridors)"],
+      "hypotheses": [
+        { "statement": "Geographic isolation drives effective inaccessibility (travel time, not distance alone)", "support": ["mountain corridors", "facility concentration in HQ towns"], "contradict": [], "status": "hypothesis — requires road-network travel-time analysis to confirm" },
+        { "statement": "Capacity growth lagged population growth", "support": ["bed ratio from 2020 (single year)", "population growth 1998-2023 in upper districts"], "contradict": [], "status": "hypothesis — needs multi-year capacity series" },
+        { "statement": "Staffing vacancies reduce effective capacity", "support": [], "contradict": [], "status": "hypothesis — no staffing dataset ingested" }
+      ],
+      "missing": ["Per-facility bed counts", "Staffing per facility", "Road-network travel times", "Medicine stock records", "Multi-year bed series"],
+      "interventions": [
+        { "action": "Mobile/seasonal clinic coverage for settlements beyond measured access threshold", "expected": "reduced transfer burden", "indicator": "median settlement-to-care distance" },
+        { "action": "Publish facility-level bed/staff registers (DHIS2/HMIS)", "expected": "verifiable capacity baseline", "indicator": "facilities with published registers (%)" }
+      ],
+      "monitoring": ["beds per 1,000 by district", "settlements beyond 60 min from emergency care", "vacancy rate"],
+      "confidence": "hypothesis-stage"
+    },
+    {
+      "id": "RC-02",
+      "problem": "KP records Pakistan's highest unemployment (9.6%, LFS 2024-25)",
+      "geography": "KP province-wide; district attribution not yet measurable",
+      "historicalEvidence": [
+        "LFS 2024-25: KP 9.6% vs Punjab 7.3% vs national 7.1% (PBS via The Nation 26 Nov 2025) — grade B",
+        "Labour-force participation and underemployment splits published in LFS provincial tables (identified, extraction pending)"
+      ],
+      "responsibleInstitutions": ["KP Industries/ Labour departments", "Federal Ministry of Finance (macro conditions)", "Private sector / SME ecosystem"],
+      "hypotheses": [
+        { "statement": "Public-sector absorption cannot absorb graduate outflow; private job creation is thin outside Peshawar/Abbottabad corridors", "support": ["LFS gap vs other provinces"], "contradict": [], "status": "hypothesis" },
+        { "statement": "Security-related economic disruption suppresses investment in southern districts", "support": ["PIPS 2024: 521 national attacks; CRSS: KP ~71% of 2024 violence deaths"], "contradict": ["northern tourist districts comparatively safer yet also show underemployment"], "status": "hypothesis" },
+        { "statement": "Youth out-migration masks worse in-district unemployment (workers of working age leave)", "support": ["UNFPA: internal migration from KP drives Sindh growth"], "contradict": [], "status": "hypothesis — census migration tables required" }
+      ],
+      "missing": ["District-level LFS tables", "Business registry counts", "Migration tables"],
+      "interventions": [
+        { "action": "District skill-mismatch audit against local employers", "expected": "targeted TVET alignment", "indicator": "TVET enrolment vs sector demand" },
+        { "action": "Publish quarterly district employment dashboard (PBS/LFS microdata)", "expected": "measurable accountability", "indicator": "districts with published employment estimates" }
+      ],
+      "monitoring": ["KP unemployment rate (LFS annual)", "labour-force participation", "out-migration proxy (census)"],
+      "confidence": "supported-finding (provincial rate); causes hypothesis-stage"
+    },
+    {
+      "id": "RC-03",
+      "problem": "Female literacy (37%) is roughly half of male literacy (73%) in KP",
+      "geography": "KP; widest gaps in southern and upper districts (Allai 25.71% lowest verified)",
+      "historicalEvidence": [
+        "KP literacy 55% total / 73% male / 37% female (GPE document citing census) — grade B",
+        "District literacy table PBS 2023 (35/60 districts published) — grade A",
+        "Teacher force: 119,343 male vs 69,307 female (GPE) — female-teacher shortage correlates with girls' schooling constraints in conservative districts — grade B (correlation, not causation)"
+      ],
+      "responsibleInstitutions": ["KP Elementary & Secondary Education Dept", "District administrations", "Communities / parents", "Non-state schooling sector"],
+      "hypotheses": [
+        { "statement": "Female-teacher shortage in rural/conservative districts suppresses girls' enrolment", "support": ["gender split of teachers"], "contradict": [], "status": "hypothesis — needs district-level teacher-posting data" },
+        { "statement": "School infrastructure gaps (girls' toilets, boundary walls, proximity) deter continued enrolment", "support": [], "contradict": [], "status": "hypothesis — EMIS facility data pending" },
+        { "statement": "Security history disrupted girls' schooling in specific divisions (Malakand 2007-2010)", "support": ["documented Swat conflict school attacks (timeline)"], "contradict": ["reconstruction followed"], "status": "supported-finding for the conflict window only" }
+      ],
+      "missing": ["District enrolment by gender", "School facility audit", "Dropout series"],
+      "interventions": [
+        { "action": "Female-teacher posting incentive programme in gap districts", "expected": "girls' enrolment lift", "indicator": "female-teacher ratio per gap district" },
+        { "action": "Annual published district gender-literacy scorecard", "expected": "political accountability", "indicator": "gap percentage points, year on year" }
+      ],
+      "monitoring": ["gender literacy gap (census + PSLM)", "girls' enrolment ratio", "female-teacher availability"],
+      "confidence": "supported-finding (gap itself); causes hypothesis-stage"
+    },
+    {
+      "id": "RC-04",
+      "problem": "Violence concentrates in KP's southern districts",
+      "geography": "Kurram, Waziristans, Bannu, Lakki Marwat, DI Khan (southern belt)",
+      "historicalEvidence": [
+        "PIPS 2024: 521 militant attacks nationally (+23% YoY), 852 deaths — grade B",
+        "CRSS: KP carried ~71% of 2024 violence deaths — grade B",
+        "Historical trajectory: post-FATA-merger (2018) transition documented (research_eras) — grade B"
+      ],
+      "responsibleInstitutions": ["Federal interior ministry", "KP CTD / Police", "Levies/khasadar transition authorities", "District administrations"],
+      "hypotheses": [
+        { "statement": "Policing transition after the 2018 merger left institutional gaps", "support": ["merger timeline", "reported attack geography"], "contradict": [], "status": "hypothesis — needs district incident table" },
+        { "statement": "Cross-border dynamics drive the southern concentration", "support": [], "contradict": [], "status": "hypothesis — classification of incidents pending (PIPS dataset identified)" }
+      ],
+      "missing": ["District-level incident table", "Policing strength per southern district", "Development spending vs security outcomes"],
+      "interventions": [
+        { "action": "Publish district-level incident statistics (aggregate, civilian-protection framing)", "expected": "transparent baselines", "indicator": "incidents per district per year" },
+        { "action": "Socio-economic stabilisation package for southern districts with measurable milestones", "expected": "reduced recruitment pool", "indicator": "district unemployment + school attendance" }
+      ],
+      "monitoring": ["annual attack count by district", "police strength per 100k", "southern-district development execution rate"],
+      "confidence": "supported-finding (concentration); causes hypothesis-stage"
+    },
+    {
+      "id": "RC-05",
+      "problem": "Electoral forensics gap: per-constituency turnout and Form-45 aggregates are not machine-verifiable in the public record",
+      "geography": "All 3 administrations",
+      "historicalEvidence": [
+        "ECP aggregates verified at district level (platform elections.json) — grade B",
+        "Form-45/Form-D per-station records identified but not ingested — grade U",
+        "2024-25 KP results contested publicly; CIVITAS records only aggregated ECP figures (zero fabrication rule)"
+      ],
+      "responsibleInstitutions": ["Election Commission of Pakistan", "Provincial election commissioners", "Returning officers"],
+      "hypotheses": [
+        { "statement": "OCR-ingestion of published Form-45 scans can produce a verifiable shadow record", "support": ["forms are publicly posted by ROs"], "contradict": [], "status": "hypothesis — pipeline built (tools/civitas/form45-pipeline.ts), no corpus ingested yet" }
+      ],
+      "missing": ["Form-45 corpus", "OCR engine", "human-verification workflow operators"],
+      "interventions": [
+        { "action": "Run the Form-45 pipeline on one pilot constituency (announced vs extracted, human verification before publication)", "expected": "proof-of-verifiability", "indicator": "stations extracted vs published; conflict rate" }
+      ],
+      "monitoring": ["constituencies with extracted shadow records", "conflict rate vs official aggregates"],
+      "confidence": "hypothesis-stage"
+    }
+  ]
+}

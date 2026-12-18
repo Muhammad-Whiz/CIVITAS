@@ -54,9 +54,12 @@ export function UnknownChip({ label = "unknown" }: { label?: string }) {
   );
 }
 
-export function Panel({ children, className = "", navy = false }: { children: ReactNode; className?: string; navy?: boolean }) {
+export function Panel({ children, className = "", navy = false, role, ariaLabel, id }: { children: ReactNode; className?: string; navy?: boolean; role?: string; ariaLabel?: string; id?: string }) {
   return (
     <section
+      role={role}
+      aria-label={ariaLabel}
+      id={id}
       className={`rounded-[10px] border ${navy ? "panel-navy" : "bg-[var(--cv-surface)] border-[var(--cv-line)]"} ${className}`}
       style={navy ? undefined : { boxShadow: "var(--cv-shadow)" }}
     >

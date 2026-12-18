@@ -60,3 +60,4 @@ db/*.db
 # user uploads (may contain credentials — never commit)
 /upload
 db/
+backups/

@@ -29,6 +29,15 @@ RESEARCH REGISTER: 2,000 tasks across 40 workstreams (geography, GIS, terrain, d
 
 POLITICAL STATUS 17 DEC 2026: KP under Governor's Rule since 11 Oct 2026 (CM Sohail Afridi/PTI removed by federal govt; Governor Faisal Karim Kundi/PPP is constitutional administrator; PTI retains 93/115 seats; next election due 2029). GB: assembly dissolved Nov 2025, caretaker, election pending. AJK: PML-N government (31/53) elected Jul-Aug 2026 after PTI boycott.
 
+DEPARTMENT DIGESTS (retrieved 2026-12-18, evidence-graded):
+- GOVERNMENT: 19 administrations 1998-2026 tracked (federal + KP + GB + AJK); KP Governor's Rule since 11 Oct 2026 (Art 234); policy tracking separates enacted vs proposed.
+- FINANCE: KP FY2026-27 outlay 2,170bn / dev 524.3bn (White Paper, grade B); AJK ADP 2025-26 Rs 49bn (P&D AJK, grade A); GB FY2025-26 grade D (unverified); audit findings: AGP flagged Rs 18.46bn irregularities at KPEZDMC FY2024-25 (audit observation ≠ corruption finding). CPI series ingested: FY2022-23 29.2%, FY2023-24 23.4%, FY2024-25 4.5%; earlier years NOT ingested (adjustments refused rather than guessed).
+- HEALTH: KP beds 0.54/1,000 (2020, ADB); Peshawar teaching beds LRH 1,870 + KTH 1,600 (grade C) with a preserved source conflict (4,720 vs 5,477 collective - unresolved, no averaging); accessibility: straight-line model flags Neelum valley up to 186 km from district HQ (proxy, lower bound; road-network routing pending).
+- EDUCATION: KP literacy 55% (M 73 / F 37, 2023, grade B); 188,650 teachers (119,343 M / 69,307 F); Abbottabad 77.34% / Haripur 74.88% / Allai 25.71% (grade A, PBS).
+- LAW & SAFETY: KP Police ~70,000 (grade B); PIPS 2024: 521 attacks, 852 deaths nationally; CRSS: KP ~71% of 2024 violence deaths, concentrated southern districts.
+- SENTIMENT (Gallup KP Public Opinion Survey, n=3,000 face-to-face, Feb-Mar 2025, MoE 2-3% @95%, grade B): 63% healthcare access (rural/South KP worst); 49% poor/no electricity; 59% rising unemployment; 52% believe development funds misappropriated (71% incl. 62% PTI voters support investigations); 73% say connections > merit for govt jobs; 57% fear terrorism (72% South KP); 70% courts too slow (84% support Jirga); Sehat Card approval 83%; CM Gandapur approval 38%; 85% favor provincial-federal collaboration.
+- BACKTESTING: rule-based seat-share model backtested on 2 same-assembly transitions (GB 2020→2026, AJK 2021→2026), MAE ~132 seat-share points (boycott/landslide elections break prior-share priors) - treat as indicative, n too small for statistics.
+- FORM-45 PIPELINE: infrastructure built (tools/civitas/form45-pipeline.ts, stages: ingest→OCR→station-ID→association→extraction→dupes→conflicts→human verification→preservation); corpus NOT ingested; OCR output never treated as verified election data.
 HONESTY RULES: never invent numbers; allocations != expenditure; proposed != completed; unknowns stay unknown; every percentage has denominator+year+method.`;
 
 export async function POST(req: NextRequest) {
@@ -43,7 +52,7 @@ export async function POST(req: NextRequest) {
         {
           role: "user",
           content:
-            `You are the CIVITAS Intelligence Analyst for Northern Pakistan (KP, Gilgit-Baltistan, AJK). Today is 17 December 2026. You answer ONLY from the verified dataset digest below plus general, non-contradicting context. Rules: (1) cite sources and reference years for every number; (2) if the dataset lacks the answer, say what is missing and how it could be measured - never invent statistics; (3) distinguish facts from estimates/inference; (4) never make accusations without documented evidence; (5) be concise and practical, use short paragraphs or bullets; (6) respond in the language of the user's question (English/Urdu both fine). DATASET DIGEST:\n\n${GROUNDING}\n\nConversation so far:\n` +
+            `You are the CIVITAS Intelligence Analyst for Northern Pakistan (KP, Gilgit-Baltistan, AJK). Today is 18 December 2026. You answer ONLY from the verified dataset digest below plus general, non-contradicting context. Rules: (1) cite sources and reference years for every number; (2) if the dataset lacks the answer, say what is missing and how it could be measured - never invent statistics; (3) distinguish facts from estimates/inference; (4) never make accusations without documented evidence; (5) be concise and practical, use short paragraphs or bullets; (6) respond in the language of the user's question (English/Urdu both fine). DATASET DIGEST:\n\n${GROUNDING}\n\nConversation so far:\n` +
             msgs.map((m) => `${m.role === "user" ? "USER" : "ANALYST"}: ${m.content}`).join("\n") +
             "\n\nRespond with the next ANALYST message only.",
         },

@@ -6,7 +6,7 @@
  * /data/health.json; unknown capacity values stay unknown (null → UnknownChip).
  */
 import { useEffect, useState } from "react";
-import { fetchJson } from "@/lib/civitas";
+import { fetchJson, fmtNum } from "@/lib/civitas";
 import {
   Panel,
   SectionTitle,
@@ -18,6 +18,7 @@ import {
   HonestEmpty,
   Loading,
   MonoTag,
+  MiniBar,
 } from "@/components/civitas/ui/primitives";
 
 type VerifiedFacility = {
@@ -27,6 +28,37 @@ type VerifiedFacility = {
   ownership: string;
   beds: number | null;
   grade: string;
+  source?: string;
+};
+
+/* ---- task 9-b additions: bed conflicts, tertiary concentration, access engine ---- */
+type BedConflict = {
+  id?: string;
+  claimA?: string;
+  claimB?: string;
+  resolution?: string;
+  grade?: string;
+};
+
+type AccessRow = {
+  settlement?: string;
+  district?: string;
+  region?: string;
+  population?: number | null;
+  kmToDistrictHQ?: number | null;
+};
+
+type AccessFile = {
+  method?: string;
+  proxyDisclosure?: string;
+  thresholds?: { far?: string; veryFar?: string };
+  computed?: number;
+  far?: AccessRow[];
+  severe?: AccessRow[];
+  medianKm?: number | null;
+  coverageNote?: string;
+  source?: string;
+  error?: string;
 };
 
 type HealthData = {
@@ -37,6 +69,8 @@ type HealthData = {
     facilityHierarchy: string[];
     verifiedFacilities: VerifiedFacility[];
     unknowns: string[];
+    conflicts?: BedConflict[];
+    tertiaryConcentration?: string;
   };
   gb: { sources: string[]; facilityHierarchy: string[]; unknowns: string[] };
   ajk: { sources: string[]; facilityHierarchy: string[]; unknowns: string[] };
@@ -96,11 +130,39 @@ export default function HealthModule() {
   const [data, setData] = useState<HealthData | null>(null);
   const [err, setErr] = useState(false);
 
+  /* ---- task 9-b: lazy access-engine view — fetched only when toggled visible ---- */
+  const [accOpen, setAccOpen] = useState(false);
+  const [accData, setAccData] = useState<AccessFile | null>(null);
+  const [accLoading, setAccLoading] = useState(false);
+  const [accError, setAccError] = useState(false);
+
   useEffect(() => {
     fetchJson<HealthData>("/data/health.json")
       .then(setData)
       .catch(() => setErr(true));
   }, []);
+
+  useEffect(() => {
+    if (!accOpen || accData || accLoading) return;
+    let cancelled = false;
+    const t = setTimeout(() => {
+      setAccLoading(true);
+      fetchJson<AccessFile>("/api/civitas/accessibility")
+        .then((d) => {
+          if (!cancelled) setAccData(d);
+        })
+        .catch(() => {
+          if (!cancelled) setAccError(true);
+        })
+        .finally(() => {
+          if (!cancelled) setAccLoading(false);
+        });
+    }, 0);
+    return () => {
+      cancelled = true;
+      clearTimeout(t);
+    };
+  }, [accOpen, accData, accLoading]);
 
   if (err)
     return (
@@ -110,6 +172,10 @@ export default function HealthModule() {
 
   const kp = data.kp;
   const beds = kp.bedsPer1000;
+
+  /* task 9-b: access-engine derived values (safe when engine not yet run) */
+  const severeRows = accData?.severe ?? [];
+  const maxSevereKm = Math.max(1, ...severeRows.map((r) => r.kmToDistrictHQ ?? 0));
 
   return (
     <div className="space-y-5">
@@ -284,6 +350,214 @@ export default function HealthModule() {
           <SourceNote key={s}>{s}</SourceNote>
         ))}
       </Panel>
+
+      {/* (g) task 9-b — verified bed capacity + conflict record */}
+      <section>
+        <SectionTitle
+          kicker="verified bed capacity"
+          title="Published bed counts + conflict record"
+          right={
+            <MonoTag>{`${kp.verifiedFacilities.filter((f) => typeof f.beds === "number").length} facilities with published beds`}</MonoTag>
+          }
+        />
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {kp.verifiedFacilities
+            .filter((f) => typeof f.beds === "number")
+            .map((f) => (
+              <Panel key={f.name} className="p-3.5">
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <h3 className="text-[12.5px] font-semibold leading-snug text-[var(--cv-ink)]">{f.name}</h3>
+                    <div className="mt-0.5 font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">
+                      {f.district} · {f.type} · {f.ownership}
+                    </div>
+                  </div>
+                  <GradeChip grade={f.grade} title={`Evidence grade ${f.grade}${f.source ? ` — ${f.source}` : ""}`} />
+                </div>
+                <div className="mt-2.5">
+                  <Stat label="published beds" value={f.beds} unit="beds" tone="gold" />
+                </div>
+                {String(f.grade).toUpperCase().charAt(0) === "D" ? (
+                  <p className="mt-2 text-[10.5px] leading-snug text-[var(--cv-pending)]">
+                    derived arithmetic, not directly published — {f.source ?? "derivation note not on file"}
+                  </p>
+                ) : (
+                  f.source && (
+                    <p className="mt-2 border-t border-[var(--cv-line)] pt-1.5 text-[9.5px] leading-snug text-[var(--cv-ink-soft)]">
+                      source: {f.source}
+                    </p>
+                  )
+                )}
+              </Panel>
+            ))}
+        </div>
+
+        <div className="mt-3 space-y-3">
+          {(kp.conflicts ?? []).map((c, i) => (
+            <Panel key={c.id ?? c.claimA ?? `conflict-${i}`} className="p-4">
+              <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
+                <MonoTag>source conflict — both claims on record</MonoTag>
+                <span className="flex flex-wrap items-center gap-1.5">
+                  <StatusChip tone="hazard">conflict preserved — no averaging</StatusChip>
+                  <GradeChip grade={c.grade ?? null} />
+                </span>
+              </div>
+              <div className="grid grid-cols-1 gap-2.5 lg:grid-cols-2">
+                <div className="rounded-[8px] border border-[var(--cv-line)] bg-[var(--cv-surface-2)]/40 px-3 py-2.5">
+                  <div className="font-data text-[9px] uppercase tracking-[0.16em] text-[var(--cv-gold)]">claim A</div>
+                  <p className="mt-1 text-[12px] leading-snug text-[var(--cv-ink)]">
+                    {c.claimA ?? <UnknownChip label="claim A missing" />}
+                  </p>
+                </div>
+                <div className="rounded-[8px] border border-[var(--cv-line)] bg-[var(--cv-surface-2)]/40 px-3 py-2.5">
+                  <div className="font-data text-[9px] uppercase tracking-[0.16em] text-[var(--cv-gold)]">claim B</div>
+                  <p className="mt-1 text-[12px] leading-snug text-[var(--cv-ink)]">
+                    {c.claimB ?? <UnknownChip label="claim B missing" />}
+                  </p>
+                </div>
+              </div>
+              {c.resolution && (
+                <p className="mt-2.5 text-[11.5px] leading-snug text-[var(--cv-ink-soft)]">
+                  <span className="font-data uppercase tracking-wider text-[var(--cv-gold)]">resolution&nbsp;</span>
+                  {c.resolution}
+                </p>
+              )}
+            </Panel>
+          ))}
+          {(kp.conflicts ?? []).length === 0 && (
+            <HonestEmpty what="No source conflicts recorded for KP facility capacity this cycle." why="conflicts[] empty in health.json" />
+          )}
+        </div>
+      </section>
+
+      {/* (h) task 9-b — tertiary concentration */}
+      <section>
+        <SectionTitle kicker="tertiary concentration" title="Where tertiary capacity sits" />
+        <Panel navy className="p-4 sm:p-5">
+          <div className="flex flex-wrap items-start gap-x-2 gap-y-1">
+            <MonoTag>record</MonoTag>
+            <p className={`text-[12.5px] leading-relaxed ${NAVY_BODY}`}>
+              {kp.tertiaryConcentration ?? "Tertiary concentration analysis not on file this cycle."}
+            </p>
+          </div>
+        </Panel>
+      </section>
+
+      {/* (i) task 9-b — access engine (straight-line model), lazy toggle */}
+      <section>
+        <SectionTitle
+          kicker="access engine"
+          title="Straight-line distance model (computed proxy)"
+          right={
+            <button
+              type="button"
+              onClick={() => setAccOpen((v) => !v)}
+              aria-pressed={accOpen}
+              className="rounded-full border border-[var(--cv-gold)]/50 bg-[var(--cv-gold)]/10 px-3 py-1 font-data text-[10px] uppercase tracking-[0.14em] text-[var(--cv-gold-ink)] transition-colors hover:border-[var(--cv-gold)]"
+            >
+              {accOpen ? "Hide access engine view" : "Run access engine view"}
+            </button>
+          }
+        />
+        <Panel className="p-4 sm:p-5">
+          {!accOpen ? (
+            <p className="text-[11.5px] leading-snug text-[var(--cv-ink-soft)]">
+              The access engine computes straight-line settlement-to-district-HQ distances over cities.json + district polygons.
+              The fetch runs on demand — toggle to load the computation view.
+            </p>
+          ) : accLoading ? (
+            <Loading what="access engine run" />
+          ) : accError ? (
+            <HonestEmpty
+              what="/api/civitas/accessibility could not be reached — access engine unavailable this cycle."
+              why="network or route failure"
+              how="re-toggle the view on the next 57-minute CIVITAS cycle"
+            />
+          ) : accData ? (
+            <>
+              <div className="flex flex-wrap items-start gap-x-2 gap-y-1">
+                <MonoTag>method</MonoTag>
+                <p className="text-[12.5px] leading-relaxed text-[var(--cv-ink)]">{accData.method ?? "method not on file"}</p>
+              </div>
+              {accData.proxyDisclosure && (
+                <div className="mt-2.5 rounded-[8px] border border-[var(--cv-hazard)]/40 bg-[var(--cv-hazard)]/[0.06] px-3 py-2.5">
+                  <span className="font-data text-[10px] uppercase tracking-wider text-[var(--cv-hazard)]">proxy disclosure&nbsp;</span>
+                  <p className="mt-1 text-[10px] leading-relaxed text-[var(--cv-ink-soft)]">{accData.proxyDisclosure}</p>
+                </div>
+              )}
+              <div className="mt-3 grid grid-cols-2 gap-2 lg:grid-cols-4">
+                <Stat label="settlements computed" value={accData.computed ?? null} tone="ink" />
+                <Stat
+                  label="median km to district HQ"
+                  value={accData.medianKm ?? null}
+                  unit={accData.medianKm == null ? undefined : "km"}
+                  tone="blue"
+                />
+                <Stat label="severe (> 80 km)" value={accData.severe?.length ?? 0} tone="hazard" />
+                <Stat label="far (> 40 km)" value={accData.far?.length ?? 0} tone="gold" />
+              </div>
+              {accData.thresholds && (
+                <p className="mt-2.5 font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">
+                  thresholds: {accData.thresholds.far ?? "far threshold not set"} · {accData.thresholds.veryFar ?? "severe threshold not set"}
+                </p>
+              )}
+              <div className="mt-3">
+                <MonoTag>severe rows — beyond the severe threshold</MonoTag>
+                {(accData.severe?.length ?? 0) > 0 ? (
+                  <div className="mt-2 overflow-x-auto scroll-slim rounded-[8px] border border-[var(--cv-line)]">
+                    <table className="w-full min-w-[560px] text-[12px]">
+                      <thead>
+                        <tr className="border-b border-[var(--cv-line)] bg-[var(--cv-surface-2)]/60 text-left">
+                          <th className="px-3 py-2 font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">settlement</th>
+                          <th className="px-3 py-2 font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">district</th>
+                          <th className="px-3 py-2 text-right font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">population</th>
+                          <th className="px-3 py-2 text-right font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">km to district HQ</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {(accData.severe ?? []).map((r, i) => (
+                          <tr key={r.settlement ?? `sev-${i}`} className="border-b border-[var(--cv-line)] last:border-b-0 hover:bg-[var(--cv-surface-2)]/40">
+                            <td className="px-3 py-2 font-medium text-[var(--cv-ink)]">{r.settlement ?? <UnknownChip label="unknown" />}</td>
+                            <td className="px-3 py-2 text-[var(--cv-ink-soft)]">{r.district ?? <UnknownChip label="unknown" />}</td>
+                            <td className="px-3 py-2 text-right">
+                              {r.population == null ? (
+                                <UnknownChip label="unknown" />
+                              ) : (
+                                <span className="font-data text-[11px] text-[var(--cv-ink)]">{fmtNum(r.population)}</span>
+                              )}
+                            </td>
+                            <td className="px-3 py-2 text-right">
+                              <div className="flex items-center justify-end gap-2">
+                                <span className="w-[90px]">
+                                  <MiniBar value={r.kmToDistrictHQ ?? 0} max={maxSevereKm} tone="hazard" />
+                                </span>
+                                <span className="font-data text-[11px] text-[var(--cv-ink)]">
+                                  {r.kmToDistrictHQ == null ? <UnknownChip label="unknown" /> : `${r.kmToDistrictHQ} km`}
+                                </span>
+                              </div>
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                ) : (
+                  <div className="mt-2">
+                    <HonestEmpty
+                      what="No settlements beyond the severe threshold in the computed set."
+                      why={accData.coverageNote ?? "computed set may be empty this cycle"}
+                    />
+                  </div>
+                )}
+              </div>
+              <SourceNote>
+                cities.json (Wikidata P625 settlement coordinates) + northern_districts.geojson district polygon centroids —{" "}
+                {accData.source ?? "source not on file"}. {accData.coverageNote ?? ""}
+              </SourceNote>
+            </>
+          ) : null}
+        </Panel>
+      </section>
     </div>
   );
 }

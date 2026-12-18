@@ -1,45 +1,157 @@
 {
-  "meta": {
-    "title": "Health Intelligence — facilities, capacity, access",
-    "retrieved": "2026-12-18",
-    "honesty": "Facility capacity figures are recorded only where published. Straight-line distance is NOT used as a proxy for road accessibility; travel-time analysis requires road-network data (pending). Unknown = null.",
-    "sources": [
-      "ADB: Khyber Pakhtunkhwa Health Systems Strengthening Program - 0.54 sanctioned beds per 1,000 population (2020, KP Dept of Health) [retrieved 2026-12-18, grade B]",
-      "KP Health Policy 2018-2025 (healthkp.gov.pk) [retrieved 2026-12-18, grade A]",
-      "AJK Statistical Year Book 2025, P&DD AJK (pndajk.gov.pk) [retrieved 2026-12-18, grade A]",
-      "DHIS2 KP programme references [grade C]"
-    ]
-  },
-  "kp": {
-    "bedsPer1000": { "value": 0.54, "year": 2020, "grade": "B", "source": "ADB/KP Department of Health (sanctioned beds)", "note": "Among the lowest ratios in Pakistan; comparison to national average pending PBS/health statistics ingestion." },
-    "healthPolicy": { "title": "KP Health Policy 2018-2025", "grade": "A", "source": "healthkp.gov.pk" },
-    "facilityHierarchy": ["Teaching hospitals", "District HQ hospitals", "Tehsil HQ hospitals", "Rural health centres", "Basic health units", "Dispensaries", "Specialist facilities", "Emergency centres"],
-    "verifiedFacilities": [
-      { "name": "Ayub Teaching Hospital", "district": "Abbottabad", "type": "teaching", "ownership": "public", "beds": null, "grade": "C" },
-      { "name": "Lady Reading Hospital", "district": "Peshawar", "type": "teaching", "ownership": "public", "beds": null, "grade": "C" },
-      { "name": "Hayatabad Medical Complex", "district": "Peshawar", "type": "teaching", "ownership": "public", "beds": null, "grade": "C" },
-      { "name": "Khyber Teaching Hospital", "district": "Peshawar", "type": "teaching", "ownership": "public", "beds": null, "grade": "C" },
-      { "name": "Saidu Teaching Hospital", "district": "Swat", "type": "teaching", "ownership": "public", "beds": null, "grade": "C" },
-      { "name": "Mufti Mehmood Memorial Teaching Hospital", "district": "Dera Ismail Khan", "type": "teaching", "ownership": "public", "beds": null, "grade": "C" }
-    ],
-    "unknowns": ["Bed counts per facility", "Doctor/nurse availability per district", "Medicine stock levels", "Patient waiting times", "DHIS2 district indicators"]
-  },
-  "gb": {
-    "sources": ["GB P&D statistical references (2023 count for population); health facility register pending"],
-    "facilityHierarchy": ["Regional/teaching hospitals (Gilgit, Skardu)", "District HQ hospitals", "Tehsil HQ hospitals", "Health centres"],
-    "unknowns": ["Beds per 1000", "Specialist coverage", "Emergency transfer times to Islamabad (road-dependent)"]
-  },
-  "ajk": {
-    "sources": ["AJK Statistical Year Book 2025 (P&DD) — flagged for extraction; specific facility figures pending"],
-    "facilityHierarchy": ["Abbasi Institute of Medical Sciences (Muzaffarabad)", "District HQ hospitals", "Tehsil HQ hospitals", "BHUs"],
-    "unknowns": ["Beds per 1000", "Doctor density", "Maternal health indicators by district"]
-  },
-  "accessAnalysis": {
-    "method": "planned: road-network travel time (OSM) from settlement to nearest emergency-capable facility; straight-line distance displayed only with explicit limitation label",
-    "status": "not yet computed — requires road network ingestion",
-    "knownRisk": "Mountain corridors (Hunza/Gojal, Chitral winter passes, Neelum valley, upper Kohistan) can exceed multi-hour emergency transfer even when a district HQ hospital exists on the map."
-  },
-  "rootCauseHypotheses": [
-    { "problem": "Low effective healthcare access despite existing facilities", "hypotheses": ["Geographic isolation (mountain travel time)", "Staff vacancies and absenteeism", "Delayed fund releases", "Medicine/equipment supply gaps", "Population growth outpacing capacity"], "status": "hypothesis — evidence ingestion pending per factor" }
+ "meta": {
+  "title": "Health Intelligence — facilities, capacity, access",
+  "retrieved": "2026-12-18",
+  "honesty": "Facility capacity figures are recorded only where published. Straight-line distance is NOT used as a proxy for road accessibility; travel-time analysis requires road-network data (pending). Unknown = null.",
+  "sources": [
+   "ADB: Khyber Pakhtunkhwa Health Systems Strengthening Program - 0.54 sanctioned beds per 1,000 population (2020, KP Dept of Health) [retrieved 2026-12-18, grade B]",
+   "KP Health Policy 2018-2025 (healthkp.gov.pk) [retrieved 2026-12-18, grade A]",
+   "AJK Statistical Year Book 2025, P&DD AJK (pndajk.gov.pk) [retrieved 2026-12-18, grade A]",
+   "DHIS2 KP programme references [grade C]"
   ]
+ },
+ "kp": {
+  "bedsPer1000": {
+   "value": 0.54,
+   "year": 2020,
+   "grade": "B",
+   "source": "ADB/KP Department of Health (sanctioned beds)",
+   "note": "Among the lowest ratios in Pakistan; comparison to national average pending PBS/health statistics ingestion."
+  },
+  "healthPolicy": {
+   "title": "KP Health Policy 2018-2025",
+   "grade": "A",
+   "source": "healthkp.gov.pk"
+  },
+  "facilityHierarchy": [
+   "Teaching hospitals",
+   "District HQ hospitals",
+   "Tehsil HQ hospitals",
+   "Rural health centres",
+   "Basic health units",
+   "Dispensaries",
+   "Specialist facilities",
+   "Emergency centres"
+  ],
+  "verifiedFacilities": [
+   {
+    "name": "Lady Reading Hospital",
+    "district": "Peshawar",
+    "type": "teaching",
+    "ownership": "public",
+    "beds": 1870,
+    "grade": "C",
+    "source": "Peshawar teaching-hospital capacity figure (retrieved 2026-12-18)"
+   },
+   {
+    "name": "Khyber Teaching Hospital",
+    "district": "Peshawar",
+    "type": "teaching",
+    "ownership": "public",
+    "beds": 1600,
+    "grade": "C",
+    "source": "Peshawar teaching-hospital capacity figure (retrieved 2026-12-18)"
+   },
+   {
+    "name": "Hayatabad Medical Complex",
+    "district": "Peshawar",
+    "type": "teaching",
+    "ownership": "public",
+    "beds": 1250,
+    "grade": "D",
+    "source": "derived from '4,720 total across three' minus LRH+KTH — arithmetic derivation, not a direct published figure"
+   },
+   {
+    "name": "Ayub Teaching Hospital",
+    "district": "Abbottabad",
+    "type": "teaching",
+    "ownership": "public",
+    "beds": null,
+    "grade": "U"
+   },
+   {
+    "name": "Saidu Teaching Hospital",
+    "district": "Swat",
+    "type": "teaching",
+    "ownership": "public",
+    "beds": null,
+    "grade": "U"
+   },
+   {
+    "name": "Mufti Mehmood Memorial Teaching Hospital",
+    "district": "Dera Ismail Khan",
+    "type": "teaching",
+    "ownership": "public",
+    "beds": null,
+    "grade": "U"
+   }
+  ],
+  "unknowns": [
+   "Bed counts per facility",
+   "Doctor/nurse availability per district",
+   "Medicine stock levels",
+   "Patient waiting times",
+   "DHIS2 district indicators"
+  ],
+  "conflicts": [
+   {
+    "id": "peshawar-teaching-beds-total",
+    "claimA": "Three Peshawar teaching hospitals collectively provide 4,720 beds (LRH 1,870 + KTH 1,600 + HMC ~1,250)",
+    "claimB": "Peshawar public-hospital study area reports 5,477 beds collectively",
+    "resolution": "unresolved — different facility scopes likely (teaching hospitals vs study-area set incl. DHQ/other); both preserved, no averaging",
+    "grade": "C"
+   }
+  ],
+  "tertiaryConcentration": "Tertiary capacity concentrates in Peshawar (LRH/KTH/HMC); mountain districts rely on district/tehsil hospitals with unpublished capacity — access engine flags this."
+ },
+ "gb": {
+  "sources": [
+   "GB P&D statistical references (2023 count for population); health facility register pending"
+  ],
+  "facilityHierarchy": [
+   "Regional/teaching hospitals (Gilgit, Skardu)",
+   "District HQ hospitals",
+   "Tehsil HQ hospitals",
+   "Health centres"
+  ],
+  "unknowns": [
+   "Beds per 1000",
+   "Specialist coverage",
+   "Emergency transfer times to Islamabad (road-dependent)"
+  ]
+ },
+ "ajk": {
+  "sources": [
+   "AJK Statistical Year Book 2025 (P&DD) — flagged for extraction; specific facility figures pending"
+  ],
+  "facilityHierarchy": [
+   "Abbasi Institute of Medical Sciences (Muzaffarabad)",
+   "District HQ hospitals",
+   "Tehsil HQ hospitals",
+   "BHUs"
+  ],
+  "unknowns": [
+   "Beds per 1000",
+   "Doctor density",
+   "Maternal health indicators by district"
+  ]
+ },
+ "accessAnalysis": {
+  "method": "planned: road-network travel time (OSM) from settlement to nearest emergency-capable facility; straight-line distance displayed only with explicit limitation label",
+  "status": "not yet computed — requires road network ingestion",
+  "knownRisk": "Mountain corridors (Hunza/Gojal, Chitral winter passes, Neelum valley, upper Kohistan) can exceed multi-hour emergency transfer even when a district HQ hospital exists on the map."
+ },
+ "rootCauseHypotheses": [
+  {
+   "problem": "Low effective healthcare access despite existing facilities",
+   "hypotheses": [
+    "Geographic isolation (mountain travel time)",
+    "Staff vacancies and absenteeism",
+    "Delayed fund releases",
+    "Medicine/equipment supply gaps",
+    "Population growth outpacing capacity"
+   ],
+   "status": "hypothesis — evidence ingestion pending per factor"
+  }
+ ]
 }

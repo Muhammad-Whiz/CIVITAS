@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "title": "Declared district intelligence inventory",
+  "rule": "Coverage percentages are computed ONLY against this declared inventory — never invented by AI",
+  "retrieved": "2026-12-18"
+ },
+ "inventory": {
+  "Geography": [
+   "area_km2",
+   "hq",
+   "tehsil_list",
+   "boundary_version_source"
+  ],
+  "Population": [
+   "census_1961",
+   "census_1971",
+   "census_1981",
+   "census_1998",
+   "census_2017",
+   "census_2023",
+   "annual_estimates"
+  ],
+  "Demographics": [
+   "urban_rural_split",
+   "age_distribution",
+   "gender_distribution",
+   "household_size"
+  ],
+  "Politics": [
+   "current_mna_or_representative",
+   "current_mpa_or_representative",
+   "party_position",
+   "2024_district_seat_split"
+  ],
+  "Political history": [
+   "per-tenure timeline 1998-2026",
+   "election results series",
+   "administrative transitions"
+  ],
+  "Public events": [
+   "jalsas",
+   "inaugurations",
+   "consultations"
+  ],
+  "Development": [
+   "project_register_with_lifecycle",
+   "inherited_projects_flagged"
+  ],
+  "Finance": [
+   "district_allocation",
+   "release_records",
+   "expenditure_records",
+   "audit_observations"
+  ],
+  "Health": [
+   "facility_register",
+   "beds",
+   "staffing",
+   "accessibility_measure"
+  ],
+  "Education": [
+   "institution_register",
+   "literacy",
+   "enrolment",
+   "teachers"
+  ],
+  "Employment": [
+   "district_lfs_estimate",
+   "occupation_distribution"
+  ],
+  "Economy": [
+   "sector_activity",
+   "tourism",
+   "agriculture",
+   "remittances"
+  ],
+  "Law": [
+   "police_stations",
+   "crime_statistics",
+   "court_caseload"
+  ],
+  "Infrastructure": [
+   "roads",
+   "water",
+   "power",
+   "internet"
+  ],
+  "Public opinion": [
+   "representative_survey",
+   "complaint_ledger"
+  ],
+  "Forecast": [
+   "population_projection",
+   "service_demand",
+   "election_scenarios"
+  ]
+ }
+}

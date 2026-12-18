@@ -66,6 +66,37 @@ type ForecastFile = {
   regions?: Record<string, ForecastRegion>;
 };
 
+/* ---- task 9-b: forecast backtesting types (lazy panel) ---- */
+type BacktestRow = {
+  party?: string;
+  predictedShare?: number;
+  actualShare?: number;
+  absError?: number;
+};
+
+type BacktestTest = {
+  assembly?: string;
+  targetElection?: string;
+  targetDate?: string;
+  priorElection?: string;
+  predicted?: BacktestRow[];
+  maeSeatSharePts?: number | null;
+  assumptions?: string[];
+  dataCoverage?: string;
+};
+
+type BacktestFile = {
+  model?: string;
+  testsRun?: number | null;
+  meanAbsoluteErrorSeatSharePts?: number | null;
+  calibrationNote?: string;
+  uncertainty?: string;
+  tests?: BacktestTest[];
+  honesty?: string;
+  sources?: string;
+  error?: string;
+};
+
 function Sub({ children }: { children: ReactNode }) {
   return (
     <div className="mb-2 flex items-center gap-2">
@@ -163,6 +194,84 @@ function ForecastCard({ entry, maxPct }: { entry: ForecastEntry; maxPct: number 
   );
 }
 
+/* ---- task 9-b: per-transition backtest card ---- */
+function BacktestCard({ test }: { test: BacktestTest }) {
+  const rows = test.predicted ?? [];
+  const maxActual = Math.max(1, ...rows.map((r) => r.actualShare ?? 0));
+  return (
+    <div className="rounded-[8px] border border-[var(--cv-line)] bg-[var(--cv-surface-2)]/40 p-3">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h4 className="text-[12.5px] font-bold leading-snug text-[var(--cv-ink)]">
+          {test.targetElection ?? "target election unknown"}
+          {test.targetDate ? (
+            <span className="ml-2 font-data text-[10px] font-normal text-[var(--cv-ink-soft)]">{test.targetDate}</span>
+          ) : null}
+        </h4>
+        <span className="flex flex-wrap items-center gap-2">
+          <MonoTag>prior: {test.priorElection ?? "unknown"}</MonoTag>
+          <span className="font-data text-[11px] font-bold text-[var(--cv-gold-ink)]">
+            MAE {test.maeSeatSharePts == null ? "—" : `${test.maeSeatSharePts} pts`}
+          </span>
+        </span>
+      </div>
+      {(test.assumptions?.length ?? 0) > 0 && (
+        <ul className="mt-2 space-y-1">
+          {(test.assumptions ?? []).map((a, i) => (
+            <li key={i} className="flex gap-1.5 font-data text-[9.5px] leading-snug text-[var(--cv-ink-soft)]">
+              <span className="mt-[5px] h-[3px] w-[3px] shrink-0 rounded-full bg-[var(--cv-gold)]" aria-hidden />
+              <span>{a}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+      {rows.length > 0 ? (
+        <div className="mt-2.5 overflow-x-auto scroll-slim rounded-[8px] border border-[var(--cv-line)]">
+          <table className="w-full min-w-[460px] text-[12px]">
+            <thead>
+              <tr className="border-b border-[var(--cv-line)] bg-[var(--cv-surface-2)]/60 text-left">
+                <th className="px-3 py-2 font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">party</th>
+                <th className="px-3 py-2 text-right font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">predicted share</th>
+                <th className="px-3 py-2 text-right font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">actual share</th>
+                <th className="px-3 py-2 text-right font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">abs error</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map((r, i) => (
+                <tr key={`${r.party ?? "party"}-${i}`} className="border-b border-[var(--cv-line)] last:border-b-0 hover:bg-[var(--cv-surface-2)]/40">
+                  <td className="px-3 py-2 font-medium text-[var(--cv-ink)]">{r.party ?? <UnknownChip label="unknown" />}</td>
+                  <td className="px-3 py-2 text-right font-data text-[11px] text-[var(--cv-ink)]">
+                    {r.predictedShare == null ? <UnknownChip label="unknown" /> : `${r.predictedShare}%`}
+                  </td>
+                  <td className="px-3 py-2 text-right">
+                    <div className="flex items-center justify-end gap-2">
+                      <span className="w-[70px]">
+                        <MiniBar value={r.actualShare ?? 0} max={maxActual} tone="blue" />
+                      </span>
+                      <span className="font-data text-[11px] text-[var(--cv-ink)]">
+                        {r.actualShare == null ? <UnknownChip label="unknown" /> : `${r.actualShare}%`}
+                      </span>
+                    </div>
+                  </td>
+                  <td className="px-3 py-2 text-right font-data text-[11px] text-[var(--cv-ink-soft)]">
+                    {r.absError == null ? "—" : r.absError}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ) : (
+        <div className="mt-2.5">
+          <HonestEmpty what="No predicted rows recorded for this transition." why="prior or target seat totals were zero" />
+        </div>
+      )}
+      {test.dataCoverage && (
+        <p className="mt-2 font-data text-[9.5px] leading-snug text-[var(--cv-ink-soft)]">coverage: {test.dataCoverage}</p>
+      )}
+    </div>
+  );
+}
+
 export default function ElectionsModule() {
   const [electionsFile, setElectionsFile] = useState<Record<string, unknown> | null>(null);
   const [forecast, setForecast] = useState<ForecastFile | null>(null);
@@ -189,6 +298,34 @@ export default function ElectionsModule() {
       cancelled = true;
     };
   }, []);
+
+  /* ---- task 9-b: lazy backtest view — fetched only when toggled visible ---- */
+  const [btOpen, setBtOpen] = useState(false);
+  const [btData, setBtData] = useState<BacktestFile | null>(null);
+  const [btLoading, setBtLoading] = useState(false);
+  const [btError, setBtError] = useState(false);
+
+  useEffect(() => {
+    if (!btOpen || btData || btLoading) return;
+    let cancelled = false;
+    const t = setTimeout(() => {
+      setBtLoading(true);
+      fetchJson<BacktestFile>("/api/civitas/backtest")
+      .then((d) => {
+        if (!cancelled) setBtData(d);
+      })
+      .catch(() => {
+        if (!cancelled) setBtError(true);
+      })
+        .finally(() => {
+          if (!cancelled) setBtLoading(false);
+        });
+    }, 0);
+    return () => {
+      cancelled = true;
+      clearTimeout(t);
+    };
+  }, [btOpen, btData, btLoading]);
 
   if (failed) {
     return (
@@ -434,6 +571,84 @@ export default function ElectionsModule() {
         ECP aggregates via Wikipedia retrieval — {eMeta.retrieval_method ?? "method unknown"} ({eMeta.retrieved ?? "date unknown"}).
         Forecast basis: {forecast.meta?.basis ?? "basis not on file"}.
       </SourceNote>
+
+      {/* (d) task 9-b — forecast backtesting, lazy toggle (fetch only when visible) */}
+      <Panel className="p-4 sm:p-5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <Sub>FORECAST BACKTESTING — MODEL vs VERIFIED RESULTS</Sub>
+          <button
+            type="button"
+            onClick={() => setBtOpen((v) => !v)}
+            aria-pressed={btOpen}
+            className="rounded-full border border-[var(--cv-gold)]/50 bg-[var(--cv-gold)]/10 px-3 py-1 font-data text-[10px] uppercase tracking-[0.14em] text-[var(--cv-gold-ink)] transition-colors hover:border-[var(--cv-gold)]"
+          >
+            {btOpen ? "Hide backtest view" : "Run backtest view"}
+          </button>
+        </div>
+
+        {!btOpen ? (
+          <p className="mt-2 text-[11.5px] leading-snug text-[var(--cv-ink-soft)]">
+            The backtest evaluates the rule-based seat-share model on historical election layers using only pre-election information.
+            The fetch runs on demand — toggle to load the run.
+          </p>
+        ) : btLoading ? (
+          <div className="mt-2">
+            <Loading what="backtest run" />
+          </div>
+        ) : btError ? (
+          <div className="mt-2">
+            <HonestEmpty
+              what="/api/civitas/backtest could not be reached — backtest unavailable this cycle."
+              why="network or route failure"
+              how="re-toggle the view on the next 57-minute CIVITAS cycle"
+            />
+          </div>
+        ) : btData ? (
+          <>
+            <div className="mt-2 flex flex-wrap items-baseline justify-between gap-2">
+              <h3 className="text-[14px] font-bold text-[var(--cv-ink)]">{btData.model ?? "model unnamed"}</h3>
+              <MonoTag>{btData.testsRun ?? 0} transitions tested</MonoTag>
+            </div>
+            <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
+              <Stat label="tests run" value={btData.testsRun ?? null} tone="ink" />
+              <Stat
+                label="mean abs error — seat share"
+                value={btData.meanAbsoluteErrorSeatSharePts ?? null}
+                unit={btData.meanAbsoluteErrorSeatSharePts == null ? undefined : "pts"}
+                tone={btData.meanAbsoluteErrorSeatSharePts != null && btData.meanAbsoluteErrorSeatSharePts > 20 ? "hazard" : "blue"}
+              />
+            </div>
+            {btData.calibrationNote && (
+              <p className="mt-2.5 text-[11.5px] leading-snug text-[var(--cv-ink-soft)]">{btData.calibrationNote}</p>
+            )}
+            {btData.uncertainty && (
+              <p className="mt-1.5 text-[11.5px] leading-snug text-[var(--cv-ink)]">
+                <span className="font-data uppercase tracking-wider text-[var(--cv-gold)]">uncertainty&nbsp;</span>
+                {btData.uncertainty}
+              </p>
+            )}
+            {(btData.tests?.length ?? 0) > 0 ? (
+              <div className="mt-3 space-y-3">
+                {(btData.tests ?? []).map((t, i) => (
+                  <BacktestCard key={t.targetElection ?? `bt-${i}`} test={t} />
+                ))}
+              </div>
+            ) : (
+              <div className="mt-3">
+                <HonestEmpty
+                  what="No backtestable election transitions on file."
+                  why="elections.json needs at least two chronological layers of the same assembly"
+                />
+              </div>
+            )}
+            {(btData.honesty || btData.sources) && (
+              <SourceNote>
+                {btData.honesty ?? "honesty statement not on file"} Sources: {btData.sources ?? "not on file"}.
+              </SourceNote>
+            )}
+          </>
+        ) : null}
+      </Panel>
     </div>
   );
 }

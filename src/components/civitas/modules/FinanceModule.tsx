@@ -45,6 +45,31 @@ type Project = {
   approvedCostUsdM?: number;
 };
 
+/* ---- task 9-b additions: audit record + inflation adjustment ---- */
+type AuditFinding = {
+  id?: string;
+  institution?: string;
+  finding?: string;
+  legalStatus?: string;
+  fiscalYear?: string;
+  grade?: string;
+  source?: string;
+  rule?: string;
+};
+
+type InflationSeriesRow = {
+  fiscalYear?: string;
+  avgCpiPercent?: number | null;
+  grade?: string;
+  source?: string;
+};
+
+type InflationAdjustment = {
+  method?: string;
+  series?: InflationSeriesRow[];
+  limitation?: string;
+};
+
 type FinanceData = {
   meta: { title: string; retrieved: string; honesty: string; gradeKey: string };
   budgets: Budget[];
@@ -56,6 +81,8 @@ type FinanceData = {
   };
   verifiedProjects: Project[];
   missing: { field: string; status: string; reason: string }[];
+  auditFindings?: AuditFinding[];
+  inflationAdjustment?: InflationAdjustment;
 };
 
 /** KP first, then GB, AJK, federal; unknown scopes last */
@@ -75,6 +102,14 @@ function statusTone(s: string): "verified" | "pending" | "unknown" {
   if (v.includes("under construction")) return "pending";
   if (v) return "verified";
   return "unknown";
+}
+
+/* task 9-b: audit legal-status tone — 'reported' = on the record, 'identified' = blue, else pending */
+function auditStatusTone(s?: string): "verified" | "blue" | "pending" {
+  const v = (s ?? "").toLowerCase();
+  if (v.includes("reported")) return "verified";
+  if (v.includes("identified")) return "blue";
+  return "pending";
 }
 
 function Sub({ children }: { children: ReactNode }) {
@@ -121,6 +156,8 @@ export default function FinanceModule() {
   );
   const projects = data.verifiedProjects ?? [];
   const missing = data.missing ?? [];
+  const auditFindings = data.auditFindings ?? [];
+  const inflation = data.inflationAdjustment;
 
   return (
     <div className="space-y-5">
@@ -288,6 +325,93 @@ export default function FinanceModule() {
       <SourceNote>
         CIVITAS finance_expanded.json (retrieved {data.meta.retrieved}) — evidence grade key: {data.meta.gradeKey}
       </SourceNote>
+
+      {/* (g) task 9-b — audit & accountability record */}
+      <Panel className="p-4 sm:p-5">
+        <Sub>AUDIT &amp; ACCOUNTABILITY RECORD — OBSERVATIONS ON FILE ({auditFindings.length})</Sub>
+        <div className="grid gap-3 lg:grid-cols-2">
+          {auditFindings.map((f, i) => (
+            <div key={f.id ?? f.institution ?? `audit-${i}`} className="rounded-[8px] border border-[var(--cv-line)] bg-[var(--cv-surface-2)]/40 p-3.5">
+              <div className="flex items-start justify-between gap-2">
+                <h3 className="text-[12.5px] font-semibold leading-snug text-[var(--cv-ink)]">
+                  {f.institution ?? <UnknownChip label="institution unknown" />}
+                </h3>
+                <GradeChip grade={f.grade ?? null} title={f.grade ? `Evidence grade ${f.grade} — ${data.meta.gradeKey}` : undefined} />
+              </div>
+              <p className="mt-1.5 text-[12px] leading-snug text-[var(--cv-ink-soft)]">
+                {f.finding ?? <UnknownChip label="finding text missing" />}
+              </p>
+              <div className="mt-2 flex flex-wrap items-center gap-2">
+                <StatusChip tone={auditStatusTone(f.legalStatus)}>{f.legalStatus ?? "legal status unknown"}</StatusChip>
+                <MonoTag>fiscal year {f.fiscalYear ?? "unknown"}</MonoTag>
+              </div>
+              <p className="mt-2 border-t border-[var(--cv-line)] pt-1.5 text-[9.5px] leading-snug text-[var(--cv-ink-soft)]">
+                source: {f.source ?? "not on file"}
+              </p>
+              {f.rule && (
+                <div className="mt-2 rounded-[8px] border border-[var(--cv-gold)]/40 bg-[var(--cv-gold)]/[0.06] px-3 py-2">
+                  <span className="font-data text-[10px] uppercase tracking-wider text-[var(--cv-gold)]">rule&nbsp;</span>
+                  <span className="text-[11.5px] font-semibold text-[var(--cv-ink)]">{f.rule}</span>
+                </div>
+              )}
+            </div>
+          ))}
+          {auditFindings.length === 0 && (
+            <HonestEmpty what="No audit findings on file this cycle." why="auditFindings[] empty in finance_expanded.json" />
+          )}
+        </div>
+      </Panel>
+
+      {/* (h) task 9-b — inflation adjustment */}
+      <Panel className="p-4 sm:p-5">
+        <Sub>INFLATION ADJUSTMENT — CONSTANT-PKR BASIS</Sub>
+        {inflation?.method && (
+          <div className="mb-3">
+            <MonoTag>method</MonoTag>
+            <p className="mt-1 font-data text-[10.5px] leading-relaxed text-[var(--cv-gold-ink)]">{inflation.method}</p>
+          </div>
+        )}
+        {(inflation?.series?.length ?? 0) > 0 ? (
+          <div className="overflow-x-auto scroll-slim rounded-[8px] border border-[var(--cv-line)]">
+            <table className="w-full min-w-[560px] text-[12px]">
+              <thead>
+                <tr className="border-b border-[var(--cv-line)] bg-[var(--cv-surface-2)]/60 text-left">
+                  <th className="px-3 py-2 font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">fiscal year</th>
+                  <th className="px-3 py-2 text-right font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">avg cpi %</th>
+                  <th className="px-3 py-2 font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">grade</th>
+                  <th className="px-3 py-2 font-data text-[9.5px] uppercase tracking-[0.14em] text-[var(--cv-ink-soft)]">source</th>
+                </tr>
+              </thead>
+              <tbody>
+                {(inflation?.series ?? []).map((s, i) => (
+                  <tr key={s.fiscalYear ?? `cpi-${i}`} className="border-b border-[var(--cv-line)] last:border-b-0 hover:bg-[var(--cv-surface-2)]/40">
+                    <td className="px-3 py-2 font-data text-[11px] text-[var(--cv-ink)]">
+                      {s.fiscalYear ?? <UnknownChip label="unknown" />}
+                    </td>
+                    <td className="px-3 py-2 text-right font-data text-[11px] text-[var(--cv-ink)]">
+                      {s.avgCpiPercent == null ? <UnknownChip label="unknown" /> : `${s.avgCpiPercent}%`}
+                    </td>
+                    <td className="px-3 py-2">
+                      <GradeChip grade={s.grade ?? null} />
+                    </td>
+                    <td className="px-3 py-2 text-[10px] leading-snug text-[var(--cv-ink-soft)]">
+                      {s.source ?? <UnknownChip label="no source" />}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <HonestEmpty what="No CPI series on file — constant-PKR conversion is inactive." why="inflationAdjustment.series empty" />
+        )}
+        {inflation?.limitation && (
+          <div className="mt-3 rounded-[8px] border border-[var(--cv-pending)]/40 bg-[var(--cv-pending)]/[0.06] px-3 py-2.5">
+            <StatusChip tone="pending">limitation</StatusChip>
+            <p className="mt-1.5 text-[11.5px] leading-snug text-[var(--cv-ink)]">{inflation.limitation}</p>
+          </div>
+        )}
+      </Panel>
     </div>
   );
 }
