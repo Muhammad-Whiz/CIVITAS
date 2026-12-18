@@ -1094,6 +1094,7 @@ model CvConstituency {
   validFrom   String?
   validUntil  String?
   results     CvElectionResult[]
+  tenures     CvRepresentativeTenure[]
 }
 
 // ---- POLITICAL INTELLIGENCE ----

@@ -1,7 +1,7 @@
 {
  "initialised": true,
  "engine": "sqlite (relational core mirroring prisma/schema.prisma)",
- "seededAt": "2026-12-18T11:40:13.968Z",
+ "seededAt": "2026-12-18T11:51:23.518Z",
  "settlements": {
   "matched": 214,
   "unmatched": 0
