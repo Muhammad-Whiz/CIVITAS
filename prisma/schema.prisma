@@ -1,0 +1,1359 @@
+generator client {
+  provider = "prisma-client-js"
+  previewFeatures = ["driverAdapters"]
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+/* ============================================================
+   IDENTITY & ACCESS — roles: SUPER_ADMIN, ADMISSIONS_ADMIN,
+   ACADEMIC_ADMIN, FINANCE_ADMIN, FACULTY, STUDENT, CONTENT_EDITOR
+   ============================================================ */
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  passwordHash String
+  name         String
+  role         String    @default("STUDENT")
+  isActive     Boolean   @default(true)
+  tokenVersion Int       @default(0) // increment to revoke all sessions
+  mfaEnabled   Boolean   @default(false)
+  lastLoginAt  DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+  student      Student?
+  staff        Staff?
+}
+
+model Student {
+  id             String   @id @default(cuid())
+  userId         String   @unique
+  user           User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  rollNo         String   @unique
+  programSlug    String
+  programName    String
+  semester       Int      @default(1)
+  section        String   @default("A")
+  status         String   @default("ACTIVE") // ACTIVE | FROZEN | GRADUATED | DROPPED
+  cnic           String?
+  phone          String?
+  guardianName   String?
+  admissionDate  DateTime @default(now())
+  enrollments    Enrollment[]
+  documents      StudentDocument[]
+  feeRecords     FeeRecord[]
+  vouchers       FeeVoucher[]
+}
+
+model Staff {
+  id           String @id @default(cuid())
+  userId       String @unique
+  user         User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  employeeId   String @unique
+  designation  String
+  department   String
+  qualification String?
+}
+
+/* ============================================================
+   ADMISSIONS CAMPAIGN — fully CMS-driven, never hardcoded
+   ============================================================ */
+
+model AdmissionCampaign {
+  id               String    @id @default(cuid())
+  intakeName       String // Spring | Fall
+  year             Int
+  label            String // "Fall 2026"
+  opensAt          DateTime?
+  deadline         DateTime?
+  classesStart     DateTime?
+  status           String    @default("UPCOMING") // UPCOMING | OPEN | CLOSED
+  announcementLine String // shown in top announcement bar
+  ctaLabel         String    @default("Apply Online")
+  ctaHref          String    @default("/apply")
+  programsNote     String? // seat / programme availability note
+  isActive         Boolean   @default(true)
+  createdAt        DateTime  @default(now())
+  updatedAt        DateTime  @updatedAt
+}
+
+/* ============================================================
+   RECOGNITION & AFFILIATIONS — precise relationship language
+   ============================================================ */
+
+model Recognition {
+  id               String   @id @default(cuid())
+  name             String
+  shortName        String
+  category         String // DEGREE_AFFILIATION | REGULATORY | CLINICAL | COMMUNITY
+  relationshipType String // "Affiliated with" | "Recognized by" | "Clinical training relationship" | "Community partnership"
+  description      String
+  detail           String? // longer institutional profile text
+  websiteUrl       String?
+  logoUrl          String?
+  verifiedAt       DateTime?
+  sortOrder        Int      @default(0)
+  isPublished      Boolean  @default(true)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+/* ============================================================
+   STUDENT DIGITAL CAMPUS
+   ============================================================ */
+
+model Course {
+  id            String  @id @default(cuid())
+  code          String  @unique
+  title         String
+  programSlug   String
+  semester      Int
+  creditHours   Float   @default(3)
+  theoryHours   Float?
+  practicalHours Float?
+  clinicalHours Float?
+  description   String?
+  outcomes      String?
+  instructorName String?
+  instructorId  String?  // User.id of assigned faculty (teacher portal)
+  isPublished   Boolean @default(false)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+  enrollments   Enrollment[]
+  materials     CourseMaterial[]
+}
+
+model Enrollment {
+  id        String   @id @default(cuid())
+  studentId String
+  student   Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  courseId  String
+  course    Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  progress  Int      @default(0)
+  status    String   @default("ACTIVE") // ACTIVE | COMPLETED | WITHDRAWN
+  createdAt DateTime @default(now())
+  @@unique([studentId, courseId])
+}
+
+model CourseMaterial {
+  id        String   @id @default(cuid())
+  courseId  String
+  course    Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  title     String
+  type      String   @default("PDF") // PDF | SLIDES | VIDEO | LINK | ASSIGNMENT
+  url       String
+  week      Int?
+  accessLevel String @default("ENROLLED") // PUBLIC | REGISTERED | ENROLLED | STAFF
+  isPublished Boolean @default(true)
+  createdAt DateTime @default(now())
+}
+
+model StudentDocument {
+  id          String   @id @default(cuid())
+  studentId   String
+  student     Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  title       String
+  category    String // ADMISSION_LETTER | FEE_CHALLAN | ENROLLMENT_CERT | STUDENT_CARD | TRANSCRIPT | RESULT_CARD | CERTIFICATE | NOTICE
+  fileUrl     String? // signed/private URL when downloadable
+  isDownloadable Boolean @default(false)
+  note        String?
+  issuedAt    DateTime @default(now())
+}
+
+model FeeRecord {
+  id         String    @id @default(cuid())
+  studentId  String
+  student    Student   @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  challanNo  String    @unique
+  title      String
+  semester   Int?
+  amountDue  Float
+  amountPaid Float     @default(0)
+  dueDate    DateTime?
+  status     String    @default("PENDING") // PENDING | PAID | PARTIAL | OVERDUE
+  paidAt     DateTime?
+  vouchers   FeeVoucher[]
+  createdAt  DateTime  @default(now())
+}
+
+model Announcement {
+  id              String    @id @default(cuid())
+  title           String
+  body            String
+  shortDescription String?  // for popup/feature banner preview
+  fullDetails     String?  // for detail page
+  imageUrl        String?  // for cinematic popup / feature banner
+  audience        String   @default("ALL") // PUBLIC | STUDENT | STAFF | ALL
+  category        String   @default("General") // General | Academic | Admissions | Finance | Event | MeritList
+  buttonLabel     String?  // CTA text (e.g., "VIEW MERIT LIST")
+  destinationUrl  String?  // CTA link (e.g., "https://cas.kmu.edu.pk/list.php")
+  secondaryLabel  String?  // secondary CTA text
+  secondaryUrl    String?  // secondary CTA link
+  displayFormat   String   @default("popup") // topbar | popup | featurebanner | all
+  priority        Int      @default(0) // higher = shown first
+  startDate       DateTime? // when to start showing
+  expiryDate      DateTime? // when to auto-remove
+  isActive        Boolean  @default(true)
+  isPinned        Boolean  @default(false)
+  isPublished     Boolean  @default(true)
+  publishedAt     DateTime @default(now())
+  createdAt       DateTime @default(now())
+}
+
+/* ============================================================
+   ADMISSIONS PIPELINE — application status machine
+   new → under_review → missing_docs → eligible → interview
+       → accepted | rejected | waitlisted → enrolled
+   ============================================================ */
+
+model Application {
+  id                String   @id @default(cuid())
+  referenceId       String   @unique
+  fullName          String
+  email             String
+  phone             String
+  cnic              String
+  gender            String
+  program           String
+  lastQualification String
+  obtainedMarks     String
+  totalMarks        String
+  city              String
+  message           String?
+  status            String   @default("new")
+  adminNotes        String?
+  campaignLabel     String?
+  updatedAt         DateTime @updatedAt
+  createdAt         DateTime @default(now())
+  timeline          ApplicationEvent[]
+}
+
+model ApplicationEvent {
+  id            String   @id @default(cuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+  status        String
+  note          String?
+  actor         String?
+  createdAt     DateTime @default(now())
+}
+
+/* ============================================================
+   LEADS / CRM — qualified applications funnel
+   ============================================================ */
+
+model Lead {
+  id              String   @id @default(cuid())
+  name            String
+  phone           String
+  email           String?
+  programInterest String
+  qualification   String?
+  source          String   @default("website")
+  status          String   @default("NEW") // NEW | CONTACTED | QUALIFIED | APPLICATION_STARTED | CONVERTED | LOST
+  score           Int      @default(0)
+  lastContactAt   DateTime?
+  nextAction      String?
+  consent         Boolean  @default(true)
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+/* ============================================================
+   MEDIA LIBRARY + VIDEO CMS + DOCUMENT CENTRE + EVENTS
+   ============================================================ */
+
+model MediaAsset {
+  id         String   @id @default(cuid())
+  filename   String
+  url        String
+  folder     String   @default("general")
+  mimeType   String
+  sizeBytes  Int      @default(0)
+  tags       String?
+  altText    String?
+  caption    String?
+  usedIn     String?
+  dataBase64 String?  // legacy inline payload (small files) — prefer chunks below
+  uploadedBy String?
+  uploadedAt DateTime @default(now())
+}
+
+// Chunked blob storage: each row holds a <=100KB base64 segment so inserts stay
+// within Cloudflare D1 bound-parameter limits. Concatenate by seq on read.
+model MediaChunk {
+  id      String @id @default(cuid())
+  assetId String
+  seq     Int
+  data    String
+  @@unique([assetId, seq])
+}
+
+model VideoResource {
+  id           String   @id @default(cuid())
+  title        String
+  description  String?
+  url          String
+  thumbnailUrl String?
+  accessLevel  String   @default("PUBLIC") // PUBLIC | REGISTERED | ENROLLED | PAID | STAFF
+  programSlug  String?
+  durationMin  Int?
+  isPublished  Boolean  @default(false)
+  views        Int      @default(0)
+  createdAt    DateTime @default(now())
+}
+
+model InstitutionDocument {
+  id          String   @id @default(cuid())
+  title       String
+  category    String // PROSPECTUS | ADMISSIONS | FEES | CRITERIA | ACADEMIC_CALENDAR | POLICIES | FORMS | NOTICES
+  version     String   @default("1.0")
+  fileUrl     String?
+  visibility  String   @default("PUBLIC") // PUBLIC | REGISTERED | STAFF
+  isPublished Boolean  @default(true)
+  publishedAt DateTime @default(now())
+  createdAt   DateTime @default(now())
+}
+
+model Event {
+  id          String   @id @default(cuid())
+  title       String
+  description String
+  category    String   @default("Campus") // Campus | Clinical | Academic | Community
+  startsAt    DateTime
+  location    String?
+  coverUrl    String?
+  isPublished Boolean  @default(true)
+  createdAt   DateTime @default(now())
+}
+
+/* ============================================================
+   SECURITY — audit trail of every sensitive action
+   ============================================================ */
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  actorEmail String
+  actorRole String
+  action    String // LOGIN | LOGIN_FAILED | UPDATE | CREATE | DELETE | STATUS_CHANGE | EXPORT
+  entity    String
+  entityId  String?
+  before    String?
+  after     String?
+  ip        String?
+  userAgent String?
+  createdAt DateTime @default(now())
+}
+
+/* ============================================================
+   PUBLIC WEBSITE — contact + newsletter (existing)
+   ============================================================ */
+
+model ContactMessage {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  phone     String
+  message   String
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model NewsletterSubscriber {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  createdAt DateTime @default(now())
+}
+
+model CareerApplication {
+  id         String   @id @default(cuid())
+  fullName   String
+  email      String
+  phone      String
+  subject    String
+  cnic       String?
+  address    String?
+  experience String?
+  cvFileName String?
+  isRead     Boolean  @default(false)
+  createdAt  DateTime @default(now())
+}
+
+/* ============================================================
+   FEE VOUCHER / CHALLAN SYSTEM — downloadable vouchers with QR
+   ============================================================ */
+
+model FeeVoucher {
+  id           String    @id @default(cuid())
+  voucherNo    String    @unique // VCH-YYYY-XXXXX
+  studentId    String
+  student      Student   @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  feeRecordId String?
+  feeRecord    FeeRecord? @relation(fields: [feeRecordId], references: [id], onDelete: SetNull)
+  semester    Int?
+  amount      Float
+  description String
+  issueDate   DateTime  @default(now())
+  dueDate    DateTime
+  status      String    @default("PENDING") // PENDING | PAID | CANCELLED | EXPIRED
+  paidAt      DateTime?
+  paymentMethod String? // BANK | ONLINE | CASH | DRAFT
+  transactionId String?
+  generatedBy String? // admin email who generated
+  createdAt   DateTime  @default(now())
+  updatedAt   DateTime  @updatedAt
+}
+
+/* ============================================================
+   CMS EXPANSION — Faculty, Courses, Events, Documents, Settings
+   ============================================================ */
+
+model Faculty {
+  id           String   @id @default(cuid())
+  staffId      String   @unique
+  name         String
+  designation  String
+  department   String
+  qualification String?
+  email        String?
+  phone        String?
+  specialization String?
+  joinDate     DateTime @default(now())
+  isActive     Boolean  @default(true)
+  sortOrder    Int      @default(0)
+  photoUrl     String?
+  bio          String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+}
+
+model CampusEvent {
+  id          String   @id @default(cuid())
+  title       String
+  description String
+  category    String   @default("Campus") // Campus | Clinical | Academic | Community | Sports
+  startsAt    DateTime
+  endsAt      DateTime?
+  location    String?
+  organizerId String?
+  coverUrl    String?
+  isPublished Boolean  @default(true)
+  isFeatured  Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model SiteDocument {
+  id          String   @id @default(cuid())
+  title       String
+  category    String // PROSPECTUS | ADMISSIONS | FEES | CRITERIA | ACADEMIC_CALENDAR | POLICIES | FORMS | NOTICES | SYLLABUS
+  version     String   @default("1.0")
+  fileUrl     String?
+  fileSize    Int?
+  fileType    String? // PDF | DOC | DOCX | XLS
+  visibility  String   @default("PUBLIC") // PUBLIC | REGISTERED | STAFF
+  isPublished Boolean  @default(true)
+  uploadedBy  String?
+  publishedAt DateTime @default(now())
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model SiteSetting {
+  id        String   @id @default(cuid())
+  key       String   @unique
+  value     String
+  category  String   @default("general") // general | contact | social | seo | admissions | fees
+  updatedAt DateTime @updatedAt
+}
+
+model ContactInquiry {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  phone     String
+  subject   String
+  message   String
+  category  String   @default("General") // General | Admissions | Fees | Academics | Complaint
+  priority  String   @default("Normal") // Low | Normal | High | Urgent
+  status    String   @default("NEW") // NEW | READ | RESPONDED | CLOSED
+  assignedTo String?
+  response  String?
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+/* ============================================================
+   CMS 2026 EXPANSION — Modules from One Click proposal
+   Added in Task CMS-ELITE-REBUILD-1
+   ============================================================ */
+
+/* ---- Module 1: AI & Examination (AI test store, DMC, Certificates) ---- */
+model AiTest {
+  id          String   @id @default(cuid())
+  title       String
+  subject     String
+  topic       String
+  difficulty  String   @default("medium") // easy | medium | hard
+  questionCount Int    @default(10)
+  questionsJson String // JSON array of {question, options[], answer, explanation}
+  createdBy   String? // admin email
+  status      String   @default("draft") // draft | published | archived
+  createdAt   DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+}
+
+model ExamRecord {
+  id          String   @id @default(cuid())
+  studentId   String?
+  title       String
+  subject     String
+  totalMarks  Float
+  obtainedMarks Float
+  grade       String
+  semester    Int?
+  examDate    DateTime @default(now())
+  courseId    String?
+  section     String?
+  status      String   @default("DRAFT") // DRAFT | VERIFIED | PUBLISHED | REJECTED
+  enteredBy   String?  // faculty User.id who entered marks
+  verifiedBy  String?  // exam controller User.id
+  publishedAt DateTime?
+  remarks     String?
+  createdAt   DateTime @default(now())
+  @@index([status])
+  @@index([studentId])
+}
+
+model DetailedMarksCertificate {
+  id          String   @id @default(cuid())
+  studentId   String?
+  studentName String
+  programName String
+  semester    Int
+  subjectsJson String // JSON: [{subject, total, obtained, grade}]
+  gpa         Float?
+  cgpa        Float?
+  issuedAt    DateTime @default(now())
+  issuedBy    String?
+}
+
+model Certificate {
+  id          String   @id @default(cuid())
+  recipientName String
+  recipientType String @default("student") // student | staff
+  certificateType String // completion | merit | attendance | achievement | experience
+  title       String
+  description String?
+  issueDate   DateTime @default(now())
+  issuedBy    String?
+  referenceNo String   @unique
+  createdAt   DateTime @default(now())
+}
+
+/* ---- Module 2: Staff salary slips + appraisal ---- */
+model SalarySlip {
+  id           String   @id @default(cuid())
+  staffId      String?
+  staffName    String
+  designation  String
+  department  String
+  month        String   // e.g. "2026-10"
+  basicSalary  Float
+  allowances   Float    @default(0)
+  deductions   Float    @default(0)
+  netPay       Float
+  paySlipNo    String   @unique
+  generatedBy  String?
+  generatedAt  DateTime @default(now())
+}
+
+model PerformanceAppraisal {
+  id          String   @id @default(cuid())
+  staffId      String?
+  staffName   String
+  period      String   // e.g. "2026-H1"
+  rating      String   // excellent | good | satisfactory | needs_improvement
+  score       Float?
+  notes       String?
+  reviewer    String?
+  reviewedAt  DateTime @default(now())
+}
+
+/* ---- Module 3: LMS extras ---- */
+model Syllabus {
+  id          String   @id @default(cuid())
+  courseCode  String
+  courseTitle String
+  programSlug String?
+  semester    Int?
+  weekCount   Int      @default(16)
+  outlineJson String   // JSON: [{week, topic, readings, activities}]
+  instructor  String?
+  status      String   @default("draft") // draft | approved | published
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model OnlineClass {
+  id          String   @id @default(cuid())
+  title       String
+  courseCode  String?
+  instructor  String
+  platform    String   @default("zoom") // zoom | meet | teams
+  meetingUrl  String?
+  startUrl    String?
+  scheduledAt DateTime
+  durationMin Int      @default(60)
+  status      String   @default("scheduled") // scheduled | live | completed | cancelled
+  recordingUrl String?
+  createdAt   DateTime @default(now())
+}
+
+model AcademicWorkflow {
+  id          String   @id @default(cuid())
+  title       String
+  category    String   @default("academic") // academic | exam | admission | administrative
+  status      String   @default("open") // open | in_progress | blocked | completed
+  assignee    String?
+  dueDate     DateTime?
+  priority    String   @default("normal") // low | normal | high | urgent
+  notes       String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+/* ---- Module 4: Attendance + leaves + scholarships ---- */
+model LeaveApplication {
+  id          String   @id @default(cuid())
+  applicantName String
+  applicantType String @default("staff") // staff | student
+  applicantId String?
+  leaveType   String   // casual | sick | earned | maternity | unpaid
+  startDate    DateTime
+  endDate      DateTime
+  reason       String
+  status       String   @default("pending") // pending | approved | rejected
+  reviewedBy   String?
+  reviewedAt   DateTime?
+  createdAt    DateTime @default(now())
+}
+
+model Scholarship {
+  id          String   @id @default(cuid())
+  name        String
+  description String?
+  type        String   @default("merit") // merit | need | sports | minority | staff_child
+  amount      Float
+  percentage  Float?
+  eligibility String?
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  awards      StudentScholarship[]
+}
+
+model StudentScholarship {
+  id           String   @id @default(cuid())
+  studentId    String?
+  scholarshipId String
+  scholarship  Scholarship @relation(fields: [scholarshipId], references: [id], onDelete: Cascade)
+  amountAwarded Float
+  status       String   @default("active") // active | expired | revoked
+  awardedAt    DateTime @default(now())
+}
+
+/* ---- Module 5: Inventory + vendors ---- */
+model Vendor {
+  id          String   @id @default(cuid())
+  name        String
+  category    String   @default("general") // general | medical | stationery | equipment | services
+  contactPerson String?
+  phone       String?
+  email       String?
+  address     String?
+  gstNumber   String?
+  isActive    Boolean  @default(true)
+  createdAt   DateTime @default(now())
+}
+
+model StockItem {
+  id          String   @id @default(cuid())
+  name        String
+  sku         String   @unique
+  category    String   @default("general") // general | medical | stationery | equipment
+  unit        String   @default("piece")
+  quantity    Int      @default(0)
+  reorderLevel Int     @default(10)
+  unitPrice   Float    @default(0)
+  vendorId    String?
+  location    String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model StockMovement {
+  id          String   @id @default(cuid())
+  itemId      String
+  type        String   // in | out | adjust
+  quantity    Int
+  reason      String?
+  actorEmail  String?
+  createdAt   DateTime @default(now())
+}
+
+/* ---- Module 6: Assignments ---- */
+model Assignment {
+  id          String   @id @default(cuid())
+  title       String
+  courseCode  String?
+  description String?
+  dueDate     DateTime
+  totalMarks  Float    @default(100)
+  status      String   @default("open") // open | closed | graded
+  createdBy   String?
+  createdAt   DateTime @default(now())
+}
+
+model AssignmentSubmission {
+  id           String   @id @default(cuid())
+  assignmentId String
+  studentId    String?
+  studentName  String
+  fileUrl      String?
+  submittedAt  DateTime @default(now())
+  marks        Float?
+  feedback     String?
+  status       String   @default("submitted") // submitted | graded | late
+}
+
+/* ---- Module 7: Campus operations ---- */
+model Hostel {
+  id          String   @id @default(cuid())
+  name        String
+  type        String   @default("male") // male | female | mixed
+  wardenName  String?
+  wardenPhone String?
+  capacity    Int      @default(0)
+  address     String?
+  createdAt   DateTime @default(now())
+}
+
+model HostelRoom {
+  id          String   @id @default(cuid())
+  hostelId    String
+  roomNo      String
+  floor       Int      @default(1)
+  capacity    Int      @default(2)
+  occupied    Int      @default(0)
+  status      String   @default("available") // available | full | maintenance
+  monthlyRent Float    @default(0)
+}
+
+model HostelAllocation {
+  id          String   @id @default(cuid())
+  studentId   String?
+  studentName String
+  hostelId    String
+  roomId      String
+  allocatedAt DateTime @default(now())
+  vacatedAt   DateTime?
+  status      String   @default("active") // active | vacated
+}
+
+model TransportRoute {
+  id          String   @id @default(cuid())
+  routeName   String
+  routeCode   String   @unique
+  startPoint  String
+  endPoint    String
+  stopsJson   String?  // JSON: [{name, time, fare}]
+  distanceKm  Float    @default(0)
+  monthlyFare Float    @default(0)
+  isActive    Boolean  @default(true)
+}
+
+model Vehicle {
+  id          String   @id @default(cuid())
+  registrationNo String @unique
+  type        String   @default("bus") // bus | van | car
+  capacity    Int      @default(30)
+  driverName  String?
+  driverPhone String?
+  routeId     String?
+  status      String   @default("active") // active | maintenance | retired
+  createdAt   DateTime @default(now())
+}
+
+model TransportAllocation {
+  id          String   @id @default(cuid())
+  studentId   String?
+  studentName String
+  routeId     String
+  vehicleId   String?
+  monthlyFare Float
+  allocatedAt DateTime @default(now())
+  status      String   @default("active")
+}
+
+model VisitorLog {
+  id          String   @id @default(cuid())
+  visitorName String
+  cnic        String?
+  phone       String?
+  purpose     String
+  personToMeet String
+  checkInAt   DateTime @default(now())
+  checkOutAt  DateTime?
+  status      String   @default("checked_in") // checked_in | checked_out
+  notes       String?
+}
+
+model Parent {
+  id          String   @id @default(cuid())
+  name        String
+  email       String   @unique
+  phone       String?
+  cnic        String?
+  occupation  String?
+  address     String?
+  isActive    Boolean  @default(true)
+  createdAt    DateTime @default(now())
+}
+
+model ParentStudentLink {
+  id          String   @id @default(cuid())
+  parentId    String
+  studentId   String
+  relation    String   @default("father") // father | mother | guardian
+  createdAt   DateTime @default(now())
+  @@unique([parentId, studentId])
+}
+
+/* ============================================================
+   DIRECTIVE BUILD-OUT (additive, non-destructive)
+   - SeasonalTheme  : §9 Special-day and Pakistan holiday themes
+   - StudentRequest : §5.7 student request management (essential)
+   - Notification   : §16 centralized in-app notifications
+   - SystemNotification (broadcast targeting)
+   ============================================================ */
+
+model SeasonalTheme {
+  id           String    @id @default(cuid())
+  name         String    // "Pakistan Independence Day"
+  slug         String    @unique // "independence-day"
+  description  String?
+  occasionType String    @default("NATIONAL") // NATIONAL | RELIGIOUS | INSTITUTIONAL | SEASONAL
+  // Scheduling: recurring annual dates use month/day in Asia/Karachi.
+  // Islamic dates are stored explicitly per year (startMonthDay/endMonthDay
+  // are Gregorian anchors chosen by the administrator).
+  recurring    Boolean   @default(true)
+  startMonth   Int       // 1-12 (PKT)
+  startDay     Int       // 1-31 (PKT)
+  endMonth     Int
+  endDay       Int
+  bannerText   String?
+  greeting     String?
+  illustrationUrl String?
+  palette      String    @default("default") // default | greenwhite | festive | commemorative
+  decorationsJson String  @default("{}") // {snowfall:boolean, lanterns:boolean, flags:boolean, lights:boolean, bats...}
+  isActive     Boolean   @default(false)
+  priority     Int       @default(0) // higher wins on overlap
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+}
+
+model StudentRequest {
+  id           String    @id @default(cuid())
+  referenceNo  String    @unique // REQ-YYYY-XXXXX
+  studentId    String?   // null when filed by a user without a student record
+  studentName  String
+  rollNo       String?
+  programName  String?
+  semester     Int?
+  requestType  String    // SUBJECT_SELECTION | SUBJECT_CHANGE | COURSE_ENROLLMENT | SUBJECT_WITHDRAWAL | SECTION_CHANGE | SEMESTER | RECORD_CORRECTION | TRANSCRIPT | RESULT | EXAMINATION | FEE | DOCUMENT | GENERAL
+  subjectCodes String?   // comma-separated course codes for subject requests
+  subject      String?   // requested subject/title detail
+  reason       String
+  status       String    @default("Submitted") // Submitted | Under Review | Additional Information Required | Approved | Rejected | Completed
+  reviewerNote String?
+  reviewedBy   String?
+  reviewedAt   DateTime?
+  processedAt  DateTime?
+  createdAt    DateTime  @default(now())
+  updatedAt    DateTime  @updatedAt
+}
+
+model Notification {
+  id         String   @id @default(cuid())
+  userId     String   // recipient user id
+  title      String
+  body       String
+  type       String   @default("INFO") // INFO | REQUEST_UPDATE | ADMISSION | EXAM | FEE | ANNOUNCEMENT
+  link       String?  // in-app destination
+  isRead     Boolean  @default(false)
+  createdAt  DateTime @default(now())
+}
+
+model SystemNotification {
+  id          String   @id @default(cuid())
+  title       String
+  body        String
+  audience    String   @default("ALL") // ALL | STUDENTS | STAFF | PROGRAM | SEMESTER | SECTION
+  programSlug String?
+  semester    Int?
+  section     String?
+  sentBy      String?
+  createdAt   DateTime @default(now())
+}
+
+/* ============================================================
+   DIRECTIVE BUILDOUT 2 — Teacher / Exam Controller / Principal
+   portals, Integration Centre (additive-only, spec §5 + §13)
+   ============================================================ */
+
+/// Per-student per-course daily attendance, marked by faculty.
+/// Date is a "YYYY-MM-DD" string in Asia/Karachi calendar day.
+model ClassAttendance {
+  id        String   @id @default(cuid())
+  courseId  String
+  studentId String
+  date      String   // "YYYY-MM-DD" (PKT)
+  status    String   @default("PRESENT") // PRESENT | ABSENT | LATE | LEAVE | EXCUSED
+  markedBy  String   // User.id of faculty who marked
+  note      String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([courseId, studentId, date])
+  @@index([courseId, date])
+  @@index([studentId, date])
+}
+
+/// Faculty marks entry — rows start DRAFT; the Exam Controller
+/// verifies and publishes. Never published directly by faculty.
+/// (additive columns on ExamRecord)
+model ExamSchedule {
+  id          String   @id @default(cuid())
+  title       String
+  programSlug String
+  semester    Int
+  subject     String
+  examDate    DateTime
+  startTime   String   // "09:00" PKT
+  durationMin Int      @default(120)
+  venue       String?
+  totalMarks  Float    @default(100)
+  isPublished Boolean  @default(false) // visible to students when true
+  isLocked    Boolean  @default(false) // frozen by exam controller
+  createdBy   String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([programSlug, semester])
+  @@index([examDate])
+}
+
+/// Integration Centre (spec §13): per-provider connection state.
+/// NEVER store secrets here — only non-secret config + env var NAME references.
+model IntegrationConfig {
+  id          String   @id @default(cuid())
+  provider    String   @unique // GMAIL | WHATSAPP | GOOGLE_CALENDAR | SMS_GATEWAY | NEWS_FEED | OUTBOUND_WEBHOOK
+  displayName String
+  status      String   @default("NOT_CONFIGURED") // CONNECTED | NOT_CONFIGURED | CONFIGURATION_REQUIRED | DISABLED
+  configJson  String   @default("{}") // non-secret settings (sender name, default recipient, etc.)
+  lastSyncAt  DateTime?
+  updatedBy   String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+/// Inbound webhook / connector event log (spec §13) — observability.
+model WebhookEvent {
+  id          String   @id @default(cuid())
+  provider    String
+  eventType   String
+  payloadJson String   @default("{}")
+  status      String   @default("RECEIVED") // RECEIVED | PROCESSED | FAILED
+  error       String?
+  createdAt   DateTime @default(now())
+
+  @@index([provider, createdAt])
+}
+
+/* ============================================================
+   DIRECTIVE BUILDOUT 3 — CMS site chrome editors (additive-only)
+   Homepage section ordering/visibility + navigation link management.
+   Public pages fall back to built-in defaults when rows are absent,
+   so deploying these tables can never break the live site.
+   ============================================================ */
+
+/// One row per homepage section (keyed by the section component name).
+/// sortOrder ascending = render order; isVisible=false hides the section.
+model HomepageSection {
+  id        String   @id @default(cuid())
+  key       String   @unique // HERO | TRUST_MARQUEE | FEATURE_BANNER | INTRO | LEADERSHIP | PROGRAMS | WHY | RECOGNITION | CLINICAL | CAMPUS_TEASER | NEWS | CTA_BAND
+  label     String   // human-readable name shown in the CMS editor
+  sortOrder Int      @default(0)
+  isVisible Boolean  @default(true)
+  updatedBy String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+/// Navigation link managed from the CMS.
+/// location: HEADER (top-level menu override: hide/reorder by label match)
+///           FOOTER (extra links rendered in the footer "Explore" block)
+model NavItem {
+  id        String   @id @default(cuid())
+  label     String
+  href      String
+  location  String   @default("FOOTER") // HEADER | FOOTER
+  sortOrder Int      @default(0)
+  isVisible Boolean  @default(true)
+  updatedBy String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([location, label])
+  @@index([location, sortOrder])
+}
+
+/* ============================================================
+   CIVITAS — NORTHERN PAKISTAN INTELLIGENCE INFRASTRUCTURE
+   Relational + temporal layer (spec: docs/CIVITAS_DATA_ARCHITECTURE.md).
+   JSON registers in /public/data remain import sources; this is the
+   normalised core. cv_ prefix avoids collisions with platform models.
+   PostGIS migration path: geometry columns move to PostGIS types;
+   SQLite lat/lng pairs are the current spatial representation.
+   ============================================================ */
+
+// ---- GEOGRAPHIC MASTER REGISTRY ----
+
+model CvRegion {
+  id        String   @id // KP | GB | AJK
+  name      String
+  adminType String // province | region
+  districts CvDistrict[]
+}
+
+model CvDistrict {
+  id         String   @id
+  regionId   String
+  name       String
+  division   String?
+  pcode      String?
+  areaKm2    Float?
+  hq         String?
+  pop2023    Int?
+  pop2017    Int?
+  pop1998    Int?
+  literacy   Float?
+  winner2024 String?
+  sourceRef  String?
+  region     CvRegion @relation(fields: [regionId], references: [id])
+  tehsils    CvTehsil[]
+  settlements CvSettlement[]
+  @@index([regionId])
+}
+
+model CvTehsil {
+  id        String  @id
+  districtId String
+  name      String
+  district  CvDistrict @relation(fields: [districtId], references: [id])
+  @@index([districtId])
+}
+
+model CvSettlement {
+  id            String  @id
+  name          String
+  type          String // city | town | village
+  districtId    String?
+  lat           Float?
+  lng           Float?
+  population    Int?
+  populationYear String?
+  popConfidence String?
+  coordSource   String?
+  district      CvDistrict? @relation(fields: [districtId], references: [id])
+  @@index([districtId])
+}
+
+// ---- ELECTORAL GEOGRAPHY ----
+
+model CvConstituency {
+  id          String  @id // e.g. PK-41, GB-7, LA-15
+  assembly    String // NA | KP-PA | GB-LA | AJK-LA
+  number      String
+  areaNote    String?
+  validFrom   String?
+  validUntil  String?
+  results     CvElectionResult[]
+}
+
+// ---- POLITICAL INTELLIGENCE ----
+
+model CvPoliticalParty {
+  id       String @id
+  name     String
+  founded  String?
+  notes    String?
+  figures  CvAffiliation[]
+  results  CvElectionResult[]
+}
+
+model CvPoliticalFigure {
+  id           String @id
+  name         String
+  province     String?
+  profileNote  String?
+  verified     Boolean @default(false)
+  affiliations CvAffiliation[]
+  positions    CvPosition[]
+  tenures      CvRepresentativeTenure[]
+}
+
+model CvAffiliation {
+  id        String  @id @default(cuid())
+  figureId  String
+  partyId   String
+  from      String?
+  until     String?
+  figure    CvPoliticalFigure @relation(fields: [figureId], references: [id])
+  party     CvPoliticalParty  @relation(fields: [partyId], references: [id])
+  @@index([figureId])
+}
+
+model CvPosition {
+  id        String  @id @default(cuid())
+  figureId  String
+  office    String
+  scope     String // federal | kp | gb | ajk
+  from      String?
+  until     String?
+  figure    CvPoliticalFigure @relation(fields: [figureId], references: [id])
+  @@index([figureId])
+}
+
+model CvGovernmentTenure {
+  id        String  @id
+  scope     String // federal | kp | gb | ajk
+  executive String
+  party     String?
+  from      String
+  until     String? // open-ended = current
+  status    String // completed | active | caretaker | governor-rule
+  sourceRef String?
+}
+
+model CvRepresentativeTenure {
+  id             String  @id @default(cuid())
+  figureId       String
+  constituencyId String?
+  position       String
+  from           String
+  until          String?
+  sourceRef      String?
+  figure         CvPoliticalFigure @relation(fields: [figureId], references: [id])
+  constituency   CvConstituency?   @relation(fields: [constituencyId], references: [id])
+  @@index([figureId])
+}
+
+model CvElection {
+  id        String @id // kp_2024_general etc.
+  scope     String
+  name      String
+  date      String
+  turnout   Float?
+  sourceRef String?
+  results   CvElectionResult[]
+}
+
+model CvElectionResult {
+  id             String  @id @default(cuid())
+  electionId     String
+  constituencyId String?
+  partyId        String?
+  partyName      String
+  seats          Int?
+  votes          Int?
+  voteShare      Float?
+  election       CvElection       @relation(fields: [electionId], references: [id])
+  party          CvPoliticalParty? @relation(fields: [partyId], references: [id])
+  constituency   CvConstituency?  @relation(fields: [constituencyId], references: [id])
+  @@index([electionId])
+}
+
+model CvPoliticalEvent {
+  id        String  @id @default(cuid())
+  name      String
+  category  String
+  date      String
+  district  String?
+  venue     String?
+  status    String // announced | confirmed
+  sourceRef String?
+}
+
+// ---- FINANCE & DEVELOPMENT ----
+
+model CvDevelopmentProject {
+  id            String  @id @default(cuid())
+  title         String
+  department    String?
+  district      String?
+  approvedCost  Float?
+  revisedCost   Float?
+  expenditure   Float?
+  status        String
+  lifecycle     String // promise|proposal|approval|budget|release|implementation|completion|verification|outcome
+  sourceRef     String?
+  finances      CvProjectFinance[]
+}
+
+model CvProjectFinance {
+  id         String  @id @default(cuid())
+  projectId  String
+  fiscalYear String
+  kind       String // approved|revised|released|expenditure
+  amountPkr  Float
+  project    CvDevelopmentProject @relation(fields: [projectId], references: [id])
+  @@index([projectId])
+}
+
+// ---- SERVICE DELIVERY ----
+
+model CvHealthFacility {
+  id        String @id @default(cuid())
+  name      String
+  type      String // teaching|dhq|thq|rhC|bhu|dispensary
+  district  String?
+  ownership String // public|private
+  beds      Int?
+  sourceRef String?
+}
+
+model CvEducationInstitution {
+  id        String @id @default(cuid())
+  name      String
+  level     String // primary|middle|secondary|higherSecondary|college|university|technical
+  district  String?
+  ownership String?
+  sourceRef String?
+}
+
+model CvInfrastructureAsset {
+  id        String @id @default(cuid())
+  name      String
+  category  String
+  district  String?
+  status    String?
+  sourceRef String?
+}
+
+// ---- STATISTICS (temporal) ----
+
+model CvPopulationStat {
+  id        String  @id @default(cuid())
+  geoUnit   String // district id or settlement id
+  indicator String // population | literacy | households
+  value     Float?
+  refYear   Int
+  sourceRef String?
+  @@index([geoUnit, indicator, refYear])
+}
+
+model CvEmploymentStat {
+  id        String  @id @default(cuid())
+  indicator String
+  scope     String
+  value     Float?
+  unit      String?
+  year      String
+  source    String?
+  grade     String? // A|B|C|D|U
+}
+
+model CvCrimeStat {
+  id        String @id @default(cuid())
+  scope     String
+  year      String
+  indicator String
+  value     Float?
+  source    String?
+  grade     String?
+}
+
+// ---- PUBLIC SENTIMENT ----
+
+model CvSurvey {
+  id          String @id @default(cuid())
+  org         String
+  title       String
+  date        String
+  sampleSize  Int?
+  marginError String?
+  coverage    String?
+  sourceRef   String?
+  results     CvSurveyResult[]
+}
+
+model CvSurveyResult {
+  id       String @id @default(cuid())
+  surveyId String
+  question String
+  value    String
+  survey   CvSurvey @relation(fields: [surveyId], references: [id])
+  @@index([surveyId])
+}
+
+// ---- EVIDENCE & PROVENANCE ENGINE ----
+
+model CvSource {
+  id            String @id @default(cuid())
+  title         String
+  publisher     String
+  category      String
+  url           String?
+  publishedAt   String?
+  retrievedAt   String
+  grade         String // A|B|C|D|U
+  verification  String // verified|pending|conflict
+}
+
+model CvClaim {
+  id        String @id @default(cuid())
+  text      String
+  status    String // observed-fact|supported-finding|hypothesis|unverified|unknown
+  sourceRef String?
+}
+
+model CvEvidenceLink {
+  id        String @id @default(cuid())
+  claimId   String
+  sourceId  String
+  pages     String?
+}
+
+model CvMissingData {
+  id        String @id @default(cuid())
+  entity    String
+  field     String
+  reason    String
+  status    String // open|pending-source|resolved
+}
+
+model CvDataVersion {
+  id        String @id @default(cuid())
+  entity    String
+  entityId  String
+  version   Int
+  changedAt String
+  note      String?
+  @@index([entity, entityId])
+}

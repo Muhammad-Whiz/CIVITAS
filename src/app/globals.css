@@ -3,85 +3,164 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* ============================================================
+   CIVITAS — NORTHERN PAKISTAN INTELLIGENCE INFRASTRUCTURE
+   Identity: deep charcoal · midnight navy · restrained gold
+   muted blue · neutral grey · calibrated status colours
+   ============================================================ */
+
+:root {
+  /* light theme */
+  --cv-bg: #f3f2ee;
+  --cv-bg-navy: #14202e;
+  --cv-surface: #ffffff;
+  --cv-surface-2: #eef0f2;
+  --cv-navy: #14202e;
+  --cv-navy-2: #1d2d40;
+  --cv-ink: #16202c;
+  --cv-ink-soft: #5c6672;
+  --cv-grey: #98a1ad;
+  --cv-line: #dde0e4;
+  --cv-line-strong: #c6cbd2;
+  --cv-gold: #b98a3e;
+  --cv-gold-bright: #d4a656;
+  --cv-gold-ink: #7a5a20;
+  --cv-blue: #4f6e8f;
+  --cv-blue-soft: #e7edf3;
+  --cv-verified: #3d8f5f;
+  --cv-pending: #c9963c;
+  --cv-hazard: #b04a3f;
+  --cv-unknown: #7d8590;
+  --cv-shadow: 0 1px 2px rgba(20, 32, 46, 0.08), 0 12px 32px rgba(20, 32, 46, 0.09);
+}
+
+.dark {
+  --cv-bg: #101216;
+  --cv-bg-navy: #0d1521;
+  --cv-surface: #171a20;
+  --cv-surface-2: #1e2229;
+  --cv-navy: #101a28;
+  --cv-navy-2: #172334;
+  --cv-ink: #e8ecf1;
+  --cv-ink-soft: #9aa4b0;
+  --cv-grey: #6d7682;
+  --cv-line: #262c35;
+  --cv-line-strong: #333a45;
+  --cv-gold: #d4a656;
+  --cv-gold-bright: #e2b96c;
+  --cv-gold-ink: #d4a656;
+  --cv-blue: #7d9dc0;
+  --cv-blue-soft: #1a2634;
+  --cv-verified: #4e9c6f;
+  --cv-pending: #cf9d43;
+  --cv-hazard: #c05546;
+  --cv-unknown: #8a929c;
+  --cv-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 16px 44px rgba(0, 0, 0, 0.45);
+}
+
 @theme inline {
-  /* CIVITAS intelligence-platform palette */
-  --color-background: #0c110e;
-  --color-foreground: #edf2ec;
-  --color-card: #121814;
-  --color-card-foreground: #edf2ec;
-  --color-popover: #121814;
-  --color-popover-foreground: #edf2ec;
-  --color-primary: #d6ad58;
-  --color-primary-foreground: #10160f;
-  --color-secondary: #1a221c;
-  --color-secondary-foreground: #edf2ec;
-  --color-muted: #161d18;
-  --color-muted-foreground: #9aa69b;
-  --color-accent: #1e2a21;
-  --color-accent-foreground: #edf2ec;
-  --color-destructive: #b3543c;
-  --color-destructive-foreground: #edf2ec;
-  --color-border: #26302a;
-  --color-input: #26302a;
-  --color-ring: #d6ad58;
-  --color-success: #4e9c6f;
-  --font-sans: var(--font-manrope);
-  --font-serif: var(--font-instrument);
+  --color-background: var(--cv-bg);
+  --color-foreground: var(--cv-ink);
+  --color-card: var(--cv-surface);
+  --color-card-foreground: var(--cv-ink);
+  --color-popover: var(--cv-surface);
+  --color-popover-foreground: var(--cv-ink);
+  --color-primary: var(--cv-gold);
+  --color-primary-foreground: #14181d;
+  --color-secondary: var(--cv-surface-2);
+  --color-secondary-foreground: var(--cv-ink);
+  --color-muted: var(--cv-surface-2);
+  --color-muted-foreground: var(--cv-ink-soft);
+  --color-accent: var(--cv-navy-2);
+  --color-accent-foreground: var(--cv-ink);
+  --color-destructive: var(--cv-hazard);
+  --color-destructive-foreground: #f4ede9;
+  --color-border: var(--cv-line);
+  --color-input: var(--cv-line);
+  --color-ring: var(--cv-gold);
+  --color-navy: var(--cv-navy);
+  --color-navy-2: var(--cv-navy-2);
+  --color-inksoft: var(--cv-ink-soft);
+  --color-gold: var(--cv-gold);
+  --color-goldbright: var(--cv-gold-bright);
+  --color-mutblue: var(--cv-blue);
+  --color-verified: var(--cv-verified);
+  --color-pending: var(--cv-pending);
+  --color-hazard: var(--cv-hazard);
+  --color-unknown: var(--cv-unknown);
+  --font-sans: var(--font-archivo);
   --font-mono: var(--font-plex-mono);
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
-  --radius-xl: 16px;
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
 }
 
 html,
 body {
-  background: var(--color-background);
-  color: var(--color-foreground);
+  background: var(--cv-bg);
+  color: var(--cv-ink);
   font-family: var(--font-sans);
 }
 
-.font-display {
-  font-family: var(--font-serif);
-}
 .font-data {
   font-family: var(--font-mono);
 }
 
-/* ---- Leaflet dark overrides ---- */
+/* institutional navy panel — the signature CIVITAS surface */
+.panel-navy {
+  background: var(--cv-navy);
+  border: 1px solid var(--cv-line);
+  /* navy panels always carry light ink, in both themes */
+  --cv-ink: #e8ecf1;
+  --cv-ink-soft: #a5afb9;
+  --cv-grey: #7f8894;
+  --cv-line: #2a3542;
+  --cv-surface-2: #1a2432;
+}
+.dark .panel-navy {
+  background: linear-gradient(180deg, var(--cv-navy-2), var(--cv-navy));
+}
+
+.gold-rule {
+  background: linear-gradient(90deg, var(--cv-gold) 0%, transparent 100%);
+  height: 1px;
+}
+
+/* ---- Leaflet overrides (dark + light aware) ---- */
 .leaflet-container {
-  background: #0a0e0b !important;
+  background: var(--cv-bg-navy) !important;
   font-family: var(--font-sans);
   outline: none;
 }
-.leaflet-tile-pane {
-  filter: brightness(0.82) contrast(1.06) saturate(0.72) hue-rotate(-8deg);
+.dark .leaflet-tile-pane {
+  filter: brightness(0.82) contrast(1.06) saturate(0.72) hue-rotate(-14deg);
 }
 .leaflet-bar,
 .leaflet-control-attribution {
-  background: rgba(12, 17, 14, 0.85) !important;
-  color: #9aa69b !important;
-  border: 1px solid #26302a !important;
+  background: color-mix(in srgb, var(--cv-surface) 88%, transparent) !important;
+  color: var(--cv-ink-soft) !important;
+  border: 1px solid var(--cv-line) !important;
   backdrop-filter: blur(4px);
 }
 .leaflet-bar a {
-  background: #121814 !important;
-  color: #d6ad58 !important;
-  border-bottom: 1px solid #26302a !important;
+  background: var(--cv-surface) !important;
+  color: var(--cv-gold) !important;
+  border-bottom: 1px solid var(--cv-line) !important;
 }
 .leaflet-bar a:hover {
-  background: #1a221c !important;
+  background: var(--cv-surface-2) !important;
 }
 .leaflet-control-attribution a {
-  color: #9aa69b !important;
+  color: var(--cv-ink-soft) !important;
 }
 .leaflet-popup-content-wrapper,
 .leaflet-popup-tip {
-  background: #121814 !important;
-  color: #edf2ec !important;
-  border: 1px solid #3a463d !important;
+  background: var(--cv-surface) !important;
+  color: var(--cv-ink) !important;
+  border: 1px solid var(--cv-line-strong) !important;
   border-radius: 10px !important;
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.55) !important;
+  box-shadow: var(--cv-shadow) !important;
 }
 .leaflet-popup-content {
   margin: 12px 14px !important;
@@ -89,18 +168,21 @@ body {
   line-height: 1.45;
 }
 .leaflet-popup-close-button {
-  color: #9aa69b !important;
+  color: var(--cv-ink-soft) !important;
 }
 .district-label {
   background: transparent;
   border: none;
-  color: #edf2ec;
+  color: var(--cv-ink);
   font-family: var(--font-mono);
   font-size: 10px;
   font-weight: 600;
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9), 0 0 8px rgba(0, 0, 0, 0.7);
   pointer-events: none;
   white-space: nowrap;
+}
+.dark .district-label {
+  color: #edf2ec;
 }
 
 /* ---- Scrollbars ---- */
@@ -112,11 +194,11 @@ body {
   background: transparent;
 }
 .scroll-slim::-webkit-scrollbar-thumb {
-  background: #26302a;
+  background: var(--cv-line-strong);
   border-radius: 8px;
 }
 .scroll-slim::-webkit-scrollbar-thumb:hover {
-  background: #3a463d;
+  background: var(--cv-grey);
 }
 
 /* ---- Marquee ticker ---- */
@@ -135,9 +217,32 @@ body {
   animation-play-state: paused;
 }
 
-/* ---- Grid texture for hero ---- */
+/* ---- Grid texture ---- */
 .grid-texture {
-  background-image: linear-gradient(rgba(214, 173, 88, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(214, 173, 88, 0.05) 1px, transparent 1px);
+  background-image: linear-gradient(
+      color-mix(in srgb, var(--cv-gold) 6%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(90deg, color-mix(in srgb, var(--cv-gold) 6%, transparent) 1px, transparent 1px);
   background-size: 44px 44px;
+}
+
+/* skeleton shimmer for real async loads only */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--cv-surface-2);
+}
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--cv-grey) 22%, transparent), transparent);
+  animation: cv-shimmer 1.6s infinite;
+}
+@keyframes cv-shimmer {
+  100% {
+    transform: translateX(100%);
+  }
 }

@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "title": "Finance Intelligence — budgets, allocations and the accountability chain",
+    "retrieved": "2026-12-18",
+    "honesty": "Allocations are NOT expenditure. Proposed is NOT completed. A financial discrepancy is not corruption. Each record carries an evidence grade.",
+    "gradeKey": "A=primary official record, B=multiple independent sources, C=one credible secondary source, D=unverified/preliminary, U=unknown"
+  },
+  "budgets": [
+    { "id": "kp-fy2026-27", "scope": "kp", "fiscalYear": "2026-27", "totalOutlayPkrBn": 2170, "developmentOutlayPkrBn": 524.3, "grade": "B", "source": "KP Assembly White Paper 2026-27 (Jun 2026), re-verified via CIVITAS grounding (2026-12-17)", "note": "Presented under the Afridi government before Governor's Rule (11 Oct 2026)." },
+    { "id": "kp-fy2025-26-dev", "scope": "kp", "fiscalYear": "2025-26", "totalOutlayPkrBn": null, "developmentOutlayPkrBn": 547, "grade": "C", "source": "Press aggregation (PakhtunDigital budget post; retrieved 2026-12-18)", "note": "Single secondary source; needs finance department document to upgrade." },
+    { "id": "ajk-adp-2025-26", "scope": "ajk", "fiscalYear": "2025-26", "totalOutlayPkrBn": null, "developmentOutlayPkrBn": 49, "grade": "A", "source": "AJK Planning & Development Department, ADP 2025-26 (pndajk.gov.pk, retrieved 2026-12-18)", "note": "52% infrastructure, 34% social sectors, 14% other." },
+    { "id": "ajk-adp-2026-27", "scope": "ajk", "fiscalYear": "2026-27", "totalOutlayPkrBn": null, "developmentOutlayPkrBn": null, "grade": "B", "source": "AJK P&D ADP 2026-27 (pndajk.gov.pk, retrieved 2026-12-18)", "completionNote": "93 development schemes completed in FY 2025-26; 170 schemes scheduled for completion in FY 2026-27 (per ADP 2026-27 document)." },
+    { "id": "gb-fy2025-26", "scope": "gb", "fiscalYear": "2025-26", "totalOutlayPkrBn": 148, "developmentOutlayPkrBn": 22, "grade": "D", "source": "Search-result snippet aggregation (retrieved 2026-12-18); GB Finance budget book (gbfinance.gov.pk) identified but not yet parsed", "note": "Provisional: figures require the GB budget book to verify. Treated as unverified until then." },
+    { "id": "federal-psdp-2025-26", "scope": "federal", "fiscalYear": "2025-26", "totalOutlayPkrBn": 4224, "developmentOutlayPkrBn": 4224, "grade": "C", "source": "PC.gov.pk Annual Plan 2026-27 context + press snippet (retrieved 2026-12-18)", "note": "Federal PSDP headline figure; composition pending document parse." }
+  ],
+  "accountabilityChain": {
+    "stages": ["PUBLIC PROMISE", "APPROVAL", "BUDGET", "RELEASE", "EXPENDITURE", "IMPLEMENTATION", "VERIFIED OUTCOME"],
+    "formulas": {
+      "budgetExecution": "Actual expenditure / Approved budget x 100",
+      "releaseUtilisation": "Actual expenditure / Released funds x 100",
+      "costOverrun": "(Final cost - Original approved cost) / Original approved cost x 100"
+    },
+    "legalStatuses": ["audit objection", "financial irregularity reported", "investigation", "official charge", "court proceedings", "proven conviction", "acquittal", "recovery", "unresolved finding"],
+    "rule": "These calculations are not corruption scores. A discrepancy, an audit objection and proven corruption are three different records."
+  },
+  "verifiedProjects": [
+    { "id": "suki-kinari", "title": "Suki Kinari Hydropower Project", "district": "Mansehra (Kaghan Valley)", "approvedCostUsdBn": 1.9, "capacityMw": 884, "status": "commissioned 13 Sep 2024", "grade": "B", "source": "PPIB/CPEC records; ~3 billion kWh first-year generation (retrieved 2026-12-17)" },
+    { "id": "dasu-stage1", "title": "Dasu Hydropower Stage 1", "district": "Kohistan (Upper)", "capacityMw": 2160, "approvedTotalMw": 4320, "status": "under construction; RCC main-dam works from Q2 2026", "grade": "B", "source": "WAPDA (retrieved 2026-12-17)" },
+    { "id": "diamer-bhasha", "title": "Diamer-Bhasha Dam", "district": "Diamer / Upper Kohistan", "status": "under construction", "grade": "B", "source": "WAPDA (retrieved 2026-12-17)" },
+    { "id": "kkh-attabad", "title": "KKH Attabad realignment (24km, 5 tunnels)", "district": "Hunza", "approvedCostUsdM": 275, "status": "opened 14 Sep 2015", "grade": "B", "source": "Platform timeline (retrieved 2026-12-17)" },
+    { "id": "hassanabad-bridge", "title": "Hassanabad bridge (rebuilt after 2022 GLOF destruction)", "district": "Hunza", "status": "rebuilt", "grade": "B", "source": "Platform timeline (retrieved 2026-12-17)" },
+    { "id": "skardu-airport", "title": "Skardu International Airport upgrade", "district": "Skardu", "status": "operational", "grade": "B", "source": "Platform infra_landmarks (retrieved 2026-12-17)" },
+    { "id": "swat-motorway", "title": "Swat Motorway M-16 (phases 1-2)", "district": "Swat/Mardan corridor", "status": "operational", "grade": "B", "source": "Platform infra (retrieved 2026-12-17)" },
+    { "id": "lowari-tunnel", "title": "Lowari Tunnel", "district": "Upper Dir / Chitral", "status": "operational", "grade": "B", "source": "Platform infra (retrieved 2026-12-17)" }
+  ],
+  "missing": [
+    { "field": "KP fund release vs expenditure series", "status": "unknown", "reason": "KP finance department release orders not yet ingested" },
+    { "field": "GB total outlay verification", "status": "pending-source", "reason": "gbfinance.gov.pk budget book identified (FY2025-26), parse pending" },
+    { "field": "AJK FY2026-27 ADP size", "status": "pending-source", "reason": "ADP 2026-27 PDF identified (pndajk.gov.pk), amount extraction pending" }
+  ]
+}

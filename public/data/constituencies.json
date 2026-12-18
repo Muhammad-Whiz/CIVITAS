@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "title": "Constituency Intelligence — electoral geography",
+    "retrieved": "2026-12-18",
+    "honesty": "Constituencies are NOT districts: they can cover portions of districts and cross boundaries. Assembly structures are recorded only where verified; unknown compositions stay null. Do not assign an entire district to one MNA/MPA.",
+    "sources": [
+      "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election — 145 seats total, 115 general [retrieved 2026-12-18, grade B]",
+      "CIVITAS elections.json (ECP aggregates, verified 2026-12-17, grade B)",
+      "GB Election Commission records via platform dataset (grade B)"
+    ]
+  },
+  "assemblies": [
+    {
+      "id": "kp-pa",
+      "name": "Khyber Pakhtunkhwa Assembly",
+      "totalSeats": 145,
+      "generalSeats": 115,
+      "reservedNote": "Reserved women + non-Muslim seats bring total to 145 (exact reserved split pending ECP verification)",
+      "validFrom": "2024-02",
+      "status": "elected — under Governor's Rule since 11 Oct 2026",
+      "confidence": "high"
+    },
+    {
+      "id": "gb-la",
+      "name": "Gilgit-Baltistan Assembly",
+      "totalSeats": 33,
+      "generalSeats": null,
+      "reservedNote": "Composition split (general/reserved) pending ECP-GB verification",
+      "status": "4th Assembly sworn Jul 2026 (PPP 15/33); next poll ~2031",
+      "confidence": "high"
+    },
+    {
+      "id": "ajk-la",
+      "name": "Azad Jammu & Kashmir Legislative Assembly",
+      "totalSeats": 53,
+      "generalSeats": null,
+      "reservedNote": "Includes refugee-J&K seats and reserved categories — split pending verification",
+      "status": "13th Assembly sworn Aug 2026 (PML-N 31/53); next poll ~2031",
+      "confidence": "high"
+    }
+  ],
+  "verified2024KPDistrictSweeps": [
+    { "district": "Mardan", "seats": 8, "winner": "PTI" },
+    { "district": "Swat", "seats": 8, "winner": "PTI" },
+    { "district": "Swabi", "seats": 5, "winner": "PTI" },
+    { "district": "Nowshera", "seats": 5, "winner": "PTI" },
+    { "district": "Abbottabad", "seats": 4, "winner": "PTI" },
+    { "district": "Haripur", "seats": 3, "winner": "PTI" },
+    { "district": "Kohat", "seats": 3, "winner": "PTI" },
+    { "district": "Mansehra", "seats": 5, "winner": "PTI (4/5)" },
+    { "district": "Peshawar", "seats": 13, "winner": "PTI (5/13) — most competitive district", "note": "PML-N 2, PPP 2, JUI-F 1, ANP 1, PTI-P 1, IND 1" },
+    { "district": "Dera Ismail Khan", "seats": 5, "winner": "PTI (1/5)", "note": "JUI-F 2, PPP 2" },
+    { "district": "Bannu", "seats": 4, "winner": "PTI (2/4)", "note": "JUI-F 2" }
+  ],
+  "missing": [
+    { "field": "Constituency-level boundary polygons (PK-1..115, GB, AJK)", "status": "unknown", "reason": "ECP delimitation GIS records not ingested" },
+    { "field": "Voter rolls with male/female split per constituency", "status": "unknown", "reason": "ECP publication pending ingestion" },
+    { "field": "Turnout and valid/rejected votes per constituency", "status": "unknown", "reason": "Form-45/Form-D aggregates pending ECP verification" }
+  ]
+}

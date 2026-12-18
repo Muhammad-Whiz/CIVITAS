@@ -27,6 +27,8 @@ SECURITY CONTEXT (aggregate, civilian-protection framing): PIPS 2024: 521 milita
 
 RESEARCH REGISTER: 2,000 tasks across 40 workstreams (geography, GIS, terrain, demographics, history, politics, security-civilian, roads, health, education, water, electricity/digital, urban, agriculture, tourism, opinion, services/6-month, budgets, environment/resilience, 5-year strategy; then settlement inventory, city profiles, villages, housing societies, roads audits, institutions, hospitals, photos, project audits, output audits, reviews, political responsibility, families/electoral history, problems, surveys, feasibility, risk/reward, predictions, safety, city plans).
 
+POLITICAL STATUS 17 DEC 2026: KP under Governor's Rule since 11 Oct 2026 (CM Sohail Afridi/PTI removed by federal govt; Governor Faisal Karim Kundi/PPP is constitutional administrator; PTI retains 93/115 seats; next election due 2029). GB: assembly dissolved Nov 2025, caretaker, election pending. AJK: PML-N government (31/53) elected Jul-Aug 2026 after PTI boycott.
+
 HONESTY RULES: never invent numbers; allocations != expenditure; proposed != completed; unknowns stay unknown; every percentage has denominator+year+method.`;
 
 export async function POST(req: NextRequest) {

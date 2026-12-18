@@ -1,0 +1,311 @@
+/* ===================================================================
+   PINE HILLS CMS ERP — cms.pinehills.edu.pk
+   Gucci / Apple / Tesla / SpaceX / Nike-tier premium ERP panel.
+   Obsidian + warm ivory + muted gold + deep emerald.
+   Inter (body) + Space Grotesk (display) + IBM Plex Mono (labels).
+   Activated only inside [data-cms-root] wrapper (CMS layout).
+   =================================================================== */
+
+:root {
+  /* Premium ERP palette — dark-mode-first */
+  --cms-obsidian: #0A0A0A;
+  --cms-obsidian-soft: #121212;
+  --cms-obsidian-elevated: #181818;
+  --cms-ivory: #F8F6F0;
+  --cms-ivory-muted: #B5B0A6;
+  --cms-ivory-dim: #6E6A63;
+  --cms-gold: #B8941F;
+  --cms-gold-soft: #E8D9A8;
+  --cms-gold-deep: #8C6F12;
+  --cms-emerald: #1B2D1B;
+  --cms-emerald-soft: #243524;
+  --cms-border: #232323;
+  --cms-border-soft: #1C1C1C;
+  --cms-divider: #1F1F1F;
+  --cms-success: #2E7D6B;
+  --cms-warning: #C98A1F;
+  --cms-danger: #B33030;
+  --cms-info: #3D7AA8;
+}
+
+/* ---------- CMS chrome: hide site header/footer/progress ---------- */
+body:has([data-cms-root]) > div > header,
+body:has([data-cms-root]) > div > footer,
+body:has([data-cms-root]) [data-scroll-progress],
+body:has([data-cms-root]) [data-site-announcement] {
+  display: none !important;
+}
+
+/* ---------- Force dark theme tokens inside CMS ---------- */
+body:has([data-cms-root]) {
+  --background: #0A0A0A;
+  --foreground: #F8F6F0;
+  --card: #121212;
+  --card-foreground: #F8F6F0;
+  --popover: #181818;
+  --popover-foreground: #F8F6F0;
+  --primary: #F8F6F0;
+  --primary-foreground: #0A0A0A;
+  --secondary: #1C1C1C;
+  --secondary-foreground: #F8F6F0;
+  --muted: #1C1C1C;
+  --muted-foreground: #9A958C;
+  --accent: #181818;
+  --accent-foreground: #F8F6F0;
+  --destructive: #B33030;
+  --border: #232323;
+  --input: #232323;
+  --ring: #B8941F;
+  --chart-1: #B8941F;
+  --chart-2: #2E7D6B;
+  --chart-3: #9A958C;
+  --chart-4: #1C1C1C;
+  --chart-5: #F8F6F0;
+  --sidebar: #0A0A0A;
+  --sidebar-foreground: #F8F6F0;
+  --sidebar-primary: #B8941F;
+  --sidebar-primary-foreground: #0A0A0A;
+  --sidebar-accent: #181818;
+  --sidebar-accent-foreground: #F8F6F0;
+  --sidebar-border: #1F1F1F;
+  --sidebar-ring: #B8941F;
+  --gold: #B8941F;
+  --gold-soft: #1A1606;
+  --pine: #1B2D1B;
+  --pine-deep: #0E1A0E;
+  --parchment: #1C1C1C;
+  --ink: #F8F6F0;
+  --void: #0A0A0A;
+}
+
+@layer utilities {
+  .cms-display {
+    font-family: var(--font-space-grotesk), system-ui, sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.05;
+  }
+  .cms-display-tight {
+    font-family: var(--font-space-grotesk), system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+  }
+  .cms-mono {
+    font-family: var(--font-plex-mono), monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 0.6875rem;
+    font-weight: 500;
+    color: var(--cms-ivory-muted);
+  }
+  .cms-eyebrow {
+    font-family: var(--font-plex-mono), monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 0.6875rem;
+    font-weight: 500;
+    color: var(--cms-gold);
+  }
+  .cms-glass {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0));
+    backdrop-filter: blur(20px) saturate(140%);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow:
+      0 1px 0 0 rgba(255, 255, 255, 0.04) inset,
+      0 20px 50px -16px rgba(0, 0, 0, 0.4);
+  }
+  .cms-glass-strong {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.01));
+    backdrop-filter: blur(32px) saturate(160%);
+    -webkit-backdrop-filter: blur(32px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow:
+      0 1px 0 0 rgba(255, 255, 255, 0.06) inset,
+      0 24px 60px -16px rgba(0, 0, 0, 0.6);
+  }
+  .cms-gold-rule {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cms-gold), transparent);
+    opacity: 0.5;
+  }
+  .cms-gold-line-top {
+    position: relative;
+  }
+  .cms-gold-line-top::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 24px;
+    right: 24px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--cms-gold), transparent);
+    opacity: 0.4;
+  }
+  .cms-frame {
+    background: linear-gradient(180deg, #141414, #101010);
+    border: 1px solid var(--cms-border);
+    border-radius: 18px;
+    position: relative;
+  }
+  .cms-frame-elevated {
+    background: linear-gradient(180deg, #181818, #121212);
+    border: 1px solid var(--cms-border);
+    border-radius: 18px;
+    box-shadow: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
+  }
+  .cms-link-sweep {
+    position: relative;
+    color: var(--cms-ivory);
+    transition: color 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .cms-link-sweep::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    height: 1px;
+    width: 100%;
+    background: var(--cms-gold);
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .cms-link-sweep:hover {
+    color: var(--cms-gold-soft);
+  }
+  .cms-link-sweep:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+  .cms-gold-metallic {
+    background-image: linear-gradient(135deg, #D9A845 0%, #B8941F 45%, #8C6F12 100%);
+    color: #0A0A0A;
+  }
+  .cms-gold-metallic:hover {
+    background-image: linear-gradient(135deg, #E6B554 0%, #C9A029 50%, #997916 100%);
+  }
+  .cms-glow-gold {
+    box-shadow: 0 0 0 1px rgba(184, 148, 31, 0.25), 0 0 24px rgba(184, 148, 31, 0.18);
+  }
+  .cms-focus:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--cms-obsidian), 0 0 0 3px var(--cms-gold);
+  }
+  .cms-shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+  .cms-shimmer::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.18), transparent);
+    transition: left 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .cms-shimmer:hover::after {
+    left: 120%;
+  }
+  .cms-text-gold-gradient {
+    background: linear-gradient(115deg, #D9A845 10%, #F0D896 45%, #B8941F 90%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .cms-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    display: inline-block;
+  }
+  .cms-dot-success { background: #2E7D6B; box-shadow: 0 0 8px rgba(46, 125, 107, 0.5); }
+  .cms-dot-warning { background: #C98A1F; box-shadow: 0 0 8px rgba(201, 138, 31, 0.5); }
+  .cms-dot-danger { background: #B33030; box-shadow: 0 0 8px rgba(179, 48, 48, 0.5); }
+  .cms-dot-info { background: #3D7AA8; box-shadow: 0 0 8px rgba(61, 122, 168, 0.5); }
+  .cms-dot-gold { background: var(--cms-gold); box-shadow: 0 0 8px rgba(184, 148, 31, 0.6); }
+  .cms-live-pulse::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background: var(--cms-gold);
+    margin-right: 0.5rem;
+    box-shadow: 0 0 0 0 var(--cms-gold);
+    animation: cms-pulse-ring 2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  }
+  .cms-scanner-grid {
+    background-image:
+      linear-gradient(rgba(184, 148, 31, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(184, 148, 31, 0.08) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+  .cms-fade-up {
+    animation: cms-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  .cms-grain::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.04;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+@keyframes cms-pulse-ring {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--cms-gold) 55%, transparent); }
+  70% { box-shadow: 0 0 0 10px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+@keyframes cms-fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes cms-scan-line {
+  0% { top: 0; }
+  100% { top: 100%; }
+}
+@keyframes cms-shimmer-bar {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+body:has([data-cms-root]) ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+body:has([data-cms-root]) ::-webkit-scrollbar-track {
+  background: var(--cms-obsidian);
+}
+body:has([data-cms-root]) ::-webkit-scrollbar-thumb {
+  background: var(--cms-border);
+  border-radius: 999px;
+  border: 2px solid var(--cms-obsidian);
+}
+body:has([data-cms-root]) ::-webkit-scrollbar-thumb:hover {
+  background: var(--cms-gold-deep);
+}
+body:has([data-cms-root]) ::selection {
+  background: var(--cms-gold);
+  color: var(--cms-obsidian);
+}
+
+.cms-sidebar-shell {
+  --sidebar: #0A0A0A;
+  --sidebar-foreground: #F8F6F0;
+  --sidebar-accent: rgba(255, 255, 255, 0.04);
+  --sidebar-accent-foreground: var(--cms-gold);
+  --sidebar-border: rgba(255, 255, 255, 0.06);
+  --sidebar-ring: var(--cms-gold);
+}
+
+body:has([data-cms-root]) input,
+body:has([data-cms-root]) textarea,
+body:has([data-cms-root]) select {
+  background-color: var(--cms-obsidian-soft);
+}

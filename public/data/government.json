@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "Government & Governance Intelligence — administrations, executives and tenures",
+    "coverage": "Federal, KP, GB, AJK",
+    "retrieved": "2026-12-18",
+    "honesty": "Tenures record the officeholder who held executive authority during the period. Responsibility for a specific project is recorded separately where documented; an officeholder is never automatically credited with every project of their tenure.",
+    "sources": [
+      "CIVITAS research_eras.json (verified 2026-12-17)",
+      "Election Commission of Pakistan results via Wikipedia (retrieved 2026-12-17)",
+      "Platform timeline.json (retrieved 2026-12-17)",
+      "Pakistan Today 17 Nov 2025 (AJK no-confidence, 36-vote coalition)",
+      "Gwadar Pro / Radio Pakistan (GB 4th Assembly sworn Jul 2026)",
+      "KP Governor's Rule notifications 11 Oct 2026 + extension 8 Dec 2026"
+    ]
+  },
+  "administrations": [
+    { "id": "federal-sharif2", "scope": "federal", "executive": "Nawaz Sharif (PML-N)", "from": "2013-06", "until": "2017-07", "status": "completed", "confidence": "high", "note": "Ended by Supreme Court disqualification (Panama case, 28 Jul 2017)." },
+    { "id": "federal-abbasi", "scope": "federal", "executive": "Shahid Khaqan Abbasi (PML-N)", "from": "2017-08", "until": "2018-05", "status": "completed", "confidence": "high" },
+    { "id": "federal-caretaker-2018", "scope": "federal", "executive": "Nasirul Mulk (caretaker)", "from": "2018-06", "until": "2018-08", "status": "caretaker", "confidence": "high" },
+    { "id": "federal-pti-khan", "scope": "federal", "executive": "Imran Khan (PTI)", "from": "2018-08", "until": "2022-04", "status": "completed", "confidence": "high", "note": "Removed by no-confidence motion, 10 Apr 2022." },
+    { "id": "federal-pdm-shahbaz1", "scope": "federal", "executive": "Shehbaz Sharif (PML-N, PDM)", "from": "2022-04", "until": "2023-08", "status": "completed", "confidence": "high" },
+    { "id": "federal-caretaker-2023", "scope": "federal", "executive": "Anwaar-ul-Haq Kakar (caretaker)", "from": "2023-08", "until": "2024-03", "status": "caretaker", "confidence": "high" },
+    { "id": "federal-shahbaz2", "scope": "federal", "executive": "Shehbaz Sharif (PML-N)", "from": "2024-03", "until": null, "status": "active", "confidence": "high" },
+    { "id": "kp-mma-durrani", "scope": "kp", "executive": "Akram Khan Durrani (MMA)", "from": "2002-06", "until": "2007-10", "status": "completed", "confidence": "high" },
+    { "id": "kp-anp-ppp-hoti", "scope": "kp", "executive": "Ameer Haider Khan Hoti (ANP)", "from": "2008-03", "until": "2013-05", "status": "completed", "confidence": "high", "note": "ANP-PPP coalition years; Swat conflict and 2010 floods." },
+    { "id": "kp-pti-khattak", "scope": "kp", "executive": "Pervez Khattak (PTI)", "from": "2013-06", "until": "2018-08", "status": "completed", "confidence": "high" },
+    { "id": "kp-pti-mahmood", "scope": "kp", "executive": "Mahmood Khan (PTI)", "from": "2018-08", "until": "2024-02", "status": "completed", "confidence": "high" },
+    { "id": "kp-pti-gandapur", "scope": "kp", "executive": "Ali Amin Khan Gandapur (PTI)", "from": "2024-03", "until": "2025-10", "status": "completed", "confidence": "high", "note": "Party-engineered handover to Sohail Afridi." },
+    { "id": "kp-pti-afridi", "scope": "kp", "executive": "Muhammad Sohail Khan Afridi (PTI)", "from": "2025-10", "until": "2026-10-11", "status": "completed", "confidence": "high", "note": "Removed as federal government imposed Governor's Rule on 11 Oct 2026." },
+    { "id": "kp-governors-rule", "scope": "kp", "executive": "Governor Faisal Karim Kundi (constitutional administrator)", "from": "2026-10-11", "until": null, "status": "governor-rule", "confidence": "high", "note": "Extended 8 Dec 2026 to 11 Feb 2027; one further extension possible to 11 Apr 2027. Assembly not dissolved; PTI retains 93/115 general seats." },
+    { "id": "gb-ppp-2026", "scope": "gb", "executive": "Amjad Hussain (PPP)", "from": "2026-07", "until": null, "status": "active", "confidence": "high", "note": "4th GB Assembly; PPP leads with 15/33 after the Jul 2026 election." },
+    { "id": "gb-caretaker-2025", "scope": "gb", "executive": "GB caretaker setup", "from": "2025-11", "until": "2026-07", "status": "caretaker", "confidence": "high", "note": "3rd Assembly term expired Nov 2025; election pending until Jul 2026." },
+    { "id": "ajk-haq", "scope": "ajk", "executive": "Chaudhry Anwarul Haq (PTI-aligned)", "from": "2023-04", "until": "2025-11-17", "status": "completed", "confidence": "high", "note": "Removed by PPP-led no-confidence (36 votes) on 17 Nov 2025." },
+    { "id": "ajk-rathore", "scope": "ajk", "executive": "PPP-supported interim executive (name pending document verification)", "from": "2025-11", "until": "2026-08", "status": "completed", "confidence": "low", "note": "Executive identity for the Nov 2025 - Aug 2026 interim requires document verification; recorded as hypothesis, not fact." },
+    { "id": "ajk-pmln-2026", "scope": "ajk", "executive": "PML(N) government (13th Assembly)", "from": "2026-08", "until": null, "status": "active", "confidence": "high", "note": "PML-N 31/53 after Jul-Aug 2026 election; PTI boycotted." }
+  ],
+  "policyTracking": {
+    "note": "Policy intelligence distinguishes PROPOSED amendments from ENACTED laws. Records below are confirmed institutional events only.",
+    "records": [
+      { "id": "fata-merger", "level": "federal", "instrument": "25th Constitutional Amendment (FATA merger into KP)", "status": "enacted", "date": "2018-05-31", "confidence": "high", "source": "National Assembly of Pakistan; platform elections.json" },
+      { "id": "gb-reform-2009", "level": "gb", "instrument": "GB Empowerment and Self-Governance Order 2009", "status": "enacted", "date": "2009-09", "confidence": "high", "source": "Platform research_eras.json (verified 2026-12-17)" },
+      { "id": "kp-governors-rule", "level": "kp", "instrument": "Governor's Rule under Article 234", "status": "enacted", "date": "2026-10-11", "confidence": "high", "source": "Federal notification; extended 8 Dec 2026" }
+    ]
+  }
+}

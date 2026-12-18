@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "title": "Education Intelligence — institutions, literacy, human capital",
+    "retrieved": "2026-12-18",
+    "honesty": "Literacy figures are 2023 census values where published. School/teacher counts carry their reporting year. Graduate employment outcomes are NOT claimed without tracer/survey data.",
+    "sources": [
+      "PBS 7th Population & Housing Census 2023, KP provincial report (pbs.gov.pk) [retrieved 2026-12-18, grade A]",
+      "Global Partnership for Education: KP Transforming Education for Girls - literacy 55% (male 73%, female 37%); 188,650 teachers (119,343 male, 69,307 female) in ~34,000 schools [retrieved 2026-12-18, grade B]",
+      "Pakistan Education Statistics 2023-24 (pie.gov.pk, AEPAM) [retrieved 2026-12-18, grade A]",
+      "Room to Read: national literacy 2023 - 68.00% male vs 52.84% female (10+) [retrieved 2026-12-18, grade B]",
+      "CIVITAS northern_districts.geojson district literacy (PBS 2023) [grade A]"
+    ]
+  },
+  "kp": {
+    "literacy": { "total": 55, "male": 73, "female": 37, "year": 2023, "grade": "B", "source": "GPE country document citing census; district values in geojson are grade A (PBS)" },
+    "teachers": { "total": 188650, "male": 119343, "female": 69307, "grade": "B", "source": "GPE (Transforming Education for Girls document)" },
+    "schoolsApprox": { "count": 34000, "precision": "approximate (document phrase '~34,xxx')", "grade": "C" },
+    "gap": "Female literacy (37%) is roughly half of male literacy (73%) — the province's central human-capital constraint.",
+    "unknowns": ["Enrollment by district", "Dropout rates", "Teacher vacancies", "Student-teacher ratios per district", "Facility counts (EMIS ingestion pending)"]
+  },
+  "gb": {
+    "literacy": { "total": null, "grade": "U", "note": "GB district literacy values exist in geojson where published; regional aggregate pending extraction" },
+    "schemeNote": { "text": "GB FY2025-26 development budget includes 368+ school education schemes (GB P&D document snippet)", "grade": "C", "source": "pndgb.gbit.gov.pk attachment (retrieved 2026-12-18)" }
+  },
+  "ajk": {
+    "literacy": { "total": 76.61, "grade": "B", "year": 2017, "source": "AJK 2017 census (region level) — platform verified dataset", "note": "2023 district split not published; 2017 AJK own-census remains the latest full regional value" },
+    "unknowns": ["Enrollment", "Teacher vacancies", "Higher education enrollment"]
+  },
+  "humanCapital": {
+    "investigations": ["Graduates by discipline", "Employment opportunities by discipline", "Skills demand", "Graduate unemployment", "Higher-education migration", "Brain drain"],
+    "status": "hypothesis stage — requires LFS/HEC/Pie datasets; no outcomes invented",
+    "note": "KP's unemployment (9.6%, LFS 2024-25) intersects education: qualification growth without absorption capacity. Causal claims withheld pending data."
+  },
+  "highestLiteracyDistricts": [
+    { "district": "Abbottabad", "literacy": 77.34, "year": 2023, "grade": "A" },
+    { "district": "Haripur", "literacy": 74.88, "year": 2023, "grade": "A" }
+  ],
+  "lowestLiteracyDistricts": [
+    { "district": "Allai (upper Swat/Kohistan belt)", "literacy": 25.71, "year": 2023, "grade": "A" }
+  ]
+}

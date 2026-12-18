@@ -1,0 +1,63 @@
+/* ===================================================================
+   PRINCIPAL PORTAL — dark obsidian shell, mirrors cms.css tokens
+   scoped to [data-principal-root] so the public site chrome stays
+   untouched. cms.css is imported by principal/layout.tsx and provides
+   the shared .cms-* utility classes.
+   =================================================================== */
+
+/* ---------- Hide the public site chrome ---------- */
+body:has([data-principal-root]) > div > header,
+body:has([data-principal-root]) > div > footer,
+body:has([data-principal-root]) [data-scroll-progress],
+body:has([data-principal-root]) [data-site-announcement] {
+  display: none !important;
+}
+
+/* ---------- Force dark theme tokens inside the portal ---------- */
+body:has([data-principal-root]) {
+  --background: #0A0A0A;
+  --foreground: #F8F6F0;
+  --card: #121212;
+  --card-foreground: #F8F6F0;
+  --popover: #181818;
+  --popover-foreground: #F8F6F0;
+  --primary: #F8F6F0;
+  --primary-foreground: #0A0A0A;
+  --secondary: #1C1C1C;
+  --secondary-foreground: #F8F6F0;
+  --muted: #1C1C1C;
+  --muted-foreground: #9A958C;
+  --accent: #181818;
+  --accent-foreground: #F8F6F0;
+  --destructive: #B33030;
+  --border: #232323;
+  --input: #232323;
+  --ring: #B8941F;
+}
+
+/* ---------- Dark form controls + scrollbar, CMS parity ---------- */
+body:has([data-principal-root]) input,
+body:has([data-principal-root]) textarea,
+body:has([data-principal-root]) select {
+  background-color: #121212;
+}
+
+body:has([data-principal-root]) ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+body:has([data-principal-root]) ::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+body:has([data-principal-root]) ::-webkit-scrollbar-thumb {
+  background: #232323;
+  border-radius: 999px;
+  border: 2px solid #0A0A0A;
+}
+body:has([data-principal-root]) ::-webkit-scrollbar-thumb:hover {
+  background: #8C6F12;
+}
+body:has([data-principal-root]) ::selection {
+  background: #B8941F;
+  color: #0A0A0A;
+}

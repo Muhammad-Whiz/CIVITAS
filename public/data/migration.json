@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "title": "Migration Intelligence — movements and causes",
+    "retrieved": "2026-12-18",
+    "honesty": "Every migration statistic must specify whether it is census-observed, survey-reported, administrative, model-estimated, or unknown. No single-cause political attribution without evidence.",
+    "sources": [
+      "UNFPA Pakistan@2050 (2025): Sindh's population growth driven by natural increase AND internal migration, primarily from Punjab and KP [retrieved 2026-12-18, grade B]",
+      "PBS Census 2023: district population change 1998-2023 (platform geojson, grade A) — net-change proxy, NOT observed migration"
+    ]
+  },
+  "observedProxies": [
+    {
+      "id": "sindh-inflow-kp-punjab",
+      "finding": "Internal migration from Punjab and KP is a primary driver of Sindh's population growth (UNFPA 2025).",
+      "type": "published-expert-assessment",
+      "grade": "B"
+    },
+    {
+      "id": "census-net-change",
+      "finding": "District census change 1998-2023 (e.g. Torghar/Upper Kohistan/Kolai-Palas +150-250%) reflects natural increase +/- net migration; the migration component cannot be separated without household migration tables.",
+      "type": "model-limitation-note",
+      "grade": "B"
+    }
+  ],
+  "investigatedCauses": [
+    { "cause": "Lack of employment", "evidence": "KP unemployment 9.6% (LFS 2024-25, highest in Pakistan)", "status": "supported-finding at provincial level; district attribution = hypothesis" },
+    { "cause": "Higher education opportunities elsewhere", "evidence": "none quantified yet", "status": "hypothesis" },
+    { "cause": "Healthcare access", "evidence": "beds 0.54/1000 (KP 2020) suggests access pressure", "status": "hypothesis" },
+    { "cause": "Security concerns", "evidence": "PIPS/CRSS: KP carried ~71% of 2024 violence deaths, concentrated southern districts", "status": "supported-finding for southern districts only" },
+    { "cause": "Economic pressure", "evidence": "not quantified", "status": "hypothesis" },
+    { "cause": "Infrastructure limitations", "evidence": "not quantified", "status": "hypothesis" }
+  ],
+  "unknowns": [
+    "Inter-district migration flows (census migration tables)",
+    "International outflows from KP/GB/AJK (BEOE ingestion)",
+    "Education-driven vs employment-driven split",
+    "Return migration volumes"
+  ]
+}

@@ -1,17 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Manrope, Instrument_Serif, IBM_Plex_Mono } from "next/font/google";
+import { Archivo, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
+import { CvThemeProvider } from "@/components/civitas/shell/ThemeProvider";
 
-const manrope = Manrope({
+const archivo = Archivo({
   subsets: ["latin"],
-  variable: "--font-manrope",
-  display: "swap",
-});
-
-const instrumentSerif = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  variable: "--font-instrument",
+  variable: "--font-archivo",
   display: "swap",
 });
 
@@ -23,7 +17,7 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CIVITAS — Northern Pakistan Intelligence Platform",
+  title: "CIVITAS — Northern Pakistan Intelligence Infrastructure",
   description:
     "Evidence-based regional intelligence for Khyber Pakhtunkhwa, Gilgit-Baltistan and Azad Jammu & Kashmir. Real data, real maps, verifiable sources.",
   applicationName: "CIVITAS",
@@ -31,7 +25,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0c110e",
+  themeColor: "#101216",
   width: "device-width",
   initialScale: 1,
 };
@@ -42,11 +36,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en" className="dark" suppressHydrationWarning>
       <body
-        className={`${manrope.variable} ${instrumentSerif.variable} ${plexMono.variable} antialiased`}
+        className={`${archivo.variable} ${plexMono.variable} antialiased`}
       >
-        {children}
+        <CvThemeProvider>{children}</CvThemeProvider>
       </body>
     </html>
   );

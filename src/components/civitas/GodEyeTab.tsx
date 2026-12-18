@@ -1256,14 +1256,14 @@ export default function GodEyeTab() {
     <div className="space-y-5">
       <header>
         <div className="font-data text-[10px] tracking-[0.3em] text-[#d6ad58] uppercase mb-2">DIVINE intelligence suite</div>
-        <h1 className="font-display text-3xl">God Eye — Northern Pakistan political intelligence</h1>
+        <h1 className="font-display text-3xl">Intel Eye — Northern Pakistan political intelligence</h1>
         <p className="mt-2 text-[12.5px] text-[#9aa69b] max-w-3xl leading-relaxed">
           Command view over research eras, public-record figures, district dossiers, employment, forecast modelling and illicit-economy
           watch. Facts carry sources; analysis is labelled as analysis; unknowns stay null.
         </p>
       </header>
 
-      <nav aria-label="God Eye sections" className="border-b border-[#26302a]">
+      <nav aria-label="Intel Eye sections" className="border-b border-[#26302a]">
         <div className="flex gap-1 overflow-x-auto scroll-slim" role="tablist">
           {SUBTABS.map((t) => (
             <button
@@ -1284,7 +1284,7 @@ export default function GodEyeTab() {
         </div>
       </nav>
 
-      <div role="tabpanel" aria-label={`God Eye — ${sub}`}>
+      <div role="tabpanel" aria-label={`Intel Eye — ${sub}`}>
         {sub === "command" && <CommandTab />}
         {sub === "figures" && <FiguresTab />}
         {sub === "dossiers" && <DossiersTab />}

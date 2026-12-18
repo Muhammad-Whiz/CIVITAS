@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "title": "Law, Police & Public Safety Intelligence",
+    "retrieved": "2026-12-18",
+    "honesty": "An increase in recorded crime is not automatically an increase in actual crime (reporting/registration changes). No private suspect profiles. No tactical police vulnerabilities. Aggregate public-interest framing only.",
+    "sources": [
+      "UK Home Office Country policy note (sufficiency of protection, Pakistan): KP Police numbered ~70,000; 1,696 suspect deaths in police encounters recorded nationally in 2025 [retrieved 2026-12-18, grade B]",
+      "HRCP State of Human Rights in 2024 — crime statistics table for KP (murder, robbery, kidnapping etc. with victim splits) [identified; table extraction pending, grade A once parsed]",
+      "PIPS 2024 annual security assessment: 521 militant attacks nationally (+23% YoY), 852 deaths [grade B]",
+      "CRSS 2024: KP carried ~71% of 2024 violence deaths [grade B]"
+    ]
+  },
+  "kp": {
+    "policeStrength": { "value": 70000, "grade": "B", "source": "UK Home Office country note citing KP police figures", "note": "Approximate sanctioned/actual strength; exact split pending KP police annual report." },
+    "crimeTable2024": { "status": "identified-not-extracted", "source": "HRCP 'State of Human Rights in 2024' Table 1 (KP crime statistics, registered cases with female/male/trans/minor victim splits)", "note": "Recorded as pending to avoid transcription errors." },
+    "structure": ["Police stations per district (registry pending)", "Jurisdictions", "Traffic police", "Rescue 1122 emergency service"]
+  },
+  "securityContext": {
+    "aggregate2024": {
+      "nationalAttacks": 521,
+      "nationalDeaths": 852,
+      "kpShareOfViolenceDeaths": "~71%",
+      "grade": "B",
+      "note": "Concentrated in southern districts (Kurram, Waziristans, Bannu, Lakki); mountain tourist corridors comparatively safer. Civilian-protection framing."
+    },
+    "rule": "Recorded security incidents change reporting patterns for ordinary crime; comparisons across years must note this."
+  },
+  "courts": {
+    "status": "pending ingestion",
+    "unknowns": ["District caseloads", "Case disposal rates", "Judicial delays"]
+  },
+  "roadSafety": {
+    "status": "pending",
+    "unknowns": ["Accident counts by corridor (KKH, Swat Motorway, Lowari)"]
+  }
+}
