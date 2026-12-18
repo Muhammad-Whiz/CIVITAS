@@ -1,1 +1,4566 @@
-{"type":"FeatureCollection","source":"Wikidata SPARQL P625 + PBS 2023 + cycle-2 tehsil/village expansion (retrieved 2026-12-18); mapped to districts via HDX COD-AB","features":[{"type":"Feature","properties":{"name":"Peshawar","type":"city","region":"KP","district":"Peshawar","population":1905975,"populationYear":"2023","confidence":"high"},"geometry":{"type":"Point","coordinates":[71.5675,34.014444444]}},{"type":"Feature","properties":{"name":"Parachinar","type":"city","region":"KP","district":"Kurram","population":700000,"populationYear":"2020","confidence":"medium"},"geometry":{"type":"Point","coordinates":[70.1008,33.8992]}},{"type":"Feature","properties":{"name":"Kabal","type":"city","region":"KP","district":"Swat","population":420374,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[72.2833,34.7833]}},{"type":"Feature","properties":{"name":"Mardan","type":"city","region":"KP","district":"Mardan","population":368302,"populationYear":"2023","confidence":"high"},"geometry":{"type":"Point","coordinates":[72.044722222,34.195833333]}},{"type":"Feature","properties":{"name":"Mingora","type":"city","region":"KP","district":"Swat","population":361112,"populationYear":"2023","confidence":"high"},"geometry":{"type":"Point","coordinates":[72.36,34.771666666]}},{"type":"Feature","properties":{"name":"Kohat","type":"city","region":"KP","district":"Kohat","population":235880,"populationYear":"2023","confidence":"high"},"geometry":{"type":"Point","coordinates":[71.439722222,33.59]}},{"type":"Feature","properties":{"name":"Abbottabad","type":"city","region":"KP","district":"Abbottabad","population":234395,"populationYear":"2023","confidence":"high"},"geometry":{"type":"Point","coordinates":[73.216666666,34.15]}},{"type":"Feature","properties":{"name":"Dera Ismail Khan","type":"city","region":"KP","district":"Dera Ismail Khan","population":220575,"populationYear":"2023","confidence":"high"},"geometry":{"type":"Point","coordinates":[70.916666666,31.816666666]}},{"type":"Feature","properties":{"name":"Swabi","type":"city","region":"KP","district":"Swabi","population":156496,"populationYear":"2023","confidence":"high"},"geometry":{"type":"Point","coordinates":[72.466666666,34.116666666]}},{"type":"Feature","properties":{"name":"Muzaffarabad","type":"city","region":"AJK","district":"Muzaffarabad","population":149913,"populationYear":"2020","confidence":"medium"},"geometry":{"type":"Point","coordinates":[73.4711,34.37]}},{"type":"Feature","properties":{"name":"Ghazi Tehsil","type":"village","region":"KP","district":"Haripur","population":145367,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[72.65,34]}},{"type":"Feature","properties":{"name":"Nowshera","type":"city","region":"KP","district":"Nowshera","population":122953,"populationYear":"2023","confidence":"high"},"geometry":{"type":"Point","coordinates":[71.974722222,34.015277777]}},{"type":"Feature","properties":{"name":"Charsadda","type":"city","region":"KP","district":"Charsadda","population":120170,"populationYear":"2023","confidence":"high"},"geometry":{"type":"Point","coordinates":[71.730833333,34.145277777]}},{"type":"Feature","properties":{"name":"Gilgit","type":"city","region":"GB","district":"Gilgit","population":"pending verification","populationYear":"2023","confidence":"-"},"geometry":{"type":"Point","coordinates":[74.314444444,35.920833333]}},{"type":"Feature","properties":{"name":"Pattan Tehsil","type":"town","region":"KP","district":"Lower Kohistan","population":202933,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[73.0033,35.1167]}},{"type":"Feature","properties":{"name":"Ghoriwala","type":"city","region":"KP","district":"Bannu","population":154773,"populationYear":"2020","confidence":"medium"},"geometry":{"type":"Point","coordinates":[70.7278,32.9056]}},{"type":"Feature","properties":{"name":"Mirpur","type":"city","region":"AJK","district":"Mirpur","population":124352,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[73.7485,33.149]}},{"type":"Feature","properties":{"name":"Barikot","type":"town","region":"KP","district":"Swat","population":115045,"populationYear":"2023","confidence":"medium"},"geometry":{"type":"Point","coordinates":[72.2217,34.6739]}},{"type":"Feature","properties":{"name":"Skardu","type":"city","region":"GB","district":"Skardu","population":112996,"populationYear":"2021","confidence":"medium"},"geometry":{"type":"Point","coordinates":[75.6167,35.3]}},{"type":"Feature","properties":{"name":"Bahrain","type":"town","region":"KP","district":"Swat","population":102253,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[72.5483,35.2078]}},{"type":"Feature","properties":{"name":"Shabqadar","type":"town","region":"KP","district":"Charsadda","population":79029,"populationYear":"2010","confidence":"medium"},"geometry":{"type":"Point","coordinates":[71.5552,34.2139]}},{"type":"Feature","properties":{"name":"Mansehra","type":"city","region":"KP","district":"Mansehra","population":69085,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[73.2,34.3333]}},{"type":"Feature","properties":{"name":"Saidu Sharif","type":"city","region":"KP","district":"Swat","population":65000,"populationYear":"2020","confidence":"medium"},"geometry":{"type":"Point","coordinates":[72.3572,34.75]}},{"type":"Feature","properties":{"name":"Bannu","type":"city","region":"KP","district":"Bannu","population":62191,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[70.6056,32.9889]}},{"type":"Feature","properties":{"name":"Timergara","type":"city","region":"KP","district":"Lower Dir","population":58050,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[71.8408,34.8281]}},{"type":"Feature","properties":{"name":"Batkhela","type":"village","region":"KP","district":"Malakand","population":50688,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[71.97,34.62]}},{"type":"Feature","properties":{"name":"Haripur","type":"city","region":"KP","district":"Haripur","population":49318,"populationYear":"2010","confidence":"medium"},"geometry":{"type":"Point","coordinates":[72.9333,33.9942]}},{"type":"Feature","properties":{"name":"Tank","type":"city","region":"KP","district":"Tank","population":44996,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[70.3833,32.2167]}},{"type":"Feature","properties":{"name":"Hangu","type":"town","region":"KP","district":"Hangu","population":39766,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[71.0572,33.5281]}},{"type":"Feature","properties":{"name":"Risalpur","type":"city","region":"KP","district":"Nowshera","population":36653,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[71.9989,34.0049]}},{"type":"Feature","properties":{"name":"Karak","type":"city","region":"KP","district":"Karak","population":35844,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[71.0833,33.1167]}},{"type":"Feature","properties":{"name":"Chitral","type":"town","region":"KP","district":"Lower Chitral","population":31100,"populationYear":null,"confidence":"medium"},"geometry":{"type":"Point","coordinates":[71.7889,35.8511]}},{"type":"Feature","properties":{"name":"Battagram","type":"city","region":"KP","district":"Battagram","population":27083,"populationYear":"2020","confidence":"medium"},"geometry":{"type":"Point","coordinates":[73.0263,34.6796]}},{"type":"Feature","properties":{"name":"Danyor","type":"town","region":"GB","district":"Gilgit","population":25000,"populationYear":"1998","confidence":"medium"},"geometry":{"type":"Point","coordinates":[74.3783,35.9206]}},{"type":"Feature","properties":{"name":"Kulachi","type":"city","region":"KP","district":"Dera Ismail Khan","population":24738,"populationYear":"2017","confidence":"medium"},"geometry":{"type":"Point","coordinates":[70.4592,31.9286]}},{"type":"Feature","properties":{"name":"Kotli","type":"town","region":"AJK","district":"Kotli","population":21462,"populationYear":"2015","confidence":"medium"},"geometry":{"type":"Point","coordinates":[73.9019,33.5156]}},{"type":"Feature","properties":{"name":"Akora Khattak","type":"town","region":"KP","district":"Nowshera","population":20157,"populationYear":"2010","confidence":"medium"},"geometry":{"type":"Point","coordinates":[72.145,33.9925]}},{"type":"Feature","properties":{"name":"Dinpur","type":"town","region":"KP","district":"Dera Ismail Khan","population":15000,"populationYear":null,"confidence":"medium"},"geometry":{"type":"Point","coordinates":[70.8794,31.8265]}},{"type":"Feature","properties":{"name":"Dagai, Buner","type":"village","region":"KP","district":"Buner","population":12506,"populationYear":null,"confidence":"medium"},"geometry":{"type":"Point","coordinates":[72.5048,34.1903]}},{"type":"Feature","properties":{"name":"Miranshah","type":"city","region":"KP","district":"North Waziristan","population":4131,"populationYear":"2020","confidence":"medium"},"geometry":{"type":"Point","coordinates":[70.0667,33]}},{"type":"Feature","properties":{"name":"Arundu","type":"town","region":"KP","district":"Lower Chitral","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.55,35.31]}},{"type":"Feature","properties":{"name":"Abbaspur","type":"town","region":"AJK","district":"Poonch (AJK)","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.9778,33.8139]}},{"type":"Feature","properties":{"name":"Sust","type":"city","region":"GB","district":"Hunza","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.821,36.69]}},{"type":"Feature","properties":{"name":"Sadda","type":"town","region":"KP","district":"Kurram","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.3308,33.705]}},{"type":"Feature","properties":{"name":"Dir","type":"town","region":"KP","district":"Upper Dir","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.8756,35.2058]}},{"type":"Feature","properties":{"name":"Badrashi","type":"town","region":"KP","district":"Nowshera","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.025,33.9886]}},{"type":"Feature","properties":{"name":"Nagarkhas","type":"town","region":"GB","district":"Nagar","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.7167,36.2761]}},{"type":"Feature","properties":{"name":"Forward Kahuta","type":"town","region":"AJK","district":"Haveli","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.1042,33.8839]}},{"type":"Feature","properties":{"name":"Astore","type":"town","region":"GB","district":"Astore","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.8572,35.3575]}},{"type":"Feature","properties":{"name":"Jamrud","type":"town","region":"KP","district":"Peshawar","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.3833,34]}},{"type":"Feature","properties":{"name":"Wana","type":"town","region":"KP","district":"Lower South Waziristan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[69.5889,32.305]}},{"type":"Feature","properties":{"name":"Karimabad","type":"town","region":"GB","district":"Hunza","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.6611,36.3278]}},{"type":"Feature","properties":{"name":"Athmuqam","type":"town","region":"AJK","district":"Neelum","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.9128,34.5883]}},{"type":"Feature","properties":{"name":"Bhimber","type":"town","region":"AJK","district":"Bhimber","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.0758,32.975]}},{"type":"Feature","properties":{"name":"Torkham","type":"city","region":"KP","district":"Khyber","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.1019,34.1211]}},{"type":"Feature","properties":{"name":"Aliabad","type":"town","region":"GB","district":"Hunza","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.6178,36.3078]}},{"type":"Feature","properties":{"name":"Datta Khel","type":"town","region":"KP","district":"North Waziristan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[69.7489,32.9053]}},{"type":"Feature","properties":{"name":"Shogran","type":"town","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.4667,34.6333]}},{"type":"Feature","properties":{"name":"Oghi","type":"town","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.0142,34.4983]}},{"type":"Feature","properties":{"name":"Nasirabad","type":"town","region":"GB","district":"Hunza","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.525,36.2647]}},{"type":"Feature","properties":{"name":"Baffa","type":"town","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.2203,34.4375]}},{"type":"Feature","properties":{"name":"Nawanshehr","type":"town","region":"KP","district":"Abbottabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.2667,34.1667]}},{"type":"Feature","properties":{"name":"Khaplu","type":"town","region":"GB","district":"Ghanche","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[76.3447,35.1636]}},{"type":"Feature","properties":{"name":"Abazai","type":"town","region":"KP","district":"Charsadda","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.5931,34.3186]}},{"type":"Feature","properties":{"name":"Amb","type":"town","region":"AJK","district":"Mirpur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.6463,33.3435]}},{"type":"Feature","properties":{"name":"Nisatta","type":"town","region":"KP","district":"Charsadda","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.7964,34.1022]}},{"type":"Feature","properties":{"name":"Juglot","type":"town","region":"GB","district":"Gilgit","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.6289,35.6869]}},{"type":"Feature","properties":{"name":"Hashtnagar","type":"town","region":"KP","district":"Charsadda","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.7148,34.2165]}},{"type":"Feature","properties":{"name":"Abdul Khel","type":"town","region":"KP","district":"Lakki Marwat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.9136,32.3997]}},{"type":"Feature","properties":{"name":"Qayyumabad","type":"town","region":"KP","district":"Buner","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.4833,34.4833]}},{"type":"Feature","properties":{"name":"Hajiabad","type":"town","region":"KP","district":"Mardan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.926,34.403]}},{"type":"Feature","properties":{"name":"Razmak","type":"town","region":"KP","district":"North Waziristan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[69.83,32.6897]}},{"type":"Feature","properties":{"name":"Lahor","type":"town","region":"KP","district":"Swabi","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.3656,34.0485]}},{"type":"Feature","properties":{"name":"Battagram","type":"town","region":"KP","district":"Charsadda","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.6264,34.2199]}},{"type":"Feature","properties":{"name":"Khanaspur","type":"town","region":"KP","district":"Abbottabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.4167,34.0167]}},{"type":"Feature","properties":{"name":"Dallan","type":"town","region":"KP","district":"Hangu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.6464,33.3583]}},{"type":"Feature","properties":{"name":"Matta","type":"town","region":"KP","district":"Swat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.4142,34.9336]}},{"type":"Feature","properties":{"name":"Khaar","type":"city","region":"KP","district":"Bajaur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.5167,34.7333]}},{"type":"Feature","properties":{"name":"Darra Adam Khel","type":"town","region":"KP","district":"Kohat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.5197,33.6835]}},{"type":"Feature","properties":{"name":"Kaghan","type":"town","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.5242,34.7803]}},{"type":"Feature","properties":{"name":"Gabral","type":"town","region":"KP","district":"Swat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.4167,35.5167]}},{"type":"Feature","properties":{"name":"Khanpur","type":"town","region":"KP","district":"Haripur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.9111,33.8044]}},{"type":"Feature","properties":{"name":"Sakwar","type":"town","region":"GB","district":"Gilgit","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.3833,35.8833]}},{"type":"Feature","properties":{"name":"Gahkuch","type":"town","region":"GB","district":"Ghizer","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.7667,36.1736]}},{"type":"Feature","properties":{"name":"Pabbi","type":"town","region":"KP","district":"Nowshera","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.7975,34.01]}},{"type":"Feature","properties":{"name":"Ghalanai","type":"town","region":"KP","district":"Mohmand","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.3983,34.3242]}},{"type":"Feature","properties":{"name":"Kohala","type":"town","region":"KP","district":"Abbottabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.4968,34.0919]}},{"type":"Feature","properties":{"name":"Charbagh","type":"town","region":"KP","district":"Swat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.4417,34.8333]}},{"type":"Feature","properties":{"name":"Sikandarabad","type":"town","region":"GB","district":"Nagar","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.3752,36.2426]}},{"type":"Feature","properties":{"name":"Garhi Dopatta","type":"town","region":"AJK","district":"Muzaffarabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.6154,34.2256]}},{"type":"Feature","properties":{"name":"Landi Kotal","type":"town","region":"KP","district":"Khyber","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.1456,34.1011]}},{"type":"Feature","properties":{"name":"Hattian Bala","type":"town","region":"AJK","district":"Hattian Bala","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.7432,34.1691]}},{"type":"Feature","properties":{"name":"Arang Kel","type":"town","region":"AJK","district":"Neelum","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.3492,34.8083]}},{"type":"Feature","properties":{"name":"Dasu","type":"town","region":"KP","district":"Upper Kohistan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.2233,35.2711]}},{"type":"Feature","properties":{"name":"Shinkiari","type":"town","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.2708,34.4708]}},{"type":"Feature","properties":{"name":"Shigar","type":"town","region":"GB","district":"Shigar","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[75.7389,35.4236]}},{"type":"Feature","properties":{"name":"Jandola","type":"town","region":"KP","district":"Tank","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.1144,32.3331]}},{"type":"Feature","properties":{"name":"Chakdara","type":"town","region":"KP","district":"Lower Dir","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.0311,34.6617]}},{"type":"Feature","properties":{"name":"Maini","type":"town","region":"KP","district":"Swabi","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.6075,34.1178]}},{"type":"Feature","properties":{"name":"Shergarh","type":"town","region":"KP","district":"Mardan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.8989,34.3902]}},{"type":"Feature","properties":{"name":"Thandiani","type":"town","region":"KP","district":"Abbottabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.35,34.2333]}},{"type":"Feature","properties":{"name":"Garhi Habibullah","type":"town","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.3833,34.4]}},{"type":"Feature","properties":{"name":"Shewa Adda","type":"town","region":"KP","district":"Swabi","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.3225,34.2117]}},{"type":"Feature","properties":{"name":"Sharda","type":"town","region":"AJK","district":"Neelum","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.1886,34.7931]}},{"type":"Feature","properties":{"name":"Chikkar","type":"town","region":"AJK","district":"Hattian Bala","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.6755,34.1489]}},{"type":"Feature","properties":{"name":"Doaba","type":"town","region":"KP","district":"Hangu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.7364,33.4236]}},{"type":"Feature","properties":{"name":"Besham","type":"town","region":"KP","district":"Shangla","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.8758,34.9239]}},{"type":"Feature","properties":{"name":"Gulpur","type":"town","region":"AJK","district":"Kotli","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.8572,33.4361]}},{"type":"Feature","properties":{"name":"Dunga Gali","type":"town","region":"KP","district":"Abbottabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.4075,34.0522]}},{"type":"Feature","properties":{"name":"Dassu","type":"town","region":"GB","district":"Shigar","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[75.5167,35.7167]}},{"type":"Feature","properties":{"name":"Mir Ali","type":"town","region":"KP","district":"North Waziristan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.2767,32.97]}},{"type":"Feature","properties":{"name":"Patikka","type":"town","region":"AJK","district":"Muzaffarabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.5536,34.4519]}},{"type":"Feature","properties":{"name":"Ghazi","type":"town","region":"KP","district":"Haripur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.651,34.0179]}},{"type":"Feature","properties":{"name":"Pashto","type":"town","region":"KP","district":"Bajaur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.5167,34.75]}},{"type":"Feature","properties":{"name":"Miandam","type":"town","region":"KP","district":"Swat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.5608,35.0533]}},{"type":"Feature","properties":{"name":"Thal","type":"town","region":"KP","district":"Hangu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.5475,33.3644]}},{"type":"Feature","properties":{"name":"Bagh","type":"town","region":"AJK","district":"Bagh","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.7747,33.9803]}},{"type":"Feature","properties":{"name":"Gulmit","type":"town","region":"GB","district":"Hunza","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.865,36.385]}},{"type":"Feature","properties":{"name":"Sarai Saleh","type":"town","region":"KP","district":"Haripur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.9822,33.9872]}},{"type":"Feature","properties":{"name":"Drazanda","type":"town","region":"KP","district":"Dera Ismail Khan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.1352,31.7069]}},{"type":"Feature","properties":{"name":"Drosh","type":"town","region":"KP","district":"Lower Chitral","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.797,35.563]}},{"type":"Feature","properties":{"name":"Balakot","type":"town","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.3514,34.5506]}},{"type":"Feature","properties":{"name":"Domel","type":"town","region":"KP","district":"Bannu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.7728,33.0281]}},{"type":"Feature","properties":{"name":"Tarar Khel","type":"town","region":"AJK","district":"Sudhnoti","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.7883,33.7621]}},{"type":"Feature","properties":{"name":"Ghori","type":"town","region":"AJK","district":"Muzaffarabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.5,34.45]}},{"type":"Feature","properties":{"name":"Madyan","type":"town","region":"KP","district":"Swat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.5361,35.14]}},{"type":"Feature","properties":{"name":"Kalam","type":"town","region":"KP","district":"Swat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.5878,35.4789]}},{"type":"Feature","properties":{"name":"Utmanzai, Charsadda","type":"town","region":"KP","district":"Mohmand","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.45,34.22]}},{"type":"Feature","properties":{"name":"Jehangira Road","type":"town","region":"KP","district":"Nowshera","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.1972,33.9592]}},{"type":"Feature","properties":{"name":"Malana","type":"town","region":"KP","district":"Dera Ismail Khan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.8639,31.7422]}},{"type":"Feature","properties":{"name":"Lassan Nawab Sahib","type":"town","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.9744,34.2741]}},{"type":"Feature","properties":{"name":"Chilas","type":"city","region":"GB","district":"Diamer","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.0967,35.4206]}},{"type":"Feature","properties":{"name":"Khawazakhela","type":"town","region":"KP","district":"Swat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.4672,34.9375]}},{"type":"Feature","properties":{"name":"Awan Patti","type":"town","region":"AJK","district":"Muzaffarabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.66,34.25]}},{"type":"Feature","properties":{"name":"Makhad","type":"town","region":"KP","district":"Kohat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.7333,33.1333]}},{"type":"Feature","properties":{"name":"Hajira","type":"town","region":"AJK","district":"Poonch (AJK)","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.8961,33.7717]}},{"type":"Feature","properties":{"name":"Konodas","type":"town","region":"GB","district":"Gilgit","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.3314,35.9264]}},{"type":"Feature","properties":{"name":"Barigo Miankheel","type":"town","region":"KP","district":"Upper Kohistan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.949,35.454]}},{"type":"Feature","properties":{"name":"Judba","type":"town","region":"KP","district":"Torghar","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.7882,34.6136]}},{"type":"Feature","properties":{"name":"Dadyal","type":"city","region":"AJK","district":"Mirpur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.6919,33.3439]}},{"type":"Feature","properties":{"name":"Rom Kili","type":"town","region":"KP","district":"Upper Chitral","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.3247,36.3319]}},{"type":"Feature","properties":{"name":"Karbogha Sharif","type":"town","region":"KP","district":"Hangu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.7708,33.3544]}},{"type":"Feature","properties":{"name":"Alpuri","type":"city","region":"KP","district":"Shangla","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.6326,34.9204]}},{"type":"Feature","properties":{"name":"Angoor Adda","type":"city","region":"KP","district":"Lower South Waziristan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[69.2825,32.5156]}},{"type":"Feature","properties":{"name":"Teer","type":"town","region":"KP","district":"Haripur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.0081,34.0869]}},{"type":"Feature","properties":{"name":"Komila","type":"town","region":"KP","district":"Upper Kohistan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.2183,35.2606]}},{"type":"Feature","properties":{"name":"Khairabad","type":"town","region":"KP","district":"Nowshera","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.2247,33.8986]}},{"type":"Feature","properties":{"name":"Pashat","type":"town","region":"KP","district":"Bajaur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.5333,34.8667]}},{"type":"Feature","properties":{"name":"Alexandria of Hyphases","type":"city","region":"KP","district":"Dera Ismail Khan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.0217,32.1506]}},{"type":"Feature","properties":{"name":"Kallurkot","type":"city","region":"KP","district":"Lakki Marwat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.1072,32.7867]}},{"type":"Feature","properties":{"name":"Pattan","type":"town","region":"KP","district":"Lower Kohistan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.0053,35.1106]}},{"type":"Feature","properties":{"name":"Dambudas","type":"city","region":"GB","district":"Roundu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[75.3475,35.5508]}},{"type":"Feature","properties":{"name":"Naran","type":"town","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.6492,34.9078]}},{"type":"Feature","properties":{"name":"Mankial","type":"city","region":"KP","district":"Swat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.6131,35.3275]}},{"type":"Feature","properties":{"name":"Thalichi","type":"town","region":"GB","district":"Diamer","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.6134,35.5785]}},{"type":"Feature","properties":{"name":"Barmang","type":"town","region":"AJK","district":"Poonch (AJK)","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.8333,33.85]}},{"type":"Feature","properties":{"name":"Shirani","type":"town","region":"KP","district":"North Waziristan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[69.6406,32.8908]}},{"type":"Feature","properties":{"name":"Ajmera","type":"town","region":"KP","district":"Battagram","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.0194,34.6722]}},{"type":"Feature","properties":{"name":"Madaklasht","type":"town","region":"KP","district":"Lower Chitral","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.0312,35.7737]}},{"type":"Feature","properties":{"name":"Bakot","type":"town","region":"KP","district":"Abbottabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.4858,34.0942]}},{"type":"Feature","properties":{"name":"Rahimabad","type":"town","region":"GB","district":"Gilgit","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.2977,36.1228]}},{"type":"Feature","properties":{"name":"Nagar-I Tehsil","type":"tehsil","region":"GB","district":"Nagar","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.72,36.28]}},{"type":"Feature","properties":{"name":"Baka Khel Tehsil","type":"tehsil","region":"KP","district":"Bannu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.505,32.9553]}},{"type":"Feature","properties":{"name":"Samahni Tehsil","type":"tehsil","region":"AJK","district":"Bhimber","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.1347,33.0886]}},{"type":"Feature","properties":{"name":"Nagar-II Tehsil","type":"tehsil","region":"GB","district":"Nagar","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.38,36.24]}},{"type":"Feature","properties":{"name":"Miryan Tehsil","type":"tehsil","region":"KP","district":"Bannu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.5593,32.9042]}},{"type":"Feature","properties":{"name":"Athmuqam Tehsil","type":"tehsil","region":"AJK","district":"Neelum","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.9097,34.5875]}},{"type":"Feature","properties":{"name":"Ghazni Khel Tehsil","type":"tehsil","region":"KP","district":"Lakki Marwat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.7394,32.5583]}},{"type":"Feature","properties":{"name":"Kabal Tehsil","type":"tehsil","region":"KP","district":"Swat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.2766,34.8711]}},{"type":"Feature","properties":{"name":"Kakki Tehsil","type":"tehsil","region":"KP","district":"Bannu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.6617,32.8657]}},{"type":"Feature","properties":{"name":"Dadyal Tehsil","type":"tehsil","region":"AJK","district":"Mirpur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.674,33.355]}},{"type":"Feature","properties":{"name":"Bar Chamarkand Tehsil","type":"tehsil","region":"KP","district":"Bajaur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.2026,34.7287]}},{"type":"Feature","properties":{"name":"Sharda Tehsil","type":"tehsil","region":"AJK","district":"Neelum","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.1925,34.7942]}},{"type":"Feature","properties":{"name":"Tanawal Tehsil","type":"tehsil","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.0226,34.3086]}},{"type":"Feature","properties":{"name":"Salarzai Tehsil","type":"tehsil","region":"KP","district":"Bajaur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.571,34.7655]}},{"type":"Feature","properties":{"name":"Daraban Tehsil","type":"tehsil","region":"KP","district":"Dera Ismail Khan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.3364,31.7342]}},{"type":"Feature","properties":{"name":"Balakot Tehsil","type":"tehsil","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.6667,34.8833]}},{"type":"Feature","properties":{"name":"Chakesar Tehsil","type":"tehsil","region":"KP","district":"Shangla","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.7789,34.6686]}},{"type":"Feature","properties":{"name":"Bisham Tehsil","type":"tehsil","region":"KP","district":"Shangla","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.8944,34.8797]}},{"type":"Feature","properties":{"name":"Baffa Pakhal Tehsil","type":"tehsil","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.2167,34.4417]}},{"type":"Feature","properties":{"name":"Serwekai Subdivision","type":"tehsil","region":"KP","district":"Upper South Waziristan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[69.8836,32.2589]}},{"type":"Feature","properties":{"name":"Thall Tehsil","type":"tehsil","region":"KP","district":"Hangu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.5528,33.375]}},{"type":"Feature","properties":{"name":"Havelian Tehsil","type":"tehsil","region":"KP","district":"Abbottabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.1167,33.9333]}},{"type":"Feature","properties":{"name":"Mamund Tehsil","type":"tehsil","region":"KP","district":"Bajaur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.4112,34.7948]}},{"type":"Feature","properties":{"name":"Mastuj Tehsil","type":"tehsil","region":"KP","district":"Upper Chitral","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.31,36.17]}},{"type":"Feature","properties":{"name":"Barikot Tehsil","type":"tehsil","region":"KP","district":"Swat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.2233,34.6778]}},{"type":"Feature","properties":{"name":"Lower Kurram Tehsil","type":"tehsil","region":"KP","district":"Kurram","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.29,33.56]}},{"type":"Feature","properties":{"name":"Gagra Tehsil","type":"tehsil","region":"KP","district":"Buner","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.5386,34.4751]}},{"type":"Feature","properties":{"name":"Shabqadar Tehsil","type":"tehsil","region":"KP","district":"Charsadda","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.5833,34.2054]}},{"type":"Feature","properties":{"name":"Alpuri Tehsil","type":"tehsil","region":"KP","district":"Shangla","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.6325,34.9206]}},{"type":"Feature","properties":{"name":"Daggar Tehsil","type":"tehsil","region":"KP","district":"Buner","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.4839,34.5114]}},{"type":"Feature","properties":{"name":"Hangu Tehsil","type":"tehsil","region":"KP","district":"Hangu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.0611,33.5222]}},{"type":"Feature","properties":{"name":"Domel Tehsil","type":"tehsil","region":"KP","district":"Bannu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.7667,33.0222]}},{"type":"Feature","properties":{"name":"Nawagai Tehsil","type":"tehsil","region":"KP","district":"Bajaur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.2937,34.6672]}},{"type":"Feature","properties":{"name":"Wazir Tehsil","type":"tehsil","region":"KP","district":"Bannu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.505,32.9553]}},{"type":"Feature","properties":{"name":"Oghi Tehsil","type":"tehsil","region":"KP","district":"Mansehra","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.0317,34.5055]}},{"type":"Feature","properties":{"name":"Barang Tehsil","type":"tehsil","region":"KP","district":"Bajaur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.6188,34.6225]}},{"type":"Feature","properties":{"name":"Matta Tehsil","type":"tehsil","region":"KP","district":"Swat","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.4075,34.9267]}},{"type":"Feature","properties":{"name":"Allai Tehsil","type":"tehsil","region":"KP","district":"Battagram","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.2067,34.8127]}},{"type":"Feature","properties":{"name":"Palas Tehsil","type":"tehsil","region":"KP","district":"Kolai Palas","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73,35.1]}},{"type":"Feature","properties":{"name":"Battagram Tehsil","type":"tehsil","region":"KP","district":"Battagram","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.0488,34.6758]}},{"type":"Feature","properties":{"name":"Khudu Khel Tehsil","type":"tehsil","region":"KP","district":"Buner","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72.5,34.2]}},{"type":"Feature","properties":{"name":"Upper Kurram Tehsil","type":"tehsil","region":"KP","district":"Kurram","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.0997,33.8697]}},{"type":"Feature","properties":{"name":"Bannu Tehsil","type":"tehsil","region":"KP","district":"Bannu","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.7169,32.9215]}},{"type":"Feature","properties":{"name":"Sharingal Tehsil","type":"tehsil","region":"KP","district":"Upper Dir","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[72,35.2833]}},{"type":"Feature","properties":{"name":"Kulachi Tehsil","type":"tehsil","region":"KP","district":"Dera Ismail Khan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.4694,31.9361]}},{"type":"Feature","properties":{"name":"Paroa Tehsil","type":"tehsil","region":"KP","district":"Dera Ismail Khan","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.7589,31.5569]}},{"type":"Feature","properties":{"name":"Central Kurram Tehsil","type":"tehsil","region":"KP","district":"Kurram","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.48,33.6797]}},{"type":"Feature","properties":{"name":"Utman Khel Subdivision","type":"tehsil","region":"KP","district":"Bajaur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.7023,34.7433]}},{"type":"Feature","properties":{"name":"Gilgit Tehsil","type":"tehsil","region":"GB","district":"Gilgit","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[74.306,35.919]}},{"type":"Feature","properties":{"name":"Khar Bajaur Tehsil","type":"tehsil","region":"KP","district":"Bajaur","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.4952,34.7227]}},{"type":"Feature","properties":{"name":"Abbottabad Tehsil","type":"tehsil","region":"KP","district":"Abbottabad","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[73.2194,34.1558]}},{"type":"Feature","properties":{"name":"Tank Tehsil","type":"tehsil","region":"KP","district":"Tank","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[70.3833,32.2167]}},{"type":"Feature","properties":{"name":"Balambat Tehsil","type":"tehsil","region":"KP","district":"Lower Dir","population":null,"populationYear":null,"confidence":"unknown"},"geometry":{"type":"Point","coordinates":[71.8333,34.8333]}}]}
+{
+ "type": "FeatureCollection",
+ "source": "Wikidata SPARQL P625 + PBS 2023 + cycle-2 tehsil/village expansion (retrieved 2026-12-18); mapped to districts via HDX COD-AB",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Peshawar",
+    "type": "city",
+    "region": "KP",
+    "district": "Peshawar",
+    "population": 1905975,
+    "populationYear": "2023",
+    "confidence": "high"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.5675,
+     34.014444444
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Parachinar",
+    "type": "city",
+    "region": "KP",
+    "district": "Kurram",
+    "population": 700000,
+    "populationYear": "2020",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.1008,
+     33.8992
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kabal",
+    "type": "city",
+    "region": "KP",
+    "district": "Swat",
+    "population": 420374,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.2833,
+     34.7833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mardan",
+    "type": "city",
+    "region": "KP",
+    "district": "Mardan",
+    "population": 368302,
+    "populationYear": "2023",
+    "confidence": "high"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.044722222,
+     34.195833333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mingora",
+    "type": "city",
+    "region": "KP",
+    "district": "Swat",
+    "population": 361112,
+    "populationYear": "2023",
+    "confidence": "high"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.36,
+     34.771666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kohat",
+    "type": "city",
+    "region": "KP",
+    "district": "Kohat",
+    "population": 235880,
+    "populationYear": "2023",
+    "confidence": "high"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.439722222,
+     33.59
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Abbottabad",
+    "type": "city",
+    "region": "KP",
+    "district": "Abbottabad",
+    "population": 234395,
+    "populationYear": "2023",
+    "confidence": "high"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.216666666,
+     34.15
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dera Ismail Khan",
+    "type": "city",
+    "region": "KP",
+    "district": "Dera Ismail Khan",
+    "population": 220575,
+    "populationYear": "2023",
+    "confidence": "high"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.916666666,
+     31.816666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Swabi",
+    "type": "city",
+    "region": "KP",
+    "district": "Swabi",
+    "population": 156496,
+    "populationYear": "2023",
+    "confidence": "high"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.466666666,
+     34.116666666
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Muzaffarabad",
+    "type": "city",
+    "region": "AJK",
+    "district": "Muzaffarabad",
+    "population": 149913,
+    "populationYear": "2020",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.4711,
+     34.37
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ghazi Tehsil",
+    "type": "village",
+    "region": "KP",
+    "district": "Haripur",
+    "population": 145367,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.65,
+     34
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nowshera",
+    "type": "city",
+    "region": "KP",
+    "district": "Nowshera",
+    "population": 122953,
+    "populationYear": "2023",
+    "confidence": "high"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.974722222,
+     34.015277777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Charsadda",
+    "type": "city",
+    "region": "KP",
+    "district": "Charsadda",
+    "population": 120170,
+    "populationYear": "2023",
+    "confidence": "high"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.730833333,
+     34.145277777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gilgit",
+    "type": "city",
+    "region": "GB",
+    "district": "Gilgit",
+    "population": "pending verification",
+    "populationYear": "2023",
+    "confidence": "-"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.314444444,
+     35.920833333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pattan Tehsil",
+    "type": "town",
+    "region": "KP",
+    "district": "Lower Kohistan",
+    "population": 202933,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0033,
+     35.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ghoriwala",
+    "type": "city",
+    "region": "KP",
+    "district": "Bannu",
+    "population": 154773,
+    "populationYear": "2020",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.7278,
+     32.9056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mirpur",
+    "type": "city",
+    "region": "AJK",
+    "district": "Mirpur",
+    "population": 124352,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7485,
+     33.149
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Barikot",
+    "type": "town",
+    "region": "KP",
+    "district": "Swat",
+    "population": 115045,
+    "populationYear": "2023",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.2217,
+     34.6739
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Skardu",
+    "type": "city",
+    "region": "GB",
+    "district": "Skardu",
+    "population": 112996,
+    "populationYear": "2021",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.6167,
+     35.3
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bahrain",
+    "type": "town",
+    "region": "KP",
+    "district": "Swat",
+    "population": 102253,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.5483,
+     35.2078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shabqadar",
+    "type": "town",
+    "region": "KP",
+    "district": "Charsadda",
+    "population": 79029,
+    "populationYear": "2010",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.5552,
+     34.2139
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mansehra",
+    "type": "city",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": 69085,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.2,
+     34.3333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Saidu Sharif",
+    "type": "city",
+    "region": "KP",
+    "district": "Swat",
+    "population": 65000,
+    "populationYear": "2020",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.3572,
+     34.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bannu",
+    "type": "city",
+    "region": "KP",
+    "district": "Bannu",
+    "population": 62191,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.6056,
+     32.9889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Timergara",
+    "type": "city",
+    "region": "KP",
+    "district": "Lower Dir",
+    "population": 58050,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.8408,
+     34.8281
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Batkhela",
+    "type": "village",
+    "region": "KP",
+    "district": "Malakand",
+    "population": 50688,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.97,
+     34.62
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Haripur",
+    "type": "city",
+    "region": "KP",
+    "district": "Haripur",
+    "population": 49318,
+    "populationYear": "2010",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9333,
+     33.9942
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tank",
+    "type": "city",
+    "region": "KP",
+    "district": "Tank",
+    "population": 44996,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.3833,
+     32.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hangu",
+    "type": "town",
+    "region": "KP",
+    "district": "Hangu",
+    "population": 39766,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.0572,
+     33.5281
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Risalpur",
+    "type": "city",
+    "region": "KP",
+    "district": "Nowshera",
+    "population": 36653,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.9989,
+     34.0049
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Karak",
+    "type": "city",
+    "region": "KP",
+    "district": "Karak",
+    "population": 35844,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.0833,
+     33.1167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chitral",
+    "type": "town",
+    "region": "KP",
+    "district": "Lower Chitral",
+    "population": 31100,
+    "populationYear": null,
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.7889,
+     35.8511
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Battagram",
+    "type": "city",
+    "region": "KP",
+    "district": "Battagram",
+    "population": 27083,
+    "populationYear": "2020",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0263,
+     34.6796
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Danyor",
+    "type": "town",
+    "region": "GB",
+    "district": "Gilgit",
+    "population": 25000,
+    "populationYear": "1998",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3783,
+     35.9206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kulachi",
+    "type": "city",
+    "region": "KP",
+    "district": "Dera Ismail Khan",
+    "population": 24738,
+    "populationYear": "2017",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.4592,
+     31.9286
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kotli",
+    "type": "town",
+    "region": "AJK",
+    "district": "Kotli",
+    "population": 21462,
+    "populationYear": "2015",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.9019,
+     33.5156
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Akora Khattak",
+    "type": "town",
+    "region": "KP",
+    "district": "Nowshera",
+    "population": 20157,
+    "populationYear": "2010",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.145,
+     33.9925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dinpur",
+    "type": "town",
+    "region": "KP",
+    "district": "Dera Ismail Khan",
+    "population": 15000,
+    "populationYear": null,
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.8794,
+     31.8265
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dagai, Buner",
+    "type": "village",
+    "region": "KP",
+    "district": "Buner",
+    "population": 12506,
+    "populationYear": null,
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.5048,
+     34.1903
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Miranshah",
+    "type": "city",
+    "region": "KP",
+    "district": "North Waziristan",
+    "population": 4131,
+    "populationYear": "2020",
+    "confidence": "medium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.0667,
+     33
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Arundu",
+    "type": "town",
+    "region": "KP",
+    "district": "Lower Chitral",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.55,
+     35.31
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Abbaspur",
+    "type": "town",
+    "region": "AJK",
+    "district": "Poonch (AJK)",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.9778,
+     33.8139
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sust",
+    "type": "city",
+    "region": "GB",
+    "district": "Hunza",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.821,
+     36.69
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sadda",
+    "type": "town",
+    "region": "KP",
+    "district": "Kurram",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.3308,
+     33.705
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dir",
+    "type": "town",
+    "region": "KP",
+    "district": "Upper Dir",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.8756,
+     35.2058
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Badrashi",
+    "type": "town",
+    "region": "KP",
+    "district": "Nowshera",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.025,
+     33.9886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nagarkhas",
+    "type": "town",
+    "region": "GB",
+    "district": "Nagar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.7167,
+     36.2761
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Forward Kahuta",
+    "type": "town",
+    "region": "AJK",
+    "district": "Haveli",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1042,
+     33.8839
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Astore",
+    "type": "town",
+    "region": "GB",
+    "district": "Astore",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.8572,
+     35.3575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jamrud",
+    "type": "town",
+    "region": "KP",
+    "district": "Peshawar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.3833,
+     34
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Wana",
+    "type": "town",
+    "region": "KP",
+    "district": "Lower South Waziristan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.5889,
+     32.305
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Karimabad",
+    "type": "town",
+    "region": "GB",
+    "district": "Hunza",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.6611,
+     36.3278
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Athmuqam",
+    "type": "town",
+    "region": "AJK",
+    "district": "Neelum",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.9128,
+     34.5883
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bhimber",
+    "type": "town",
+    "region": "AJK",
+    "district": "Bhimber",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.0758,
+     32.975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Torkham",
+    "type": "city",
+    "region": "KP",
+    "district": "Khyber",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.1019,
+     34.1211
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Aliabad",
+    "type": "town",
+    "region": "GB",
+    "district": "Hunza",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.6178,
+     36.3078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Datta Khel",
+    "type": "town",
+    "region": "KP",
+    "district": "North Waziristan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.7489,
+     32.9053
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shogran",
+    "type": "town",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.4667,
+     34.6333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Oghi",
+    "type": "town",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0142,
+     34.4983
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nasirabad",
+    "type": "town",
+    "region": "GB",
+    "district": "Hunza",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.525,
+     36.2647
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Baffa",
+    "type": "town",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.2203,
+     34.4375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nawanshehr",
+    "type": "town",
+    "region": "KP",
+    "district": "Abbottabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.2667,
+     34.1667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khaplu",
+    "type": "town",
+    "region": "GB",
+    "district": "Ghanche",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.3447,
+     35.1636
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Abazai",
+    "type": "town",
+    "region": "KP",
+    "district": "Charsadda",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.5931,
+     34.3186
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Amb",
+    "type": "town",
+    "region": "AJK",
+    "district": "Mirpur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.6463,
+     33.3435
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nisatta",
+    "type": "town",
+    "region": "KP",
+    "district": "Charsadda",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.7964,
+     34.1022
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Juglot",
+    "type": "town",
+    "region": "GB",
+    "district": "Gilgit",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.6289,
+     35.6869
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hashtnagar",
+    "type": "town",
+    "region": "KP",
+    "district": "Charsadda",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.7148,
+     34.2165
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Abdul Khel",
+    "type": "town",
+    "region": "KP",
+    "district": "Lakki Marwat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.9136,
+     32.3997
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Qayyumabad",
+    "type": "town",
+    "region": "KP",
+    "district": "Buner",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.4833,
+     34.4833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hajiabad",
+    "type": "town",
+    "region": "KP",
+    "district": "Mardan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.926,
+     34.403
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Razmak",
+    "type": "town",
+    "region": "KP",
+    "district": "North Waziristan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.83,
+     32.6897
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lahor",
+    "type": "town",
+    "region": "KP",
+    "district": "Swabi",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.3656,
+     34.0485
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Battagram",
+    "type": "town",
+    "region": "KP",
+    "district": "Charsadda",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.6264,
+     34.2199
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khanaspur",
+    "type": "town",
+    "region": "KP",
+    "district": "Abbottabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.4167,
+     34.0167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dallan",
+    "type": "town",
+    "region": "KP",
+    "district": "Hangu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.6464,
+     33.3583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Matta",
+    "type": "town",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.4142,
+     34.9336
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khaar",
+    "type": "city",
+    "region": "KP",
+    "district": "Bajaur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.5167,
+     34.7333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Darra Adam Khel",
+    "type": "town",
+    "region": "KP",
+    "district": "Kohat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.5197,
+     33.6835
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kaghan",
+    "type": "town",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.5242,
+     34.7803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gabral",
+    "type": "town",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.4167,
+     35.5167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khanpur",
+    "type": "town",
+    "region": "KP",
+    "district": "Haripur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9111,
+     33.8044
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sakwar",
+    "type": "town",
+    "region": "GB",
+    "district": "Gilgit",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3833,
+     35.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gahkuch",
+    "type": "town",
+    "region": "GB",
+    "district": "Ghizer",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7667,
+     36.1736
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pabbi",
+    "type": "town",
+    "region": "KP",
+    "district": "Nowshera",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.7975,
+     34.01
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ghalanai",
+    "type": "town",
+    "region": "KP",
+    "district": "Mohmand",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.3983,
+     34.3242
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kohala",
+    "type": "town",
+    "region": "KP",
+    "district": "Abbottabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.4968,
+     34.0919
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Charbagh",
+    "type": "town",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.4417,
+     34.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sikandarabad",
+    "type": "town",
+    "region": "GB",
+    "district": "Nagar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3752,
+     36.2426
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Garhi Dopatta",
+    "type": "town",
+    "region": "AJK",
+    "district": "Muzaffarabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.6154,
+     34.2256
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Landi Kotal",
+    "type": "town",
+    "region": "KP",
+    "district": "Khyber",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.1456,
+     34.1011
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hattian Bala",
+    "type": "town",
+    "region": "AJK",
+    "district": "Hattian Bala",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7432,
+     34.1691
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Arang Kel",
+    "type": "town",
+    "region": "AJK",
+    "district": "Neelum",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3492,
+     34.8083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dasu",
+    "type": "town",
+    "region": "KP",
+    "district": "Upper Kohistan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.2233,
+     35.2711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shinkiari",
+    "type": "town",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.2708,
+     34.4708
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shigar",
+    "type": "town",
+    "region": "GB",
+    "district": "Shigar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.7389,
+     35.4236
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jandola",
+    "type": "town",
+    "region": "KP",
+    "district": "Tank",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.1144,
+     32.3331
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chakdara",
+    "type": "town",
+    "region": "KP",
+    "district": "Lower Dir",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.0311,
+     34.6617
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Maini",
+    "type": "town",
+    "region": "KP",
+    "district": "Swabi",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.6075,
+     34.1178
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shergarh",
+    "type": "town",
+    "region": "KP",
+    "district": "Mardan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.8989,
+     34.3902
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Thandiani",
+    "type": "town",
+    "region": "KP",
+    "district": "Abbottabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.35,
+     34.2333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Garhi Habibullah",
+    "type": "town",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3833,
+     34.4
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shewa Adda",
+    "type": "town",
+    "region": "KP",
+    "district": "Swabi",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.3225,
+     34.2117
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sharda",
+    "type": "town",
+    "region": "AJK",
+    "district": "Neelum",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1886,
+     34.7931
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chikkar",
+    "type": "town",
+    "region": "AJK",
+    "district": "Hattian Bala",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.6755,
+     34.1489
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Doaba",
+    "type": "town",
+    "region": "KP",
+    "district": "Hangu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.7364,
+     33.4236
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Besham",
+    "type": "town",
+    "region": "KP",
+    "district": "Shangla",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8758,
+     34.9239
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gulpur",
+    "type": "town",
+    "region": "AJK",
+    "district": "Kotli",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8572,
+     33.4361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dunga Gali",
+    "type": "town",
+    "region": "KP",
+    "district": "Abbottabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.4075,
+     34.0522
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dassu",
+    "type": "town",
+    "region": "GB",
+    "district": "Shigar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.5167,
+     35.7167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mir Ali",
+    "type": "town",
+    "region": "KP",
+    "district": "North Waziristan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.2767,
+     32.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Patikka",
+    "type": "town",
+    "region": "AJK",
+    "district": "Muzaffarabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.5536,
+     34.4519
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ghazi",
+    "type": "town",
+    "region": "KP",
+    "district": "Haripur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.651,
+     34.0179
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pashto",
+    "type": "town",
+    "region": "KP",
+    "district": "Bajaur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.5167,
+     34.75
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Miandam",
+    "type": "town",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.5608,
+     35.0533
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Thal",
+    "type": "town",
+    "region": "KP",
+    "district": "Hangu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.5475,
+     33.3644
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bagh",
+    "type": "town",
+    "region": "AJK",
+    "district": "Bagh",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7747,
+     33.9803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gulmit",
+    "type": "town",
+    "region": "GB",
+    "district": "Hunza",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.865,
+     36.385
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sarai Saleh",
+    "type": "town",
+    "region": "KP",
+    "district": "Haripur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9822,
+     33.9872
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drazanda",
+    "type": "town",
+    "region": "KP",
+    "district": "Dera Ismail Khan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.1352,
+     31.7069
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Drosh",
+    "type": "town",
+    "region": "KP",
+    "district": "Lower Chitral",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.797,
+     35.563
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Balakot",
+    "type": "town",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.3514,
+     34.5506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Domel",
+    "type": "town",
+    "region": "KP",
+    "district": "Bannu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.7728,
+     33.0281
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tarar Khel",
+    "type": "town",
+    "region": "AJK",
+    "district": "Sudhnoti",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7883,
+     33.7621
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ghori",
+    "type": "town",
+    "region": "AJK",
+    "district": "Muzaffarabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.5,
+     34.45
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Madyan",
+    "type": "town",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.5361,
+     35.14
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kalam",
+    "type": "town",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.5878,
+     35.4789
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Utmanzai, Charsadda",
+    "type": "town",
+    "region": "KP",
+    "district": "Mohmand",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.45,
+     34.22
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Jehangira Road",
+    "type": "town",
+    "region": "KP",
+    "district": "Nowshera",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.1972,
+     33.9592
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Malana",
+    "type": "town",
+    "region": "KP",
+    "district": "Dera Ismail Khan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.8639,
+     31.7422
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lassan Nawab Sahib",
+    "type": "town",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.9744,
+     34.2741
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chilas",
+    "type": "city",
+    "region": "GB",
+    "district": "Diamer",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.0967,
+     35.4206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khawazakhela",
+    "type": "town",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.4672,
+     34.9375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Awan Patti",
+    "type": "town",
+    "region": "AJK",
+    "district": "Muzaffarabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.66,
+     34.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Makhad",
+    "type": "town",
+    "region": "KP",
+    "district": "Kohat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.7333,
+     33.1333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hajira",
+    "type": "town",
+    "region": "AJK",
+    "district": "Poonch (AJK)",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8961,
+     33.7717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Konodas",
+    "type": "town",
+    "region": "GB",
+    "district": "Gilgit",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3314,
+     35.9264
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Barigo Miankheel",
+    "type": "town",
+    "region": "KP",
+    "district": "Upper Kohistan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.949,
+     35.454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Judba",
+    "type": "town",
+    "region": "KP",
+    "district": "Torghar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.7882,
+     34.6136
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dadyal",
+    "type": "city",
+    "region": "AJK",
+    "district": "Mirpur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.6919,
+     33.3439
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rom Kili",
+    "type": "town",
+    "region": "KP",
+    "district": "Upper Chitral",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.3247,
+     36.3319
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Karbogha Sharif",
+    "type": "town",
+    "region": "KP",
+    "district": "Hangu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.7708,
+     33.3544
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Alpuri",
+    "type": "city",
+    "region": "KP",
+    "district": "Shangla",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.6326,
+     34.9204
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Angoor Adda",
+    "type": "city",
+    "region": "KP",
+    "district": "Lower South Waziristan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.2825,
+     32.5156
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Teer",
+    "type": "town",
+    "region": "KP",
+    "district": "Haripur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0081,
+     34.0869
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Komila",
+    "type": "town",
+    "region": "KP",
+    "district": "Upper Kohistan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.2183,
+     35.2606
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khairabad",
+    "type": "town",
+    "region": "KP",
+    "district": "Nowshera",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.2247,
+     33.8986
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pashat",
+    "type": "town",
+    "region": "KP",
+    "district": "Bajaur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.5333,
+     34.8667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Alexandria of Hyphases",
+    "type": "city",
+    "region": "KP",
+    "district": "Dera Ismail Khan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.0217,
+     32.1506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kallurkot",
+    "type": "city",
+    "region": "KP",
+    "district": "Lakki Marwat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.1072,
+     32.7867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Pattan",
+    "type": "town",
+    "region": "KP",
+    "district": "Lower Kohistan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0053,
+     35.1106
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dambudas",
+    "type": "city",
+    "region": "GB",
+    "district": "Roundu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.3475,
+     35.5508
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Naran",
+    "type": "town",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.6492,
+     34.9078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mankial",
+    "type": "city",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.6131,
+     35.3275
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Thalichi",
+    "type": "town",
+    "region": "GB",
+    "district": "Diamer",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.6134,
+     35.5785
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Barmang",
+    "type": "town",
+    "region": "AJK",
+    "district": "Poonch (AJK)",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8333,
+     33.85
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shirani",
+    "type": "town",
+    "region": "KP",
+    "district": "North Waziristan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.6406,
+     32.8908
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ajmera",
+    "type": "town",
+    "region": "KP",
+    "district": "Battagram",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0194,
+     34.6722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Madaklasht",
+    "type": "town",
+    "region": "KP",
+    "district": "Lower Chitral",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.0312,
+     35.7737
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bakot",
+    "type": "town",
+    "region": "KP",
+    "district": "Abbottabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.4858,
+     34.0942
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Rahimabad",
+    "type": "town",
+    "region": "GB",
+    "district": "Gilgit",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2977,
+     36.1228
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nagar-I Tehsil",
+    "type": "tehsil",
+    "region": "GB",
+    "district": "Nagar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.72,
+     36.28
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Baka Khel Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bannu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.505,
+     32.9553
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Samahni Tehsil",
+    "type": "tehsil",
+    "region": "AJK",
+    "district": "Bhimber",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1347,
+     33.0886
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nagar-II Tehsil",
+    "type": "tehsil",
+    "region": "GB",
+    "district": "Nagar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.38,
+     36.24
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Miryan Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bannu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.5593,
+     32.9042
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Athmuqam Tehsil",
+    "type": "tehsil",
+    "region": "AJK",
+    "district": "Neelum",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.9097,
+     34.5875
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Ghazni Khel Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Lakki Marwat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.7394,
+     32.5583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kabal Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.2766,
+     34.8711
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kakki Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bannu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.6617,
+     32.8657
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Dadyal Tehsil",
+    "type": "tehsil",
+    "region": "AJK",
+    "district": "Mirpur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.674,
+     33.355
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bar Chamarkand Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bajaur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.2026,
+     34.7287
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sharda Tehsil",
+    "type": "tehsil",
+    "region": "AJK",
+    "district": "Neelum",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.1925,
+     34.7942
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tanawal Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0226,
+     34.3086
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Salarzai Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bajaur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.571,
+     34.7655
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Daraban Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Dera Ismail Khan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.3364,
+     31.7342
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Balakot Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.6667,
+     34.8833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chakesar Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Shangla",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.7789,
+     34.6686
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bisham Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Shangla",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.8944,
+     34.8797
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Baffa Pakhal Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.2167,
+     34.4417
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Serwekai Subdivision",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Upper South Waziristan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.8836,
+     32.2589
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Thall Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Hangu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.5528,
+     33.375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Havelian Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Abbottabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.1167,
+     33.9333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mamund Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bajaur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.4112,
+     34.7948
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mastuj Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Upper Chitral",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.31,
+     36.17
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Barikot Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.2233,
+     34.6778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Lower Kurram Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Kurram",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.29,
+     33.56
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gagra Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Buner",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.5386,
+     34.4751
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Shabqadar Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Charsadda",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.5833,
+     34.2054
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Alpuri Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Shangla",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.6325,
+     34.9206
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Daggar Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Buner",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.4839,
+     34.5114
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Hangu Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Hangu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.0611,
+     33.5222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Domel Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bannu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.7667,
+     33.0222
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Nawagai Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bajaur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.2937,
+     34.6672
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Wazir Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bannu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.505,
+     32.9553
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Oghi Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0317,
+     34.5055
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Barang Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bajaur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.6188,
+     34.6225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Matta Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.4075,
+     34.9267
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Allai Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Battagram",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.2067,
+     34.8127
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Palas Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Kolai Palas",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Battagram Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Battagram",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0488,
+     34.6758
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khudu Khel Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Buner",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.5,
+     34.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Upper Kurram Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Kurram",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.0997,
+     33.8697
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bannu Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bannu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.7169,
+     32.9215
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Sharingal Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Upper Dir",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72,
+     35.2833
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Kulachi Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Dera Ismail Khan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.4694,
+     31.9361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Paroa Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Dera Ismail Khan",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.7589,
+     31.5569
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Central Kurram Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Kurram",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.48,
+     33.6797
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Utman Khel Subdivision",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bajaur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.7023,
+     34.7433
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Gilgit Tehsil",
+    "type": "tehsil",
+    "region": "GB",
+    "district": "Gilgit",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.306,
+     35.919
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Khar Bajaur Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Bajaur",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.4952,
+     34.7227
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Abbottabad Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Abbottabad",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.2194,
+     34.1558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Tank Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Tank",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.3833,
+     32.2167
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Balambat Tehsil",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Lower Dir",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.8333,
+     34.8333
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.36,
+     32.4
+    ]
+   },
+   "properties": {
+    "name": "Tank Subdivision",
+    "type": "tehsil",
+    "region": "KP",
+    "district": "Tank",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.01306,
+     33.99667
+    ]
+   },
+   "properties": {
+    "name": "Nowshera Cantonment",
+    "type": "cantonment",
+    "region": "KP",
+    "district": "Nowshera",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.353056,
+     34.824167
+    ]
+   },
+   "properties": {
+    "name": "Kel",
+    "type": "village",
+    "region": "AJK",
+    "district": "Neelum",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.913,
+     36.439
+    ]
+   },
+   "properties": {
+    "name": "Khuram Abad Passu",
+    "type": "village",
+    "region": "GB",
+    "district": "Hunza",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7522,
+     34.9194
+    ]
+   },
+   "properties": {
+    "name": "Lalazar",
+    "type": "village",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.45,
+     35.866667
+    ]
+   },
+   "properties": {
+    "name": "Minawar",
+    "type": "village",
+    "region": "GB",
+    "district": "Gilgit",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.599167,
+     36.281111
+    ]
+   },
+   "properties": {
+    "name": "Murtazaabad",
+    "type": "village",
+    "region": "GB",
+    "district": "Hunza",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.893889,
+     36.465556
+    ]
+   },
+   "properties": {
+    "name": "Passu",
+    "type": "village",
+    "region": "GB",
+    "district": "Hunza",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.793477,
+     35.151683
+    ]
+   },
+   "properties": {
+    "name": "Rattu",
+    "type": "village",
+    "region": "GB",
+    "district": "Astore",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.325983,
+     36.436575
+    ]
+   },
+   "properties": {
+    "name": "Shimshal",
+    "type": "village",
+    "region": "GB",
+    "district": "Hunza",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3,
+     36.5
+    ]
+   },
+   "properties": {
+    "name": "Toltar",
+    "type": "village",
+    "region": "GB",
+    "district": "Nagar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.689444,
+     35.607778
+    ]
+   },
+   "properties": {
+    "name": "Ushu",
+    "type": "village",
+    "region": "KP",
+    "district": "Swat",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.562222,
+     35.810833
+    ]
+   },
+   "properties": {
+    "name": "Parri Bangla",
+    "type": "village",
+    "region": "GB",
+    "district": "Gilgit",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.058333,
+     35.106389
+    ]
+   },
+   "properties": {
+    "name": "Gultari Valley",
+    "type": "village",
+    "region": "GB",
+    "district": "Astore",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.9361,
+     35.052203
+    ]
+   },
+   "properties": {
+    "name": "Besal",
+    "type": "village",
+    "region": "KP",
+    "district": "Mansehra",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.56,
+     35.808611
+    ]
+   },
+   "properties": {
+    "name": "Chamogarh",
+    "type": "village",
+    "region": "GB",
+    "district": "Gilgit",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.0021,
+     34.7251
+    ]
+   },
+   "properties": {
+    "name": "Dowarian",
+    "type": "village",
+    "region": "AJK",
+    "district": "Neelum",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.85,
+     36.65
+    ]
+   },
+   "properties": {
+    "name": "Gircha",
+    "type": "village",
+    "region": "GB",
+    "district": "Hunza",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.846667,
+     36.473333
+    ]
+   },
+   "properties": {
+    "name": "Gishgish",
+    "type": "village",
+    "region": "GB",
+    "district": "Ghizer",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.6596,
+     34.7526
+    ]
+   },
+   "properties": {
+    "name": "Halmat",
+    "type": "village",
+    "region": "AJK",
+    "district": "Neelum",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.942778,
+     34.659722
+    ]
+   },
+   "properties": {
+    "name": "Keran",
+    "type": "village",
+    "region": "AJK",
+    "district": "Neelum",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.703333,
+     35.219444
+    ]
+   },
+   "properties": {
+    "name": "Rupal",
+    "type": "village",
+    "region": "GB",
+    "district": "Astore",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.8175,
+     35.682222
+    ]
+   },
+   "properties": {
+    "name": "Askole",
+    "type": "village",
+    "region": "GB",
+    "district": "Shigar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.994167,
+     36.171944
+    ]
+   },
+   "properties": {
+    "name": "Hispar",
+    "type": "village",
+    "region": "GB",
+    "district": "Nagar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.811667,
+     35.675
+    ]
+   },
+   "properties": {
+    "name": "Korphe",
+    "type": "village",
+    "region": "GB",
+    "district": "Shigar",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.15,
+     35.583333
+    ]
+   },
+   "properties": {
+    "name": "Balawaristan",
+    "type": "village",
+    "region": "GB",
+    "district": "Roundu",
+    "population": null,
+    "populationYear": null,
+    "confidence": "unknown"
+   }
+  }
+ ]
+}

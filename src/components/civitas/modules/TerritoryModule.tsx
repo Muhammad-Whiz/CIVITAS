@@ -9,7 +9,7 @@
  * (markers only where the record names a real place; unlocated events stay off-map,
  * grade U, side-listed) · public event register (type/region/year/search filters,
  * expandable sources) · research-eras strip (click = ledger window filter) ·
- * infrastructure layer (infra.geojson) · settlement explorer (214 settlements).
+ * infrastructure layer (infra.geojson) · settlement explorer (240 settlements).
  * Geolocation policy: settlement-name match against cities.json (location field
  * first, then title; institutional compound names like "Gilgit-Baltistan" are
  * excluded). Coordinates are never invented.
@@ -686,7 +686,7 @@ export default function TerritoryModule({ regionFilter }: { regionFilter: string
           </div>
           <SourceNote>
             northern_districts.geojson — UN OCHA HDX COD-AB boundaries (60 polygons; areaKm2 per polygon summed above);
-            cities.json — 214 settlements, Wikidata P625 coordinates, PBS 2023 census populations where published
+            cities.json — 240 settlements, Wikidata P625 coordinates, PBS 2023 census populations where published
           </SourceNote>
         </div>
       </Panel>
@@ -1085,7 +1085,7 @@ export default function TerritoryModule({ regionFilter }: { regionFilter: string
         <div className="p-4">
           <SectionTitle
             kicker="settlement explorer"
-            title="214 settlements — coordinates verified, unknowns preserved"
+            title="240 settlements — coordinates verified, unknowns preserved"
             right={<MonoTag>{filteredSettlements.length} shown · {settlePublished} published populations</MonoTag>}
           />
           <div className="flex flex-wrap items-center gap-1.5">

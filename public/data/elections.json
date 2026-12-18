@@ -673,5 +673,31 @@
   "status_dec2026": "PPP governs with 15/33; PML(N) 9 + IPP 7 give the declared coalition bloc 31 seats. PTI fell from 22 seats (2020) to 1 PTI-backed independent (2026).",
   "source": "Wikipedia '2026 Gilgit-Baltistan Assembly election' (retrieved live 2026-12-18); 'Chief Minister of Gilgit-Baltistan' Wikipedia page citing Dawn 2026-06-22; Dawn + Daily Meezan oath reports",
   "confidence": "high"
+ },
+ "gb_local_govt_2026": {
+  "election": "Gilgit-Baltistan local government elections (first since ~2004)",
+  "schedule_announced": "2026-06-03 (Election Commission GB)",
+  "polling_day": "2026-08-02",
+  "key_dates": {
+   "nominations": "2026-06-09 to 2026-06-15",
+   "candidates_list": "2026-06-16",
+   "scrutiny": "2026-06-17 to 2026-06-22",
+   "appeals": "2026-06-28 to 2026-07-04",
+   "withdrawal": "2026-07-07",
+   "symbols": "2026-07-08"
+  },
+  "history": "Initially announced for 2026-02-14 after a 20+ year gap; delayed; re-announced 3 Jun 2026 with 2 Aug polling. Municipal corporation elections for Gilgit, Skardu and Chilas reported for 2026-12-05 under a revised schedule (medium confidence).",
+  "status_dec2026": "Schedule and polling dates verified against multiple outlets; outcome/results data not yet in register (unknown stays unknown).",
+  "source": "Dunya News (full schedule); Pamir Times ('after 22-year gap', polling day); The High Asia; ibex media (initial Feb-14 announcement) (retrieved 2026-12-19)",
+  "confidence": "high"
+ },
+ "gb_2026_by_elections": {
+  "election": "GBA-09 (Skardu-III) Assembly by-election",
+  "polling_day": "2026-09-05",
+  "polling_stations": 61,
+  "hours": "08:00-17:00",
+  "result": "unknown (winner and turnout not verified into register)",
+  "source": "Dawn; Pakistan Observer; Pamir Times syndication (retrieved 2026-12-19)",
+  "confidence": "high"
  }
 }

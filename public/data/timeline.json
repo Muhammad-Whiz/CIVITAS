@@ -136,35 +136,19 @@
   "confidence": "high"
  },
  {
-  "date": "2026-06",
-  "event": "KP budget FY2026-27: outlay PKR 2,170bn; development PKR 524.3bn",
-  "location": "KP",
-  "consequence": "Largest KP budget on record; allocations (NOT audited expenditure)",
-  "source": "KP Assembly White Paper 2026-27 (user core dataset)",
-  "confidence": "high"
- },
- {
-  "date": "2026-07-27",
-  "event": "AJK general election (polling 27 Jul - 10 Aug)",
-  "location": "AJK",
-  "consequence": "PML(N) sweeps 31/53 seats (44.46% vote); PTI boycotted; PPP 14",
-  "source": "Wikipedia AJK 2026 results (retrieved live 2026-12-17)",
-  "confidence": "high"
- },
- {
-  "date": "2026-10-11",
-  "event": "Governor's rule imposed in KP - CM Sohail Afridi removed",
-  "location": "KP",
-  "consequence": "Federal government removed the PTI CM; Governor Faisal Karim Kundi (PPP, 35th governor since 4 May 2024) rules as constitutional administrator; PTI retains 93/115 seats",
-  "source": "Wikipedia biographies of Sohail Afridi and Faisal Karim Kundi (retrieved live 2026-12-17)",
-  "confidence": "high"
- },
- {
   "date": "2026-04-11",
   "event": "GB election schedule announced: poll set for 7 June 2026",
   "location": "GB",
   "consequence": "Ended 5-month schedule vacuum after the 24 Jan 2026 postponement",
   "source": "Wikipedia '2026 Gilgit-Baltistan Assembly election' (retrieved 2026-12-18)",
+  "confidence": "high"
+ },
+ {
+  "date": "2026-06",
+  "event": "KP budget FY2026-27: outlay PKR 2,170bn; development PKR 524.3bn",
+  "location": "KP",
+  "consequence": "Largest KP budget on record; allocations (NOT audited expenditure)",
+  "source": "KP Assembly White Paper 2026-27 (user core dataset)",
   "confidence": "high"
  },
  {
@@ -184,12 +168,52 @@
   "confidence": "high"
  },
  {
+  "date": "2026-07-27",
+  "event": "AJK general election (polling 27 Jul - 10 Aug)",
+  "location": "AJK",
+  "consequence": "PML(N) sweeps 31/53 seats (44.46% vote); PTI boycotted; PPP 14",
+  "source": "Wikipedia AJK 2026 results (retrieved live 2026-12-17)",
+  "confidence": "high"
+ },
+ {
+  "date": "2026-08-02",
+  "event": "Gilgit-Baltistan local government elections polling day (first such polls in ~22 years)",
+  "location": "Gilgit-Baltistan",
+  "consequence": "Schedule announced by ECP GB on 3 Jun 2026 (nominations 9-15 Jun; scrutiny 17-22 Jun; symbols 8 Jul); polls initially slated for 14 Feb 2026 and delayed. Post-poll outcome not yet in register (unknown).",
+  "source": "Dunya News (schedule detail); Pamir Times ('after 22-year gap'); The High Asia; ibex media (initial Feb-14 announcement) (retrieved 2026-12-19)",
+  "confidence": "high"
+ },
+ {
+  "date": "2026-09-05",
+  "event": "By-election polling in GBA-09 (Skardu-III) held at 61 polling stations, 8am-5pm",
+  "location": "GB Skardu district (GBA-09)",
+  "consequence": "Turnout and winner not yet in register (unknown); polling itself confirmed by multiple outlets.",
+  "source": "Dawn; Pakistan Observer; Pamir Times syndication (retrieved 2026-12-19)",
+  "confidence": "high"
+ },
+ {
+  "date": "2026-10-11",
+  "event": "Governor's rule imposed in KP - CM Sohail Afridi removed",
+  "location": "KP",
+  "consequence": "Federal government removed the PTI CM; Governor Faisal Karim Kundi (PPP, 35th governor since 4 May 2024) rules as constitutional administrator; PTI retains 93/115 seats",
+  "source": "Wikipedia biographies of Sohail Afridi and Faisal Karim Kundi (retrieved live 2026-12-17)",
+  "confidence": "high"
+ },
+ {
+  "date": "2026-12-05",
+  "event": "Municipal corporation elections in Gilgit, Skardu and Chilas under revised GB schedule",
+  "location": "Gilgit, Skardu, Chilas (GB)",
+  "consequence": "Coverage reported only via syndicated regional-media posts; seat/ward outcomes not in register (unknown).",
+  "source": "Pamir Times syndication; ibex media syndication (two independent social posts) (retrieved 2026-12-19)",
+  "confidence": "medium"
+ },
+ {
   "date": "2026-12-08",
   "event": "Parliament approves two-month extension of Governor's Rule in KP",
   "location": "KP",
   "consequence": "Governor's rule (imposed 11 Oct 2026, CM Sohail Afridi removed) extended to 11 Feb 2027; one further extension possible up to 11 Apr 2027 under Article 234",
-  "source": "Pakistan Matters; Daily Insight Hub; nepalnews syndication (retrieved 2026-12-18)",
-  "confidence": "medium"
+  "source": "Dawn ('KP Assembly to be restored after governor's rule, but not PTI government' - minister); Business Express (two-month extension of proclamation issued 11 Oct 2026 under Article 234(1)); The Nation (effect from 11 Dec 2026) (retrieved 2026-12-19)",
+  "confidence": "high"
  },
  {
   "date": "2026-12-09",

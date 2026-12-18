@@ -622,6 +622,43 @@ export default function OverviewModule({ onNavigate, yearFilter, regionFilter }:
         </div>
       </Panel>
 
+      {/* ============ 1b — VERIFIED THIS CYCLE ============ */}
+      <section aria-label="Verified this cycle" className="grid grid-cols-1 gap-3 md:grid-cols-3">
+        {[
+          {
+            tag: "politics · verified",
+            body: <>KP governor&apos;s rule (Art 234(1)) extended by joint parliamentary resolution — two months, to <span className="font-data font-semibold text-[var(--cv-ink)]">11 Feb 2027</span>; Dawn reports the Assembly returns but not the PTI government.</>,
+            src: "Reuters 11 Oct · Dawn 8 Dec (retrieved 2026-12-19)",
+            dest: "government" as const, destLabel: "Government",
+          },
+          {
+            tag: "elections · verified",
+            body: <>GB local-government polls confirmed — first in ~22 years, polling <span className="font-data font-semibold text-[var(--cv-ink)]">2 Aug 2026</span> (schedule 3 Jun); Gilgit / Skardu / Chilas municipal elections 5 Dec (medium confidence). GBA-09 Skardu-III by-poll held 5 Sep, 61 stations.</>,
+            src: "Dunya · Pamir Times · Dawn (retrieved 2026-12-19)",
+            dest: "elections" as const, destLabel: "Elections",
+          },
+          {
+            tag: "settlement register · 214 → 240",
+            body: <>26 new verified settlements — Neelum valley (Kel, Dowarian, Keran, Halmat), Hunza (Passu, Shimshal, Hispar, Gircha), Shigar (Askole, Korphe), Astore (Rupal, Gultari), Swat (Ushu) + Nowshera Cantonment; populations unpublished → stored unknown.</>,
+            src: "Wikidata P625, point-in-polygon vs HDX COD-AB (retrieved 2026-12-19)",
+            dest: "map" as const, destLabel: "Intelligence Map",
+          },
+        ].map((c) => (
+          <button
+            key={c.tag}
+            onClick={() => onNavigate(c.dest)}
+            className="group relative flex flex-col gap-1.5 rounded-[10px] border border-[var(--cv-line)] bg-[var(--cv-surface)]/70 px-4 py-3 text-left transition-colors hover:border-[var(--cv-gold)]/45 hover:bg-[var(--cv-surface-2)]/60 focus-visible:outline focus-visible:outline-1 focus-visible:outline-[var(--cv-gold)]"
+          >
+            <span className="font-data text-[9.5px] font-semibold uppercase tracking-[0.14em] text-[var(--cv-gold-bright)]">{c.tag}</span>
+            <span className="text-[11.5px] leading-relaxed text-[var(--cv-ink-soft)]">{c.body}</span>
+            <span className="mt-auto flex items-center justify-between gap-2 pt-1">
+              <span className="font-data text-[9px] uppercase tracking-[0.1em] text-[var(--cv-ink-soft)]/70">{c.src}</span>
+              <span className="font-data text-[9.5px] font-semibold uppercase tracking-[0.12em] text-[var(--cv-gold)] opacity-70 transition-opacity group-hover:opacity-100">{c.destLabel} →</span>
+            </span>
+          </button>
+        ))}
+      </section>
+
       {/* ============ 2 — NATIONAL KPI SYSTEM ============ */}
       <section aria-label="National KPI system" className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <div className="sm:col-span-2">

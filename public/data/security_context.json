@@ -31,5 +31,29 @@
  },
  {
   "Period": "All allegations about specific actors must remain out of scope unless verified by primary documents with attribution."
+ },
+ {
+  "Period": "2026-01",
+  "Aggregate finding": "87 militant attacks nationally in January 2026 (+28% vs 68 in December 2025) - year began with resurgence",
+  "Source": "PICSS monthly data via Business Recorder (retrieved 2026-12-19)",
+  "Confidence": "medium"
+ },
+ {
+  "Period": "2026-07",
+  "Aggregate finding": "Deadliest month of 2026 to date: 606 fatalities; PICSS recorded a 241% increase in deaths during July",
+  "Source": "PICSS July 2026 data via Global Politics CW Note (retrieved 2026-12-19)",
+  "Confidence": "medium"
+ },
+ {
+  "Period": "2026-11 (to 22 Nov)",
+  "Aggregate finding": "1,492 militant attacks by 22 Nov 2026 with 581 civilian deaths; November: 135 attacks (down from 154 in October) but KP attacks rose 12% (77 to 86)",
+  "Source": "PICSS via sixty.pk; airnewsalerts citing PICSS (retrieved 2026-12-19)",
+  "Confidence": "medium"
+ },
+ {
+  "Period": "2026-12-04 to 12-10",
+  "Aggregate finding": "Militant attacks fell 19% and fatalities declined 42% week-on-week - notable decline",
+  "Source": "PICSS weekly report 'Militant Attacks in Pakistan Fall 19%' (picss.net) (retrieved 2026-12-19)",
+  "Confidence": "high"
  }
 ]

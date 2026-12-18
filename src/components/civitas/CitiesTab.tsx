@@ -24,13 +24,16 @@ const TYPE_BADGE: Record<string, string> = {
   city: "bg-[#d6ad58]/15 text-[#d6ad58] border-[#d6ad58]/30",
   town: "bg-[#4e9c6f]/15 text-[#8fc79f] border-[#4e9c6f]/30",
   tehsil: "bg-[#c97a5a]/15 text-[#e0a982] border-[#c97a5a]/30",
+  village: "bg-[#6f9c8f]/15 text-[#a3cdbd] border-[#6f9c8f]/30",
+  "union council": "bg-[#9a8f6f]/15 text-[#cdbf9a] border-[#9a8f6f]/30",
+  cantonment: "bg-[#b56a6a]/15 text-[#dfa3a3] border-[#b56a6a]/30",
 };
 
 export default function CitiesTab() {
   const [cities, setCities] = useState<CityRow[]>([]);
   const [q, setQ] = useState("");
   const [region, setRegion] = useState<"ALL" | "KP" | "GB" | "AJK">("ALL");
-  const [type, setType] = useState<"ALL" | "city" | "town" | "tehsil">("ALL");
+  const [type, setType] = useState<"ALL" | "city" | "town" | "tehsil" | "village" | "union council" | "cantonment">("ALL");
   const [sort, setSort] = useState<"pop" | "name">("pop");
   const [openId, setOpenId] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
@@ -136,6 +139,9 @@ export default function CitiesTab() {
           <option value="city">cities</option>
           <option value="town">towns</option>
           <option value="tehsil">tehsils</option>
+          <option value="village">villages</option>
+          <option value="union council">union councils</option>
+          <option value="cantonment">cantonments</option>
         </select>
         <button
           onClick={() => setSort((s) => (s === "pop" ? "name" : "pop"))}
