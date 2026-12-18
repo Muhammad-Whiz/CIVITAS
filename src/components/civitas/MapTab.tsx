@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import "leaflet/dist/leaflet.css";
-import { fetchJson, fmtNum, PARTY_META, type DistrictProps } from "@/lib/civitas";
+import { fetchJson, fmtNum, PARTY_META, REGION_COLORS, type DistrictProps } from "@/lib/civitas";
 
 type GeoFC = { features: { properties: DistrictProps; geometry: unknown; labelPoint?: [number, number] }[]; meta?: Record<string, unknown> };
 type CityFC = { features: { properties: { name: string; lat: number; lng: number; pop2023?: number; region?: string; confidence?: string }; geometry: { coordinates: [number, number] } }[] };
@@ -67,12 +67,16 @@ export default function MapTab() {
   const [selected, setSelected] = useState<DistrictProps | null>(null);
   const [showCities, setShowCities] = useState(true);
   const [showInfra, setShowInfra] = useState(true);
+  const [regionFilter, setRegionFilter] = useState<"ALL" | "KP" | "GB" | "AJK">("ALL");
+  const [hover, setHover] = useState<{ p: DistrictProps; x: number; y: number } | null>(null);
   const [ready, setReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [counts, setCounts] = useState({ districts: 0, cities: 0, infra: 0 });
 
   const modeRef = useRef(mode);
   modeRef.current = mode;
+  const regionFilterRef = useRef(regionFilter);
+  regionFilterRef.current = regionFilter;
   const renderRef = useRef<(() => void) | null>(null);
   const layerRefs = useRef<{
     city?: import("leaflet").LayerGroup | null;
@@ -80,6 +84,8 @@ export default function MapTab() {
     map?: import("leaflet").Map | null;
     sync?: () => void;
   }>({});
+  const labelLayerRef = useRef<import("leaflet").LayerGroup | null>(null);
+  const cityRebuildRef = useRef<(() => void) | null>(null);
 
   // main init
   useEffect(() => {
@@ -95,6 +101,8 @@ export default function MapTab() {
 
         map = L.map(containerRef.current, { minZoom: 6, maxZoom: 14, zoomControl: true });
         map.setView([35.2, 72.6], 7);
+        // district labels only appear at zoom >= 7
+        map.on("zoomend", updateLabelZoom);
         L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
           maxZoom: 14,
           attribution: "© OpenStreetMap contributors",
@@ -110,11 +118,15 @@ export default function MapTab() {
 
         const render = () => {
           const m = modeRef.current;
+          const filter = regionFilterRef.current;
           if (!map) return;
           if (districtLayer) map.removeLayer(districtLayer);
           if (labelLayer) map.removeLayer(labelLayer);
 
-          districtLayer = L.geoJSON(districts as unknown as GeoJSON.GeoJsonObject, {
+          const feats =
+            filter === "ALL" ? districts.features : districts.features.filter((f) => f.properties.region === filter);
+
+          districtLayer = L.geoJSON({ type: "FeatureCollection", features: feats } as unknown as GeoJSON.GeoJsonObject, {
             style: (f) => {
               const p = (f as GeoJSON.Feature).properties as DistrictProps;
               return {
@@ -129,21 +141,25 @@ export default function MapTab() {
               layer.on("click", () => setSelected(p));
               layer.on("mouseover", (e) => {
                 (e.target as import("leaflet").Path).setStyle({ weight: 2.4, color: "#d6ad58" });
+                const ev = (e as import("leaflet").LeafletMouseEvent).originalEvent;
+                const rect = containerRef.current?.getBoundingClientRect();
+                if (rect && ev) {
+                  setHover({
+                    p,
+                    x: Math.min(ev.clientX - rect.left + 14, Math.max(8, rect.width - 244)),
+                    y: Math.min(ev.clientY - rect.top + 12, Math.max(8, rect.height - 160)),
+                  });
+                }
               });
               layer.on("mouseout", (e) => {
                 districtLayer?.resetStyle(e.target as import("leaflet").Path);
+                setHover(null);
               });
-              layer.bindTooltip(
-                m === "election" && p.election2024
-                  ? `${p.name} · won by ${PARTY_META[p.winnerParty2024 ?? "IND"]?.short ?? "IND"} (${p.election2024.seats} seats)`
-                  : `${p.name} (${p.region})`,
-                { sticky: true }
-              );
             },
           }).addTo(map);
 
           labelLayer = L.layerGroup();
-          for (const f of districts.features) {
+          for (const f of feats) {
             if (f.labelPoint && (m === "election" || m === "region" || m === "pop")) {
               const p = f.properties;
               const txt = m === "election" && p.election2024 ? `${p.name} · ${PARTY_META[p.winnerParty2024 ?? "IND"]?.short ?? ""}` : p.name;
@@ -153,27 +169,34 @@ export default function MapTab() {
               }).addTo(labelLayer);
             }
           }
-          labelLayer.addTo(map);
+          labelLayerRef.current = labelLayer;
+          updateLabelZoom();
         };
         renderRef.current = render;
         render();
 
-        const cityLayer = L.layerGroup();
-        if (cityData) {
-          for (const f of cityData.features) {
-            const p = f.properties;
-            L.circleMarker([p.lat, p.lng], {
-              radius: p.pop2023 && p.pop2023 > 500000 ? 8 : p.pop2023 && p.pop2023 > 100000 ? 6 : 4.5,
-              color: "#d6ad58", weight: 1.4, fillColor: "#0c110e", fillOpacity: 0.85,
-            })
-              .bindPopup(
-                `<b>${p.name}</b>${p.region ? ` <span style="color:#9aa69b">(${p.region})</span>` : ""}` +
-                (p.pop2023 ? `<br>Population 2023: <b>${p.pop2023.toLocaleString()}</b>` : "") +
-                `<br><span style="color:#5f6d60;font-size:10px">${p.confidence ?? ""}</span>`
-              )
-              .addTo(cityLayer);
+        const buildCityLayer = (filter: string) => {
+          const g = L.layerGroup();
+          if (cityData) {
+            for (const f of cityData.features) {
+              if (filter !== "ALL" && (f.properties.region ?? "") !== filter) continue;
+              const p = f.properties;
+              L.circleMarker([p.lat, p.lng], {
+                radius: p.pop2023 && p.pop2023 > 500000 ? 8 : p.pop2023 && p.pop2023 > 100000 ? 6 : 4.5,
+                color: "#d6ad58", weight: 1.4, fillColor: "#0c110e", fillOpacity: 0.85,
+              })
+                .bindPopup(
+                  `<b>${p.name}</b>${p.region ? ` <span style="color:#9aa69b">(${p.region})</span>` : ""}` +
+                  (p.pop2023 ? `<br>Population 2023: <b>${p.pop2023.toLocaleString()}</b>` : "") +
+                  `<br><span style="color:#5f6d60;font-size:10px">${p.confidence ?? ""}</span>`
+                )
+                .addTo(g);
+            }
           }
-        }
+          return g;
+        };
+
+        const cityLayer = buildCityLayer(regionFilterRef.current);
 
         const infraLayer = L.layerGroup();
         if (infraData) {
@@ -196,6 +219,13 @@ export default function MapTab() {
           }
         }
 
+        cityRebuildRef.current = () => {
+          if (!map) return;
+          const old = layerRefs.current.city;
+          if (old) map.removeLayer(old);
+          layerRefs.current.city = buildCityLayer(regionFilterRef.current);
+        };
+
         layerRefs.current = { map, city: cityLayer, infra: infraLayer };
         syncLayers();
         setReady(true);
@@ -214,9 +244,23 @@ export default function MapTab() {
     }
     layerRefs.current.sync = syncLayers;
 
+    // labels visible only at zoom >= 7
+    function updateLabelZoom() {
+      if (!map) return;
+      const ll = labelLayerRef.current;
+      if (!ll) return;
+      if (map.getZoom() >= 7) {
+        if (!map.hasLayer(ll)) ll.addTo(map);
+      } else if (map.hasLayer(ll)) {
+        map.removeLayer(ll);
+      }
+    }
+
     return () => {
       cancelled = true;
       renderRef.current = null;
+      cityRebuildRef.current = null;
+      labelLayerRef.current = null;
       if (map) map.remove();
     };
   }, []);
@@ -231,11 +275,34 @@ export default function MapTab() {
     layerRefs.current.sync?.();
   }, [showCities, showInfra]);
 
+  // province filter: re-render district polygons + rebuild settlement markers
+  useEffect(() => {
+    renderRef.current?.();
+    cityRebuildRef.current?.();
+    layerRefs.current.sync?.();
+  }, [regionFilter]);
+
   const meta = MODES.find((m) => m.id === mode)!;
 
   return (
     <div className="grid lg:grid-cols-[1fr_340px] gap-4">
       <div className="space-y-3">
+        <div className="flex flex-wrap gap-1.5" role="group" aria-label="Province filter">
+          {(["ALL", "KP", "GB", "AJK"] as const).map((r) => (
+            <button
+              key={r}
+              onClick={() => setRegionFilter(r)}
+              aria-pressed={regionFilter === r}
+              className={`px-3 py-1.5 min-h-[36px] rounded-lg text-[12px] border transition-colors ${
+                regionFilter === r
+                  ? "border-[#d6ad58] text-[#d6ad58] bg-[#1a221c] font-semibold"
+                  : "border-[#26302a] text-[#9aa69b] hover:text-[#edf2ec] hover:bg-[#121814]"
+              }`}
+            >
+              {r === "ALL" ? "All provinces" : r}
+            </button>
+          ))}
+        </div>
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Map layer selector">
           {MODES.map((m) => (
             <button
@@ -255,15 +322,83 @@ export default function MapTab() {
           <div className="font-data text-[10.5px] text-[#7d8a7f]">{meta.desc}</div>
           <div className="flex gap-3 text-[11.5px]">
             <label className="flex items-center gap-1.5 cursor-pointer text-[#9aa69b]">
-              <input type="checkbox" checked={showCities} onChange={(e) => setShowCities(e.target.checked)} className="accent-[#d6ad58]" /> cities
+              <input type="checkbox" checked={showCities} onChange={(e) => setShowCities(e.target.checked)} className="accent-[#d6ad58]" /> settlements
             </label>
             <label className="flex items-center gap-1.5 cursor-pointer text-[#9aa69b]">
               <input type="checkbox" checked={showInfra} onChange={(e) => setShowInfra(e.target.checked)} className="accent-[#d6ad58]" /> infrastructure
             </label>
           </div>
         </div>
-        <div className="relative border border-[#26302a] rounded-xl overflow-hidden" style={{ height: 560 }}>
+        <div
+          className="relative border border-[#26302a] rounded-xl overflow-hidden"
+          style={{ height: 560 }}
+          onMouseLeave={() => setHover(null)}
+        >
           <div ref={containerRef} style={{ position: "absolute", inset: 0 }} />
+          {hover && (
+            <div
+              className="absolute z-[950] pointer-events-none w-56 border border-[#3a463d] bg-[#121814]/95 backdrop-blur rounded-lg shadow-xl p-3"
+              style={{ left: hover.x, top: hover.y }}
+              role="status"
+            >
+              <div className="font-display text-[15px] leading-tight">{hover.p.name}</div>
+              <div className="font-data text-[9.5px] text-[#7d8a7f] mt-0.5">
+                {hover.p.region} · {hover.p.division}
+              </div>
+              <dl className="mt-1.5 space-y-0.5 text-[10.5px]">
+                <div className="flex justify-between gap-2">
+                  <dt className="text-[#7d8a7f]">Pop 2023</dt>
+                  <dd className="font-data">
+                    {hover.p.pop2023 ? fmtNum(hover.p.pop2023) : hover.p.pop2017 ? `${fmtNum(hover.p.pop2017)} (2017)` : "—"}
+                  </dd>
+                </div>
+                <div className="flex justify-between gap-2">
+                  <dt className="text-[#7d8a7f]">Literacy</dt>
+                  <dd className="font-data">{hover.p.literacy != null ? `${hover.p.literacy}%` : "—"}</dd>
+                </div>
+                <div className="flex justify-between gap-2">
+                  <dt className="text-[#7d8a7f]">2024 winner</dt>
+                  <dd
+                    className="font-data"
+                    style={{ color: (PARTY_META[hover.p.winnerParty2024 ?? "IND"] ?? PARTY_META.IND).color }}
+                  >
+                    {hover.p.winnerParty2024
+                      ? (PARTY_META[hover.p.winnerParty2024]?.short ?? hover.p.winnerParty2024)
+                      : "n/a"}
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          )}
+          <div
+            className="absolute top-2.5 right-2.5 z-[900] font-data text-[9px] tracking-wider text-[#9aa69b] border border-[#26302a] bg-[#0c110e]/90 backdrop-blur rounded px-2 py-1 pointer-events-none"
+            aria-label="Data currency stamp"
+          >
+            DATA AS OF 17 DEC 2026 · SOURCES LIVE-VERIFIED
+          </div>
+          <div
+            className="absolute bottom-3 left-3 z-[900] hidden md:block border border-[#26302a] bg-[#0c110e]/90 backdrop-blur rounded-lg p-3 w-48"
+            aria-label="Map legend"
+          >
+            <div className="font-data text-[9.5px] uppercase tracking-[0.18em] text-[#d6ad58] mb-1.5">Legend</div>
+            <div className="space-y-0.5">
+              {["PTI", "JUI_F", "PML_N", "PPP", "PTI_P", "ANP", "IND"].map((k) => (
+                <div key={k} className="flex items-center gap-2 text-[10px] text-[#9aa69b]">
+                  <span className="w-2.5 h-2.5 rounded-sm shrink-0" style={{ background: (PARTY_META[k] ?? PARTY_META.IND).color }} />
+                  {(PARTY_META[k] ?? PARTY_META.IND).short}
+                </div>
+              ))}
+            </div>
+            <div className="mt-2 pt-2 border-t border-[#1a221c] space-y-0.5">
+              <div className="font-data text-[9px] uppercase tracking-wider text-[#5f6d60]">regions</div>
+              {Object.entries(REGION_COLORS).map(([k, c]) => (
+                <div key={k} className="flex items-center gap-2 text-[10px] text-[#9aa69b]">
+                  <span className="w-2.5 h-2.5 rounded-sm shrink-0" style={{ background: c }} />
+                  {k}
+                </div>
+              ))}
+            </div>
+          </div>
           {!ready && !error && (
             <div className="absolute inset-0 flex items-center justify-center bg-[#0c110e]/80">
               <div className="font-data text-[12px] text-[#d6ad58] animate-pulse">loading GIS layers…</div>

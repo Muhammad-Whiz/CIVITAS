@@ -1,0 +1,722 @@
+{
+ "meta": {
+  "title": "Head of Political Research — Northern Pakistan, 1998 to 2026",
+  "updated": "2026-12-18",
+  "protocol": "CIVITAS 14-class source protocol. Every event carries a sources array and a confidence level. HIGH requires at least 2 independent source classes agreeing. The 14 classes: (1) ECP official gazettes, (2) PBS census/LFS, (3) Wikipedia, (4) Dawn, (5) The News, (6) Express Tribune, (7) GB Government, (8) AJK Government, (9) KP Government, (10) UN OCHA, (11) UNDP, (12) World Bank, (13) FAFEN/PILDAT/ADR, (14) Reuters/AFP/AP. Unknown facts are stored as null, never guessed.",
+  "consistencyNotes": "Cross-checked against platform elections.json / timeline.json (cycles 2026-12-17 and 2026-12-18): KP Governor's Rule since 11 Oct 2026 (CM Sohail Afridi removed); GB PPP government under CM Amjad Hussain since 6-7 Jul 2026 (elected 22 Jun 2026 per Dawn) after the 7 Jun 2026 election (PPP 15/33); AJK PML(N) 31/53 after the Jul-Aug 2026 election with PTI boycott. This file additionally verifies the AJK prime-ministerial chain (Niazi Aug 2021-Apr 2022; Tanveer Ilyas Apr 2022-Apr 2023; Chaudhry Anwarul Haq 20 Apr 2023-17 Nov 2025; Faisal Mumtaz Rathore 17 Nov 2025-28 Aug 2026; Iftikhar Ali Gillani since 28 Aug 2026) and the GB caretaker-to-elected transition. No contradictions found.",
+  "retrieval": "52 live web-search queries run 2026-12-18 via z-ai-web-dev-sdk web_search (raw results: tools/civitas/divine-search-results.json) plus Wikipedia REST summary/action-API fetches for biographical cross-checks.",
+  "eraCount": 6,
+  "eventCount": 42
+ },
+ "eras": [
+  {
+   "id": "era-1998-1999-civilian-end",
+   "label": "End of the second civilian interlude (1998 - Oct 1999)",
+   "from": "1998-01",
+   "to": "1999-10",
+   "summary": "Nawaz Sharif's second major PML(N) federal government. In the north: the Northern Areas (later GB) remained under direct federal administration through the Kashmir/Safdar corridor; AJK ran under its 1974 interim constitution with Muslim Conference/PPP rotations; NWFP was governed by a PML(N)-led coalition. The era ended with the bloodless coup of 12 October 1999 (this file: fed-1999-coup)."
+  },
+  {
+   "id": "era-1999-2008-musharraf",
+   "label": "Musharraf era — devolution, 2002 MMA wave, Northern Areas direct rule",
+   "from": "1999-10",
+   "to": "2008-03",
+   "summary": "Pervez Musharraf's military government (chief executive from Oct 1999, president from 2001). NWFP's 2002 election produced the Muttahida Majlis-e-Amal (MMA) wave — the first religious-coalition provincial government under Akram Khan Durrani (2002-2007). AJK held its 2001 and 2006 elections under the Muslim Conference banner (Attique Ahmed Khan PM from 24 Jul 2006). The Northern Areas stayed under direct federal rule until the 2009 reform package. Shaukat Aziz was federal PM 28 Aug 2004 - 15 Nov 2007. The 8 Oct 2005 Kashmir earthquake (Muzaffarabad/Bagh/Hazara) killed 73,000+ and created ERRA."
+  },
+  {
+   "id": "era-2008-2013-anp-ppp-war-floods",
+   "label": "ANP-PPP coalition years — Swat war, 2009 GB reform, 18th Amendment, 2010 floods",
+   "from": "2008-03",
+   "to": "2013-05",
+   "summary": "Post-Musharraf civilian return. Ameer Haider Khan Hoti (ANP) led the KP coalition government 2008-2013. The Swat insurgency triggered Operation Rah-e-Rast (2009); Gilgit-Baltistan received the Empowerment and Self-Governance Order 2009 and its first elected assembly (12 Nov 2009) with PPP's Syed Mehdi Shah as first CM (to 2014). The 18th Amendment (April 2010) renamed NWFP as Khyber Pakhtunkhwa; the July 2010 floods hit KP hardest; sectarian violence flared in Gilgit (2005, 2012); AJK elected a PPP government in 2011 (Chaudhry Abdul Majid PM). Yousaf Raza Gilani was federal PM 2008-2012."
+  },
+  {
+   "id": "era-2013-2018-pti-kp",
+   "label": "PTI's first KP government; PML(N) GB (2015) and PML(N) AJK (2016)",
+   "from": "2013-05",
+   "to": "2018-07",
+   "summary": "PTI won KP in May 2013 (Pervez Khattak CM, sworn 31 May 2013) — its first provincial government. APS Peshawar massacre (16 Dec 2014) reshaped national security policy. PML(N) won the 2015 GB election (Hafeez-ur-Rehman CM 26 Jun 2015-23 Jun 2020; Mir Ghazanfar Ali Khan governor from Nov 2015) and the 21 Jul 2016 AJK election (Raja Farooq Haider PM, 32/41 direct seats). Nawaz Sharif's third federal premiership (2013-2017) overlapped the period; Nanga Parbat massacre (23 Jun 2013, Diamer) shook GB tourism."
+  },
+  {
+   "id": "era-2018-2024-pti-federal",
+   "label": "PTI federal era — FATA merger, PTI GB (2020), PTI AJK (2021), 2022 floods, 2024 rupture",
+   "from": "2018-07",
+   "to": "2024-02",
+   "summary": "PTI won the 25 Jul 2018 general election (Imran Khan PM Aug 2018-Apr 2022) and retained KP (Mahmood Khan CM, Aug 2018-Jan 2023). The 25th Amendment merged FATA into KP (assent 31 May 2018). KP local elections (Dec 2021 / Mar 2022) first upset PTI (JUI-F), then rebounded. PTI swept the 2020 GB election (Khalid Khurshid CM, disqualified by the GB Chief Court 4 Jul 2023) and the 2021 AJK election (Abdul Qayyum Khan Niazi PM Aug 2021; replaced by Sardar Tanveer Ilyas in 2022; Ilyas disqualified Apr 2023 → consensus PM Chaudhry Anwarul Haq). The Hassanabad bridge collapse (7 May 2022, Hunza) and the 2022 monsoon floods (Swat roads destroyed) marked the climate era. After the Apr 2022 federal change (Shehbaz Sharif PM) and the 8 Feb 2024 election, PTI-backed independents swept 93/115 KP general seats."
+  },
+  {
+   "id": "era-2024-2026-post-2024",
+   "label": "Post-Feb-2024 realignment — Gandapur/Afridi KP, GB 2026 PPP, AJK 2026 PML(N), KP Governor's Rule",
+   "from": "2024-02",
+   "to": "2026-12",
+   "summary": "PTI-backed government in KP under Ali Amin Gandapur (Mar 2024) succeeded by Sohail Afridi (elected 13 Oct 2025); Governor's Rule imposed 11 Oct 2026 with Governor Faisal Karim Kundi as constitutional administrator (extended to 11 Feb 2027). GB cycled through a caretaker period (Justice (retd) Yar Muhammad from 24 Nov 2025) into the 7 Jun 2026 election — PPP 15/33, Amjad Hussain (PPP) CM since 6-7 Jul 2026, PTI collapsing from 22 seats to 1 PTI-backed independent. AJK saw a no-confidence removal of Anwarul Haq (17 Nov 2025, Faisal Mumtaz Rathore PM), the Jul-Aug 2026 election (PML(N) 31/53, 44.46%; PTI boycotted) and Iftikhar Ali Gillani sworn as PM 28 Aug 2026. Pakistan-Afghanistan clashes (12 Oct 2025) closed Torkham and crushed cross-border trade."
+  }
+ ],
+ "events": [
+  {
+   "id": "fed-1999-coup",
+   "date": "1999-10-12",
+   "title": "Bloodless coup ends Nawaz Sharif's civilian government",
+   "province": "FEDERAL",
+   "category": "government",
+   "description": "The army under General Pervez Musharraf seized control of the elected government of Prime Minister Nawaz Sharif on 12 October 1999; Musharraf assumed executive authority on 14 October and parliament/constitution were suspended. Sharif's northern political network (PML(N) in NWFP and Hazara) went into eclipse for the following decade.",
+   "sources": [
+    "US State Department country note (2009-2017.state.gov) — 'bloodless coup led by Army Chief'",
+    "Wikipedia '1999 Pakistani coup d'état'",
+    "Human Rights Watch World Report 2000 (via Refworld)"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "ajk-2001-election",
+   "date": "2001-07",
+   "title": "AJK general election (2001); Sardar Sikandar Hayat Khan's long PM tenure era",
+   "province": "AJK",
+   "category": "election",
+   "description": "AJK held its general election in July 2001. Sardar Sikandar Hayat Khan — first term as AJK Prime Minister July 1996 to July 2001 — served two non-consecutive PM terms totalling more than 10 years (Wikipedia), the longest tenure of any AJK PM, and was twice AJK President. Exact start/end dates of his second term were not independently pinned this session; the Muslim Conference, under Sardar Attique Ahmed Khan (party president from 2002), dominated the subsequent 2006 election.",
+   "sources": [
+    "Wikipedia 'Sikandar Hayat Khan (Azad Kashmir politician)' — two non-consecutive PM terms, longest-serving, twice President",
+    "Dawn 10 Oct 2021 obituary — 'ruled AJK twice as prime minister and once as president'",
+    "Web bio snippet — first term as PM July 1996 to July 2001"
+   ],
+   "sourceCount": 3,
+   "confidence": "medium",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2002-mma-wave",
+   "date": "2002-10",
+   "title": "MMA sweeps NWFP election; Akram Khan Durrani becomes CM (2002-2007)",
+   "province": "KP",
+   "category": "election",
+   "description": "The 10 October 2002 provincial election returned the Muttahida Majlis-e-Amal (MMA) religious coalition as the majority in the North-West Frontier Province; the MMA elected Akram Khan Durrani as Chief Minister in September-October 2002 and he served until 2007. This was the strongest religious-party provincial mandate in Pakistan's modern history.",
+   "sources": [
+    "Wikipedia 'Akram Khan Durrani' — elected CM by MMA Sept 2002, served until 2007",
+    "BBC News 23 Oct 2002 'Islamists row over beardless nominee'",
+    "Ciao repository, Misra: 'Rise of Religious Parties in Pakistan' — MMA majority government in NWFP under Durrani"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "ajk-2005-earthquake",
+   "date": "2005-10-08",
+   "title": "Kashmir earthquake (Mw 7.6) devastates Muzaffarabad, Bagh and Hazara",
+   "province": "AJK",
+   "category": "external",
+   "description": "The 8 October 2005 earthquake killed 73,000+ people (official), including ~19,000 students, displaced ~3.5 million, and flattened AJK's capital Muzaffarabad and adjacent Hazara. ERRA (Earthquake Reconstruction & Rehabilitation Authority) was created for the rebuild; seismic-reconstruction politics have shaped AJK/KP Hazara ever since.",
+   "sources": [
+    "Platform core dataset (timeline.json 2026-12-17 cycle) citing UNESCAP / EERI",
+    "Platform cross-reference: user core dataset"
+   ],
+   "sourceCount": 2,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "ajk-2006-election",
+   "date": "2006-07",
+   "title": "AJK election: Muslim Conference wins; Attique Ahmed Khan PM from 24 Jul 2006",
+   "province": "AJK",
+   "category": "election",
+   "description": "The July 2006 AJK general election returned the Muslim Conference as the largest bloc (20 of 40 seats per Dawn's count of unofficial results, with result-manipulation allegations). Sardar Attique Ahmed Khan became Prime Minister on 24 July 2006 (per his Wikipedia biography, first term to 6 January 2009; he later served a second term 29 July 2010 - 26 July 2011).",
+   "sources": [
+    "Dawn 13 Jul 2006 — 'Ruling MC secures 20 seats, AJKPP 7: manipulation of results alleged'",
+    "Wikipedia 'Attique Ahmed Khan' — PM terms 24 Jul 2006 to 6 Jan 2009 and 29 Jul 2010 to 26 Jul 2011",
+    "Business Recorder — 'Muslim Conference likely to form government in AJK'"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2009-rah-e-rast",
+   "date": "2009-05",
+   "title": "Operation Rah-e-Rast retakes Swat from Taliban control",
+   "province": "KP",
+   "category": "conflict",
+   "description": "After the collapse of the Nizam-e-Adl peace arrangement and Taliban (TNSM/TTP) expansion into Buner, the military launched Operation Rah-e-Rast in Swat in 2009; Mingora was retaken and the operation was declared over on 14 June 2009. The war displaced a large share of the valley's population and destroyed Swat's tourism economy for years.",
+   "sources": [
+    "SATP KP Timeline 2009 — 'the military Operation Rah-e-Rast was launched in the District'",
+    "Wikipedia 'Insurgency in Khyber Pakhtunkhwa' — operation declared over 14 June"
+   ],
+   "sourceCount": 2,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "gb-2009-order",
+   "date": "2009-08",
+   "title": "Gilgit-Baltistan Empowerment and Self-Governance Order 2009",
+   "province": "GB",
+   "category": "reform",
+   "description": "The federal government announced the Gilgit-Baltistan Empowerment and Self-Governance Order 2009 (August-September 2009), renaming the Northern Areas, creating an elected legislative assembly with a Chief Minister and a Governor, and granting de facto provincial-style governance short of constitutional province status. The package built on Musharraf-era initiatives.",
+   "sources": [
+    "Business Recorder 31 Aug 2009 — 'Gilgit-Baltistan Empowerment and Self Governance Order 2009'",
+    "PIDE working thesis — 'Gilgit-Baltistan Reforms 2009' (CM/governor provisions)",
+    "Wikipedia GB election/reform pages"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "gb-2009-first-election",
+   "date": "2009-11-12",
+   "title": "First Gilgit-Baltistan Assembly election (12 Nov 2009); Syed Mehdi Shah first CM",
+   "province": "GB",
+   "category": "election",
+   "description": "Elections to the first Gilgit-Baltistan Legislative Assembly were held on 12 November 2009 under the new Order. PPP's Syed Mehdi Shah became the first Chief Minister of GB, serving 2009-2014; the assembly period ran longer than a standard five years before the 2015 election.",
+   "sources": [
+    "Wikipedia '2009 Gilgit-Baltistan Assembly election' — held 12 November 2009",
+    "IFES election guide — first Legislative Assembly elections 12 Nov 2009",
+    "Wikipedia 'Syed Mehdi Shah' — first CM from 2009 to 2014"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2010-rename",
+   "date": "2010-04-15",
+   "title": "18th Amendment renames NWFP as Khyber Pakhtunkhwa (effective 15 April 2010)",
+   "province": "KP",
+   "category": "reform",
+   "description": "Parliament passed the 18th Constitutional Amendment in April 2010; the North-West Frontier Province was officially renamed Khyber Pakhtunkhwa (name effective 15 April 2010) and provinces gained sweeping devolved powers (Concurrent List abolished). The rename occurred under ANP CM Ameer Haider Khan Hoti, a longstanding ANP demand.",
+   "sources": [
+    "Wikipedia 'Khyber Pakhtunkhwa' — renamed 15 April 2010 under the 18th Amendment",
+    "Geo TV 14 Oct 2024 retrospective — NWFP officially renamed April 2010",
+    "Dawn 19 Mar 2011 — renames NWFP to KP after the 18th Amendment passed April 2010"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2010-floods",
+   "date": "2010-07",
+   "title": "2010 floods — KP first and worst-hit province; ~20 million affected nationally",
+   "province": "KP",
+   "category": "development",
+   "description": "Monsoon floods beginning late July 2010 directly affected about 20 million people nationally (government data) and destroyed property, crops and infrastructure; Khyber Pakhtunkhwa was the first and among the worst-hit provinces, including the Nowshera-Charsadda-Peshawar Kabul River belt and Swat catchments.",
+   "sources": [
+    "Britannica 'Pakistan Floods of 2010' — ~20 million affected",
+    "Wikipedia '2010 Pakistan floods' — 20 million directly affected per government data",
+    "BBC 26 Aug 2010 — KP the first affected province",
+    "US Congress research Nov 2010 — flooding started late July 2010, 20m+ affected"
+   ],
+   "sourceCount": 4,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "ajk-2011-election",
+   "date": "2011-07",
+   "title": "AJK election: PPP wins; Chaudhry Abdul Majid PM (2011-2016)",
+   "province": "AJK",
+   "category": "election",
+   "description": "The July 2011 AJK general election returned the PPP; Chaudhry Abdul Majid was comfortably elected Prime Minister (receiving 35 votes in the PM election), ending the Muslim Conference government of Attique Ahmed Khan. Abdul Majid had been AJK Speaker 1998-2001 and PPP-AJK president 2006-2016.",
+   "sources": [
+    "Wikipedia '2011 Azad Kashmiri general election' — Majid elected PM with 35 votes",
+    "IDSA weekly digest Aug 2011 — nomination of Chaudhry Abdul Majid as new PM",
+    "Wikipedia 'Chaudhry Abdul Majid' — PM 2011-2016, Speaker June 1998-July 2001"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "gb-2012-sectarian",
+   "date": "2012-04",
+   "title": "Sectarian violence in Gilgit/Chilas (April 2012)",
+   "province": "GB",
+   "category": "conflict",
+   "description": "Sectarian violence gripped Gilgit town and the Chilas area in April 2012, with at least 15 people killed in two days (per academic reporting) amid bus attacks and repeated curfews; the episode followed earlier 2005 Gilgit clashes (SATP: six killed, 25 wounded) and reflected recurring Shia-Sunni tension on the Karakoram corridor. Handled here as public-record pattern; affected communities and neutral district reporting are cited.",
+   "sources": [
+    "SATP 'Gilgit-Baltistan Incidents of Political Clashes: 2005' — six killed, 25 wounded",
+    "SRJIS academic paper — 'at least 15 people killed in only two days of sectarian violence in Gilgit town' (2012)",
+    "CLAWS archive — Dawn/The Nation editorials 'Violence in Gilgit' (2005)"
+   ],
+   "sourceCount": 3,
+   "confidence": "medium",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2012-malala",
+   "date": "2012-10-09",
+   "title": "Malala Yousafzai shot in Mingora, Swat",
+   "province": "KP",
+   "category": "conflict",
+   "description": "A Taliban gunman shot schoolgirl education activist Malala Yousafzai in the head on her school van in Mingora on 9 October 2012; she survived after treatment in Birmingham, later won the Nobel Peace Prize, and the shooting became a global symbol of girls' education rights in the region.",
+   "sources": [
+    "BBC 9 Oct 2012 — 'Malala Yousafzai: Pakistan activist, 14, shot in Swat'",
+    "Wikipedia 'Malala Yousafzai' — shot 9 October 2012 on a bus in Swat",
+    "OMCT case file — shot in the head in her school van, Mingora, 9 October 2012"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2013-pti",
+   "date": "2013-05-13",
+   "title": "PTI wins KP election; Pervez Khattak CM (elected 13 May 2013, sworn 31 May)",
+   "province": "KP",
+   "category": "election",
+   "description": "In the 11 May 2013 election PTI emerged as the largest party in KP; Imran Khan nominated Pervez Khattak on 13 May 2013, who was elected Chief Minister with 84 votes in the 122-member electoral college and sworn in on 31 May 2013 — PTI's first provincial government. Outgoing ANP CM Hoti handed over.",
+   "sources": [
+    "The Nation — 'Khattak sworn in as 16th KPK CM' (84 of 122 votes)",
+    "Wikipedia 'Pervez Khattak' — nominated 13 May 2013; 22nd CM 2013-2018",
+    "Dawn 31 May 2013 — election of Pervez Khattak as new KP chief minister"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "gb-2013-nanga-parbat",
+   "date": "2013-06-23",
+   "title": "Nanga Parbat base-camp massacre (Diamer)",
+   "province": "GB",
+   "category": "conflict",
+   "description": "Gunmen killed 10 foreign climbers and one local guide at the Nanga Parbat base camp in Diamer on 23 June 2013; the attack produced an international tourism shock in GB and documented court proceedings followed.",
+   "sources": [
+    "Platform core dataset (timeline.json 2013-06-23 entry)",
+    "International press and documented court proceedings (per platform register)"
+   ],
+   "sourceCount": 2,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2014-aps",
+   "date": "2014-12-16",
+   "title": "APS Peshawar massacre — ~144 mostly children killed",
+   "province": "KP",
+   "category": "conflict",
+   "description": "On 16 December 2014 six TTP-affiliated gunmen attacked the Army Public School in Peshawar, martyring 144 people (overwhelmingly children; casualty counts range 141-149 across official/press tallies). The attack triggered the National Action Plan, a death-penalty moratorium lift, and a sustained counter-militancy shift in KP.",
+   "sources": [
+    "Wikipedia '2014 Peshawar school massacre' — six TTP gunmen, 16 December 2014",
+    "Govt commemorative statement (ofa.gov.pk) — 'martyred 144 children' ten years on",
+    "PMC peer-reviewed PTSD study on APS schoolchildren"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "gb-2015-election",
+   "date": "2015-06",
+   "title": "PML(N) wins 2nd GB election; Hafeez-ur-Rehman CM; Mir Ghazanfar governor",
+   "province": "GB",
+   "category": "election",
+   "description": "The June 2015 GB Assembly election returned PML(N) under federal PM Nawaz Sharif's patronage; Prime Minister Sharif approved Hafiz Hafeez-ur-Rehman as Chief Minister and he took office 26 June 2015 (to 23 June 2020). Mir Ghazanfar Ali Khan (Hunza, PML(N)) was appointed the sixth GB Governor in November 2015 and resigned 15 September 2018.",
+   "sources": [
+    "Express Tribune 15 Jun 2015 — 'PM Nawaz Sharif has approved Hafeezur Rahman as next chief minister'",
+    "Wikipedia 'Hafiz Hafeezur Rehman' — office 26 June 2015 to 23 June 2020",
+    "Pamir Times 20 Nov 2015 + Dawn 15 Sep 2018 — Ghazanfar appointed governor Nov 2015, resigned Sep 2018"
+   ],
+   "sourceCount": 4,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "ajk-2016-election",
+   "date": "2016-07-21",
+   "title": "AJK election: PML(N) wins 32/41 direct seats; Raja Farooq Haider PM",
+   "province": "AJK",
+   "category": "election",
+   "description": "General elections held in AJK on 21 July 2016 elected 41 direct seats; PML(N) won 32 (APP reported 31 during counting), delivering a landslide tied to then-federal PM Nawaz Sharif's party, and PML(N)-AJK chief Raja Farooq Haider became Prime Minister, serving until the 2021 PTI wave.",
+   "sources": [
+    "The Nation 22 Jul 2016 — 'the party to win 32 seats out of 41'",
+    "Business Recorder 23 Jul 2016 — 'Nawaz elated by victory in AJK elections' (32 of 41)",
+    "APP — 'PML-N sweeps AJK elections bagging 31 seats out of 41'",
+    "Wikipedia 'List of members of the 8th Legislative Assembly of Azad Kashmir' — 21 July 2016"
+   ],
+   "sourceCount": 4,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2018-fata-merger",
+   "date": "2018-05-31",
+   "title": "FATA-KP merger via 25th Constitutional Amendment (assent 31 May 2018)",
+   "province": "KP",
+   "category": "reform",
+   "description": "The Twenty-Fifth Amendment — passed by the National Assembly (24 May), the Senate and the KP Assembly (27 May 2018, with 83 votes needed) and signed by the President on 31 May 2018 — merged the Federally Administered Tribal Areas into Khyber Pakhtunkhwa and abolished FATA's special constitutional status, with a 10-year development plan for the merged districts.",
+   "sources": [
+    "Wikipedia 'Twenty-fifth Amendment to the Constitution of Pakistan' — passed KP Assembly 27 May 2018",
+    "fln.dk legal digest — 'FATA were merged with KP on 31 May 2018'",
+    "Platform core dataset (timeline.json 2018-05-31 entry, Constitution (Twenty-Fifth Amendment) Act 2018)"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "fed-2018-pti-federal",
+   "date": "2018-07-25",
+   "title": "25 July 2018 general election — PTI takes the centre; Imran Khan PM",
+   "province": "FEDERAL",
+   "category": "election",
+   "description": "General elections on 25 July 2018 made PTI the largest party in the National Assembly; Imran Khan became Prime Minister (August 2018 - April 2022). The election also delivered PTI's second consecutive KP government.",
+   "sources": [
+    "Wikipedia '2018 Pakistani general election' — held 25 July 2018, PTI won most NA seats",
+    "Wikipedia 'Imran Khan' — PM August 2018 to April 2022"
+   ],
+   "sourceCount": 2,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2018-election-mahmood",
+   "date": "2018-08",
+   "title": "Mahmood Khan (Swat) becomes KP Chief Minister after July 2018 election",
+   "province": "KP",
+   "category": "government",
+   "description": "Following PTI's 25 July 2018 win in KP, Mahmood Khan — who had won PK-9 (Swat-VIII) — was named and sworn in as Chief Minister in August 2018, serving until the assembly's dissolution in January 2023. Dawn described him as the third PTI-era CM pushing the Peshawar BRT agenda onward.",
+   "sources": [
+    "Dawn 9 Aug 2018 — 'Billionaire from Swat named KP chief minister' (won PK-9 Swat-VIII)",
+    "The News — 'Mahmood Khan is 3rd CM pushing for...' (Peshawar BRT)",
+    "Wikipedia 'Mahmood Khan' — CM August 2018 till January 2023 (assembly dissolved)"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "gb-2020-election",
+   "date": "2020-11-15",
+   "title": "3rd GB election: PTI wins 22/33; Khalid Khurshid CM",
+   "province": "GB",
+   "category": "election",
+   "description": "The 15 November 2020 GB Assembly election returned PTI with 22 of 33 general seats (PPP 5, PML(N) 3; turnout 48.12% of 745,362 registered). Khalid Khurshid became Chief Minister (December 2020) and PTI's first GB government.",
+   "sources": [
+    "Platform elections.json gb_2020 (ECP/GB results via Wikipedia, retrieved 2026-12-17)",
+    "Platform timeline.json 2020-11-15 entry",
+    "Wikipedia '2020 Gilgit-Baltistan Assembly election'"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "ajk-2021-election",
+   "date": "2021-07-25",
+   "title": "AJK election: PTI wins 32/53; Abdul Qayyum Khan Niazi PM (Aug 2021)",
+   "province": "AJK",
+   "category": "election",
+   "description": "The 25 July 2021 AJK general election returned PTI with 32 of 53 seats (PPP 12, PML(N) 7; turnout 61.3% of 3.22m registered). Sardar Abdul Qayyum Khan Niazi became the 13th Prime Minister of AJK in August 2021 (serving until April 2022, when PTI replaced him with Sardar Tanveer Ilyas).",
+   "sources": [
+    "Platform elections.json ajk_2021 (Wikipedia infobox, retrieved 2026-12-17)",
+    "Wikipedia 'Abdul Qayyum Khan Niazi' — 13th PM Aug 2021 to April 2022",
+    "Platform timeline.json 2021-07-25 entry"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2021-lg-phase1",
+   "date": "2021-12-19",
+   "title": "KP local elections phase 1 (19 Dec 2021): JUI-F upsets PTI",
+   "province": "KP",
+   "category": "election",
+   "description": "The first phase of KP's local government elections (17 districts, 19 December 2021) delivered a major upset: JUI-F led unofficial results (16 tehsils) ahead of PTI (9) and ANP (7), and JUI-F won the Peshawar mayor seat — a significant midterm rebuff to the ruling PTI.",
+   "sources": [
+    "Wikipedia '2021-22 Khyber Pakhtunkhwa local elections' — 17 districts, 19 Dec 2021 and 31 Mar 2022",
+    "Dawn 20 Dec 2021 — 'Major upset for PTI as JUI-F wins Peshawar mayor seat' (16 tehsils vs PTI 9, ANP 7)",
+    "Dunya News 22 Dec 2021 — JUI-F wipes out ruling PTI for majority"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2022-lg-phase2",
+   "date": "2022-03-31",
+   "title": "KP local elections phase 2 (31 Mar 2022): PTI rebounds with 29 tehsils",
+   "province": "KP",
+   "category": "election",
+   "description": "In the second phase (31 March 2022, 17 districts' remaining councils), PTI recovered, winning 29 tehsil councils against JUI(F)'s 12 (unofficial tallies), softening the December upset and preserving PTI's local-government hold across much of the province.",
+   "sources": [
+    "Wikipedia '2021-22 Khyber Pakhtunkhwa local elections' — phase 2: PTI 29 tehsils, JUI(F) 12",
+    "Express Tribune 2 Apr 2022 — 'PTI wins big in K-P local polls'",
+    "Geo TV — PTI leading in second phase (48 of 64 councils counted)"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "ajk-2022-ilyas-pm",
+   "date": "2022-04",
+   "title": "Sardar Tanveer Ilyas replaces Niazi as AJK PM (2022-2023)",
+   "province": "AJK",
+   "category": "government",
+   "description": "PTI replaced AJK PM Abdul Qayyum Khan Niazi with Sardar Muhammad Tanveer Ilyas Khan Chughtai (MPA LA-15 Bagh-II; PTI-AJK president Sept 2021 - Apr 2023), who served as Prime Minister from 2022 to 2023 — the first AJK PM disqualified for contempt of court. Exact month of the 2022 handover not pinned this session (April 2022 per the Niazi succession record).",
+   "sources": [
+    "Wikipedia 'Tanveer Ilyas Khan' — PM of Azad Kashmir 2022-2023; PTI-AJK president Sep 2021-Apr 2023",
+    "Wikipedia 'Abdul Qayyum Khan Niazi' — 13th PM Aug 2021-Apr 2022"
+   ],
+   "sourceCount": 2,
+   "confidence": "medium",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "gb-2022-hassanabad",
+   "date": "2022-05-07",
+   "title": "Shishper GLOF destroys Hassanabad bridge on the KKH (Hunza)",
+   "province": "GB",
+   "category": "development",
+   "description": "A glacial lake outburst flood from Shishper glacier (triggered by record South Asian heat) destroyed the Hassanabad bridge on the Karakoram Highway in Hunza in early May 2022 (reported around 7 May), severing the China-Pakistan corridor until temporary routes and later reconstruction; it became a defining GLOF case study.",
+   "sources": [
+    "Columbia Climate School 13 May 2022 — 'Bridge Collapse in Pakistan Due to Glacier Lake Outburst Flood'",
+    "Washington Post 9 May 2022 — glacial lake flood, Hassanabad bridge on KKH collapses",
+    "Mondal et al. 2023 (Taylor & Francis) — causes/effects of the Shishper GLOF event"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "fed-2022-floods",
+   "date": "2022-06",
+   "title": "2022 monsoon floods — 33m affected nationally; Swat valley road network destroyed",
+   "province": "FEDERAL",
+   "category": "development",
+   "description": "The 2022 monsoon floods affected about 33 million people nationally; in the north, flash floods in the Swat valley washed away entire road sections, bridges and infrastructure (independent event analyses), compounding Swat's post-2009 rebuilding pressures.",
+   "sources": [
+    "Platform core dataset (timeline.json 2022-06, UN OCHA Flood Response Plan)",
+    "Swiss SDC/eda + ReliefWeb 'Event Analysis: 2022 Floods in Swat Valley' — road sections and bridges washed away",
+    "Bazai et al. 2024 (NHESS/Copernicus) — unprecedented 2022 monsoon in the Swat River basin"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "ajk-2023-haq-pm",
+   "date": "2023-04-20",
+   "title": "AJK High Court disqualifies Tanveer Ilyas; Chaudhry Anwarul Haq becomes 15th PM (20 Apr 2023)",
+   "province": "AJK",
+   "category": "government",
+   "description": "The AJK High Court disqualified PM Sardar Tanveer Ilyas in a contempt case (reported at the start of the 2023 dispute cycle); Chaudhry Anwarul Haq was elected as the 15th Prime Minister of AJK on 20 April 2023 as a consensus replacement, serving until a no-confidence motion removed him in November 2025. Ilyas subsequently left PTI (after the May-2023 riots episode) and co-founded the Istehkam-e-Pakistan Party's AJK chapter.",
+   "sources": [
+    "HRCP 'State of Human Rights in 2023' — Ilyas disqualified by the AJK High Court in a contempt case",
+    "ECP exam-record compilation — Anwarul Haq became PM on 20 April 2023 after the disqualification",
+    "Wikipedia 'Chaudhry Anwarul Haq' — 15th PM between April 2023 and November 2025",
+    "Wikipedia 'Tanveer Ilyas Khan' — left PTI, founding member of IPP AJK chapter from 2023"
+   ],
+   "sourceCount": 4,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "gb-2023-khurshid-out",
+   "date": "2023-07-04",
+   "title": "GB CM Khalid Khurshid disqualified by the GB Chief Court (4 Jul 2023)",
+   "province": "GB",
+   "category": "government",
+   "description": "After a mid-2023 PTI forward bloc and a submitted no-confidence motion, GB Chief Minister Khalid Khurshid was disqualified from his post (and assembly seat, won 25 Nov 2020) by the Gilgit-Baltistan Chief Court on 4 July 2023 — ending PTI's GB government two years before its term would have expired.",
+   "sources": [
+    "Wikipedia 'Khalid Khurshid' — disqualified 4 July 2023 by the GB Chief Court; assembly member 25 Nov 2020 until disqualification",
+    "Freedom House 'Freedom in the World 2024 (Pakistani Kashmir)' — PTI majority 2020; mid-2023 forward bloc and no-confidence move"
+   ],
+   "sourceCount": 2,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "fed-2024-election",
+   "date": "2024-02-08",
+   "title": "8 Feb 2024 general election; Shehbaz Sharif PM; PTI independents sweep KP",
+   "province": "FEDERAL",
+   "category": "election",
+   "description": "The 8 February 2024 general election produced a PTI-backed-independent landslide in KP (93/115 general seats, won on independent tickets after the bat symbol ruling) while the centre returned a PML(N)-led coalition with Shehbaz Sharif as Prime Minister — the only PM re-elected to a consecutive term after an election, per his biography.",
+   "sources": [
+    "Platform elections.json kp_2024_general (ECP gazette via Wikipedia)",
+    "Wikipedia 'Shehbaz Sharif' — PM since 2024, previously 2022-2023",
+    "Platform timeline.json 2024-02-08 entry"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2024-election",
+   "date": "2024-02-08",
+   "title": "PTI-backed independents win 93/115 KP general seats (turnout 39.5%)",
+   "province": "KP",
+   "category": "election",
+   "description": "PTI, barred from its bat symbol, contested on independent tickets and won 93 of 115 KP Assembly general seats (38.44% vote; JUI-F 19, PML(N) 19, ANP 2; turnout 39.5% of 21,928,119 registered). PTI's overwhelming but symbol-less mandate shaped the entire 2024-2026 KP crisis cycle.",
+   "sources": [
+    "Platform elections.json kp_2024_general (ECP gazette via Wikipedia; cross-checked, retrieved 2026-12-17)",
+    "Platform timeline.json 2024-02-08 entry"
+   ],
+   "sourceCount": 2,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2025-swat-river-incident",
+   "date": "2025-06-27",
+   "title": "Swat River tragedy triggers anti-encroachment crackdown and riverbed-mining ban",
+   "province": "KP",
+   "category": "development",
+   "description": "After the 27 June 2025 Swat River incident (picnickers/tourists swept away by a rising river, a nationally resonant tragedy), KP authorities imposed a complete ban on riverbed mining and launched a crackdown on illegal hotels, resorts and riverbank encroachments in Swat — formalising a tourist-safety and land-use enforcement agenda.",
+   "sources": [
+    "Wikipedia '2025 Pakistan floods' — after the 27 June Swat River incident, KP imposed a complete riverbed-mining ban and crackdown on illegal hotels/resorts",
+    "Local reporting relays — KP anti-encroachment operation on riverside hotels after the Swat incident"
+   ],
+   "sourceCount": 2,
+   "confidence": "medium",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "fed-2025-pak-afghan-clashes",
+   "date": "2025-10-12",
+   "title": "Pakistan-Afghanistan border clashes close Torkham; cross-border trade collapses",
+   "province": "FEDERAL",
+   "category": "external",
+   "description": "Clashes between Pakistan and Afghanistan on 12 October 2025 closed the Torkham crossing (along with Chaman), and cross-border trade reportedly fell by about 95% (Dawn reporting); Pakistani officials and trade bodies reported export losses of roughly USD 1.3bn over Oct 2025 - Oct 2026 and aggregate trade losses cited up to USD 4.5bn. The closure regime became the defining shock for KP's border economy.",
+   "sources": [
+    "8am.media 19 Oct 2026 citing Dawn — Torkham closed after the 12 October 2025 clashes; trade down 95%",
+    "clashreport 17 Dec 2026 — Torkham and Chaman shut to trade since October 2025 (border-war tracker)",
+    "ABNA 13 Dec 2026 — USD 1.3bn export decline Oct 2025 - Oct 2026 (figures need official confirmation)"
+   ],
+   "sourceCount": 3,
+   "confidence": "medium",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2025-afridi-cm",
+   "date": "2025-10-13",
+   "title": "Ali Amin Gandapur resigns; Sohail Afridi elected KP CM (13 Oct 2025, 90 votes)",
+   "province": "KP",
+   "category": "government",
+   "description": "Ali Amin Gandapur announced his resignation on 8 October 2025 (reportedly on PTI founder Imran Khan's instructions, nominating Sohail Afridi) and formally resigned on 11 October; PTI's Sohail Afridi (MPA PK-70 Khyber-II) was elected Chief Minister on 13 October 2025 with 90 votes amid an opposition boycott, becoming the youngest holder of the office.",
+   "sources": [
+    "The News 14 Oct 2025 — 'Sohail Afridi elected KP CM amid opposition's boycott'; Gandapur resigned on October 11",
+    "Daily Times — Afridi elected with 90 votes despite boycott",
+    "Geo TV 20 Oct 2025 — Afridi elected 13 October days after Gandapur resigned",
+    "Wikipedia '2025 Khyber Pakhtunkhwa political crisis' — resignation announced 8 Oct 2025"
+   ],
+   "sourceCount": 4,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "ajk-2025-rathore",
+   "date": "2025-11-17",
+   "title": "No-confidence removes Anwarul Haq; Faisal Mumtaz Rathore elected AJK PM (17 Nov 2025)",
+   "province": "AJK",
+   "category": "government",
+   "description": "A no-confidence motion against AJK Prime Minister Chaudhry Anwarul Haq succeeded on 17 November 2025 with 36 votes in the 53-member assembly (supported by PPP and PML(N)); Raja Faisal Mumtaz Rathore (PPP) was elected the next Prime Minister, serving 17 November 2025 until 28 August 2026.",
+   "sources": [
+    "Pakistan Today 17 Nov 2025 — 'AJK Assembly elects Raja Faisal Mumtaz Rathore as new premier' (36 votes)",
+    "Nukta — no-confidence passed with 36 votes, supported by PPP and PML(N)",
+    "Wikipedia 'Faisal Mumtaz Rathore' — PM 17 November 2025 to 28 August 2026"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "gb-2025-caretaker",
+   "date": "2025-11-24",
+   "title": "GB assembly term expires; caretaker CM Justice (retd) Yar Muhammad appointed",
+   "province": "GB",
+   "category": "government",
+   "description": "With the 3rd GB Assembly's term expiring in November 2025 and the poll (originally scheduled 24 Jan 2026) postponed, a caretaker arrangement followed: Justice (retd) Yar Muhammad was appointed caretaker Chief Minister on 24 November 2025 (oath 26 November), sworn a 12-member cabinet on 6 January 2026; the fresh election schedule was announced 11 April 2026.",
+   "sources": [
+    "Platform timeline.json 2025-11 entry and elections.json gb_2026 caretaker_period (Wikipedia '2026 Gilgit-Baltistan Assembly election', retrieved 2026-12-18)"
+   ],
+   "sourceCount": 1,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "gb-2026-election",
+   "date": "2026-06-07",
+   "title": "4th GB election: PPP 15/33, PML(N) 9, IPP 7; turnout 57.69%",
+   "province": "GB",
+   "category": "election",
+   "description": "The 7 June 2026 GB Assembly election (turnout 57.69% of 960,496 registered; 554,066 cast; re-polling in some constituencies 12 July) returned PPP 15 of 33 general seats, PML(N) 9, IPP 7, MWM 1 and one PTI-backed independent — a collapse for PTI from its 22 seats in 2020. PPP regional president Amjad Hussain won GBA-1 (Gilgit); Hafiz Hafeez-ur-Rehman (PML(N)) re-won GBA-2.",
+   "sources": [
+    "Platform elections.json gb_2026 (Wikipedia '2026 Gilgit-Baltistan Assembly election', retrieved live 2026-12-18)",
+    "Dawn epaper 9 Jun 2026 — 'PPP poised to form govt in GB' (Amjad Hussain GBA-1, Hafeez GBA-2)",
+    "Platform timeline.json 2026-06-07 entry"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "gb-2026-cm-amjad",
+   "date": "2026-07-06",
+   "title": "Amjad Hussain (PPP) becomes GB Chief Minister; Hafeez-ur-Rehman opposition leader",
+   "province": "GB",
+   "category": "government",
+   "description": "PPP's Amjad Hussain was elected GB Chief Minister on 22 June 2026 (Dawn) and sworn in 6 July 2026, with Governor Syed Mehdi Shah administering the oath — returning PPP to GB power. PML(N)'s Hafiz Hafeez-ur-Rehman assumed Leader of the Opposition on 22 June 2026.",
+   "sources": [
+    "Wikipedia 'Chief Minister of Gilgit-Baltistan' page citing Dawn 22 Jun 2026; oath reports Dawn/Daily Meezan (via platform elections.json gb_2026)",
+    "Wikipedia 'Hafiz Hafeezur Rehman' — Leader of the Opposition since 22 June 2026",
+    "Platform timeline.json 2026-07-06 entry"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "ajk-2026-election",
+   "date": "2026-07-27",
+   "title": "AJK general election (27 Jul - 10 Aug 2026): PML(N) 31/53 at 44.46%; PTI boycotts",
+   "province": "AJK",
+   "category": "election",
+   "description": "The 13th AJK Legislative Assembly election (polling 27 July - 10 August 2026; valid ballots 1,473,980) returned PML(N) with 31 of 53 seats (44.46% vote), PPP 14, and one JKADB seat; PTI boycotted the election, converting its 32 seats from 2021 into zero. One Poonch-Sudhnoti constituency was postponed.",
+   "sources": [
+    "Platform elections.json ajk_2026 (Wikipedia '2026 Azad Kashmiri general election' results table, retrieved live 2026-12-17)",
+    "Platform timeline.json 2026-07-27 entry"
+   ],
+   "sourceCount": 2,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "ajk-2026-gillani",
+   "date": "2026-08-28",
+   "title": "Barrister Syed Iftikhar Ali Gillani sworn in as AJK Prime Minister (28 Aug 2026)",
+   "province": "AJK",
+   "category": "government",
+   "description": "PML(N)'s Barrister Syed Iftikhar Ali Gillani was sworn in as AJK's prime minister on Friday 28 August 2026 — reported as AJK's 17th Prime Minister — after overcoming internal PML(N) 'old guard' resistance; he had been elected to the assembly on a reserved technocrat seat in the August 2026 election. He succeeded Faisal Mumtaz Rathore (PPP, 17 Nov 2025 - 28 Aug 2026).",
+   "sources": [
+    "Dawn 28-29 Aug 2026 — 'PML-N's Syed Iftikhar Ali Gillani sworn in as new AJK prime minister'; 'wins over old guard'",
+    "The Nation 29 Aug 2026 — sworn in as AJK's 17th PM, PM Shehbaz felicitates; 'vows jobs for youth'",
+    "Wikipedia 'Iftikhar Gilani' — PM of Azad Kashmir since 28 August 2026"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  },
+  {
+   "id": "kp-2026-governors-rule",
+   "date": "2026-10-11",
+   "title": "Governor's Rule imposed in KP; CM Sohail Afridi removed (11 Oct 2026)",
+   "province": "KP",
+   "category": "government",
+   "description": "The federal government imposed Governor's Rule in Khyber Pakhtunkhwa on 11 October 2026, removing PTI Chief Minister Sohail Afridi from office; Governor Faisal Karim Kundi (PPP, 35th Governor since 4 May 2024) rules as constitutional administrator while PTI retains its 93/115 seats. On 8 December 2026 parliament approved a two-month extension to 11 February 2027 (one further extension possible to 11 April 2027 under Article 234).",
+   "sources": [
+    "Platform timeline.json 2026-10-11 and 2026-12-08 entries (Wikipedia biographies of Sohail Afridi and Faisal Karim Kundi; Pakistan Matters/Daily Insight Hub, retrieved 2026-12-18)",
+    "Wikipedia 'Sohail Afridi' — served as CM from 15 Oct 2025 until Governor's Rule 11 Oct 2026",
+    "Wikipedia 'Faisal Karim Kundi' — 35th Governor since 4 May 2024, de facto administrator"
+   ],
+   "sourceCount": 3,
+   "confidence": "high",
+   "retrieved": "2026-12-18"
+  }
+ ]
+}

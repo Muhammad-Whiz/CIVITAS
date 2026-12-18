@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "title": "Next-Government Forecast Engine",
+    "updated": "2026-12-18",
+    "methodology": "Transparent rule-based model. Inputs: last verified seat shares (50% weight), incumbency status (20%), by-election and momentum indicators (20%), national alignment (10%). Outputs are analytical estimates with disclosed drivers, not guarantees. CYCLE NOTE (2026-12-18): KP's next general election is constitutionally due 2029 under normal term-run; Governor's Rule (since 11 Oct 2026, extended 8 Dec 2026 to 11 Feb 2027, one further extension possible to 11 Apr 2027) may push an early poll — scenario weights reflect both paths. GB's next poll falls ~2031 (4th Assembly sworn Jul 2026); AJK's next poll falls ~2031 (13th Assembly sworn Aug 2026).",
+    "disclaimer": "Analytical model output. Not a prediction guarantee. Recomputed every 57-minute CIVITAS improvement cycle.",
+    "confidence": "model",
+    "basis": "Seat counts cited from platform elections.json (kp_2024_general, gb_2020, gb_2026, ajk_2021, ajk_2026) and timeline.json, all verified 17-18 Dec 2026. Probabilities are CIVITAS analysis, clearly separated from sourced fact."
+  },
+  "regions": {
+    "kp": {
+      "label": "Khyber Pakhtunkhwa",
+      "forecast": [
+        {
+          "party": "PTI (incl. PTI-backed independents)",
+          "probability": 0.55,
+          "drivers": [
+            "Holds 93/115 general seats from 8 Feb 2024 (38.44% vote) — the largest provincial mandate in the country",
+            "Governor's Rule (11 Oct 2026) removes the executive but not the mandate; PTI's 2024 coalition of 'sentiment + sympathy' historically strengthens under federal interference",
+            "Risk factors: leadership incarceration dynamics, possible post-Governor's-Rule seat recalibration, southern-KP violence fatigue (PIPS 2024-25 surge)"
+          ],
+          "basis": "elections.json kp_2024_general (93/115, PTI-P 2, turnout 39.5%); timeline.json 2026-10-11 Governor's Rule entry. Weight = mandate dominance (50%) minus incumbency-disruption penalty."
+        },
+        {
+          "party": "PML(N)",
+          "probability": 0.18,
+          "drivers": [
+            "Federal alignment (Shehbaz Sharif govt executed Governor's Rule — can convert to administrative delivery credit)",
+            "Pockets of strength: 19 seats in 2024 (Shangla 2/3, Mansehra 1, Peshawar 2); AJK 2026 landslide shows PML(N) can surge when PTI abstains or fragments",
+            "Risk: seen as the Governor's-Rule author in PTI heartland"
+          ],
+          "basis": "elections.json kp_2024_general (19 seats, 7.61% vote); elections.json ajk_2026 (31/53) as the national-alignment signal."
+        },
+        {
+          "party": "JUI-F",
+          "probability": 0.15,
+          "drivers": [
+            "19 seats in 2024 (15.44% vote) plus the 2021 Peshawar-mayor local-government upset — deepest opposition organisational base",
+            "Strong in southern belt (Bannu 2/4, D.I. Khan 2/5, Kurram 1/2, Lower Kohistan) and border-closure grievance politics",
+            "Coalition kingmaker potential in any PTI-shortfall scenario"
+          ],
+          "basis": "elections.json kp_2024_general (19 seats); timeline.json/Dawn 20 Dec 2021 (JUI-F Peshawar mayor win)."
+        },
+        {
+          "party": "ANP / others (incl. PTI-P, independents)",
+          "probability": 0.12,
+          "drivers": [
+            "ANP vote share (8.46% in 2024) far exceeds its 2 seats — first-past-the-post recovery potential under new alignment; new leadership (Aimal Wali Khan) + local-government mayors",
+            "PTI-P (Mahmood Khan) holds formal registration and 2 reserved entries; Swat base intact",
+            "Independents won 7+ seats across districts in 2024 — post-crisis realignment plays through them"
+          ],
+          "basis": "elections.json kp_2024_general (ANP 2 seats/8.46%, IND 7 district-level, PTI_P 2); Wikipedia Aimal Wali Khan extract (president since 2024)."
+        }
+      ]
+    },
+    "gb": {
+      "label": "Gilgit-Baltistan",
+      "forecast": [
+        {
+          "party": "PPP",
+          "probability": 0.45,
+          "drivers": [
+            "Fresh mandate: 15/33 (7 Jun 2026, 57.69% turnout) and CM Amjad Hussain in office since Jul 2026",
+            "First full elected-government incumbency cycle since 2009-2014 Mehdi Shah era; PPP is also the federal-adjacent party (Governor Mehdi Shah's office)",
+            "Risk: single-seat majority exposure (15 < 17), coalition maintenance with declared PML(N)+IPP bloc of 16; tourism/flood shocks (Hunza/Diamer) can flip marginal seats"
+          ],
+          "basis": "elections.json gb_2026 (PPP 15/33, turnout 57.69%); timeline.json 2026-07-06 CM entry; Dawn 9 Jun 2026 district winners."
+        },
+        {
+          "party": "PML(N)",
+          "probability": 0.25,
+          "drivers": [
+            "9/33 seats plus opposition-leader institutional position (Hafeez-ur-Rehman since 22 Jun 2026); AJK 2026 landslide demonstrates the party's counter-cycle strength",
+            "Can rebuild the PML(N)+IPP 16-seat bloc into a majority path if PPP loses 2+ seats in by-elections",
+            "Risk: national government's unpopularity in PTI-aligned GB pockets (2020 PTI wave memory)"
+          ],
+          "basis": "elections.json gb_2026 (PML(N) 9); Wikipedia Hafeezur Rehman extract (opposition leader 2026); elections.json ajk_2026 as alignment analogue."
+        },
+        {
+          "party": "IPP (Istehkam-e-Pakistan)",
+          "probability": 0.15,
+          "drivers": [
+            "7/33 seats in its first GB outing (2026) — the largest debut bloc in GB history; positioned as the swing coalition partner",
+            "AJK PM-designate trajectory (Tanveer Ilyas's IPP AJK chapter) shows federal patronage runway for IPP expansion",
+            "Risk: new-party durability beyond its founding patronage cycle"
+          ],
+          "basis": "elections.json gb_2026 (IPP 7); Wikipedia Tanveer Ilyas Khan extract (IPP founding member, AJK chapter president from 2023)."
+        },
+        {
+          "party": "PTI (and PTI-backed independents) / MWM / others",
+          "probability": 0.15,
+          "drivers": [
+            "PTI collapsed 22 seats (2020) to 1 PTI-backed independent (2026) — but 22-seat loyalty base suggests recovery potential if re-legalised and re-mobilised for 2031",
+            "MWM holds 1 seat (Gilgit Shia urban base); Nawaz Khan Naji-style nationalist independents historically poll strongly in Diamer/Baltistan",
+            "Risk: organisation rebuild after 2023 disqualification cycle"
+          ],
+          "basis": "elections.json gb_2020 (PTI 22/33) vs gb_2026 (1 PTI-backed independent, MWM 1); Wikipedia Khalid Khurshid extract (2023 disqualification)."
+        }
+      ]
+    },
+    "ajk": {
+      "label": "Azad Jammu & Kashmir",
+      "forecast": [
+        {
+          "party": "PML(N)",
+          "probability": 0.5,
+          "drivers": [
+            "Dominant fresh mandate: 31/53 seats, 44.46% vote (Jul-Aug 2026), PM Iftikhar Ali Gillani sworn 28 Aug 2026 — strongest AJK government since 2016",
+            "Federal alignment (Shehbaz Sharif) plus JAAC-charter delivery obligation creates a visible delivery scoreboard in the capital region",
+            "Risk: AJK assembly politics have alternated the governing party in every cycle since 2011 (PPP 2011, PML(N) 2016, PTI 2021, PML(N) 2026) — first-term incumbency has historically been a liability here"
+          ],
+          "basis": "elections.json ajk_2026 (31/53, 44.46%); Dawn 28-29 Aug 2026 (Gillani sworn); research_eras.json ajk-2016-election (PML(N) 32/41 in 2016, followed by PTI in 2021 — the alternation pattern)."
+        },
+        {
+          "party": "PPP",
+          "probability": 0.28,
+          "drivers": [
+            "14/53 seats and the opposition's institutional memory: PPP removed Anwarul Haq via no-confidence (17 Nov 2025) and installed Rathore — proving it can assemble 36-vote coalitions",
+            "Mirpur-Bagh heartland (Chaudhry Abdul Majid's LA-2 Mirpur-II tradition; Rathore's PPP seniority)",
+            "Risk: bears part of the JAAC-aftermath blame (cases reinstated 11 Jun 2026 during the Haq era) and lost the PM office in Aug 2026"
+          ],
+          "basis": "elections.json ajk_2026 (PPP 14); Pakistan Today 17 Nov 2025 (36-vote no-confidence); Platform timeline.json 2026-12-09 (JAAC sit-in end, 177 cases reinstated 11 Jun)."
+        },
+        {
+          "party": "PTI",
+          "probability": 0.15,
+          "drivers": [
+            "Boycotted the 2026 election (32 seats in 2021 → 0), which preserves its protest purity but cedes the entire assembly; re-entry at ~2031 depends onKP-federal dynamics and any amnesty/normalisation cycle",
+            "Historic 2021 win (32/53) proves the party can top AJK when it contests; Niazi/Ilyas-era organisation persists via IPP defectors and PTI-AJK chapter (president since Apr 2023: Niazi)",
+            "Risk: KP Governor's Rule may drain PTI's national-cohesion narrative further before re-entry"
+          ],
+          "basis": "elections.json ajk_2026 (PTI boycott note); elections.json ajk_2021 (32/53); Wikipedia Niazi extract (PTI-AJK president since Apr 2023)."
+        },
+        {
+          "party": "JKADB / Muslim Conference / others",
+          "probability": 0.07,
+          "drivers": [
+            "JKADB won 1 general seat (2.75% vote) in 2026; Muslim Conference retains Bagh-area organisational depth (Attique Ahmed Khan lineage) and could anchor any PTI-alliance re-entry",
+            "Local flash parties (JKPP-style) historically convert protest waves into seats (2021: 1 seat at 6.1%)",
+            "Risk: fragmented opposition space between PPP and a returning PTI"
+          ],
+          "basis": "elections.json ajk_2026 (JKADB 1, 2.75%); elections.json ajk_2021 (JKPP 1, 6.1%); research_eras ajk-2006 (MC 20/40 in 2006)."
+        }
+      ]
+    }
+  }
+}

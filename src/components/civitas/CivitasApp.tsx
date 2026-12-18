@@ -6,6 +6,7 @@ import { fetchJson, fmtNum, fmtPop, type RegionRow } from "@/lib/civitas";
 const MapTab = lazy(() => import("./MapTab"));
 const PoliticsTab = lazy(() => import("./PoliticsTab"));
 const PartyGrowthTab = lazy(() => import("./PartyGrowthTab"));
+const GodEyeTab = lazy(() => import("./GodEyeTab"));
 const CitiesTab = lazy(() => import("./CitiesTab"));
 const DistrictsTab = lazy(() => import("./DistrictsTab"));
 const InfraTab = lazy(() => import("./InfraTab"));
@@ -22,6 +23,7 @@ const TABS = [
   { id: "map", label: "Live Map", hint: "District GIS + election layer" },
   { id: "politics", label: "Politics", hint: "Who governs where" },
   { id: "party-growth", label: "Party Growth", hint: "Win-people playbooks + opportunity index" },
+  { id: "god-eye", label: "God Eye", hint: "Divine intelligence — figures, dossiers, employment, forecast" },
   { id: "cities", label: "Cities", hint: "214-settlement intelligence register" },
   { id: "districts", label: "Districts", hint: "60 district profiles" },
   { id: "infra", label: "Infrastructure", hint: "Assets & budgets" },
@@ -94,7 +96,7 @@ function Stat({ value, label, sub }: { value: string; label: string; sub?: strin
   );
 }
 
-function Overview({ go }: { go: (t: TabId) => void }) {
+function Overview({ go, cityCount }: { go: (t: TabId) => void; cityCount: number | null }) {
   const [regions, setRegions] = useState<RegionRow[]>([]);
   const [districts, setDistricts] = useState<{ features: { properties: Record<string, unknown> }[] } | null>(null);
   useEffect(() => {
@@ -137,7 +139,7 @@ function Overview({ go }: { go: (t: TabId) => void }) {
               Party growth planner
             </button>
             <button onClick={() => go("cities")} className="px-4 py-2.5 rounded-lg border border-[#3a463d] text-[13px] font-medium text-[#edf2ec] hover:bg-[#1a221c] transition-colors">
-              214 settlements
+              {cityCount ?? 214} settlements
             </button>
             <button onClick={() => go("audit")} className="px-4 py-2.5 rounded-lg border border-[#3a463d] text-[13px] font-medium text-[#edf2ec] hover:bg-[#1a221c] transition-colors">
               Audit report
@@ -225,6 +227,16 @@ function Overview({ go }: { go: (t: TabId) => void }) {
 
 export default function CivitasApp() {
   const [tab, setTab] = useState<TabId>("overview");
+  const [cityCount, setCityCount] = useState<number | null>(null);
+
+  useEffect(() => {
+    fetchJson<{ id: string }[]>("/data/cities.json")
+      .then((d) => setCityCount(Array.isArray(d) ? d.length : null))
+      .catch(() => {});
+  }, []);
+
+  const tabHint = (id: TabId, fallback: string) =>
+    id === "cities" && cityCount !== null ? `${cityCount}-settlement intelligence register` : fallback;
 
   return (
     <div className="min-h-screen flex flex-col bg-[#0c110e]">
@@ -249,6 +261,7 @@ export default function CivitasApp() {
                 key={t.id}
                 role="tab"
                 aria-selected={tab === t.id}
+                title={tabHint(t.id, t.hint)}
                 onClick={() => setTab(t.id)}
                 className={`px-3 py-2.5 text-[12.5px] whitespace-nowrap border-b-2 -mb-px transition-colors ${
                   tab === t.id ? "border-[#d6ad58] text-[#d6ad58] font-semibold" : "border-transparent text-[#9aa69b] hover:text-[#edf2ec]"
@@ -266,10 +279,11 @@ export default function CivitasApp() {
       {/* Content */}
       <main className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
         <Suspense fallback={<div className="py-24 text-center font-data text-[12px] text-[#7d8a7f]">loading module…</div>}>
-          {tab === "overview" && <Overview go={setTab} />}
+          {tab === "overview" && <Overview go={setTab} cityCount={cityCount} />}
           {tab === "map" && <MapTab />}
           {tab === "politics" && <PoliticsTab />}
           {tab === "party-growth" && <PartyGrowthTab />}
+          {tab === "god-eye" && <GodEyeTab />}
           {tab === "cities" && <CitiesTab />}
           {tab === "districts" && <DistrictsTab />}
           {tab === "infra" && <InfraTab />}

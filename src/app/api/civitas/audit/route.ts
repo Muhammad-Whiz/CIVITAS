@@ -25,6 +25,33 @@ export async function GET() {
     const regions = readJson<unknown[]>("regions.json", []);
     const districts = readJson<{ features: { properties: Record<string, unknown> }[] }>("geo/northern_districts.geojson", { features: [] });
     const settlementsGeo = readJson<{ features: unknown[] }>("geo/cities.geojson", { features: [] });
+    type EraFile = { meta: Record<string, unknown>; eras: unknown[]; events: { sources?: string[]; confidence?: string }[] };
+    type FigureFile = { figures: { sources?: string[] }[] };
+    type DossierFile = { districts: { problems?: { sources?: string[] }[]; winStrategy?: unknown[] }[] };
+    type EmploymentFile = { officialStats: unknown[]; plans: unknown[]; meta: { modelFormula?: string | null } };
+    type ForecastFile = { regions: Record<string, { forecast: unknown[] }> };
+    type WatchFile = { incidents: { sources?: string[] }[] };
+    const eras = readJson<EraFile>("research_eras.json", { meta: {}, eras: [], events: [] });
+    const figures = readJson<FigureFile>("political_figures.json", { figures: [] });
+    const dossiers = readJson<DossierFile>("district_dossiers.json", { districts: [] });
+    const employment = readJson<EmploymentFile>("employment.json", { officialStats: [], plans: [], meta: {} });
+    const forecast = readJson<ForecastFile>("forecast.json", { regions: {} });
+    const watch = readJson<WatchFile>("illicit_watch.json", { incidents: [] });
+
+    const divine = {
+      researchEvents: eras.events.length,
+      researchEras: eras.eras.length,
+      researchHighConfidence: eras.events.filter((e) => e.confidence === "high").length,
+      figures: figures.figures.length,
+      dossiers: dossiers.districts.length,
+      dossierProblems: dossiers.districts.reduce((s, d) => s + (d.problems?.length ?? 0), 0),
+      strategyPlays: dossiers.districts.reduce((s, d) => s + (d.winStrategy?.length ?? 0), 0),
+      employmentStats: employment.officialStats.length,
+      employmentPlans: employment.plans.length,
+      perSecondCounterActive: Boolean(employment.meta?.modelFormula),
+      forecastRegions: Object.keys(forecast.regions).length,
+      illicitIncidents: watch.incidents.length,
+    };
 
     // ---- coverage ----
     const feats = districts.features;
@@ -66,6 +93,7 @@ export async function GET() {
         tasksTotal: tasks.length,
         taskStatus,
         workstreams,
+        divine,
       },
       dataIntegrity: {
         unknownPopulationsPreserved: noPop,
@@ -75,7 +103,8 @@ export async function GET() {
         notes: [
           "Missing populations are reported as unknown — never estimated or imputed.",
           "Per-district turnout and gender-split data pending ECP Form-45/Form-D verification.",
-          "GB 2026 election marked pending; no results invented.",
+          "DIVINE suite: every event/figure/incident carries sources; analysis modules (win strategies, forecast, plans) are labelled as analysis, not statistics.",
+          "Figures registry is public-record only: no private data, no personal vehicles, no photographs (monogram avatars instead).",
         ],
       },
       findings: [
@@ -112,7 +141,12 @@ export async function GET() {
         {
           level: "strength",
           title: "Political status is current and sourced",
-          detail: "KP under Governor's Rule (since 11 Oct 2026), GB assembly dissolved with election pending, AJK PML(N) 31/53 after the Jul–Aug 2026 election — each with source and retrieval date.",
+          detail: "KP under Governor's Rule (since 11 Oct 2026), GB PPP government (CM Amjad Hussain, Jul 2026, 15/33), AJK PML(N) 31/53 after the Jul–Aug 2026 election — each with source and retrieval date.",
+        },
+        {
+          level: "strength",
+          title: "DIVINE intelligence suite is live",
+          detail: "Head of Political Research era timeline (" + eras.events.length + " sourced events across " + eras.eras.length + " eras, " + eras.events.filter((e) => e.confidence === "high").length + " high-confidence), " + figures.figures.length + " public-record figures, " + dossiers.districts.length + " district dossiers with " + dossiers.districts.reduce((s, d) => s + (d.winStrategy?.length ?? 0), 0) + " win-strategy plays, employment observatory (" + employment.officialStats.length + " official stats + " + employment.plans.length + " plans, per-second model " + (employment.meta?.modelFormula ? "active" : "off") + "), " + Object.keys(forecast.regions).length + "-region forecast engine, " + watch.incidents.length + " illicit-economy reports.",
         },
       ],
     };

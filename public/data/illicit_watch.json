@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "title": "Illicit Economy Watch — public reporting only",
+    "updated": "2026-12-18",
+    "note": "Aggregates publicly reported incident patterns (news reports, official statements, court records, institutional studies). No individual is named as a suspect unless official charges or convictions were publicly reported. Unknown fields are null. Where primary reporting reached this register only via local-news relays, confidence is capped at medium and the relay chain is disclosed. This register supports civilian protection, preparedness and resilient development only — no operational detail and no targeting use.",
+    "incidentCount": 13
+  },
+  "incidents": [
+    {
+      "id": "il-kp-timber-malakand-chitral",
+      "date": null,
+      "type": "timber",
+      "location": "Malakand Division and Chitral (Upper/Lower), KP",
+      "province": "KP",
+      "detail": "PATTERN: Widespread illegal timber cutting reported in Malakand Division forests (video-journalist Haroon Siraj's field report shows carved forest tracks and seized loads), with Chitral Forest Division running a publicised crackdown — DFO Chitral Forest Division Asif Ali Shah publicly vowed protection of forests. A national study (SDPI 'Scoping the Illegal Economy in Pakistan') estimates the illegal timber trade's value at the PKR 835-crore scale, making timber one of KP's largest shadow economies. No individual named beyond the official spokesperson role.",
+      "sources": ["News report relay (journalist Haroon Siraj) — illegal cutting in Malakand Division", "Chitral Forest Division DFO statement relay (Asif Ali Shah, crackdown)", "SDPI 'Scoping the Illegal Economy in Pakistan' — PKR 835-crore-scale estimate"],
+      "confidence": "medium",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-gb-timber-diamer",
+      "date": null,
+      "type": "timber",
+      "location": "Diamer (Chilas-Fairy Meadows belt), GB",
+      "province": "GB",
+      "detail": "PATTERN: Diamer Forest Department (under DFO Chilas) reported foiling timber-smuggling attempts, including a container interception bound from Chilas to Gilgit at the Zeropoint check post (reported for a 'night of May 2'; year not pinned); a divisional court jailed 12 people for illegal logging near Fairy Meadows after an operation highlighted by a viral video. Specifics reached this register via local-news relays (IMN Gilgit et al.) — treat as medium confidence pending primary sourcing.",
+      "sources": ["Local news relay (IMN Gilgit) — Diamer Forest Department operation under DFO Chilas", "Local news relay — Divisional court sentencing of 12 for Fairy Meadows illegal logging", "SDPI illegal-economy scoping study (national timber trade context)"],
+      "confidence": "medium",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-gb-thom-herb-smuggling",
+      "date": null,
+      "type": "commodity",
+      "location": "Gilgit-Baltistan (forest division check posts)",
+      "province": "GB",
+      "detail": "INCIDENT (partially dated): On 24 August (year not verified in the relay), GB forest officials reported seizing roughly 160 kg of the high-value medicinal herb 'Thom' (Fritillaria cirrhosa) valued at over Rs 1 crore from smugglers — part of a recurring pattern of rare-medicinal-plant extraction from GB's high-altitude forests. Exact location and seizure year not pinned this session.",
+      "sources": ["Local news relay — GB forest officials' 24 August seizure report (160 kg Thom, Rs 1 crore valuation)"],
+      "confidence": "medium",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-kp-narcotics-anf",
+      "date": null,
+      "type": "narcotics",
+      "location": "KP (Peshawar region and provincial operations)",
+      "province": "KP",
+      "detail": "PATTERN: ANF press releases relayed through official-affiliated channels report recurring intelligence-led narcotics operations in KP — batch recoveries of assorted narcotics exceeding ~103 kg in nationwide raids, a reported cumulative seizure figure of 2,730.611 kg (period not pinned), and named suspect arrests in Peshawar-region heroin cases (suspect names withheld here — official charge sheets not independently verified). KP's position on the Afghanistan transit route keeps the province the leading theatre for heroin/hashish flows.",
+      "sources": ["ANF press-release relays — nationwide raids recovering 103+ kg assorted narcotics", "ANF cumulative seizure figure relay (2,730.611 kg; period not pinned)", "ANF Peshawar-region arrest report relay (suspect named in source; withheld here pending primary verification)"],
+      "confidence": "medium",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-fuel-smuggling-estimate",
+      "date": "2024",
+      "type": "fuel",
+      "location": "Pakistan western border region (national estimate; KP/Afghanistan corridor relevant)",
+      "province": null,
+      "detail": "PATTERN: A 2024 intelligence assessment cited in the Pakistan Administration journal (NSPP) estimates roughly USD 1.02 billion worth of petrol/diesel smuggled annually, with the tax-revenue loss concentrated on the western corridors; the same reporting frames fuel smuggling as a national shadow market (Pak-Iran corridor focus) that the Afghanistan-route closures of 2024-2026 disrupted and re-routed. Province left null because the estimate is national.",
+      "sources": ["Pakistan Administration journal (NSPP, Mehmood 2025) — citing Pakistan Intelligence report (2024): ~$1.02b annual petrol/diesel smuggling", "PIDE — 'Securing Pakistan's Trade and Energy Interests' (border-closure trade costs)"],
+      "confidence": "medium",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-border-torkham-aug-2024",
+      "date": "2024-08",
+      "type": "border",
+      "location": "Torkham crossing, Khyber district, KP",
+      "province": "KP",
+      "detail": "INCIDENT: Torkham was shut for three days in August 2024 after a clash between border forces — an early marker of the closure regime that escalated through 2025.",
+      "sources": ["clashreport 'Pakistan Afghanistan Border War' tracker (17 Dec 2026) — Torkham shut 3 days Aug 2024 after border clash"],
+      "confidence": "high",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-border-torkham-feb-mar-2025",
+      "date": "2025-02",
+      "type": "border",
+      "location": "Torkham crossing, Khyber district, KP",
+      "province": "KP",
+      "detail": "INCIDENT: Torkham closed for 27 days in February-March 2025 over a border-post dispute; the crossing partially reopened 19 March 2025 after jirga-mediated talks between Pakistani and Afghan sides (freight trucks and patients allowed first; travellers still restricted at reopening).",
+      "sources": ["clashreport border-war tracker — 27-day closure Feb-Mar 2025", "amu.tv 21 Mar 2025 — partial reopening 19 Mar after 27 days, jirga parleys", "Foreign Office statement relay — reopening after jirga-mediated agreement"],
+      "confidence": "high",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-border-torkham-oct-2025",
+      "date": "2025-10-12",
+      "type": "border",
+      "location": "Torkham and Chaman crossings (KP/Balochistan)",
+      "province": "KP",
+      "detail": "INCIDENT: After the 12 October 2025 Pakistan-Afghanistan clashes, Torkham (and Chaman) were closed to trade on an open-ended basis; Dawn-reported data put Afghanistan-Pakistan trade down ~95%, Pakistani export losses at ~USD 1.3bn over Oct 2025 - Oct 2026, and aggregate trade-loss claims up to USD 4.5bn — the defining shock for KP's border economy (fuel/commodity smuggling pressure rises with every closure cycle).",
+      "sources": ["8am.media 19 Oct 2026 citing Dawn — closed after 12 Oct 2025 clashes; trade down 95%", "ABNA 13 Dec 2026 — $1.3bn export decline Oct 2025 - Oct 2026", "clashreport 17 Dec 2026 — Torkham and Chaman shut to trade since October 2025"],
+      "confidence": "high",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-kurram-convoy-nov-2024",
+      "date": "2024-11-21",
+      "type": "other",
+      "location": "Lower Kurram (Parachinar-Peshawar route), Kurram district, KP",
+      "province": "KP",
+      "detail": "INCIDENT: An attack on a passenger convoy travelling from Parachinar to Peshawar on 21 November 2024 killed 43 people; retaliatory sectarian violence pushed casualties beyond 150 and escalated the district-wide crisis (see the 2024 clash-cycle entry). Recorded here as a public-reported atrocity pattern; no suspects named pending official charges.",
+      "sources": ["Nukta — convoy attack 21 Nov 2024 killed 43; retaliatory violence 150+", "The Diplomat 24 Jan 2025 — Kurram's 2024 clash cycle (200+ lives)"],
+      "confidence": "high",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-kurram-clash-cycle-2024",
+      "date": "2024",
+      "type": "other",
+      "location": "Kurram district, KP (Thall-Parachinar highway)",
+      "province": "KP",
+      "detail": "PATTERN: Three major Sunni-Shia tribal clashes across 2024 claimed 200+ lives (The Diplomat); the National Commission for Human Rights' Kurram brief (Jan 2025) traces the latest escalation to a land-lease dispute and an ambush on the Thall-Parachinar highway, whose closure isolated Parachinar. A reported attack on an aid convoy destined for Parachinar in Lower Kurram (firefight reported; exact date not pinned) extended the route-insecurity pattern into 2025. Official jirga/peace processes followed through 2025.",
+      "sources": ["The Diplomat 24 Jan 2025 — three major clashes in 2024, 200+ deaths", "NCHR 'Kurram District' brief (Jan 2025) — land-lease dispute, highway ambush and closure", "Local news relay — aid convoy attack in Lower Kurram (date not pinned)"],
+      "confidence": "high",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-swat-riverbed-encroachment",
+      "date": "2025-06-27",
+      "type": "other",
+      "location": "Swat district (Swat River banks), KP",
+      "province": "KP",
+      "detail": "INCIDENT + PATTERN: After the 27 June 2025 Swat River tragedy (picnickers swept away), KP authorities imposed a complete ban on riverbed mining and launched a crackdown on illegal hotels/resorts and riverbank encroachments — an admission, via enforcement, of the encroachment pattern in tourism towns that had built up through the post-2009 tourism boom (the 2023 Naran-Swat tourist-vehicle plunge was the earlier alarm).",
+      "sources": ["Wikipedia '2025 Pakistan floods' — riverbed-mining ban + crackdown on illegal hotels/resorts after the 27 Jun 2025 incident", "Local reporting relay — KP anti-encroachment operation on Swat riverside hotels", "Platform timeline.json 2023-07-14 — Naran-Swat vehicle plunge (documented press)"],
+      "confidence": "high",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-ajk-timber-pattern",
+      "date": null,
+      "type": "timber",
+      "location": "Neelum Valley and AJK forest divisions",
+      "province": "AJK",
+      "detail": "PATTERN: AJK's forest governance is publicly contested — the AJK Forest Minister publicly warned of strict action over forest-protection failures (timber-mafia deforestation reporting across AJK valleys), and peer-reviewed mapping of the western Himalaya counts roughly 170,684 ha of forest lost (~0.38%/year clear-cut or severely degraded over 20 years) across the region class that includes AJK. Reported specifics (arrests, seizure quantities) were not independently pinned this session — no individuals named.",
+      "sources": ["AJK Forest Minister statement relay — strict action over forest-protection failures", "Peer-reviewed deforestation mapping (ResearchGate, western Himalaya) — ~170,684 ha lost, 0.38%/yr over 20 years", "Academic habitat study (Kotli district, AJK) — poverty-driven deforestation drivers"],
+      "confidence": "medium",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "id": "il-ajk-transit-narcotics",
+      "date": null,
+      "type": "narcotics",
+      "location": "AJK (transit corridor context)",
+      "province": "AJK",
+      "detail": "PATTERN (context only): International conflict-economy literature (IDSA weekly digests; academic conflict studies) long describes AJK as a transit corridor in regional narcotics-smuggling narratives; no AJK-specific 2024-2026 seizure series was verifiable this session. Recorded as a context pattern with null date — CIVITAS deliberately does not attach the claim to any district, route or actor without primary seizure records.",
+      "sources": ["IDSA weekly digests (PoK coverage) — corridor-context reporting", "Academic conflict-economy literature (via search snippets; no primary seizure data located)"],
+      "confidence": "medium",
+      "retrieved": "2026-12-18"
+    }
+  ]
+}

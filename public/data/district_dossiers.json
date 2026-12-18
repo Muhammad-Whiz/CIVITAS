@@ -1,0 +1,400 @@
+{
+  "meta": {
+    "title": "District Dossiers — who rules, what hurts, how to win",
+    "updated": "2026-12-18",
+    "note": "whoRules.party must cite an election result (basis field carries the source). Problems carry sources; if no published source exists the problem is still listed but detail stays null. winStrategy entries are CIVITAS strategy analysis, clearly labelled as analysis — not statistics. District names join public/data/geo/northern_districts.geojson `name` field; census/literacy values cited from that file's properties (PBS 2023 / user core dataset, retrieved 2026-12-17). KP whoRules uses the 8 Feb 2024 ECP district aggregates (PTI = PTI-backed independents on 2024 ballots); GB uses the 7 Jun 2026 result; AJK uses the Jul-Aug 2026 result.",
+    "districtCount": 20
+  },
+  "districts": [
+    {
+      "district": "Peshawar",
+      "province": "KP",
+      "whoRules": { "party": "PTI (largest bloc)", "basis": "2024 KP general election district aggregate: PTI(-backed independents) 5 of 13 general seats (PML(N) 2, PPP 2, JUI-F 1, PTI-P 1, ANP 1, IND 1) — elections.json kp_2024_general districts; northern_districts.geojson winnerParty2024." },
+      "keyFigures": [
+        { "name": "Faisal Karim Kundi", "role": "Governor of KP (PPP, federal appointee) and constitutional administrator under Governor's Rule since 11 Oct 2026" },
+        { "name": "Sohail Afridi", "role": "PTI Chief Minister removed by Governor's Rule (Oct 2025 - Oct 2026); party commands the provincial machinery" }
+      ],
+      "problems": [
+        { "id": "pesh-jobs", "title": "Highest-province unemployment belt", "detail": "KP records the highest provincial unemployment rate in LFS 2024-25 at 9.6% (national 7.1%); Peshawar, as the provincial labour market hub, absorbs that pressure first. District-level rate not published this session.", "sources": ["PBS Pakistan Labour Force Survey 2024-25 (via pbs.gov.pk results page)", "The Nation / Chitral Times 25-26 Oct 2026 — PM's Rs160bn KP package coverage citing 9.6%"] },
+        { "id": "pesh-refugees", "title": "Protracted Afghan refugee hosting burden", "detail": null, "sources": [] },
+        { "id": "pesh-local-govt", "title": "Stalled local-government mayoralty after 2021 upset", "detail": "JUI-F won the Peshawar mayor seat in the Dec 2021 first-phase LG elections (major upset for PTI); repeated structural conflicts over mayoral powers have followed.", "sources": ["Dawn 20 Dec 2021 — 'Major upset for PTI as JUI-F wins Peshawar mayor seat'", "Wikipedia '2021-22 Khyber Pakhtunkhwa local elections'"] },
+        { "id": "pesh-security", "title": "Violence-risk overhang on urban economy", "detail": "KP bore the largest share of Pakistan's 2024 conflict violence (CRSS: ~71% of 2024 violence deaths in KP); APS 2014 history keeps security costs embedded in city commerce.", "sources": ["Platform security.json — CRSS annual conflict report (medium)", "Platform security.json — PIPS Pakistan Security Report 2024 (521 attacks, 852 deaths)"] }
+      ],
+      "winStrategy": [
+        { "id": "pesh-strat-1", "title": "IT/BPO district dividend", "why": "ANALYSIS: KPITB's BPO Ready Space (2019, MDTF-backed) and the KP Digital Transformation Strategy 2030 already exist; Peshawar is the natural node — a candidate who visibly feeds the parks gets credit for every graduate hired.", "actions": ["Ring-fence a Peshawar Knowledge Park expansion phase with local hiring quotas written into incentives", "Publish a quarterly district BPO/IT hiring dashboard", "Link NAVTTC/PMYSDP cohorts to specific park employers"] },
+        { "id": "pesh-strat-2", "title": "BRT-corridor commerce upgrading", "why": "ANALYSIS: The Peshawar BRT was the signature PTI-era project (Dawn's Mahmood Khan coverage); its station catchments are the city's highest-footfall markets — micro-renovation grants there are cheap, visible votes.", "actions": ["Station-catchment market improvement micro-grants", "Vendor formalisation desks at major stations", "Night-market pilot on one BRT axis"] },
+        { "id": "pesh-strat-3", "title": "Cross-border trade normalisation politics", "why": "ANALYSIS: Torkham closures since Oct 2025 (trade down ~95%) hit Peshawar's transport/trading families hardest; the candidate who credibly champions reopening-protocol reform owns a city-wide grievance.", "actions": ["Truckers' and customs-agents' charter of demands", "District compensation register for closed-border days", "Peshawar trade-summit with federal border agencies"] },
+        { "id": "pesh-strat-4", "title": "Anti-flood drainage resilience", "why": "ANALYSIS: The Kabul/Swat river system flooded Peshawar's periphery in 2010 (KP first-hit province); drainage is the district's most creditable infrastructure ask.", "actions": ["Ward-level drainage audit map", "Pre-monsoon desilting calendar with public verification", "Flood-shelter school retrofit list"] }
+      ],
+      "confidence": "high"
+    },
+    {
+      "district": "Mardan",
+      "province": "KP",
+      "whoRules": { "party": "PTI (clean sweep)", "basis": "2024 KP general election district aggregate: PTI(-backed independents) 8 of 8 general seats — elections.json kp_2024_general districts; northern_districts.geojson winnerParty2024." },
+      "keyFigures": [
+        { "name": "Ameer Haider Khan Hoti", "role": "ANP Senior Vice President; former KP CM (2008-2013) from the Mardan ANP base" }
+      ],
+      "problems": [
+        { "id": "mrd-jobs", "title": "Youth unemployment pressure in KP's highest-rate province", "detail": "KP unemployment 9.6% (LFS 2024-25) is the country's highest; Mardan's large young population (district pop 2,744,898, PBS 2023) concentrates the exposure.", "sources": ["PBS LFS 2024-25 (pbs.gov.pk)", "northern_districts.geojson pop2023 (PBS 2023)"] },
+        { "id": "mrd-agri", "title": "Rain-fed agriculture vulnerability", "detail": null, "sources": ["CGSpace/ILRI 'Assessment of Value Chain System for Horticulture in KP' (Rana 2021) covers rain-fed districts of KP — district mapping not confirmed this session"] },
+        { "id": "mrd-pti-monoculture", "title": "Single-party sweep leaves no district opposition bench", "detail": "PTI won all 8 general seats in 2024 — opposition accountability inside the district runs through non-assembly channels (ANP network, JUI-F structures).", "sources": ["elections.json kp_2024_general district row (Mardan 8/8 PTI)"] }
+      ],
+      "winStrategy": [
+        { "id": "mrd-strat-1", "title": "Agro-processing corridor for Takht Bhai belt", "why": "ANALYSIS: Mardan's cane/horticulture base plus its road position between Peshawar and Swat make it the natural food-processing node; a processing park converts farm surplus into paycheques.", "actions": ["Cold-chain and grading station pilot", "SME park for pulse/flour/oilseed processing", "FPO (farmer-producer organisation) registration drive"] },
+        { "id": "mrd-strat-2", "title": "Hospitality-skills pipeline feeding Swat tourism", "why": "ANALYSIS: Swat's tourism rebound (Malam Jabba economy) imports labour; Mardan can sell skills not just manpower — accredited hotel/hospitality trades shorten commutes to better wages.", "actions": ["TEVTA-affiliated hospitality academy", "Employer compact with Swat hotel association", "Seasonal worker placement cell"] },
+        { "id": "mrd-strat-3", "title": "Fix the district's data deficit", "why": "ANALYSIS: No published district-level unemployment or investment series for Mardan — the candidate who commissions an honest district economic baseline gets the credibility premium.", "actions": ["District economic baseline report (annual)", "Open-data portal for local tenders", "Public scorecard of assembly-member development funds"] }
+      ],
+      "confidence": "high"
+    },
+    {
+      "district": "Swat",
+      "province": "KP",
+      "whoRules": { "party": "PTI (clean sweep)", "basis": "2024 KP general election district aggregate: PTI(-backed independents) 8 of 8 general seats — elections.json kp_2024_general districts; CM Mahmood Khan's home PK-9 (Swat-VIII) in the 2018 cycle (Dawn). northern_districts.geojson winnerParty2024." },
+      "keyFigures": [
+        { "name": "Mahmood Khan", "role": "Former KP CM (2018-Jan 2023), MPA PK-9 Swat-VIII, PTI-P chairman" },
+        { "name": "Malala Yousafzai", "role": "Nobel laureate education activist from Mingora (shot 9 Oct 2012) — the district's global public-record figure" }
+      ],
+      "problems": [
+        { "id": "swat-conflict-legacy", "title": "Post-2009 conflict and displacement legacy", "detail": "Operation Rah-e-Rast (2009) displaced much of the valley and destroyed the tourism economy; recovery defined district politics ever since.", "sources": ["SATP KP Timeline 2009", "Wikipedia 'Insurgency in Khyber Pakhtunkhwa'"] },
+        { "id": "swat-floods", "title": "Repeated flood destruction (2010, 2022, monsoon pattern)", "detail": "Flash floods in the Swat valley washed away entire road sections, bridges and infrastructure in 2022 (event analyses); 2010 floods hit the catchment first.", "sources": ["Swiss SDC/eda + ReliefWeb 'Event Analysis: 2022 Floods in Swat Valley'", "Bazai et al. 2024 (NHESS) — Swat River basin 2022 monsoon", "BBC 26 Aug 2010 — KP first affected"] },
+        { "id": "swat-encroachment", "title": "Riverbank encroachment and tourist-safety enforcement", "detail": "After the 27 June 2025 Swat River tragedy KP imposed a riverbed-mining ban and cracked down on illegal riverside hotels; the 2023 tourist-vehicle plunge (platform timeline) already exposed safety gaps.", "sources": ["Wikipedia '2025 Pakistan floods' (ban + crackdown)", "Platform timeline.json 2023-07-14 (Naran-Swat vehicle plunge)"] },
+        { "id": "swat-jobs", "title": "Seasonal, informal tourism employment", "detail": "Malam Jabba alone sustains roughly 70 self-taught ski trainers waiting on the annual championship (Dawn); tourism work is seasonal and unaccredited.", "sources": ["Dawn — 'Malam Jabba tourism hit by bad weather' (about 70 self-taught skiing trainers)", "World Bank 'Business and Entrepreneurship Development through Tourism' document (Malam Jabba ski resort)"] }
+      ],
+      "winStrategy": [
+        { "id": "swat-strat-1", "title": "Winter-tourism economy upgrade", "why": "ANALYSIS: Malam Jabba's ski infrastructure plus the Swat Motorway access already built the demand side; a candidate who professionalises the winter season (accredited instructors, snow-safety, night economy) captures the district's highest-multiplier jobs.", "actions": ["Certified ski/mountain-guide academy with insurer-recognised credentials", "Winter-season municipal services calendar (snow clearance SLAs)", "Malam Jabba cable-car safety audit made public"] },
+        { "id": "swat-strat-2", "title": "Riverbank rule-of-law compact", "why": "ANALYSIS: The 2025 ban/crackdown is popular but needs permanence; codifying hotel setbacks and rescue infrastructure converts tragedy-driven anger into a governance record.", "actions": ["Riverside construction setback by-law with published map", "River-rescue stations at the four worst bathing/picnic points", "Encroachment-clearance verification portal"] },
+        { "id": "swat-strat-3", "title": "Post-flood road resilience package", "why": "ANALYSIS: 2022 analyses show road sections washed away; the candidate who pre-funds monsoon-season rapid-repair contracts owns the valley's most repeated complaint.", "actions": ["Standing monsoon emergency-repair framework contract", "Bridge-scour inspection register", "Kalam road realignment feasibility made public"] },
+        { "id": "swat-strat-4", "title": "Education-martyr memorial economy", "why": "ANALYSIS: Malala's global recognition gives Swat a soft-power asset; girls' schooling endowments and visitor infrastructure around it signal modernity without manufacturing anything.", "actions": ["Girls' secondary-school endowment fund", "Mingora education-heritage trail", "Scholarship fund administered with published accounts"] }
+      ],
+      "confidence": "high"
+    },
+    {
+      "district": "Abbottabad",
+      "province": "KP",
+      "whoRules": { "party": "PTI (clean sweep)", "basis": "2024 KP general election district aggregate: PTI(-backed independents) 4 of 4 general seats — elections.json kp_2024_general districts; northern_districts.geojson winnerParty2024." },
+      "keyFigures": [
+        { "name": "KP's Hazara division PTI bench", "role": "All four 2024 general-seat winners are PTI-backed independents (elections.json district row)" }
+      ],
+      "problems": [
+        { "id": "abt-monsoon", "title": "Landslide/flash-flood exposure in the Galyat-hill belt", "detail": null, "sources": [] },
+        { "id": "abt-jobs", "title": "KP's high unemployment rate weighs on a highly literate workforce", "detail": "Abbottabad has KP's highest district literacy in this register (77.34%, PBS 2023) while the province posts 9.6% unemployment (LFS 2024-25) — an educated, job-seeking labour surplus.", "sources": ["northern_districts.geojson literacy (PBS 2023)", "PBS LFS 2024-25"] },
+        { "id": "abt-tourism-roads", "title": "Galyat tourism-corridor congestion", "detail": null, "sources": [] }
+      ],
+      "winStrategy": [
+        { "id": "abt-strat-1", "title": "Education-to-employment export strategy", "why": "ANALYSIS: With the district's literacy lead (77.34%), Abbottabad's comparative advantage is exporting skills — remote work, nursing/allied-health, and exam-prep economies — rather than waiting for local factories.", "actions": ["Remote-work hub with power/backup guarantees", "Allied-health placement compact with Gulf recruiters (via federal channels)", "District freelance registry and tax-filing help desk"] },
+        { "id": "abt-strat-2", "title": "Galyat all-season access management", "why": "ANALYSIS: The Murree-Galyat tourism rush is an access problem as much as a demand problem; parking, shuttle and landslide-mitigation wins are the visible infrastructure voters feel weekly.", "actions": ["Peak-season shuttle and parking plan", "Slope-stabilisation works register on the Galyat road", "Winter emergency-access protocol"] },
+        { "id": "abt-strat-3", "title": "Cantonment-city partnership politics", "why": "ANALYSIS: Abbottabad's dual civil/military-city economy rewards candidates who run practical, apolitical service partnerships (water, waste) rather than confrontational framing.", "actions": ["Joint civic-services forum with cantonment authorities", "Solid-waste PPP with published KPIs", "Water-supply loss-reduction programme"] }
+      ],
+      "confidence": "high"
+    },
+    {
+      "district": "Bannu",
+      "province": "KP",
+      "whoRules": { "party": "PTI / JUI-F split (2-2)", "basis": "2024 KP general election district aggregate: PTI 2, JUI-F 2 of 4 general seats — elections.json kp_2024_general districts; northern_districts.geojson winnerParty2024 'PTI' (seat plurality tie with JUI-F recorded in source data)." },
+      "keyFigures": [
+        { "name": "Akram Khan Durrani", "role": "Veteran JUI-F leader from Bannu; former CM (2002-2007), former KP opposition leader" }
+      ],
+      "problems": [
+        { "id": "bnn-violence", "title": "Conflict-violence burden in the 2024-2025 surge", "detail": "KP bore ~71% of Pakistan's 2024 violence deaths (CRSS) and militant abductions rose sharply in 2025, concentrated in KP's southern and merged districts (PIPS/EUAA).", "sources": ["Platform security.json — CRSS annual report (medium)", "Platform security.json — EUAA citing PIPS/GTI (abductions 3 in 2024 to 47 in 2025)"] },
+        { "id": "bnn-merger-development", "title": "Merged-districts development promise gap", "detail": "The 25th Amendment merger (2018) came with a 10-year development plan; delivery against that plan is the district's standing grievance — audited expenditure data not verified this session.", "sources": ["Constitution (Twenty-Fifth Amendment) Act 2018 (platform timeline.json)", "Platform security.json — merged-district displacement row (pending verification)"] },
+        { "id": "bnn-jobs", "title": "Low literacy, high informal work", "detail": "District literacy 41.75% (PBS 2023) with no published district unemployment series — formal job scarcity is the structural backdrop.", "sources": ["northern_districts.geojson literacy (PBS 2023)"] }
+      ],
+      "winStrategy": [
+        { "id": "bnn-strat-1", "title": "Merged-districts development audit politics", "why": "ANALYSIS: The merger's 10-year plan is a public benchmark; an audited delivery scorecard turns a vague grievance into a measurable demand — and any candidate can own it.", "actions": ["Annual merged-districts plan delivery audit (independent)", "District 'promise ledger' of federal/KP commitments", "Civic petition mechanism tied to the audit"] },
+        { "id": "bnn-strat-2", "title": "Border-economy livelihood bridge", "why": "ANALYSIS: Torkham's post-Oct-2025 closure regime (trade down ~95%) destroyed transport livelihoods across southern KP; a licensed, formalised trade-corridor agenda gives Bannu's trucking families a stake.", "actions": ["Licensed freight-cooperative charter", "Skills-matching for returning cross-border workers", "District export-producer registry (fruits/gems/textiles)"] },
+        { "id": "bnn-strat-3", "title": "Police-plus-community security compact", "why": "ANALYSIS: With the 2024-2025 violence surge, credible security politics means visible civilian protection (schools, convoys, markets) — never operational detail; the compact framing wins trust without security-exposure.", "actions": ["School and market protection works programme", "Community liaison councils with published meeting records", "Victim-support and compensation facilitation desk"] }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "district": "Dera Ismail Khan",
+      "province": "KP",
+      "whoRules": { "party": "JUI-F (plurality)", "basis": "2024 KP general election district aggregate: JUI-F 2, PPP 2, PTI 1 of 5 general seats — elections.json kp_2024_general districts; geojson winnerParty2024 'JUI_F' (2 of 5)." },
+      "keyFigures": [
+        { "name": "Maulana Fazal-ur-Rehman", "role": "JUI-F chief; MNA since Feb 2024 (party's district anchor)" },
+        { "name": "Faisal Karim Kundi", "role": "PPP Governor of KP from D.I. Khan's political network" },
+        { "name": "Sardar Ali Amin Khan Gandapur", "role": "PTI; former federal minister for Kashmir Affairs & GB (2018-2022) and KP CM (2024-2025), from the district's Kulachi belt" }
+      ],
+      "problems": [
+        { "id": "dik-floods", "title": "Indus riverine flood exposure", "detail": null, "sources": [] },
+        { "id": "dik-literacy", "title": "KP's lowest literacy district in this register", "detail": "District literacy 35.67% (PBS 2023) — the lowest among the 20 dossier districts — compounding the province's 9.6% unemployment problem.", "sources": ["northern_districts.geojson literacy (PBS 2023)", "PBS LFS 2024-25"] },
+        { "id": "dik-triangular", "title": "Triangular party competition fragments service delivery", "detail": "JUI-F (2), PPP (2) and PTI (1) seats in 2024 mean three competing patronage channels; coordination failure is a recurring development constraint.", "sources": ["elections.json kp_2024_general district row"] }
+      ],
+      "winStrategy": [
+        { "id": "dik-strat-1", "title": "Riverine flood-defence first", "why": "ANALYSIS: On the Indus with 2010/2022 flood memory, embankment and evacuation works are the district's most defensible infrastructure ask; every rupee is verifiable against a map.", "actions": ["Embankment and spurs works register", "Village-level evacuation drills with published schedules", "Flood-insurance pilot for riverine farmers"] },
+        { "id": "dik-strat-2", "title": "Gandapur-vs-JUI-F patronage arbitration", "why": "ANALYSIS: The district's PTI/JUI-F/PPP triangle means neutral, rule-bound delivery (open tendering, published UC budgets) is itself a winning brand where patronage is contested.", "actions": ["Open-tender portal with bid results", "UC budget publication mandate", "Cross-party district development council charter"] },
+        { "id": "dik-strat-3", "title": "Date-palm and horticulture value chain", "why": "ANALYSIS: D.I. Khan's southern-agro position pairs with the national olive/horticulture value-chain push (Pakistan National Olive Value Chain Policy; ILRI/CGIAR KP horticulture assessment) — a processing-and-exports pitch is credible here.", "actions": ["Palm-dating grading and drying station", "Olive intercropping pilot on rain-fed acres", "Agro-export linkage desk with TDAP"] }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "district": "Charsadda",
+      "province": "KP",
+      "whoRules": { "party": "PTI (plurality)", "basis": "2024 KP general election district aggregate: PTI 4, IND 1 of 5 general seats — elections.json kp_2024_general districts; northern_districts.geojson winnerParty2024." },
+      "keyFigures": [
+        { "name": "Asfandyar Wali Khan / Aimal Wali Khan", "role": "Bacha Khan family leadership based at Wali Bagh, Charsadda — ANP's historic heartland (Asfandyar ANP president 2003-2024; Aimal president since 2024)" }
+      ],
+      "problems": [
+        { "id": "chs-floods", "title": "Kabul/Swat river flood belt", "detail": null, "sources": [] },
+        { "id": "chs-anp-slump", "title": "ANP heartland with 2 provincial seats but weakened assembly presence", "detail": "ANP's vote share in 2024 (8.46% provincial) outpaced its 2 seats; Charsadda's dynasty votes against PTI's 4/5 sweep — a mobilisation gap.", "sources": ["elections.json kp_2024_general (ANP 2 seats, 8.46% vote share)"] },
+        { "id": "chs-agri", "title": "Tobacco/sugarcane-dependent agrarian stress", "detail": null, "sources": [] }
+      ],
+      "winStrategy": [
+        { "id": "chs-strat-1", "title": "Flood-resilience as the founding demand", "why": "ANALYSIS: The Charsadda-Nowshera flood corridor is KP's most repeated disaster zone (2010 first-hit province); a candidate campaigning on pre-monsoon works ownership converts fear into accountability.", "actions": ["Pre-monsoon embankment/drainage works ledger", "Flood-warning siren and SMS coverage map", "Crop-loss compensation facilitation unit"] },
+        { "id": "chs-strat-2", "title": "Wali Bagh mobilisation revival offer", "why": "ANALYSIS: The Bacha Khan network's moral economy (khidmatgar ethos) is unmatched in mobilisation; candidates who pair it with modern service pledges (health, schools) re-activate a dormant, high-turnout base.", "actions": ["Youth khidmatgar service corps", "Wali Bagh heritage + civic centre", "Door-to-door health screening campaigns"] },
+        { "id": "chs-strat-3", "title": "Agro-renewal: sugarcane-to-vegetables transition fund", "why": "ANALYSIS: Water-stressed cane monoculture + the ILRI KP horticulture assessment make crop-transition financing the district's forward economics pitch.", "actions": ["Cane-to-horticulture transition grants", "Cold storage cooperative", "Forward-contract market linkage pilot"] }
+      ],
+      "confidence": "high"
+    },
+    {
+      "district": "Nowshera",
+      "province": "KP",
+      "whoRules": { "party": "PTI (clean sweep)", "basis": "2024 KP general election district aggregate: PTI 5 of 5 general seats — elections.json kp_2024_general districts; northern_districts.geojson winnerParty2024." },
+      "keyFigures": [
+        { "name": "Pervez Khattak", "role": "Former KP CM (2013-2018) and federal defence minister (2018-2022); MPA from Nowshera District" }
+      ],
+      "problems": [
+        { "id": "nsh-floods", "title": "Kabul River flood epicentre (2010)", "detail": null, "sources": [] },
+        { "id": "nsh-industrial", "title": "Industrial-estate livelihood stagnation", "detail": null, "sources": [] },
+        { "id": "nsh-jobs", "title": "Province-high unemployment with high literacy", "detail": "KP unemployment 9.6% (LFS 2024-25) against district literacy 56.78% (PBS 2023) — employable labour with thin formal demand.", "sources": ["PBS LFS 2024-25", "northern_districts.geojson literacy (PBS 2023)"] }
+      ],
+      "winStrategy": [
+        { "id": "nsh-strat-1", "title": "Kabul River resilience programme", "why": "ANALYSIS: Nowshera was emblematic of the 2010 flood (KP first-hit); river-training, raised platforms and early-warning are the district's signature infrastructure battle.", "actions": ["River-training works with engineering audits", "Raised-handpump/shelter programme for riverine villages", "Telemetry-based flood-warning pilot"] },
+        { "id": "nsh-strat-2", "title": "Industrial-estate revival compact", "why": "ANALYSIS: Nowshera's estate tradition plus the province's digital agenda (KPITB BPO Ready Space, Strategy 2030) suggests an industrial-digital hybrid park pitch — credible because components exist.", "actions": ["Estate revival audit (vacancy, power, access)", "Digital-services annex to the estate", "Apprenticeship levy with local hiring disclosures"] },
+        { "id": "nsh-strat-3", "title": "Khattak-network service politics", "why": "ANALYSIS: The district's ruling network is PTI-adjacent personalistic; candidates who compete on measurable ward-level services (water hours, waste pickup) diffuse the network advantage.", "actions": ["Ward service dashboard (water/waste hours)", "Neighbourhood works lottery with published selection", "Quarterly town-hall scorecards"] }
+      ],
+      "confidence": "high"
+    },
+    {
+      "district": "Mansehra",
+      "province": "KP",
+      "whoRules": { "party": "PTI (plurality)", "basis": "2024 KP general election district aggregate: PTI 4, PML(N) 1 of 5 general seats — elections.json kp_2024_general districts; northern_districts.geojson winnerParty2024." },
+      "keyFigures": [
+        { "name": "Suki Kinari HPP host-community leadership", "role": "The 884 MW CPEC energy flagship (commissioned 13 Sep 2024, ~3 billion kWh first year) sits on the Kunhar River — its local-jobs bargain is a district political issue" }
+      ],
+      "problems": [
+        { "id": "mns-hpp-bargain", "title": "Hydropower local-benefit bargain", "detail": "Suki Kinari (884 MW) commissioned Sep 2024 with ~3 billion kWh in year one; the district's standing question is how much of the jobs/royalty bargain reaches host valleys.", "sources": ["Platform timeline.json 2024-09-13 entry (CPEC/PPIB core dataset)"] },
+        { "id": "mns-kaghan-tourism", "title": "Kaghan/Naran tourism safety and seasonality", "detail": "The 2023 Naran-Swat tourist vehicle plunge (platform timeline) exposed safety gaps in the corridor's peak season; employment remains seasonal.", "sources": ["Platform timeline.json 2023-07-14 (Dawn/Al Jazeera documented)"] },
+        { "id": "mns-earthquake-legacy", "title": "2005 earthquake reconstruction legacy in adjacent Hazara", "detail": null, "sources": [] }
+      ],
+      "winStrategy": [
+        { "id": "mns-strat-1", "title": "Hydropower community-benefit compact", "why": "ANALYSIS: With a flagship CPEC plant operating, the candidate who negotiates a published local-hiring and royalty-transparency compact converts a mega-project into district credit.", "actions": ["Published local-hiring register by the HPP operator", "Royalty-use citizens' oversight board", "Valley road and school fund tied to plant milestones"] },
+        { "id": "mns-strat-2", "title": "Kaghan corridor safety and all-season economy", "why": "ANALYSIS: Post-2023 safety politics plus winter closure economics: certified drivers, guardrails, and shoulder-season events spread the tourism wage across months.", "actions": ["Licensed driver and fleet certification scheme", "Corridor guardrail/barrier audit and fix plan", "Shoulder-season festival calendar"] },
+        { "id": "mns-strat-3", "title": "Kunhar basin environmental compliance politics", "why": "ANALYSIS: Hotel sewage and gravel mining in the Kunhar/Naran belt mirror Swat's riverbed politics; enforcement-with-tourism framing wins both traders and residents.", "actions": ["River-quality public dashboard", "Gravel-mining licence transparency", "Sewage-treatment compliance schedule for hotels"] }
+      ],
+      "confidence": "high"
+    },
+    {
+      "district": "Upper Chitral",
+      "province": "KP",
+      "whoRules": { "party": "PTI", "basis": "2024 KP general election district aggregate: PTI 1 of 1 general seat — elections.json kp_2024_general districts; northern_districts.geojson winnerParty2024." },
+      "keyFigures": [
+        { "name": "Chitral's single-seat PTI-backed MNA/MPA bloc", "role": "Upper and Lower Chitral both returned PTI-backed independents in 2024 (elections.json district rows)" }
+      ],
+      "problems": [
+        { "id": "uch-remoteness", "title": "Road access and winter isolation", "detail": "District HQ 'pending verification' in the geojoin and a population of 169,240 (PBS 2023) — remoteness is structural; the Lowari pass/tunnel access regime defines winter life.", "sources": ["northern_districts.geojson properties (HQ 'pending verification', pop2023)"] },
+        { "id": "uch-glof", "title": "GLOF/high-mountain hazard exposure", "detail": "The 2022 Hassanabad GLOF (Hunza) showed what outburst floods do to KKH-adjacent northern valleys; Chitral's glacier-fed valleys share the exposure class (district-specific event not verified this session).", "sources": ["Columbia Climate School 13 May 2022 (Hassanabad GLOF case)", "Washington Post 9 May 2022"] },
+        { "id": "uch-lit", "title": "High literacy, thin formal economy", "detail": "Literacy 73.83% (PBS 2023) — among KP's highest — but no published district employment series; the educated-youth outflow is the standing grievance.", "sources": ["northern_districts.geojson literacy (PBS 2023)"] }
+      ],
+      "winStrategy": [
+        { "id": "uch-strat-1", "title": "Winter-tourism and cultural-festival corridor", "why": "ANALYSIS: Chitral's Kalash heritage and high-relief landscape are national brand assets; a winter-access guarantee (tunnel reliability) plus festival economy is the district's most distinctive jobs pitch.", "actions": ["Lowari winter-reliability compact with published stats", "Kalash/cultural festival season programming with safety standards", "Homestay certification and online-booking cooperative"] },
+        { "id": "uch-strat-2", "title": "Micro-hydel and solar mini-grid jobs", "why": "ANALYSIS: High-gradient valleys make micro-hydel the proven decentralised play; construction and O&M are local jobs, and power reliability feeds every other enterprise.", "actions": ["Village micro-hydel completion audit", "Solar mini-grid pilots for valley bazaars", "Train-the-trainer O&M academy"] },
+        { "id": "uch-strat-3", "title": "Cross-valley trade formalisation (Broghil/Wakhan orientation)", "why": "ANALYSIS: Northern Chitral's historic trade orientation toward the Wakhan gives a legal-trade, border-community narrative distinct from conflict-framed southern borders.", "actions": ["Cross-border trade feasibility dossier (with federal agencies)", "Herders' legal-livestock-trade cooperative", "Border-community development fund proposal"] }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "district": "Kohat",
+      "province": "KP",
+      "whoRules": { "party": "PTI (clean sweep)", "basis": "2024 KP general election district aggregate: PTI 3 of 3 general seats — elections.json kp_2024_general districts; northern_districts.geojson winnerParty2024." },
+      "keyFigures": [
+        { "name": "Kohat's PTI-backed 2024 winners", "role": "All three 2024 general seats won by PTI-backed independents (elections.json district row)" }
+      ],
+      "problems": [
+        { "id": "kht-jobs", "title": "Formal-job scarcity in a mid-literacy district", "detail": "Literacy 58.55% (PBS 2023) with no published district unemployment series; province-level 9.6% (LFS 2024-25) bounds the pressure.", "sources": ["northern_districts.geojson literacy (PBS 2023)", "PBS LFS 2024-25"] },
+        { "id": "kht-water", "title": "Water scarcity and aquifer stress", "detail": null, "sources": [] },
+        { "id": "kht-roads", "title": "Kohat-Tank southern-road gaps", "detail": null, "sources": [] }
+      ],
+      "winStrategy": [
+        { "id": "kht-strat-1", "title": "Water-first service contract", "why": "ANALYSIS: Water scarcity is Kohat's most quotidian grievance; hourly-supply guarantees with published meters beat grand promises.", "actions": ["Tube-well solarisation programme", "Supply-hours dashboard per union council", "Leakage-reduction targets published quarterly"] },
+        { "id": "kht-strat-2", "title": "Garrison-city service partnerships", "why": "ANALYSIS: Kohat's cantonment economy rewards civil-military civic partnership framing (waste, roads) over confrontation; it also de-risks the security politics of a southern-KP district.", "actions": ["Joint civic-works board", "Veterans' employment liaison cell", "School-safety works programme"] },
+        { "id": "kht-strat-3", "title": "Southern-KP logistics hub pitch", "why": "ANALYSIS: Kohat sits on the Indus-highway axis toward Tank/South Waziristan; a freight-services and warehousing pitch rides the post-merger development plan without inventing numbers.", "actions": ["Truck-stop and warehousing zone feasibility", "Driver-welfare and licensing centre", "Merged-districts logistics grant advocacy"] }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "district": "Kurram",
+      "province": "KP",
+      "whoRules": { "party": "JUI-F / independent split (1-1)", "basis": "2024 KP general election district aggregate: JUI-F 1, IND 1 of 2 general seats — elections.json kp_2024_general districts; northern_districts.geojson winnerParty2024 'JUI_F'." },
+      "keyFigures": [
+        { "name": "Kurram's 2024 JUI-F and independent winners", "role": "The district's two 2024 seats (elections.json district row)" }
+      ],
+      "problems": [
+        { "id": "krm-convoy-attack", "title": "21 Nov 2024 convoy massacre (43 killed) and the 2024 clash cycle", "detail": "An attack on a Parachinar-Peshawar convoy on 21 November 2024 killed 43 people; three major Sunni-Shia tribal clashes across 2024 claimed 200+ lives (Diplomat), with retaliatory violence exceeding 150 casualties (Nukta).", "sources": ["Nukta — convoy attack killed 43, escalated 21 Nov 2024", "The Diplomat 24 Jan 2025 — three major clashes in 2024, 200+ lives", "NCHR Kurram District brief (Jan 2025)"] },
+        { "id": "krm-highway", "title": "Thall-Parachinar highway closure and insecurity", "detail": "The highway closure following a land-lease dispute and ambush isolated Parachinar; a 2025 aid convoy to Parachinar came under attack in Lower Kurram (reported firefight).", "sources": ["NCHR Kurram District brief (Jan 2025) — land-lease dispute, ambush, highway closure", "Local reporting relay — aid convoy attacked in Lower Kurram (date not pinned)"] },
+        { "id": "krm-literacy", "title": "Second-lowest literacy in this register", "detail": "District literacy 35.22% (PBS 2023); school access compounds the security burden.", "sources": ["northern_districts.geojson literacy (PBS 2023)"] }
+      ],
+      "winStrategy": [
+        { "id": "krm-strat-1", "title": "Road-security compact (civilian protection framing)", "why": "ANALYSIS: The highway is the district's lifeline and its graveyard; campaigning for convoy-protection infrastructure, published escort schedules and route de-escalation jirgas addresses trauma without security-exposure.", "actions": ["Route-protection works and checkpoint transparency register", "Inter-tribal road-safety jirga with government facilitation", "Aid-convoy de-politicisation protocol"] },
+        { "id": "krm-strat-2", "title": "Horticulture cold-chain for peace dividends", "why": "ANALYSIS: Kurram's orchard economy needs cold-chain more than anything else; market access economics give communities a shared interest across sect lines.", "actions": ["Parachinar cold-storage cooperative", "Orchard-replanting grants with mixed-village committees", "Rail/road freight subsidy advocacy for perishables"] },
+        { "id": "krm-strat-3", "title": "Compensation-and-reconciliation ledger", "why": "ANALYSIS: With 200+ deaths in 2024, families need compensation, missing-persons resolution and truth-telling; a published ledger is both humane and electorally powerful.", "actions": ["Victim-compensation facilitation desk with published case counts", "Reconciliation-fund administration with mixed oversight", "Memorialisation and trauma-support programme"] }
+      ],
+      "confidence": "high"
+    },
+    {
+      "district": "Bajaur",
+      "province": "KP",
+      "whoRules": { "party": "PTI (plurality)", "basis": "2024 KP general election district aggregate: PTI 3, ANP 1 of 4 general seats — elections.json kp_2024_general districts; northern_districts.geojson winnerParty2024." },
+      "keyFigures": [
+        { "name": "Bajaur's 2024 PTI-backed winners plus ANP's district seat", "role": "The district's four 2024 seats (elections.json district row)" }
+      ],
+      "problems": [
+        { "id": "baj-literacy", "title": "Lowest literacy in this register", "detail": "District literacy 26.26% (PBS 2023) — the lowest of the 20 dossier districts; education is the district's first-order development problem.", "sources": ["northern_districts.geojson literacy (PBS 2023)"] },
+        { "id": "baj-militancy", "title": "Merged-districts militancy and displacement legacy", "detail": "Past operations displaced large ex-FATA populations (platform register, pending-source row); 2024-2025 violence concentrated in KP.", "sources": ["Platform security.json — merged-district displacement row (pending verification)", "Platform security.json — PIPS 2024 (521 attacks)"] },
+        { "id": "baj-merger-delivery", "title": "Post-merger services integration gaps", "detail": "The 2018 merger promised policing, courts and development integration; delivery verifiable only through the 10-year plan framework (expenditure not audited this session).", "sources": ["Constitution (Twenty-Fifth Amendment) Act 2018 (platform timeline.json)"] }
+      ],
+      "winStrategy": [
+        { "id": "baj-strat-1", "title": "Schools-first politics", "why": "ANALYSIS: At 26.26% literacy, any candidate with a credible school-completion ledger owns the district's defining metric; girls' school access is the fastest-moving social demand.", "actions": ["Missing-facilities school audit (boundary walls, teachers)", "Girls' school transport pilots", "Community teacher-housing scheme"] },
+        { "id": "baj-strat-2", "title": "Border-trade formalisation with Torkham-adjacent families", "why": "ANALYSIS: Bajaur's border communities share the Torkham-closure shock (trade down ~95% since Oct 2025); legal-trade corridors and licensed cold-chain convert a security district into a trade district.", "actions": ["Licensed border-trade cooperative", "Cross-border permits facilitation desk (with federal agencies)", "Border-community development fund proposal"] },
+        { "id": "baj-strat-3", "title": "Merger-promise ledger", "why": "ANALYSIS: Same as Bannu — the 10-year merger plan is a public benchmark; an audited scorecard is the district's most honest accountability play.", "actions": ["Annual delivery audit of the merger plan for Bajaur", "Police/courts integration scorecard", "Federal-development-advocacy delegation with published minutes"] }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "district": "Gilgit",
+      "province": "GB",
+      "whoRules": { "party": "PPP (GB government; CM's own seat)", "basis": "7 Jun 2026 GB election: PPP 15/33 general seats; PPP regional president Amjad Hussain won GBA-1 (Gilgit) and became Chief Minister — elections.json gb_2026; Dawn epaper 9 Jun 2026." },
+      "keyFigures": [
+        { "name": "Amjad Hussain (Amjad Hussain Azar)", "role": "GB Chief Minister since 6-7 Jul 2026 (elected 22 Jun 2026); MPA GBA-1 Gilgit" },
+        { "name": "Hafiz Hafeezur Rehman", "role": "PML(N) Leader of the Opposition since 22 Jun 2026; MPA GBA-2 (Gilgit)" }
+      ],
+      "problems": [
+        { "id": "glt-sectarian-legacy", "title": "Recurring sectarian tension (2005, 2012 episodes)", "detail": "Gilgit town saw sectarian violence in 2005 (SATP: six killed, 25 wounded) and April 2012 (15+ killed in two days); the city's politics still price in curfew risk.", "sources": ["SATP Gilgit-Baltistan incidents 2005", "SRJIS paper (2012, 15 killed in two days)", "CLAWS archive editorials (Dawn/The Nation, 2005)"] },
+        { "id": "glt-jobs", "title": "Government-job dependence with thin private sector", "detail": null, "sources": [] },
+        { "id": "glt-governance", "title": "Territorial-status uncertainty shapes investment", "detail": "GB remains outside the constitutional provincial framework (2009 Order model); investor uncertainty is a standing constraint (reform status not changed this cycle — no verified 2024-2026 status change found).", "sources": ["GB Empowerment and Self-Governance Order 2009 (Business Recorder; PIDE)"] }
+      ],
+      "winStrategy": [
+        { "id": "glt-strat-1", "title": "Capital-city service modernisation", "why": "ANALYSIS: As the administrative capital, Gilgit's voters judge governments on municipal basics (waste, water, winter power); a mayor-and-CM aligned delivery programme is the incumbent-friendly play, and the opposition's best wedge.", "actions": ["Winter-power reliability charter with published hours", "Solid-waste zone contracts with KPIs", "City riverfront and bazaar renewal pilot"] },
+        { "id": "glt-strat-2", "title": "Sectarian-coexistence civic infrastructure", "why": "ANALYSIS: After 2005/2012, visible coexistence programming (joint bazaar councils, festival protocols) is both a safety and an electoral asset in a city that prices in tension.", "actions": ["Mixed-street market councils", "Festival-season security protocol with published rules", "Inter-communal youth sports league"] },
+        { "id": "glt-strat-3", "title": "Remote-work and tourism-gateway dual economy", "why": "ANALYSIS: Gilgit airport/road gateway status plus the national freelancing boom make a tourism-desk + co-work hybrid credible where pure industry is not.", "actions": ["Gateway tourist-facilitation desk", "Co-working space with power backup", "GB-wide freelancers' cooperative HQ in Gilgit"] }
+      ],
+      "confidence": "high"
+    },
+    {
+      "district": "Skardu",
+      "province": "GB",
+      "whoRules": { "party": "PPP (GB government)", "basis": "7 Jun 2026 GB election: PPP 15/33; Governor Syed Mehdi Shah (PPP, from Skardu) administers the territory — elections.json gb_2026; district-level 2026 party breakdown not published this session, so the GB-government basis is used." },
+      "keyFigures": [
+        { "name": "Syed Mehdi Shah", "role": "PPP Governor of GB since 15 Aug 2022; GB's first Chief Minister (2009-2014); from Skardu (contested GBA-7 Skardu-I in 2020)" }
+      ],
+      "problems": [
+        { "id": "skd-tourism-seasonality", "title": "Tourism seasonality and access fragility", "detail": "Skardu's economy rides a short high-altitude season; KKH/corridor disruptions (Hassanabad-type events) and flight capacity dominate trader complaints (district-specific 2026 data not published this session).", "sources": ["Columbia Climate School / WaPo 2022 (corridor-disruption class)", "GB P&D 'Unlocking Investment Opportunities' portal — Kachura (Skardu) investment items"] },
+        { "id": "skd-agri", "title": "Apricot/walnut value-chain unrealised", "detail": "ETI-GB's Baltistan chapter works with women farmers on apricot value chains; IFAD's 2026 supervision report counts 11 nurseries with 1m+ fruit plants (apricot, cherry, walnut) — the base exists, scale doesn't.", "sources": ["IFAD Gilgit-Baltistan Supervision Report (18 Jul 2026)", "Economic Transformation Initiative GB (ETI-GB) Baltistan chapter reporting", "ZTBL — GB almond/apricot/cherry promotion note"] },
+        { "id": "skd-jobs", "title": "No published district employment series", "detail": null, "sources": [] }
+      ],
+      "winStrategy": [
+        { "id": "skd-strat-1", "title": "Apricot-valuation compact (ETI-GB scale-up)", "why": "ANALYSIS: ETI-GB and IFAD-funded nurseries prove the pipeline; a candidate who scales drying/grading capacity and secures air-freight for dried fruit monetises a proven donor architecture.", "actions": ["Solar-drying clusters for apricot/walnut grading", "Air-cargo quota negotiation for perishables", "Women-farmer cooperative equity stake in a processing unit"] },
+        { "id": "skd-strat-2", "title": "High-altitude tourism professionalisation", "why": "ANALYSIS: Skardu's brand is national; safety certification, guide licensing and winter products (Deosai edge, frozen lakes) extend the season and the wage year.", "actions": ["Mountain-guide licensing scheme", "Winter Skardu festival and ice-safety standards", "Homestay registry with insurance pooling"] },
+        { "id": "skd-strat-3", "title": "Hydropower-as-water-bank investment politics", "why": "ANALYSIS: GB P&D markets GB as Pakistan's 'water bank'; channeling royalty politics into micro/mini-hydel completion gives Skardu energy jobs and winter reliability.", "actions": ["Mini-hydel completion register", "Royalty-transparency board", "Power-for-productivity tariff pilot for workshops"] }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "district": "Diamer",
+      "province": "GB",
+      "whoRules": { "party": "GB-government alignment (district breakdown not published this session)", "basis": "7 Jun 2026 GB election: PPP 15/33 forms the government (elections.json gb_2026); Diamer-specific 2026 seat mapping not verified this session — no fabricated district winner." },
+      "keyFigures": [
+        { "name": "Diamer's GB Assembly delegation", "role": "District's assembly members in the 4th GB Assembly (names not independently verified this session)" }
+      ],
+      "problems": [
+        { "id": "dmr-forest-timber", "title": "Timber smuggling pressure on Chilas-adjacent forests", "detail": "Reported foiled smuggling attempts (Chilas-to-Gilgit timber container halted at Zeropoint check post) and a court-ordered jail term batch for illegal logging near Fairy Meadows (12 jailed after a viral-video-highlighted operation); primary reporting reached this register via local-news relays, so specifics stay cautious.", "sources": ["Local news relay (IMN Gilgit) — Diamer Forest Department operation under DFO Chilas", "Local news relay — Divisional court sentence of 12 for Fairy Meadows illegal logging", "SDPI 'Scoping the Illegal Economy in Pakistan' — illegal timber trade value estimate (PKR 835 crore scale, national)"] },
+        { "id": "dmr-nanga-tourism", "title": "Post-2013 tourism shock recovery", "detail": "The 23 Jun 2013 Nanga Parbat base-camp massacre (10 foreign climbers + 1 local guide) froze foreign trekking traffic; documented court proceedings followed.", "sources": ["Platform timeline.json 2013-06-23 entry", "International press and court proceedings (per platform register)"] },
+        { "id": "dmr-bhasha", "title": "Mega-dam footprint and local-bargain uncertainty", "detail": null, "sources": [] }
+      ],
+      "winStrategy": [
+        { "id": "dmr-strat-1", "title": "Forest-governance compact (community forestry)", "why": "ANALYSIS: Timber smuggling persists where communities see no legal timber income; joint-forest-management royalties and certified legal-timber auctions give villages a stake in enforcement.", "actions": ["Community-forest royalty-sharing scheme", "Legal-timber auction transparency portal", "Village forest-guard cooperative (civilian protection framing)"] },
+        { "id": "dmr-strat-2", "title": "Trekking-economy revival with safety branding", "why": "ANALYSIS: The 2013 shock shows safety perception is the binding constraint; licensed guide trails, insurance pooling and quick-response infrastructure rebuild the brand.", "actions": ["Licensed trek-guide registry", "Base-camp emergency-response stations", "International climbing-insurance pooling scheme"] },
+        { "id": "dmr-strat-3", "title": "Corridor-works local-labour guarantees", "why": "ANALYSIS: KKH maintenance and (prospective) dam works are the district's largest prospective employers; a published local-labour quota demand is the campaign's hardest edge.", "actions": ["Local-labour quota charter for corridor contractors", "Skilled-labour certification pipeline", "Works-camp community-benefit MOUs"] }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "district": "Hunza",
+      "province": "GB",
+      "whoRules": { "party": "GB-government alignment (district breakdown not published this session)", "basis": "7 Jun 2026 GB election: PPP 15/33 forms the government (elections.json gb_2026); Hunza-specific 2026 seat mapping not verified this session." },
+      "keyFigures": [
+        { "name": "Mir Ghazanfar Ali Khan", "role": "PML(N) figure of Hunza; GB Governor 2015-2018 (resigned 15 Sep 2018)" }
+      ],
+      "problems": [
+        { "id": "hnz-glof", "title": "GLOF exposure — Hassanabad bridge collapse (7 May 2022)", "detail": "The Shishper glacier outburst flood destroyed the Hassanabad bridge on the KKH, severing the China-Pakistan corridor; record heat was the trigger — Hunza is GB's showcase GLOF district.", "sources": ["Columbia Climate School 13 May 2022", "Washington Post 9 May 2022", "Mondal et al. 2023 (Taylor & Francis)"] },
+        { "id": "hnz-attabad-legacy", "title": "Attabad landslide-lake legacy and KKH realignment", "detail": "The Jan 2010 Attabad landslide dam submerged villages and severed the KKH until the 2015 realignment (24 km, 5 tunnels) restored the corridor (platform timeline).", "sources": ["Platform timeline.json 2010-01-04 and 2015-09-14 entries"] },
+        { "id": "hnz-tourism-fragility", "title": "Tourism-dependent micro-economy vulnerable to corridor closures", "detail": null, "sources": [] }
+      ],
+      "winStrategy": [
+        { "id": "hnz-strat-1", "title": "GLOF-adaptation showcase district", "why": "ANALYSIS: Hunza already hosts the national GLOF case study; early-warning telemetry, drainage works and insurance make it the climate-adaptation model — and the candidate its champion.", "actions": ["Shishper-class early-warning telemetry with public readouts", "Protected-corridor drainage works register", "Homestay/tourism disaster-insurance pool"] },
+        { "id": "hnz-strat-2", "title": "Corridor-economy services upgrade", "why": "ANALYSIS: The 2015 realignment restored all-weather trade; Hunza's play is to capture corridor value (logistics, warehousing, tourists) rather than merely hosting transit.", "actions": ["Sost-adjacent service-hub investment prospectus", "Tourist-transit amenities standard (washrooms, safety)", "Local-freight cooperative for KKH maintenance works"] },
+        { "id": "hnz-strat-3", "title": "Education-and-outmigration balance", "why": "ANALYSIS: Hunza's literacy leadership feeds outmigration; remote-work infrastructure plus tourism micro-enterprise retains the educated young without inventing job numbers.", "actions": ["Valley co-work nodes with backup power", "Tourism digital-marketing cooperative", "Returnee skills-recognition desk"] }
+      ],
+      "confidence": "high"
+    },
+    {
+      "district": "Muzaffarabad",
+      "province": "AJK",
+      "whoRules": { "party": "PML(N) (AJK government)", "basis": "Jul-Aug 2026 AJK election: PML(N) 31/53 (44.46% vote) forms the government; district-level seat mapping not published this session — AJK-government basis per elections.json ajk_2026." },
+      "keyFigures": [
+        { "name": "Barrister Syed Iftikhar Ali Gillani", "role": "PML(N) AJK Prime Minister since 28 Aug 2026" },
+        { "name": "Raja Farooq Haider", "role": "PML(N) senior leader; AJK PM 2016-2021; Muzaffarabad-based party figure" }
+      ],
+      "problems": [
+        { "id": "mzd-earthquake-legacy", "title": "2005 earthquake reconstruction legacy and seismic risk", "detail": "The capital was flattened in the 8 Oct 2005 Mw 7.6 earthquake (73,000+ deaths official; ~3.5m displaced); seismic-safe rebuilding remains the district's defining infrastructure standard.", "sources": ["Platform timeline.json 2005-10-08 (UNESCAP/EERI core dataset)"] },
+        { "id": "mzd-jaac-aftermath", "title": "JAAC protest-movement aftermath (2026)", "detail": "The JAAC six-month sit-in formally ended 9 Dec 2026; Al Jazeera reports apparent calm masking lingering tensions, and the AJK government had reinstated 177 cases against JAAC members on 11 Jun 2026 — accountability and charter delivery are live issues.", "sources": ["Platform timeline.json 2026-12-09 entry (Al Jazeera 15 Dec 2026; The Current)", "Platform timeline.json — JAAC movement began 7 Jun 2026"] },
+        { "id": "mzd-govt-jobs", "title": "Government-employment dependence", "detail": null, "sources": [] }
+      ],
+      "winStrategy": [
+        { "id": "mzd-strat-1", "title": "JAAC-charter delivery scoreboard", "why": "ANALYSIS: The protest movement's demands (subsidies, services, cases) now define the capital's politics; a published delivery scoreboard is both an accountability tool and the government's best stabilisation play.", "actions": ["Charter-delivery scoreboard published monthly", "Case-reinstatement review with public counts", "Subsidy-recipient verification portal"] },
+        { "id": "mzd-strat-2", "title": "Seismic-resilient capital standard", "why": "ANALYSIS: Post-2005 rebuilds made Muzaffarabad the national seismic-safety test case; enforcement of building codes plus retrofit grants is a life-safety and jobs programme in one.", "actions": ["Building-code enforcement audit", "Public-building retrofit register", "Mason/craftsman seismic-certification courses"] },
+        { "id": "mzd-strat-3", "title": "Neelum-corridor tourism and hydel dividends", "why": "ANALYSIS: The Neelum valley gateway economy (tourism plus run-of-river hydel history) gives the capital a two-track jobs story if access and benefit-sharing are credibly managed.", "actions": ["Corridor access-maintenance calendar", "Local-benefit compact with operating hydel assets", "Valley homestay and guide certification"] }
+      ],
+      "confidence": "high"
+    },
+    {
+      "district": "Poonch (AJK)",
+      "province": "AJK",
+      "whoRules": { "party": "AJK-government alignment (district mapping not published this session)", "basis": "Jul-Aug 2026 AJK election: PML(N) 31/53 forms the government (elections.json ajk_2026); one Poonch-Sudhnoti constituency was postponed — district-level mapping not verified this session." },
+      "keyFigures": [
+        { "name": "Poonch's postponed 2026 constituency", "role": "One Poonch-Sudhnoti general seat was postponed at the 2026 extraction (elections.json ajk_2026) — its poll outcome remains a live district fact to track" }
+      ],
+      "problems": [
+        { "id": "pch-postponed-seat", "title": "Postponed 2026 constituency", "detail": "One Poonch-Sudhnoti constituency's poll was postponed (38 of 39 general seats returned at extraction time); representation gap is an immediate district grievance.", "sources": ["elections.json ajk_2026 'postponed' note"] },
+        { "id": "pch-loc-friction", "title": "Line-of-Control proximity frictions", "detail": null, "sources": [] },
+        { "id": "pch-roads", "title": "Interior-road access gaps (Rawalakot belt)", "detail": null, "sources": [] }
+      ],
+      "winStrategy": [
+        { "id": "pch-strat-1", "title": "Finish-the-election civic push", "why": "ANALYSIS: The postponed seat is the district's most immediate democratic grievance; mobilising for its timely poll and maximal turnout is both civic and electoral capital.", "actions": ["Voter-roll verification drives", "Poll-day transport mutual-aid scheme", "Candidate-finance transparency pledge"] },
+        { "id": "pch-strat-2", "title": "Border-community livelihood stabilisation", "why": "ANALYSIS: LoC-proximate villages need livelihood buffers against periodic friction; civil works, schooling continuity and ceasefire-farm compensation advocacy de-risk household income.", "actions": ["Ceasefire-damage compensation facilitation desk", "School-continuity programme for border villages", "Cross-LoC trade advocacy (with federal channels, published positions)"] },
+        { "id": "pch-strat-3", "title": "Rawalakot tourism-and-horticulture twin pitch", "why": "ANALYSIS: The district's hill-station and orchard assets pair naturally; access maintenance plus cold-chain turns the twin pitch into year-round work.", "actions": ["Access-road maintenance calendar", "Orchard cold-storage cooperative", "Hill-resort season services standard"] }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "district": "Mirpur",
+      "province": "AJK",
+      "whoRules": { "party": "AJK-government alignment (district mapping not published this session)", "basis": "Jul-Aug 2026 AJK election: PML(N) 31/53 forms the government (elections.json ajk_2026); Mirpur-specific 2026 seat mapping not verified this session." },
+      "keyFigures": [
+        { "name": "Chaudhry Abdul Majid", "role": "PPP veteran from Mirpur (LA-2 Mirpur-II); AJK PM 2011-2016, Speaker 1998-2001 — the district's most prominent national-record figure" }
+      ],
+      "problems": [
+        { "id": "mrp-remittance-dependence", "title": "Remittance-dependent household economy", "detail": null, "sources": [] },
+        { "id": "mrp-dam-legacy", "title": "Mangla dam-affected legacy", "detail": null, "sources": [] },
+        { "id": "mrp-jobs", "title": "Thin local formal employment for educated youth", "detail": null, "sources": [] }
+      ],
+      "winStrategy": [
+        { "id": "mrp-strat-1", "title": "Remittance-to-enterprise pipeline", "why": "ANALYSIS: Mirpur's famous overseas-migration economy (the 'Little England' public record) means the district's capital is in remittances; formalising them into SMEs and housing-standard upgrades is the highest-leverage jobs play.", "actions": ["Overseas-investment facilitation desk (one-window)", "Migrant-savings cooperative with audited accounts", "SME incubator with diaspora mentorship"] },
+        { "id": "mrp-strat-2", "title": "Skills-for-departure quality standard", "why": "ANALYSIS: Since departure is structural, the welfare gain is in bargaining power: certified skills, contract-transparency and reintegration services raise migrant earnings and local prestige.", "actions": ["Pre-departure certification and rights-training centre", "Gulf-employer contract-transparency register", "Returnee-reintegration credit line"] },
+        { "id": "mrp-strat-3", "title": "Mangla-area livelihood renewal", "why": "ANALYSIS: Dam-affected communities' standing claims (land, fishing, access) reward candidates who push audited benefit delivery rather than vague compensation rhetoric.", "actions": ["Mangla-benefit delivery audit", "Fisheries and lakeside tourism cooperative", "Dam-affected villages' infrastructure ledger"] }
+      ],
+      "confidence": "medium"
+    }
+  ]
+}

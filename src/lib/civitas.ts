@@ -76,7 +76,8 @@ export function fmtPop(n?: number | null): string {
 }
 
 export async function fetchJson<T>(url: string): Promise<T> {
-  const res = await fetch(url, { cache: "force-cache" });
+  // CIVITAS data updates every 57-minute cycle — never serve stale cached JSON.
+  const res = await fetch(url, { cache: "no-store" });
   if (!res.ok) throw new Error(`Failed to load ${url}: ${res.status}`);
   return res.json() as Promise<T>;
 }
