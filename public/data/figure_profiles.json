@@ -1,0 +1,2321 @@
+{
+ "meta": {
+  "title": "Figure Intelligence — careers, timelines and documented trajectories",
+  "updated": "2026-12-18",
+  "figureCount": 31,
+  "derivedFrom": "political_figures.json (31 multi-source figures)",
+  "photoPolicy": "CIVITAS tracks public roles, public records and sourced public statements only. Private life, personal property and private vehicles are NOT tracked; such fields are null unless part of an official public office record. Avatars are generated letter monograms, never photographs, to avoid misattribution."
+ },
+ "figures": [
+  {
+   "id": "akram-khan-durrani",
+   "name": "Akram Khan Durrani",
+   "party": "JUI-F (elected under the MMA banner)",
+   "province": "KP",
+   "roles": [
+    {
+     "role": "Chief Minister of North-West Frontier Province/Khyber Pakhtunkhwa (MMA government)",
+     "from": "2002-09",
+     "to": "2007-10"
+    },
+    {
+     "role": "Federal Minister for Housing and Works (PML(N)-led cabinets)",
+     "from": "2013-06",
+     "to": "2018-05"
+    },
+    {
+     "role": "Leader of the Opposition, KP Assembly",
+     "from": "2018-10-02",
+     "to": "2023-01-18"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2002-09",
+     "event": "Elected Chief Minister by the Muttahida Majlis-e-Amal after the October 2002 NWFP wave; BBC reported intra-coalition friction over his nomination.",
+     "source": "Wikipedia 'Akram Khan Durrani'; BBC News 23 Oct 2002"
+    },
+    {
+     "date": "2013-06",
+     "event": "Appointed Federal Minister for Housing and Works, serving through the third Sharif ministry and Abbasi cabinet.",
+     "source": "Wikipedia extract (fetched 2026-12-18)"
+    },
+    {
+     "date": "2018-10-02",
+     "event": "Became Leader of the Opposition in the KP Assembly after the 2018 election cycle.",
+     "source": "Wikipedia extract (fetched 2026-12-18)"
+    },
+    {
+     "date": "2023-01-18",
+     "event": "Opposition-leadership tenure ended when the KP Assembly was dissolved.",
+     "source": "Wikipedia extract (fetched 2026-12-18)"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Akram Khan Durrani",
+    "partyAffiliation": "JUI-F (elected under the MMA banner)",
+    "region": "KP",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 14.2,
+    "earliestRole": "2002-09",
+    "latestRole": "2023-01-18",
+    "trajectoryTags": [
+     "cabinet-member",
+     "legislative",
+     "opposition-leadership",
+     "provincial-executive"
+    ],
+    "timelineEvents": 4
+   },
+   "evidenceProfile": {
+    "sourceCount": 2,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Akram_Khan_Durrani",
+     "http://news.bbc.co.uk/2/hi/south_asia/3351657.stm (BBC, 23 Oct 2002)"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~14+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "has held the top provincial executive office (chief minister)",
+     "formal opposition-leadership record — institutional accountability experience"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Veteran JUI-F leader from Bannu who led Pakistan's first full MMA provincial government (2002-2007) and later served as federal housing minister and KP opposition leader — a fixture of southern-KP politics across four decades.",
+   "notes": "End date of first CM term recorded as the assembly's term end (Oct 2007); exact day not pinned this session.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "haider-khan-hoti",
+   "name": "Ameer Haider Khan Hoti",
+   "party": "ANP",
+   "province": "KP",
+   "roles": [
+    {
+     "role": "Chief Minister of Khyber Pakhtunkhwa (ANP-led coalition; province renamed from NWFP during his tenure)",
+     "from": "2008-03",
+     "to": "2013-03"
+    },
+    {
+     "role": "Member of the National Assembly",
+     "from": "2013-06",
+     "to": "2018-05"
+    },
+    {
+     "role": "Member of the National Assembly",
+     "from": "2018-08",
+     "to": "2023-08"
+    },
+    {
+     "role": "Senior Vice President of the Awami National Party",
+     "from": null,
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2008-03",
+     "event": "Took office as KP Chief Minister leading the ANP-PPP coalition after the February 2008 election; his government steered the province through the Swat war and the 2010 floods.",
+     "source": "Wikipedia 'Haider Khan Hoti' (CM 2008-2013); The Nation 31 May 2013 references his handover"
+    },
+    {
+     "date": "2010-04-15",
+     "event": "Presided over the renaming of NWFP to Khyber Pakhtunkhwa under the 18th Amendment — a core ANP demand.",
+     "source": "Wikipedia 'Haider Khan Hoti' extract; Wikipedia 'Khyber Pakhtunkhwa'"
+    },
+    {
+     "date": "2013-05",
+     "event": "Left the CM office as PTI took the province; immediately returned to parliament as MNA from June 2013.",
+     "source": "Wikipedia extract (MNA June 2013 - May 2018)"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Ameer Haider Khan Hoti",
+    "partyAffiliation": "ANP",
+    "region": "KP",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 4,
+    "cumulativeYearsInOffice": 14.9,
+    "earliestRole": "2008-03",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "head-of-state-or-party",
+     "legislative",
+     "party-office",
+     "provincial-executive"
+    ],
+    "timelineEvents": 3
+   },
+   "evidenceProfile": {
+    "sourceCount": 2,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Haider_Khan_Hoti",
+     "https://www.nation.com.pk (The Nation, 31 May 2013 — Khattak sworn in as 16th KPK CM)"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~14+ cumulative years in documented public office",
+     "4 distinct documented public roles across tiers",
+     "has held the top provincial executive office (chief minister)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "ANP Mardan-based leader; CM during the war-and-floods years (2008-2013) and the party's most senior executive-officeholder of the period; now ANP Senior Vice President.",
+   "notes": "Exact month boundaries of the CM term (March 2008 / March 2013) follow the standard assembly cycle; day-level dates not pinned this session.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "pervez-khattak",
+   "name": "Pervez Khattak",
+   "party": "PTI (until 2023; later PTI-Parliamentarians co-founder — leadership change not independently re-verified this session)",
+   "province": "KP",
+   "roles": [
+    {
+     "role": "Chief Minister of Khyber Pakhtunkhwa (22nd; PTI's first provincial government)",
+     "from": "2013-05-31",
+     "to": "2018-08"
+    },
+    {
+     "role": "Federal Minister for Defence",
+     "from": "2018-08",
+     "to": "2022-04"
+    },
+    {
+     "role": "Member, Provincial Assembly of KP (Nowshera District)",
+     "from": null,
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2013-05-13",
+     "event": "Nominated by Imran Khan on 13 May 2013; elected Chief Minister the same day with 84 votes in the 122-member electoral college.",
+     "source": "Wikipedia 'Pervez Khattak'; The Nation (84 of 122 votes)"
+    },
+    {
+     "date": "2013-05-31",
+     "event": "Sworn in as KP Chief Minister; opposition parties publicly wished him cooperation on the promised 'change' agenda.",
+     "source": "Dawn 31 May 2013"
+    },
+    {
+     "date": "2018-08",
+     "event": "Appointed Federal Minister for Defence in the Imran Khan cabinet after leaving the KP top job.",
+     "source": "Wikipedia extract — defence minister 2018 to 2022"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Pervez Khattak",
+    "partyAffiliation": "PTI (until 2023; later PTI-Parliamentarians co-founder — leadership change not independently re-verified this session)",
+    "region": "KP",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 8.9,
+    "earliestRole": "2013-05-31",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "cabinet-member",
+     "legislative",
+     "provincial-executive"
+    ],
+    "timelineEvents": 3
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Pervez_Khattak",
+     "https://www.nation.com.pk (The Nation — Khattak sworn in as 16th KPK CM)",
+     "https://www.dawn.com (Dawn, 31 May 2013)"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~8+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "has held the top provincial executive office (chief minister)",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Nowshera-based PTI heavyweight; first PTI Chief Minister of KP (2013-2018) and later federal Defence Minister (2018-2022); his local-government and BRT-era reforms anchored PTI's KP governance record.",
+   "notes": "CM end month recorded as the August 2018 federal transition; exact day not pinned.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "mahmood-khan",
+   "name": "Mahmood Khan",
+   "party": "PTI (until 2023); Chairman of PTI-Parliamentarians (PTI-P) since 2023",
+   "province": "KP",
+   "roles": [
+    {
+     "role": "Member, Provincial Assembly of KP (PK-9 Swat-VIII)",
+     "from": "2018-08",
+     "to": "2023-01"
+    },
+    {
+     "role": "Chief Minister of Khyber Pakhtunkhwa (PTI second government; dissolved the assembly in January 2023)",
+     "from": "2018-08",
+     "to": "2023-01"
+    },
+    {
+     "role": "Chairman, PTI-Parliamentarians",
+     "from": "2023",
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2018-07-25",
+     "event": "Won PK-9 (Swat-VIII) in the general election with 25,630 votes, runner-up ANP's Mohammad Ayub Khan.",
+     "source": "Dawn 9 Aug 2018"
+    },
+    {
+     "date": "2018-08",
+     "event": "Named and sworn in as KP Chief Minister ('Billionaire from Swat named KP chief minister').",
+     "source": "Dawn 9 Aug 2018; Wikipedia 'Mahmood Khan'"
+    },
+    {
+     "date": "2023-01",
+     "event": "As Chief Minister, dissolved the KP Assembly, ending his tenure and MPA membership.",
+     "source": "Wikipedia 'Mahmood Khan' extract"
+    },
+    {
+     "date": "2024-02",
+     "event": "PTI-P (his party) held the PTI_P reserved-type entries in the 2024 KP results register (2 seats).",
+     "source": "Platform elections.json kp_2024_general"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Mahmood Khan",
+    "partyAffiliation": "PTI (until 2023); Chairman of PTI-Parliamentarians (PTI-P) since 2023",
+    "region": "KP",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 12.8,
+    "earliestRole": "2018-08",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "legislative",
+     "party-office",
+     "provincial-executive"
+    ],
+    "timelineEvents": 4
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Mahmood_Khan",
+     "https://www.dawn.com (Dawn, 9 Aug 2018)",
+     "Platform elections.json kp_2024_general"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~12+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "has held the top provincial executive office (chief minister)",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Swat-based PTI leader who led KP through the FATA-merger implementation and COVID years (2018-Jan 2023) before splitting from PTI to chair PTI-Parliamentarians.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "ali-amin-gandapur",
+   "name": "Sardar Ali Amin Khan Gandapur",
+   "party": "PTI",
+   "province": "KP",
+   "roles": [
+    {
+     "role": "Federal Minister for Kashmir Affairs and Gilgit-Baltistan",
+     "from": "2018-10-05",
+     "to": "2022-04-10"
+    },
+    {
+     "role": "Member of the National Assembly",
+     "from": "2018-08",
+     "to": "2023-01"
+    },
+    {
+     "role": "Chief Minister of Khyber Pakhtunkhwa (18th)",
+     "from": "2024-03",
+     "to": "2025-10-11"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2018-10-05",
+     "event": "Appointed Federal Minister for Kashmir Affairs and Gilgit-Baltistan in the Imran Khan government.",
+     "source": "Wikipedia 'Ali Amin Gandapur' extract"
+    },
+    {
+     "date": "2024-03",
+     "event": "Became KP Chief Minister after the February 2024 election in which PTI-backed independents won 93/115 seats.",
+     "source": "Wikipedia extract (18th CM, March 2024); Platform elections.json kp_2024_general"
+    },
+    {
+     "date": "2025-10-08",
+     "event": "Announced resignation, reportedly on instructions of PTI founder Imran Khan, nominating Sohail Afridi.",
+     "source": "Wikipedia '2025 Khyber Pakhtunkhwa political crisis'"
+    },
+    {
+     "date": "2025-10-11",
+     "event": "Formally resigned as Chief Minister (stated in court by PTI Secretary General Salman Akram Raja).",
+     "source": "The News 14 Oct 2025"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Sardar Ali Amin Khan Gandapur",
+    "partyAffiliation": "PTI",
+    "region": "KP",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 9.5,
+    "earliestRole": "2018-10-05",
+    "latestRole": "2025-10-11",
+    "trajectoryTags": [
+     "cabinet-member",
+     "legislative",
+     "provincial-executive"
+    ],
+    "timelineEvents": 4
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Ali_Amin_Gandapur",
+     "https://www.thenews.com.pk (The News, 14 Oct 2025)",
+     "https://en.wikipedia.org/wiki/2025_Khyber_Pakhtunkhwa_political_crisis"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~9+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "has held the top provincial executive office (chief minister)",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Dera Ismail Khan (Kulachi) PTI figure; federal minister for Kashmir Affairs & GB (2018-2022) and KP CM 2024-2025, known for confrontational style before the party-engineered handover to Sohail Afridi.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "sohail-afridi",
+   "name": "Muhammad Sohail Khan Afridi",
+   "party": "PTI",
+   "province": "KP",
+   "roles": [
+    {
+     "role": "Member, Provincial Assembly of KP (PK-70 Khyber-II)",
+     "from": "2024-02-29",
+     "to": null
+    },
+    {
+     "role": "Chief Minister of Khyber Pakhtunkhwa (removed by Governor's Rule)",
+     "from": "2025-10-15",
+     "to": "2026-10-11"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2024-02-29",
+     "event": "Entered the KP Assembly from PK-70 (Khyber-II) as a PTI-backed candidate in the February 2024 election cycle.",
+     "source": "Wikipedia 'Sohail Afridi' extract"
+    },
+    {
+     "date": "2025-10-13",
+     "event": "Elected KP Chief Minister with 90 votes amid an opposition boycott after Gandapur's resignation.",
+     "source": "The News 14 Oct 2025; Daily Times; Geo TV 20 Oct 2025"
+    },
+    {
+     "date": "2025-10-15",
+     "event": "Took office as Chief Minister (Wikipedia office start), becoming the youngest holder of the post.",
+     "source": "Wikipedia 'Sohail Afridi' extract"
+    },
+    {
+     "date": "2026-10-11",
+     "event": "Removed from office by the imposition of Governor's Rule; the Governor assumed constitutional administration.",
+     "source": "Wikipedia extract; Platform timeline.json 2026-10-11"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Muhammad Sohail Khan Afridi",
+    "partyAffiliation": "PTI",
+    "region": "KP",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 2,
+    "cumulativeYearsInOffice": 3.8,
+    "earliestRole": "2024-02-29",
+    "latestRole": "2026-10-11",
+    "trajectoryTags": [
+     "constitutional-office",
+     "legislative",
+     "provincial-executive"
+    ],
+    "timelineEvents": 4
+   },
+   "evidenceProfile": {
+    "sourceCount": 4,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Sohail_Afridi",
+     "https://www.thenews.com.pk (The News, 14 Oct 2025)",
+     "https://www.geo.tv (Geo, 20 Oct 2025)",
+     "Platform timeline.json 2026-10-11 entry"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~3+ cumulative years in documented public office",
+     "has held the top provincial executive office (chief minister)",
+     "multi-source public record (4 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "PTI legislator from Khyber district; rose from first-term MPA (2024) to KP's youngest Chief Minister (Oct 2025), removed by federal Governor's Rule after one year in office.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "faisal-karim-kundi",
+   "name": "Faisal Karim Kundi",
+   "party": "PPP",
+   "province": "KP",
+   "roles": [
+    {
+     "role": "Governor of Khyber Pakhtunkhwa (35th)",
+     "from": "2024-05-04",
+     "to": null
+    },
+    {
+     "role": "Deputy Speaker, National Assembly of Pakistan",
+     "from": "2008",
+     "to": "2013"
+    },
+    {
+     "role": "Constitutional administrator of KP under Governor's Rule",
+     "from": "2026-10-11",
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2024-05-04",
+     "event": "President Asif Ali Zardari approved his appointment as the 35th Governor of KP; he took oath the same day (Dawn, 5 May 2024).",
+     "source": "Wikipedia 'Faisal Karim Kundi'; Dawn 5 May 2024"
+    },
+    {
+     "date": "2026-10-11",
+     "event": "Assumed constitutional administration of KP under Governor's Rule after CM Sohail Afridi's removal; biographical pages describe him as the de facto administrator.",
+     "source": "Wikipedia extract; Platform timeline.json 2026-10-11"
+    },
+    {
+     "date": "2026-12-08",
+     "event": "Governor's Rule extended by parliament for two months (to 11 Feb 2027), continuing his administrator role.",
+     "source": "Platform timeline.json 2026-12-08 entry (Pakistan Matters; Daily Insight Hub)"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Faisal Karim Kundi",
+    "partyAffiliation": "PPP",
+    "region": "KP",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 7.8,
+    "earliestRole": "2024-05-04",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "constitutional-office",
+     "legislative",
+     "presiding-office"
+    ],
+    "timelineEvents": 3
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Faisal_Karim_Kundi",
+     "https://www.dawn.com (Dawn, 5 May 2024 — oath as KP governor)",
+     "Platform timeline.json 2026 entries"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~7+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "PPP stalwart from Dera Ismail Khan; former Deputy Speaker of the National Assembly (2008-2013), PPP central information secretary, and since October 2026 the constitutional administrator of PTI-led KP under Governor's Rule.",
+   "notes": "Deputy Speakership dates given at year precision per extract.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "asfandyar-wali-khan",
+   "name": "Asfandyar Wali Khan",
+   "party": "ANP",
+   "province": "KP",
+   "roles": [
+    {
+     "role": "President of the Awami National Party",
+     "from": "2003",
+     "to": "2024"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2003",
+     "event": "Assumed the ANP presidency, the party founded by his grandfather Abdul Ghaffar Khan and led earlier by his father Abdul Wali Khan.",
+     "source": "Wikipedia 'Asfandyar Wali Khan' extract"
+    },
+    {
+     "date": "2024",
+     "event": "Served as ANP president until 2024, when his son Aimal Wali Khan took over the presidency (Asfandyar continues as a party patriarch).",
+     "source": "Wikipedia extract; Wikipedia 'Aimal Wali Khan' extract"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Asfandyar Wali Khan",
+    "partyAffiliation": "ANP",
+    "region": "KP",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 1,
+    "cumulativeYearsInOffice": 21.0,
+    "earliestRole": "2003",
+    "latestRole": "2024",
+    "trajectoryTags": [
+     "head-of-state-or-party",
+     "party-office"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 1,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Asfandyar_Wali_Khan"
+    ],
+    "confidence": "medium",
+    "strengthsDerived": [
+     "~21+ cumulative years in documented public office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Third-generation Bacha Khan dynasty leader (Wali Bagh, Charsadda) who led ANP for two decades, including its 2008-2013 KP coalition government era.",
+   "notes": "Single-class sourcing (Wikipedia biography) this session; confidence medium. Party transition year 2024 per the two extracts.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "aimal-wali-khan",
+   "name": "Aimal Wali Khan",
+   "party": "ANP",
+   "province": "KP",
+   "roles": [
+    {
+     "role": "President of the Awami National Party (current)",
+     "from": "2024",
+     "to": null
+    },
+    {
+     "role": "Senator, Senate of Pakistan",
+     "from": "2024-04",
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2024-04",
+     "event": "Became a Senator of Pakistan.",
+     "source": "Wikipedia 'Aimal Wali Khan' extract"
+    },
+    {
+     "date": "2024",
+     "event": "Assumed the ANP presidency from his father Asfandyar Wali Khan, continuing the family dynasty (great-grandson of Abdul Ghaffar Khan).",
+     "source": "Wikipedia 'Aimal Wali Khan' extract"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Aimal Wali Khan",
+    "partyAffiliation": "ANP",
+    "region": "KP",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 2,
+    "cumulativeYearsInOffice": 5.6,
+    "earliestRole": "2024",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "head-of-state-or-party",
+     "legislative",
+     "party-office"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 1,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Aimal_Wali_Khan"
+    ],
+    "confidence": "medium",
+    "strengthsDerived": [
+     "~5+ cumulative years in documented public office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Young ANP president (since 2024) and Senator, representing the fourth generation of the Wali Bagh political family in Charsadda.",
+   "notes": "Single-class sourcing (Wikipedia biography) this session.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "fazal-ur-rehman",
+   "name": "Maulana Fazal-ur-Rehman",
+   "party": "JUI-F",
+   "province": "KP",
+   "roles": [
+    {
+     "role": "President of Jamiat Ulema-e-Islam (F)",
+     "from": null,
+     "to": null
+    },
+    {
+     "role": "Member of the National Assembly",
+     "from": "2024-02",
+     "to": null
+    },
+    {
+     "role": "Member of the National Assembly",
+     "from": "1988",
+     "to": "2018"
+    },
+    {
+     "role": "Leader of the Opposition in the National Assembly",
+     "from": "2004",
+     "to": "2007"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2002-10",
+     "event": "His MMA coalition won the NWFP government (2002); he remained the alliance's national face while Akram Durrani led the province.",
+     "source": "Wikipedia 'Fazal-ur-Rehman (politician, born 1953)'; Wikipedia 'Akram Khan Durrani'"
+    },
+    {
+     "date": "2024-02",
+     "event": "Re-elected to the National Assembly after the 2018-2023 gap, restoring JUI-F's federal representation from its D.I. Khan base.",
+     "source": "Wikipedia extract — MNA since February 2024"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Maulana Fazal-ur-Rehman",
+    "partyAffiliation": "JUI-F",
+    "region": "KP",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 4,
+    "cumulativeYearsInOffice": 35.8,
+    "earliestRole": null,
+    "latestRole": "2007",
+    "trajectoryTags": [
+     "head-of-state-or-party",
+     "legislative",
+     "opposition-leadership"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 1,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Fazal-ur-Rehman_(politician,_born_1953)"
+    ],
+    "confidence": "medium",
+    "strengthsDerived": [
+     "~35+ cumulative years in documented public office",
+     "4 distinct documented public roles across tiers",
+     "formal opposition-leadership record — institutional accountability experience"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Chief of JUI-F and the region's most influential religious-political broker; his party holds the D.I. Khan and Kurram 2024 district wins and led the 2021 Peshawar local-government upset.",
+   "notes": "JUI-F presidency start year not independently pinned this session (long-standing); roles kept with null from-date rather than guessed.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "aftab-ahmad-sherpao",
+   "name": "Aftab Ahmad Khan Sherpao",
+   "party": "QWP (Qaumi Watan Party)",
+   "province": "KP",
+   "roles": [
+    {
+     "role": "Chairman of the Qaumi Watan Party",
+     "from": null,
+     "to": null
+    },
+    {
+     "role": "Member of the National Assembly",
+     "from": "2002-11",
+     "to": "2018-05"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2002-11",
+     "event": "Entered the National Assembly, serving until May 2018, after prior decades in PPP including federal ministerial roles.",
+     "source": "Wikipedia 'Aftab Ahmad Khan Sherpao' extract"
+    },
+    {
+     "date": "2026-12",
+     "event": "Listed among the major northern party leaders tracked by CIVITAS as QWP chairman (party active in KP coalition politics).",
+     "source": "CIVITAS task scope; Wikipedia extract (chairman, ex-PPP)"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Aftab Ahmad Khan Sherpao",
+    "partyAffiliation": "QWP (Qaumi Watan Party)",
+    "region": "KP",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 2,
+    "cumulativeYearsInOffice": 15.5,
+    "earliestRole": null,
+    "latestRole": "2018-05",
+    "trajectoryTags": [
+     "legislative",
+     "party-office"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 1,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Aftab_Ahmad_Khan_Sherpao"
+    ],
+    "confidence": "medium",
+    "strengthsDerived": [
+     "~15+ cumulative years in documented public office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Sherpao dynasty patriarch of Charsadda; ex-PPP federal minister who founded QWP, a recurring KP coalition partner.",
+   "notes": "QWP chairmanship start date and pre-2002 offices not pinned this session; left null rather than guessed.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "syed-mehdi-shah",
+   "name": "Syed Mehdi Shah",
+   "party": "PPP",
+   "province": "GB",
+   "roles": [
+    {
+     "role": "First Chief Minister of Gilgit-Baltistan",
+     "from": "2009-11",
+     "to": "2014"
+    },
+    {
+     "role": "Governor of Gilgit-Baltistan (8th)",
+     "from": "2022-08-15",
+     "to": null
+    },
+    {
+     "role": "President, PPP Gilgit-Baltistan",
+     "from": null,
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2009-11-12",
+     "event": "After the first GB Assembly election (12 Nov 2009), became GB's first Chief Minister (Wikipedia: 2009-2014).",
+     "source": "Wikipedia '2009 GB Assembly election'; Wikipedia 'Syed Mehdi Shah'"
+    },
+    {
+     "date": "2020-11",
+     "event": "Contested GBA-7 (Skardu-I) in the 2020 election and lost to Raja Zakaria Khan Maqpoon.",
+     "source": "Wikipedia 'Syed Mehdi Shah' extract"
+    },
+    {
+     "date": "2022-08-15",
+     "event": "Appointed the 8th Governor of Gilgit-Baltistan.",
+     "source": "Wikipedia 'Syed Mehdi Shah' extract"
+    },
+    {
+     "date": "2026-07-06",
+     "event": "Administered the oath of office to incoming Chief Minister Amjad Hussain (PPP).",
+     "source": "Platform elections.json gb_2026 (Dawn/Daily Meezan oath reports)"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Syed Mehdi Shah",
+    "partyAffiliation": "PPP",
+    "region": "GB",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 8.5,
+    "earliestRole": "2009-11",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "constitutional-office",
+     "head-of-state-or-party",
+     "provincial-executive"
+    ],
+    "timelineEvents": 4
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Syed_Mehdi_Shah",
+     "https://en.wikipedia.org/wiki/2009_Gilgit-Baltistan_Assembly_election",
+     "Platform elections.json gb_2026"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~8+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "has held the top provincial executive office (chief minister)",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Skardu-based PPP leader; GB's first elected Chief Minister (2009-2014) and now the territorial Governor who administered the 2026 oath — bridging GB's first and fourth assemblies.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "mir-ghazanfar-ali-khan",
+   "name": "Mir Ghazanfar Ali Khan",
+   "party": "PML(N)",
+   "province": "GB",
+   "roles": [
+    {
+     "role": "Governor of Gilgit-Baltistan (6th)",
+     "from": "2015-11",
+     "to": "2018-09"
+    },
+    {
+     "role": "Member, GB Assembly (GB-6, Hunza)",
+     "from": "2015",
+     "to": "2018"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2015-11-20",
+     "event": "PM Nawaz Sharif decided to appoint him GB Governor; appointment made by President Mamnoon Hussain (Pamir Times/ARY).",
+     "source": "Pamir Times 20 Nov 2015; Wikipedia 'Mir Ghazanfar Ali Khan'"
+    },
+    {
+     "date": "2018-09-15",
+     "event": "Resigned as GB Governor (Dawn reported 15 September 2018), after the Senate seat-linked political shift in Hunza politics.",
+     "source": "Dawn 15 Sep 2018; Daily Times 16 Sep 2018"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Mir Ghazanfar Ali Khan",
+    "partyAffiliation": "PML(N)",
+    "region": "GB",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 2,
+    "cumulativeYearsInOffice": 5.8,
+    "earliestRole": "2015-11",
+    "latestRole": "2018",
+    "trajectoryTags": [
+     "constitutional-office",
+     "legislative"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://pamirtimes.net (Pamir Times, 20 Nov 2015)",
+     "https://www.dawn.com (Dawn, 15 Sep 2018 — 'Gilgit-Baltistan governor Ghazanfar Ali resigns')",
+     "https://en.wikipedia.org/wiki/Mir_Ghazanfar_Ali_Khan"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~5+ cumulative years in documented public office",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Hunza royal-family politician and PML(N) figure; GB Governor during the CPEC/KKH-realignment years (2015-2018).",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "hafiz-hafeezur-rehman",
+   "name": "Hafiz Hafeezur Rehman",
+   "party": "PML(N)",
+   "province": "GB",
+   "roles": [
+    {
+     "role": "Chief Minister of Gilgit-Baltistan (2nd)",
+     "from": "2015-06-26",
+     "to": "2020-06-23"
+    },
+    {
+     "role": "Leader of the Opposition, GB Assembly",
+     "from": "2026-06-22",
+     "to": null
+    },
+    {
+     "role": "Member, GB Assembly (GBA-2, Gilgit-II)",
+     "from": "2026-06",
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2015-06-15",
+     "event": "Prime Minister Nawaz Sharif approved him as next GB Chief Minister after PML(N)'s June 2015 win (Express Tribune).",
+     "source": "Express Tribune 15 Jun 2015"
+    },
+    {
+     "date": "2015-06-26",
+     "event": "Took office as the 2nd Chief Minister of GB, serving a full five-year term.",
+     "source": "Wikipedia 'Hafiz Hafeezur Rehman'"
+    },
+    {
+     "date": "2026-06-09",
+     "event": "Re-elected from GBA-2 (Gilgit) in the 2026 election (Dawn's district sweep of winners).",
+     "source": "Dawn epaper 9 Jun 2026"
+    },
+    {
+     "date": "2026-06-22",
+     "event": "Became Leader of the Opposition in the new GB Assembly under the PPP government.",
+     "source": "Wikipedia extract"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Hafiz Hafeezur Rehman",
+    "partyAffiliation": "PML(N)",
+    "region": "GB",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 6.0,
+    "earliestRole": "2015-06-26",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "legislative",
+     "opposition-leadership",
+     "provincial-executive"
+    ],
+    "timelineEvents": 4
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Hafiz_Hafeezur_Rehman",
+     "https://tribune.com.pk (Express Tribune, 15 Jun 2015)",
+     "https://epaper.dawn.com (Dawn, 9 Jun 2026)"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~6+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "has held the top provincial executive office (chief minister)",
+     "formal opposition-leadership record — institutional accountability experience",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "PML(N) anchor in Gilgit; GB's second Chief Minister (2015-2020) who returned in 2026 as the assembly's opposition leader.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "khalid-khurshid",
+   "name": "Muhammad Khalid Khurshid Khan",
+   "party": "PTI",
+   "province": "GB",
+   "roles": [
+    {
+     "role": "Chief Minister of Gilgit-Baltistan (PTI government)",
+     "from": "2020-12",
+     "to": "2023-07-04"
+    },
+    {
+     "role": "President, PTI Gilgit-Baltistan",
+     "from": "2022-05",
+     "to": "2023-12"
+    },
+    {
+     "role": "Member, GB Assembly (from 25 Nov 2020)",
+     "from": "2020-11-25",
+     "to": "2023-07-04"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2020-11-15",
+     "event": "PTI swept the GB election (22/33); Khurshid elected to the Assembly on 25 November 2020 and became Chief Minister in December.",
+     "source": "Platform elections.json gb_2020; Wikipedia 'Khalid Khurshid'"
+    },
+    {
+     "date": "2023-07-04",
+     "event": "Disqualified as Chief Minister (and assembly member) by the Gilgit-Baltistan Chief Court, ending PTI's GB government.",
+     "source": "Wikipedia 'Khalid Khurshid' extract"
+    },
+    {
+     "date": "2023-12",
+     "event": "PTI-GB presidency (held from May 2022) ended in December 2023, per his biography.",
+     "source": "Wikipedia extract"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Muhammad Khalid Khurshid Khan",
+    "partyAffiliation": "PTI",
+    "region": "GB",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 6.8,
+    "earliestRole": "2020-12",
+    "latestRole": "2023-07-04",
+    "trajectoryTags": [
+     "head-of-state-or-party",
+     "legislative",
+     "provincial-executive"
+    ],
+    "timelineEvents": 3
+   },
+   "evidenceProfile": {
+    "sourceCount": 2,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Khalid_Khurshid",
+     "https://freedomhouse.org (Freedom House, Pakistani Kashmir — Freedom in the World 2024)"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~6+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "has held the top provincial executive office (chief minister)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "PTI's first GB Chief Minister (2020-2023), unseated mid-term by a GB Chief Court disqualification after a forward-bloc and no-confidence episode.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "amjad-hussain-azar",
+   "name": "Amjad Hussain (Amjad Hussain Azar)",
+   "party": "PPP",
+   "province": "GB",
+   "roles": [
+    {
+     "role": "Chief Minister of Gilgit-Baltistan (4th Assembly, PPP government)",
+     "from": "2026-07-06",
+     "to": null
+    },
+    {
+     "role": "President, PPP Gilgit-Baltistan",
+     "from": null,
+     "to": null
+    },
+    {
+     "role": "Member, GB Assembly (GBA-1, Gilgit)",
+     "from": "2026-06",
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2026-06-07",
+     "event": "Won GBA-1 (Gilgit) in the 4th GB election; Dawn reported PPP 'poised to form government' with him as regional president.",
+     "source": "Dawn epaper 9 Jun 2026"
+    },
+    {
+     "date": "2026-06-20",
+     "event": "Led the PPP press conference stage of government formation (Wikipedia election article).",
+     "source": "Wikipedia '2026 Gilgit-Baltistan Assembly election'"
+    },
+    {
+     "date": "2026-06-22",
+     "event": "Elected Chief Minister of GB by the new assembly (Dawn).",
+     "source": "Wikipedia CM-of-GB page citing Dawn 22 Jun 2026"
+    },
+    {
+     "date": "2026-07-06",
+     "event": "Took oath as Chief Minister; Governor Syed Mehdi Shah administered the oath (Dawn/Daily Meezan).",
+     "source": "Platform elections.json gb_2026; Platform timeline.json 2026-07-06"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Amjad Hussain (Amjad Hussain Azar)",
+    "partyAffiliation": "PPP",
+    "region": "GB",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 0.9,
+    "earliestRole": "2026-07-06",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "head-of-state-or-party",
+     "legislative",
+     "provincial-executive"
+    ],
+    "timelineEvents": 4
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://epaper.dawn.com (Dawn, 9 Jun 2026)",
+     "Platform elections.json gb_2026 (retrieved 2026-12-18)",
+     "https://en.wikipedia.org/wiki/2026_Gilgit-Baltistan_Assembly_election"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "3 distinct documented public roles across tiers",
+     "has held the top provincial executive office (chief minister)",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "PPP's GB regional president who won Gilgit's GBA-1 and led PPP back to power in GB (CM since July 2026) after PTI's 2020-2025 era.",
+   "notes": "Wikipedia/press render his name variously as Amjad Hussain / Amjad Hussain Azar; recorded as such rather than asserted.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "yar-muhammad-caretaker",
+   "name": "Justice (retd) Yar Muhammad",
+   "party": "Caretaker (non-partisan)",
+   "province": "GB",
+   "roles": [
+    {
+     "role": "Caretaker Chief Minister of Gilgit-Baltistan",
+     "from": "2025-11-24",
+     "to": "2026"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2025-11-24",
+     "event": "Appointed caretaker Chief Minister after the 3rd Assembly's term expired and the poll was postponed; oath on 26 November 2025.",
+     "source": "Platform timeline.json 2025-11 entry; Wikipedia '2026 GB Assembly election' caretaker section"
+    },
+    {
+     "date": "2026-01-06",
+     "event": "A 12-member caretaker cabinet was sworn in.",
+     "source": "Platform elections.json gb_2026 caretaker_period"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Justice (retd) Yar Muhammad",
+    "partyAffiliation": "Caretaker (non-partisan)",
+    "region": "GB",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 1,
+    "cumulativeYearsInOffice": 0.2,
+    "earliestRole": "2025-11-24",
+    "latestRole": "2026",
+    "trajectoryTags": [
+     "caretaker",
+     "provincial-executive"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 1,
+    "sources": [
+     "Platform elections.json gb_2026 (Wikipedia caretaker section, retrieved 2026-12-18)"
+    ],
+    "confidence": "medium",
+    "strengthsDerived": [
+     "has held the top provincial executive office (chief minister)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Retired judge who managed GB's caretaker period (Nov 2025 - Jun 2026) between PTI's disqualified government and the elected PPP government.",
+   "notes": "End of caretaker term not separately dated; superseded by the elected government in June-July 2026.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "sikandar-hayat-ajk",
+   "name": "Sardar Sikandar Hayat Khan",
+   "party": "PPP (career spanned PPP and Muslim Conference politics)",
+   "province": "AJK",
+   "roles": [
+    {
+     "role": "Prime Minister of Azad Jammu & Kashmir (first term)",
+     "from": "1996-07",
+     "to": "2001-07"
+    },
+    {
+     "role": "Prime Minister of Azad Jammu & Kashmir (second, non-consecutive term)",
+     "from": null,
+     "to": null
+    },
+    {
+     "role": "President of Azad Jammu & Kashmir (two terms)",
+     "from": null,
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "1996-07",
+     "event": "First major term as AJK Prime Minister began July 1996 (web biography; Dawn obituary records he 'ruled AJK twice as prime minister and once as president' — two PM terms, two presidential terms).",
+     "source": "Dawn 10 Oct 2021 obituary; web biography snippets"
+    },
+    {
+     "date": "2021-10-09",
+     "event": "Died at 87; Dawn's Muzaffarabad obituary ran 10 October 2021 calling him the veteran who held the AJK premiership longer than anyone (10+ years across two terms).",
+     "source": "Dawn 10 Oct 2021 — 'Veteran Kashmiri leader Sikandar Hayat dies'; Wikipedia extract (1 June 1934 - 9 October 2021)"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Sardar Sikandar Hayat Khan",
+    "partyAffiliation": "PPP (career spanned PPP and Muslim Conference politics)",
+    "region": "AJK",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 5.0,
+    "earliestRole": "1996-07",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive",
+     "head-of-state-or-party"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 2,
+    "sources": [
+     "https://www.dawn.com (Dawn, 10 Oct 2021 obituary)",
+     "https://en.wikipedia.org/wiki/Sikandar_Hayat_Khan_(Azad_Kashmir_politician)"
+    ],
+    "confidence": "medium",
+    "strengthsDerived": [
+     "~5+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "has held federal executive office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Longest-serving Prime Minister in AJK history (over 10 years across two non-consecutive terms) and twice AJK President; a dominant figure of AJK's 1990s-2000s politics.",
+   "notes": "Exact dates of the second PM term and both presidential terms not independently pinned this session; recorded as null rather than guessed.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "attique-ahmed-khan",
+   "name": "Sardar Attique Ahmed Khan",
+   "party": "All Jammu & Kashmir Muslim Conference (AJKMC)",
+   "province": "AJK",
+   "roles": [
+    {
+     "role": "President, All Jammu & Kashmir Muslim Conference",
+     "from": "2002",
+     "to": null
+    },
+    {
+     "role": "Prime Minister of AJK (first term)",
+     "from": "2006-07-24",
+     "to": "2009-01-06"
+    },
+    {
+     "role": "Leader of the Opposition, AJK Assembly",
+     "from": "2009-01-15",
+     "to": "2009-10-22"
+    },
+    {
+     "role": "Prime Minister of AJK (second term)",
+     "from": "2010-07-29",
+     "to": "2011-07-26"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2006-07-13",
+     "event": "Muslim Conference secured 20 of 40 seats in the July 2006 election (Dawn; result-manipulation allegations reported).",
+     "source": "Dawn 13 Jul 2006"
+    },
+    {
+     "date": "2006-07-24",
+     "event": "Became AJK Prime Minister (first term, per Wikipedia to 6 January 2009).",
+     "source": "Wikipedia 'Attique Ahmed Khan'"
+    },
+    {
+     "date": "2010-07-29",
+     "event": "Returned as AJK PM for a second term (to 26 July 2011), succeeded by PPP's Chaudhry Abdul Majid after the 2011 election.",
+     "source": "Wikipedia 'Attique Ahmed Khan'; Wikipedia '2011 Azad Kashmiri general election'"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Sardar Attique Ahmed Khan",
+    "partyAffiliation": "All Jammu & Kashmir Muslim Conference (AJKMC)",
+    "region": "AJK",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 4,
+    "cumulativeYearsInOffice": 29.2,
+    "earliestRole": "2002",
+    "latestRole": "2011-07-26",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive",
+     "head-of-state-or-party",
+     "legislative",
+     "opposition-leadership"
+    ],
+    "timelineEvents": 3
+   },
+   "evidenceProfile": {
+    "sourceCount": 2,
+    "sources": [
+     "https://www.dawn.com (Dawn, 13 Jul 2006)",
+     "https://en.wikipedia.org/wiki/Attique_Ahmed_Khan"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~29+ cumulative years in documented public office",
+     "4 distinct documented public roles across tiers",
+     "has held federal executive office",
+     "formal opposition-leadership record — institutional accountability experience"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Muslim Conference president and twice AJK Prime Minister (2006-2009, 2010-2011); son of the late Sardar Abdul Qayyum Khan and scion of AJK's founding political family.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "chaudhry-abdul-majid",
+   "name": "Chaudhry Abdul Majid",
+   "party": "PPP",
+   "province": "AJK",
+   "roles": [
+    {
+     "role": "Speaker, AJK Legislative Assembly",
+     "from": "1998-06",
+     "to": "2001-07"
+    },
+    {
+     "role": "President, PPP Azad Kashmir chapter",
+     "from": "2006",
+     "to": "2016"
+    },
+    {
+     "role": "Prime Minister of AJK",
+     "from": "2011-07",
+     "to": "2016-07"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2011-07",
+     "event": "Elected AJK Prime Minister after PPP's July 2011 win, receiving 35 votes in the PM election (IDSA reported his nomination).",
+     "source": "Wikipedia '2011 Azad Kashmiri general election'; IDSA digest Aug 2011"
+    },
+    {
+     "date": "2016-07",
+     "event": "Premiership ended as PML(N) swept the July 2016 election.",
+     "source": "Wikipedia 'Chaudhry Abdul Majid' (PM 2011-2016)"
+    },
+    {
+     "date": "2021-08",
+     "event": "Assembly membership (continuous from 1985) ended 3 August 2021, per his biography.",
+     "source": "Wikipedia extract — member 1985 to 3 August 2021"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Chaudhry Abdul Majid",
+    "partyAffiliation": "PPP",
+    "region": "AJK",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 18.1,
+    "earliestRole": "1998-06",
+    "latestRole": "2016-07",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive",
+     "head-of-state-or-party",
+     "legislative",
+     "presiding-office"
+    ],
+    "timelineEvents": 3
+   },
+   "evidenceProfile": {
+    "sourceCount": 2,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chaudhry_Abdul_Majid",
+     "https://www.idsa.in (IDSA weekly digest, Aug 2011)"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~18+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "has held federal executive office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Mirpur-based PPP veteran; AJK Speaker (1998-2001), PPP-AJK president (2006-2016) and AJK Prime Minister (2011-2016).",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "raja-farooq-haider",
+   "name": "Raja Muhammad Farooq Haider Khan",
+   "party": "PML(N)",
+   "province": "AJK",
+   "roles": [
+    {
+     "role": "Prime Minister of Azad Jammu & Kashmir",
+     "from": "2016-08",
+     "to": "2021-08"
+    },
+    {
+     "role": "Senior leader, PML(N) Azad Kashmir",
+     "from": null,
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2016-07-21",
+     "event": "Led PML(N) to 32 of 41 direct seats in the AJK election and became Prime Minister (as PML(N)-AJK chief, earlier opposition leader).",
+     "source": "The Nation 22 Jul 2016; Business Recorder 23 Jul 2016; APP; Wikipedia 8th Assembly list"
+    },
+    {
+     "date": "2021-07-25",
+     "event": "Government ended when PTI won 32/53 in the 2021 AJK election.",
+     "source": "Platform elections.json ajk_2021"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Raja Muhammad Farooq Haider Khan",
+    "partyAffiliation": "PML(N)",
+    "region": "AJK",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 2,
+    "cumulativeYearsInOffice": 5.0,
+    "earliestRole": "2016-08",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://www.nation.com.pk (The Nation, 22 Jul 2016)",
+     "https://www.brecorder.com (Business Recorder, 23 Jul 2016)",
+     "https://en.wikipedia.org/wiki/Raja_Farooq_Haider"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~5+ cumulative years in documented public office",
+     "has held federal executive office",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Muzaffarabad-based PML(N) senior leader; AJK PM through the 2016-2021 cycle, returned to power nationally relevant again as PML(N) swept AJK in 2026.",
+   "notes": "PM term month-boundaries (Aug 2016 / Aug 2021) follow the assembly cycle; exact days not pinned this session.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "abdul-qayyum-niazi",
+   "name": "Sardar Abdul Qayyum Khan Niazi",
+   "party": "PTI",
+   "province": "AJK",
+   "roles": [
+    {
+     "role": "Prime Minister of Azad Jammu & Kashmir (13th)",
+     "from": "2021-08",
+     "to": "2022-04"
+    },
+    {
+     "role": "President, PTI Azad Kashmir chapter",
+     "from": "2023-04",
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2021-08",
+     "event": "Became the 13th Prime Minister of AJK after PTI's 32/53 win in the 25 July 2021 election.",
+     "source": "Wikipedia 'Abdul Qayyum Khan Niazi'; Platform elections.json ajk_2021"
+    },
+    {
+     "date": "2022-04",
+     "event": "Replaced as PM by Sardar Tanveer Ilyas in the 2022 PTI reshuffle.",
+     "source": "Wikipedia 'Abdul Qayyum Khan Niazi' (13th PM Aug 2021 - Apr 2022); Wikipedia 'Tanveer Ilyas Khan'"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Sardar Abdul Qayyum Khan Niazi",
+    "partyAffiliation": "PTI",
+    "region": "AJK",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 2,
+    "cumulativeYearsInOffice": 4.3,
+    "earliestRole": "2021-08",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive",
+     "head-of-state-or-party"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 2,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Abdul_Qayyum_Khan_Niazi",
+     "https://en.wikipedia.org/wiki/Tanveer_Ilyas_Khan"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~4+ cumulative years in documented public office",
+     "has held federal executive office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Poonch-linked PTI figure; AJK's 13th Prime Minister (2021-2022) who later led PTI's AJK chapter from April 2023.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "tanveer-ilyas",
+   "name": "Sardar Muhammad Tanveer Ilyas Khan Chughtai",
+   "party": "PTI (2021-2023); founding member of Istehkam-e-Pakistan Party (IPP) thereafter",
+   "province": "AJK",
+   "roles": [
+    {
+     "role": "Prime Minister of Azad Jammu & Kashmir",
+     "from": "2022",
+     "to": "2023"
+    },
+    {
+     "role": "President, PTI Azad Kashmir",
+     "from": "2021-09",
+     "to": "2023-04"
+    },
+    {
+     "role": "Member, AJK Legislative Assembly (LA-15 Bagh-II)",
+     "from": "2021",
+     "to": null
+    },
+    {
+     "role": "President, IPP AJK chapter",
+     "from": "2023",
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2021-07",
+     "event": "Elected to the AJK Assembly from LA-15 (Bagh-II) as a PTI candidate in the PTI wave election.",
+     "source": "Wikipedia 'Tanveer Ilyas Khan'"
+    },
+    {
+     "date": "2022",
+     "event": "Became AJK Prime Minister, succeeding Abdul Qayyum Khan Niazi (Wikipedia: PM 2022-2023).",
+     "source": "Wikipedia 'Tanveer Ilyas Khan'"
+    },
+    {
+     "date": "2023-04",
+     "event": "Disqualified by the AJK High Court in a contempt case (HRCP 'State of Human Rights in 2023' records the disqualification at the start of the 2023 dispute cycle; exam-record compilations place Anwarul Haq's election on 20 April 2023 after the disqualification) — the first AJK PM disqualified for contempt.",
+     "source": "HRCP State of Human Rights in 2023; ECP exam-record compilation; Wikipedia 'Chaudhry Anwarul Haq'"
+    },
+    {
+     "date": "2023",
+     "event": "Left PTI and co-founded the Istehkam-e-Pakistan Party (IPP), heading its AJK chapter.",
+     "source": "Wikipedia 'Tanveer Ilyas Khan'"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Sardar Muhammad Tanveer Ilyas Khan Chughtai",
+    "partyAffiliation": "PTI (2021-2023); founding member of Istehkam-e-Pakistan Party (IPP) thereafter",
+    "region": "AJK",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 4,
+    "cumulativeYearsInOffice": 12.4,
+    "earliestRole": "2022",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive",
+     "head-of-state-or-party",
+     "legislative"
+    ],
+    "timelineEvents": 4
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Tanveer_Ilyas_Khan",
+     "https://www.hrcp-web.org (HRCP, State of Human Rights in 2023)",
+     "Platform cross-references: Wikipedia 'Chaudhry Anwarul Haq'"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~12+ cumulative years in documented public office",
+     "4 distinct documented public roles across tiers",
+     "has held federal executive office",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Bagh-based businessman-politician (associated with the Taj Residencia project); AJK's PTI-era Prime Minister (2022-2023) whose court disqualification triggered the consensus Anwarul Haq government.",
+   "notes": "Exact disqualification day in April 2023 not pinned across sources; 20 April 2023 is attested for Haq's succession.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "anwarul-haq",
+   "name": "Chaudhry Anwarul Haq",
+   "party": "Consensus/cross-party candidate (elected after Tanveer Ilyas's disqualification; later removed in a PPP-PML(N)-backed no-confidence)",
+   "province": "AJK",
+   "roles": [
+    {
+     "role": "Prime Minister of Azad Jammu & Kashmir (15th)",
+     "from": "2023-04-20",
+     "to": "2025-11-17"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2023-04-20",
+     "event": "Elected the 15th Prime Minister of AJK after the High Court disqualified Sardar Tanveer Ilyas.",
+     "source": "Wikipedia 'Chaudhry Anwarul Haq' (April 2023 start); ECP exam-record compilation (20 April 2023)"
+    },
+    {
+     "date": "2025-11-17",
+     "event": "Removed by a successful no-confidence motion (36 votes in the 53-member house, supported by PPP and PML(N)); succeeded by Raja Faisal Mumtaz Rathore.",
+     "source": "Pakistan Today 17 Nov 2025; Nukta; Wikipedia extract"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Chaudhry Anwarul Haq",
+    "partyAffiliation": "Consensus/cross-party candidate (elected after Tanveer Ilyas's disqualification; later removed in a PPP-PML(N)-backed no-confidence)",
+    "region": "AJK",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 1,
+    "cumulativeYearsInOffice": 2.6,
+    "earliestRole": "2023-04-20",
+    "latestRole": "2025-11-17",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Chaudhry_Anwarul_Haq",
+     "https://www.pakistantoday.com.pk (Pakistan Today, 17 Nov 2025)",
+     "https://nukta.com (Nukta — no-confidence vote)"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~2+ cumulative years in documented public office",
+     "has held federal executive office",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Consensus AJK Prime Minister (2023-2025) who navigated the 2024-2025 political turbulence before being unseated by the PPP-led no-confidence coalition.",
+   "notes": "Party affiliation kept descriptive: sources do not attribute a formal party ticket for his PM election.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "faisal-mumtaz-rathore",
+   "name": "Raja Faisal Mumtaz Rathore",
+   "party": "PPP",
+   "province": "AJK",
+   "roles": [
+    {
+     "role": "Prime Minister of Azad Jammu & Kashmir (elected after the no-confidence removal of Anwarul Haq)",
+     "from": "2025-11-17",
+     "to": "2026-08-28"
+    },
+    {
+     "role": "Senior PPP member; previously held several AJK ministerial positions",
+     "from": null,
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2025-11-17",
+     "event": "Elected AJK Prime Minister after the 36-vote no-confidence removal of Chaudhry Anwarul Haq (Pakistan Today).",
+     "source": "Pakistan Today 17 Nov 2025"
+    },
+    {
+     "date": "2026-08-28",
+     "event": "Succeeded by PML(N)'s Iftikhar Ali Gillani following the July-August 2026 election.",
+     "source": "Wikipedia 'Faisal Mumtaz Rathore' (served until 28 August 2026)"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Raja Faisal Mumtaz Rathore",
+    "partyAffiliation": "PPP",
+    "region": "AJK",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 2,
+    "cumulativeYearsInOffice": 0.8,
+    "earliestRole": "2025-11-17",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 2,
+    "sources": [
+     "https://www.pakistantoday.com.pk (Pakistan Today, 17 Nov 2025)",
+     "https://en.wikipedia.org/wiki/Faisal_Mumtaz_Rathore"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "has held federal executive office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "PPP's last AJK Prime Minister of the 12th Assembly (Nov 2025 - Aug 2026), installed through the PPP-PML(N) no-confidence alliance and displaced by the 2026 PML(N) landslide government.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "iftikhar-ali-gillani",
+   "name": "Barrister Syed Iftikhar Ali Gillani",
+   "party": "PML(N)",
+   "province": "AJK",
+   "roles": [
+    {
+     "role": "Prime Minister of Azad Jammu & Kashmir (17th)",
+     "from": "2026-08-28",
+     "to": null
+    },
+    {
+     "role": "Member, AJK Legislative Assembly (reserved technocrat seat)",
+     "from": "2026-08",
+     "to": null
+    },
+    {
+     "role": "Member, AJK Legislative Assembly",
+     "from": "2011-10",
+     "to": "2021-08"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2026-08-28",
+     "event": "Sworn in as AJK Prime Minister on Friday 28 August 2026 after overcoming internal PML(N) 'old guard' resistance (Dawn).",
+     "source": "Dawn 28-29 Aug 2026"
+    },
+    {
+     "date": "2026-08-29",
+     "event": "Federal PM Shehbaz Sharif congratulated him on becoming AJK's 17th Prime Minister; he publicly committed to jobs for youth.",
+     "source": "The Nation 29 Aug 2026"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Barrister Syed Iftikhar Ali Gillani",
+    "partyAffiliation": "PML(N)",
+    "region": "AJK",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 10.5,
+    "earliestRole": "2026-08-28",
+    "latestRole": "2021-08",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive",
+     "legislative"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 3,
+    "sources": [
+     "https://www.dawn.com/news/2025757 (Dawn, 28 Aug 2026)",
+     "https://www.dawn.com/news/2025902 (Dawn, 29 Aug 2026)",
+     "https://en.wikipedia.org/wiki/Iftikhar_Gilani"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~10+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "has held federal executive office",
+     "multi-source public record (3 independent sources)"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Barrister and PML(N) technocrat-seat legislator; AJK's 17th Prime Minister since August 2026, leading the post-boycott PML(N) government.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "imran-khan",
+   "name": "Imran Ahmed Khan Niazi",
+   "party": "PTI (founder)",
+   "province": "FEDERAL",
+   "roles": [
+    {
+     "role": "Prime Minister of Pakistan",
+     "from": "2018-08",
+     "to": "2022-04"
+    },
+    {
+     "role": "Founder and (as publicly described) founder-leader of Pakistan Tehreek-e-Insaf",
+     "from": "1996",
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2013-05",
+     "event": "PTI's first provincial government formed in KP after the May 2013 election — Khan's first executive foothold.",
+     "source": "Wikipedia 'Pervez Khattak'; factrail.ai analysis snippet"
+    },
+    {
+     "date": "2018-08",
+     "event": "Became Prime Minister after PTI topped the 25 July 2018 election.",
+     "source": "Wikipedia 'Imran Khan' extract"
+    },
+    {
+     "date": "2024-02-08",
+     "event": "PTI (barred from its symbol) won 93/115 KP general seats through backed independents — the platform's register records his party's strongest provincial mandate even while he was outside parliament.",
+     "source": "Platform elections.json kp_2024_general"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Imran Ahmed Khan Niazi",
+    "partyAffiliation": "PTI (founder)",
+    "region": "FEDERAL",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 2,
+    "cumulativeYearsInOffice": 34.6,
+    "earliestRole": "2018-08",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive"
+    ],
+    "timelineEvents": 3
+   },
+   "evidenceProfile": {
+    "sourceCount": 2,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Imran_Khan",
+     "Platform elections.json kp_2024_general"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~34+ cumulative years in documented public office",
+     "has held federal executive office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "PTI founder whose movement turned KP into its provincial stronghold from 2013 onward; Prime Minister 2018-2022 and the central (imprisoned) figure of the 2024-2026 realignment.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "nawaz-sharif",
+   "name": "Mian Muhammad Nawaz Sharif",
+   "party": "PML(N)",
+   "province": "FEDERAL",
+   "roles": [
+    {
+     "role": "Prime Minister of Pakistan (third term)",
+     "from": "2013-06",
+     "to": "2017-07"
+    },
+    {
+     "role": "Prime Minister of Pakistan (second term; ended by the 12 Oct 1999 coup)",
+     "from": "1997-02",
+     "to": "1999-10-12"
+    },
+    {
+     "role": "Prime Minister of Pakistan (first term)",
+     "from": "1990",
+     "to": "1993"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "1999-10-12",
+     "event": "Removed by the bloodless Musharraf coup — the event that opened the 1999-2008 military era treated in this register.",
+     "source": "US State Department country note; Wikipedia '1999 Pakistani coup d'état'"
+    },
+    {
+     "date": "2015-06-15",
+     "event": "As PM, approved Hafeez-ur-Rehman's appointment as GB Chief Minister after PML(N)'s northern win.",
+     "source": "Express Tribune 15 Jun 2015"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Mian Muhammad Nawaz Sharif",
+    "partyAffiliation": "PML(N)",
+    "region": "FEDERAL",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 3,
+    "cumulativeYearsInOffice": 9.8,
+    "earliestRole": "2013-06",
+    "latestRole": "1993",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 2,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Nawaz_Sharif",
+     "https://tribune.com.pk (Express Tribune, 15 Jun 2015)"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~9+ cumulative years in documented public office",
+     "3 distinct documented public roles across tiers",
+     "has held federal executive office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Three-time Prime Minister (1990-93, 1997-99, 2013-17) whose ouster by coup (1999) and third-term patronage of GB/AJK PML(N) governments make him central to northern political history.",
+   "notes": null,
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "shehbaz-sharif",
+   "name": "Mian Muhammad Shehbaz Sharif",
+   "party": "PML(N)",
+   "province": "FEDERAL",
+   "roles": [
+    {
+     "role": "Prime Minister of Pakistan (current term)",
+     "from": "2024-02",
+     "to": null
+    },
+    {
+     "role": "Prime Minister of Pakistan (coalition term after PTI's fall)",
+     "from": "2022-04",
+     "to": "2023-08"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2024-02",
+     "event": "Re-elected as Prime Minister after the February 2024 election — the only PM re-elected to a consecutive term after an election, per his biography.",
+     "source": "Wikipedia 'Shehbaz Sharif' extract"
+    },
+    {
+     "date": "2026-08-29",
+     "event": "Congratulated PML(N)'s Iftikhar Ali Gillani on becoming AJK's 17th Prime Minister.",
+     "source": "The Nation 29 Aug 2026"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Mian Muhammad Shehbaz Sharif",
+    "partyAffiliation": "PML(N)",
+    "region": "FEDERAL",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 2,
+    "cumulativeYearsInOffice": 4.2,
+    "earliestRole": "2024-02",
+    "latestRole": "2023-08",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 2,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Shehbaz_Sharif",
+     "https://www.nation.com.pk (The Nation, 29 Aug 2026)"
+    ],
+    "confidence": "high",
+    "strengthsDerived": [
+     "~4+ cumulative years in documented public office",
+     "has held federal executive office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "PML(N) President and Prime Minister since 2024; his federal government executed the October 2026 Governor's Rule in PTI-led KP.",
+   "notes": "2024 term start month follows the post-election transition; exact oath date not pinned this session.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "shaukat-aziz",
+   "name": "Shaukat Aziz",
+   "party": "PML(Q) (Musharraf-era government)",
+   "province": "FEDERAL",
+   "roles": [
+    {
+     "role": "Prime Minister of Pakistan (15th)",
+     "from": "2004-08-28",
+     "to": "2007-11-15"
+    },
+    {
+     "role": "Finance Minister of Pakistan",
+     "from": "1999-11-06",
+     "to": "2007-11-15"
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2004-08-28",
+     "event": "Became Prime Minister; his era (finance and PM) overlapped the 2005 Kashmir earthquake response and the run-up to the 2009 GB reform package's early drafting.",
+     "source": "Wikipedia 'Shaukat Aziz' extract"
+    },
+    {
+     "date": "2007-11-15",
+     "event": "Term ended with the transition out of the Musharraf government; he settled in the UK thereafter.",
+     "source": "Wikipedia 'Shaukat Aziz' extract"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Shaukat Aziz",
+    "partyAffiliation": "PML(Q) (Musharraf-era government)",
+    "region": "FEDERAL",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 2,
+    "cumulativeYearsInOffice": 11.2,
+    "earliestRole": "2004-08-28",
+    "latestRole": "2007-11-15",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 1,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Shaukat_Aziz"
+    ],
+    "confidence": "medium",
+    "strengthsDerived": [
+     "~11+ cumulative years in documented public office",
+     "has held federal executive office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "Banker-turned-Prime Minister (2004-2007) of the Musharraf era under which the Northern Areas reform debate and earthquake reconstruction unfolded.",
+   "notes": "Single-class sourcing (Wikipedia biography); confidence medium.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  },
+  {
+   "id": "yousaf-raza-gilani",
+   "name": "Yousaf Raza Gilani",
+   "party": "PPP",
+   "province": "FEDERAL",
+   "roles": [
+    {
+     "role": "Prime Minister of Pakistan (16th)",
+     "from": "2008-03",
+     "to": "2012-04"
+    },
+    {
+     "role": "Chairman of the Senate of Pakistan",
+     "from": "2024",
+     "to": null
+    }
+   ],
+   "publicTimeline": [
+    {
+     "date": "2008-03",
+     "event": "Became Prime Minister as PPP-led civilian rule returned; his tenure covered the 2009 GB reform, the Swat war and the 2010 floods.",
+     "source": "Wikipedia 'Yousaf Raza Gilani' extract (16th PM, 2008-2012)"
+    },
+    {
+     "date": "2024",
+     "event": "Elected Chairman of the Senate of Pakistan.",
+     "source": "Wikipedia extract"
+    }
+   ],
+   "identity": {
+    "verifiedName": "Yousaf Raza Gilani",
+    "partyAffiliation": "PPP",
+    "region": "FEDERAL",
+    "photoPolicy": "No portrait stored: only public-domain or licensed photographs may be displayed; none verified for this figure as of 2026-12-18."
+   },
+   "careerMetrics": {
+    "documentedRoles": 2,
+    "cumulativeYearsInOffice": 7.0,
+    "earliestRole": "2008-03",
+    "latestRole": "present",
+    "trajectoryTags": [
+     "cabinet-member",
+     "federal-executive",
+     "party-office"
+    ],
+    "timelineEvents": 2
+   },
+   "evidenceProfile": {
+    "sourceCount": 1,
+    "sources": [
+     "https://en.wikipedia.org/wiki/Yousaf_Raza_Gilani"
+    ],
+    "confidence": "medium",
+    "strengthsDerived": [
+     "~7+ cumulative years in documented public office",
+     "has held federal executive office"
+    ],
+    "gaps": [
+     "No district-level development-audit linkage published in the platform registers"
+    ]
+   },
+   "profileNote": "PPP's Prime Minister of the 2008-2012 period (18th Amendment, GB 2009 reform, Swat war) and current Senate Chairman.",
+   "notes": "Single-class sourcing (Wikipedia biography); confidence medium. Term month-boundaries follow the standard 2008/2012 cycle.",
+   "retrieved": "2026-12-18",
+   "interpretationPolicy": "Trajectory tags and office metrics are computed from documented roles and timelines (derivation, not opinion). No personality diagnosis, private behaviour or speculative psychology is asserted."
+  }
+ ]
+}

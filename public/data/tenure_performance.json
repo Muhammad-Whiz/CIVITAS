@@ -1,0 +1,1858 @@
+{
+ "meta": {
+  "title": "Tenure Performance Windows — what was observed while each administration held office",
+  "updated": "2026-12-18",
+  "tenureCount": 19,
+  "observationCount": 176,
+  "rule": "Observation-in-window only. Causality is never asserted."
+ },
+ "tenures": [
+  {
+   "id": "federal-sharif2",
+   "scope": "federal",
+   "executive": "Nawaz Sharif (PML-N)",
+   "from": "2013-06",
+   "until": "2017-07",
+   "status": "completed",
+   "confidence": "high",
+   "note": "Ended by Supreme Court disqualification (Panama case, 28 Jul 2017).",
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2017,
+     "indicator": "AJK literacy rate",
+     "value": 76.61,
+     "unit": "%",
+     "scope": "AJK",
+     "source": "AJK 2017 census (region level) — platform verified dataset",
+     "confidence": "B"
+    }
+   ],
+   "indicatorCount": 1,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "federal-abbasi",
+   "scope": "federal",
+   "executive": "Shahid Khaqan Abbasi (PML-N)",
+   "from": "2017-08",
+   "until": "2018-05",
+   "status": "completed",
+   "confidence": "high",
+   "note": null,
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2017,
+     "indicator": "AJK literacy rate",
+     "value": 76.61,
+     "unit": "%",
+     "scope": "AJK",
+     "source": "AJK 2017 census (region level) — platform verified dataset",
+     "confidence": "B"
+    }
+   ],
+   "indicatorCount": 1,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "federal-caretaker-2018",
+   "scope": "federal",
+   "executive": "Nasirul Mulk (caretaker)",
+   "from": "2018-06",
+   "until": "2018-08",
+   "status": "caretaker",
+   "confidence": "high",
+   "note": null,
+   "indicatorsObservedInWindow": [],
+   "indicatorCount": 0,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "federal-pti-khan",
+   "scope": "federal",
+   "executive": "Imran Khan (PTI)",
+   "from": "2018-08",
+   "until": "2022-04",
+   "status": "completed",
+   "confidence": "high",
+   "note": "Removed by no-confidence motion, 10 Apr 2022.",
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2020,
+     "indicator": "Unemployment rate (national, previous headline)",
+     "value": 6.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2020-21 (pbs.gov.pk: 'current unemployment rate is 6.3 percent in 2020-21'); Economic Survey 2023-24 (finance.gov.pk) repeats 6.3% with 4.51m unemployed",
+     "confidence": "high"
+    },
+    {
+     "year": 2020,
+     "indicator": "Unemployment rate (Khyber Pakhtunkhwa, previous)",
+     "value": 8.8,
+     "unit": "% of labour force",
+     "scope": "KP",
+     "source": "PBS LFS 2020-21 (pbs.gov.pk: 'unemployment rate in KP is 8.8% as per LFS 2020-21')",
+     "confidence": "high"
+    }
+   ],
+   "indicatorCount": 2,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "federal-pdm-shahbaz1",
+   "scope": "federal",
+   "executive": "Shehbaz Sharif (PML-N, PDM)",
+   "from": "2022-04",
+   "until": "2023-08",
+   "status": "completed",
+   "confidence": "high",
+   "note": null,
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2023,
+     "indicator": "Employed labour force (Economic Survey vintage)",
+     "value": 67.25,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "Pakistan Economic Survey 2023-24, Population, Labour Force and Employment chapter (finance.gov.pk) — employed 67.25m, unemployed 4.51m, rate 6.3%",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "Unemployed persons",
+     "value": 4.51,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "Pakistan Economic Survey 2023-24 (finance.gov.pk); Business Recorder 12 Jun 2024 ('4.51 million unemployed population... 6.3 percent')",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "Annual population growth rate",
+     "value": 2.55,
+     "unit": "% per year",
+     "scope": "Pakistan",
+     "source": "PBS 2023 digital census results (approved 5 Aug 2023): 241.49 million, annual growth 2.55% (198.3% projected 2026 basis for flow model only)",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "KP literacy rate",
+     "value": 55,
+     "unit": "%",
+     "scope": "KP",
+     "source": "GPE country document citing census; district values in geojson are grade A (PBS)",
+     "confidence": "B"
+    }
+   ],
+   "indicatorCount": 4,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "federal-caretaker-2023",
+   "scope": "federal",
+   "executive": "Anwaar-ul-Haq Kakar (caretaker)",
+   "from": "2023-08",
+   "until": "2024-03",
+   "status": "caretaker",
+   "confidence": "high",
+   "note": null,
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2023,
+     "indicator": "Employed labour force (Economic Survey vintage)",
+     "value": 67.25,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "Pakistan Economic Survey 2023-24, Population, Labour Force and Employment chapter (finance.gov.pk) — employed 67.25m, unemployed 4.51m, rate 6.3%",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "Unemployed persons",
+     "value": 4.51,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "Pakistan Economic Survey 2023-24 (finance.gov.pk); Business Recorder 12 Jun 2024 ('4.51 million unemployed population... 6.3 percent')",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "Annual population growth rate",
+     "value": 2.55,
+     "unit": "% per year",
+     "scope": "Pakistan",
+     "source": "PBS 2023 digital census results (approved 5 Aug 2023): 241.49 million, annual growth 2.55% (198.3% projected 2026 basis for flow model only)",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "KP literacy rate",
+     "value": 55,
+     "unit": "%",
+     "scope": "KP",
+     "source": "GPE country document citing census; district values in geojson are grade A (PBS)",
+     "confidence": "B"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (national, headline)",
+     "value": 7.1,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS Pakistan Labour Force Survey 2024-25 (The News, 26 Nov 2025: 'Unemployment rate up from 6.3% in 2020-21 to 7.1% in 2024-25'); APCDA notes 6.9% under the 13th ICLS framework",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Khyber Pakhtunkhwa — highest of all provinces)",
+     "value": 9.6,
+     "unit": "% of labour force",
+     "scope": "KP",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk: 'KP records the highest unemployment rate at 9.6%, Punjab 7.3%, Balochistan 5.5%, Sindh 5.3%'); echoed in The Nation / Chitral Times coverage of the PM's Rs160bn KP package (25-26 Oct 2026)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Punjab — context row)",
+     "value": 7.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Sindh — context row; women 8.7% per EUAA citing LFS)",
+     "value": 5.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk); EUAA country focus 7.2.2 (women's Sindh rate 8.7%)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Balochistan — context row)",
+     "value": 5.5,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Employed labour force",
+     "value": 79.7,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 (pbs.gov.pk: 'out of 79.7 million employed labour force, 60.4 million (75.8%) are male')",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Youth unemployment (ages 15-24)",
+     "value": 12.8,
+     "unit": "% of youth labour force",
+     "scope": "Pakistan",
+     "source": "ISSI Issue Brief (7 Oct 2026) — 'The 2024-25 Labour Force Survey puts youth unemployment among those aged 15-24 at 12.8%' (single reporting class citing LFS; treat as medium)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2024,
+     "indicator": "Informal employment share (latest national)",
+     "value": null,
+     "unit": "% of employment",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 confirms the informal (non-agriculture formal?) sector is 'the main contributor to total employment', but the exact share was not extracted from fetched documents this session — value intentionally null (CIVITAS no-fabrication rule). ILO-stat series to be fetched next cycle.",
+     "confidence": "medium"
+    }
+   ],
+   "indicatorCount": 12,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "federal-shahbaz2",
+   "scope": "federal",
+   "executive": "Shehbaz Sharif (PML-N)",
+   "from": "2024-03",
+   "until": null,
+   "status": "active",
+   "confidence": "high",
+   "note": null,
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (national, headline)",
+     "value": 7.1,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS Pakistan Labour Force Survey 2024-25 (The News, 26 Nov 2025: 'Unemployment rate up from 6.3% in 2020-21 to 7.1% in 2024-25'); APCDA notes 6.9% under the 13th ICLS framework",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Khyber Pakhtunkhwa — highest of all provinces)",
+     "value": 9.6,
+     "unit": "% of labour force",
+     "scope": "KP",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk: 'KP records the highest unemployment rate at 9.6%, Punjab 7.3%, Balochistan 5.5%, Sindh 5.3%'); echoed in The Nation / Chitral Times coverage of the PM's Rs160bn KP package (25-26 Oct 2026)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Punjab — context row)",
+     "value": 7.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Sindh — context row; women 8.7% per EUAA citing LFS)",
+     "value": 5.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk); EUAA country focus 7.2.2 (women's Sindh rate 8.7%)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Balochistan — context row)",
+     "value": 5.5,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Employed labour force",
+     "value": 79.7,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 (pbs.gov.pk: 'out of 79.7 million employed labour force, 60.4 million (75.8%) are male')",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Youth unemployment (ages 15-24)",
+     "value": 12.8,
+     "unit": "% of youth labour force",
+     "scope": "Pakistan",
+     "source": "ISSI Issue Brief (7 Oct 2026) — 'The 2024-25 Labour Force Survey puts youth unemployment among those aged 15-24 at 12.8%' (single reporting class citing LFS; treat as medium)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2024,
+     "indicator": "Informal employment share (latest national)",
+     "value": null,
+     "unit": "% of employment",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 confirms the informal (non-agriculture formal?) sector is 'the main contributor to total employment', but the exact share was not extracted from fetched documents this session — value intentionally null (CIVITAS no-fabrication rule). ILO-stat series to be fetched next cycle.",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - announced",
+     "value": 547,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "News reports of budget speech",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - revised",
+     "value": 444,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper (mid-year review)",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Expenditures booked by March 2026 (50% of budget)",
+     "value": 988,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 146.875,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "GB Budget 2025-26 presentation (GB Finance Dept)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Annual Development Programme (incl. Rs1bn foreign component; 52% ongoing)",
+     "value": 49,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "Dawn, 19 Jun 2025; AJK ADP 2025-26 document",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay (revised estimate)",
+     "value": 262.165,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK Finance Ministry figures as reported",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 2170,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Assembly White Paper 2026-27 (pakp.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total development outlay",
+     "value": 524.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP White Paper 2026-27 (Table 19)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Provincial)",
+     "value": 264,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Devolved)",
+     "value": 52.8,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Investment Plan (AIP)",
+     "value": 52.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Newly Merged Districts allocation - CONFLICT: 151.1 (Finance Division) vs 179.9 (White Paper)",
+     "value": "151.1 / 179.9",
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "Finance Division post; KP White Paper",
+     "confidence": "conflict - verify"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (approved by cabinet)",
+     "value": 218,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Ibex Media / news reports",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Development Programme",
+     "value": 63.5,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "News reports (+10% vs prior year)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Federal development outlay proposed for GB",
+     "value": 37.92,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Federal budget reporting",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (announced)",
+     "value": 286,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK budget reporting (262.165 revised + 23.835 increase)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total national development outlay (Annual Plan)",
+     "value": 770,
+     "unit": "PKR billion",
+     "scope": "Federal",
+     "source": "Planning Commission Annual Plan 2026-27 (pc.gov.pk)",
+     "confidence": "high"
+    }
+   ],
+   "indicatorCount": 25,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "kp-mma-durrani",
+   "scope": "kp",
+   "executive": "Akram Khan Durrani (MMA)",
+   "from": "2002-06",
+   "until": "2007-10",
+   "status": "completed",
+   "confidence": "high",
+   "note": null,
+   "indicatorsObservedInWindow": [],
+   "indicatorCount": 0,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "kp-anp-ppp-hoti",
+   "scope": "kp",
+   "executive": "Ameer Haider Khan Hoti (ANP)",
+   "from": "2008-03",
+   "until": "2013-05",
+   "status": "completed",
+   "confidence": "high",
+   "note": "ANP-PPP coalition years; Swat conflict and 2010 floods.",
+   "indicatorsObservedInWindow": [],
+   "indicatorCount": 0,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "kp-pti-khattak",
+   "scope": "kp",
+   "executive": "Pervez Khattak (PTI)",
+   "from": "2013-06",
+   "until": "2018-08",
+   "status": "completed",
+   "confidence": "high",
+   "note": null,
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2017,
+     "indicator": "AJK literacy rate",
+     "value": 76.61,
+     "unit": "%",
+     "scope": "AJK",
+     "source": "AJK 2017 census (region level) — platform verified dataset",
+     "confidence": "B"
+    }
+   ],
+   "indicatorCount": 1,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "kp-pti-mahmood",
+   "scope": "kp",
+   "executive": "Mahmood Khan (PTI)",
+   "from": "2018-08",
+   "until": "2024-02",
+   "status": "completed",
+   "confidence": "high",
+   "note": null,
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2020,
+     "indicator": "Unemployment rate (national, previous headline)",
+     "value": 6.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2020-21 (pbs.gov.pk: 'current unemployment rate is 6.3 percent in 2020-21'); Economic Survey 2023-24 (finance.gov.pk) repeats 6.3% with 4.51m unemployed",
+     "confidence": "high"
+    },
+    {
+     "year": 2020,
+     "indicator": "Unemployment rate (Khyber Pakhtunkhwa, previous)",
+     "value": 8.8,
+     "unit": "% of labour force",
+     "scope": "KP",
+     "source": "PBS LFS 2020-21 (pbs.gov.pk: 'unemployment rate in KP is 8.8% as per LFS 2020-21')",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "Employed labour force (Economic Survey vintage)",
+     "value": 67.25,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "Pakistan Economic Survey 2023-24, Population, Labour Force and Employment chapter (finance.gov.pk) — employed 67.25m, unemployed 4.51m, rate 6.3%",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "Unemployed persons",
+     "value": 4.51,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "Pakistan Economic Survey 2023-24 (finance.gov.pk); Business Recorder 12 Jun 2024 ('4.51 million unemployed population... 6.3 percent')",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "Annual population growth rate",
+     "value": 2.55,
+     "unit": "% per year",
+     "scope": "Pakistan",
+     "source": "PBS 2023 digital census results (approved 5 Aug 2023): 241.49 million, annual growth 2.55% (198.3% projected 2026 basis for flow model only)",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "KP literacy rate",
+     "value": 55,
+     "unit": "%",
+     "scope": "KP",
+     "source": "GPE country document citing census; district values in geojson are grade A (PBS)",
+     "confidence": "B"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (national, headline)",
+     "value": 7.1,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS Pakistan Labour Force Survey 2024-25 (The News, 26 Nov 2025: 'Unemployment rate up from 6.3% in 2020-21 to 7.1% in 2024-25'); APCDA notes 6.9% under the 13th ICLS framework",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Khyber Pakhtunkhwa — highest of all provinces)",
+     "value": 9.6,
+     "unit": "% of labour force",
+     "scope": "KP",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk: 'KP records the highest unemployment rate at 9.6%, Punjab 7.3%, Balochistan 5.5%, Sindh 5.3%'); echoed in The Nation / Chitral Times coverage of the PM's Rs160bn KP package (25-26 Oct 2026)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Punjab — context row)",
+     "value": 7.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Sindh — context row; women 8.7% per EUAA citing LFS)",
+     "value": 5.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk); EUAA country focus 7.2.2 (women's Sindh rate 8.7%)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Balochistan — context row)",
+     "value": 5.5,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Employed labour force",
+     "value": 79.7,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 (pbs.gov.pk: 'out of 79.7 million employed labour force, 60.4 million (75.8%) are male')",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Youth unemployment (ages 15-24)",
+     "value": 12.8,
+     "unit": "% of youth labour force",
+     "scope": "Pakistan",
+     "source": "ISSI Issue Brief (7 Oct 2026) — 'The 2024-25 Labour Force Survey puts youth unemployment among those aged 15-24 at 12.8%' (single reporting class citing LFS; treat as medium)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2024,
+     "indicator": "Informal employment share (latest national)",
+     "value": null,
+     "unit": "% of employment",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 confirms the informal (non-agriculture formal?) sector is 'the main contributor to total employment', but the exact share was not extracted from fetched documents this session — value intentionally null (CIVITAS no-fabrication rule). ILO-stat series to be fetched next cycle.",
+     "confidence": "medium"
+    }
+   ],
+   "indicatorCount": 14,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "kp-pti-gandapur",
+   "scope": "kp",
+   "executive": "Ali Amin Khan Gandapur (PTI)",
+   "from": "2024-03",
+   "until": "2025-10",
+   "status": "completed",
+   "confidence": "high",
+   "note": "Party-engineered handover to Sohail Afridi.",
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (national, headline)",
+     "value": 7.1,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS Pakistan Labour Force Survey 2024-25 (The News, 26 Nov 2025: 'Unemployment rate up from 6.3% in 2020-21 to 7.1% in 2024-25'); APCDA notes 6.9% under the 13th ICLS framework",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Khyber Pakhtunkhwa — highest of all provinces)",
+     "value": 9.6,
+     "unit": "% of labour force",
+     "scope": "KP",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk: 'KP records the highest unemployment rate at 9.6%, Punjab 7.3%, Balochistan 5.5%, Sindh 5.3%'); echoed in The Nation / Chitral Times coverage of the PM's Rs160bn KP package (25-26 Oct 2026)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Punjab — context row)",
+     "value": 7.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Sindh — context row; women 8.7% per EUAA citing LFS)",
+     "value": 5.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk); EUAA country focus 7.2.2 (women's Sindh rate 8.7%)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Balochistan — context row)",
+     "value": 5.5,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Employed labour force",
+     "value": 79.7,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 (pbs.gov.pk: 'out of 79.7 million employed labour force, 60.4 million (75.8%) are male')",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Youth unemployment (ages 15-24)",
+     "value": 12.8,
+     "unit": "% of youth labour force",
+     "scope": "Pakistan",
+     "source": "ISSI Issue Brief (7 Oct 2026) — 'The 2024-25 Labour Force Survey puts youth unemployment among those aged 15-24 at 12.8%' (single reporting class citing LFS; treat as medium)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2024,
+     "indicator": "Informal employment share (latest national)",
+     "value": null,
+     "unit": "% of employment",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 confirms the informal (non-agriculture formal?) sector is 'the main contributor to total employment', but the exact share was not extracted from fetched documents this session — value intentionally null (CIVITAS no-fabrication rule). ILO-stat series to be fetched next cycle.",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - announced",
+     "value": 547,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "News reports of budget speech",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - revised",
+     "value": 444,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper (mid-year review)",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Expenditures booked by March 2026 (50% of budget)",
+     "value": 988,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 146.875,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "GB Budget 2025-26 presentation (GB Finance Dept)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Annual Development Programme (incl. Rs1bn foreign component; 52% ongoing)",
+     "value": 49,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "Dawn, 19 Jun 2025; AJK ADP 2025-26 document",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay (revised estimate)",
+     "value": 262.165,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK Finance Ministry figures as reported",
+     "confidence": "medium"
+    }
+   ],
+   "indicatorCount": 14,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "kp-pti-afridi",
+   "scope": "kp",
+   "executive": "Muhammad Sohail Khan Afridi (PTI)",
+   "from": "2025-10",
+   "until": "2026-10-11",
+   "status": "completed",
+   "confidence": "high",
+   "note": "Removed as federal government imposed Governor's Rule on 11 Oct 2026.",
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - announced",
+     "value": 547,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "News reports of budget speech",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - revised",
+     "value": 444,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper (mid-year review)",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Expenditures booked by March 2026 (50% of budget)",
+     "value": 988,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 146.875,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "GB Budget 2025-26 presentation (GB Finance Dept)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Annual Development Programme (incl. Rs1bn foreign component; 52% ongoing)",
+     "value": 49,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "Dawn, 19 Jun 2025; AJK ADP 2025-26 document",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay (revised estimate)",
+     "value": 262.165,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK Finance Ministry figures as reported",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 2170,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Assembly White Paper 2026-27 (pakp.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total development outlay",
+     "value": 524.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP White Paper 2026-27 (Table 19)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Provincial)",
+     "value": 264,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Devolved)",
+     "value": 52.8,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Investment Plan (AIP)",
+     "value": 52.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Newly Merged Districts allocation - CONFLICT: 151.1 (Finance Division) vs 179.9 (White Paper)",
+     "value": "151.1 / 179.9",
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "Finance Division post; KP White Paper",
+     "confidence": "conflict - verify"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (approved by cabinet)",
+     "value": 218,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Ibex Media / news reports",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Development Programme",
+     "value": 63.5,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "News reports (+10% vs prior year)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Federal development outlay proposed for GB",
+     "value": 37.92,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Federal budget reporting",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (announced)",
+     "value": 286,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK budget reporting (262.165 revised + 23.835 increase)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total national development outlay (Annual Plan)",
+     "value": 770,
+     "unit": "PKR billion",
+     "scope": "Federal",
+     "source": "Planning Commission Annual Plan 2026-27 (pc.gov.pk)",
+     "confidence": "high"
+    }
+   ],
+   "indicatorCount": 17,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "kp-governors-rule",
+   "scope": "kp",
+   "executive": "Governor Faisal Karim Kundi (constitutional administrator)",
+   "from": "2026-10-11",
+   "until": null,
+   "status": "governor-rule",
+   "confidence": "high",
+   "note": "Extended 8 Dec 2026 to 11 Feb 2027; one further extension possible to 11 Apr 2027. Assembly not dissolved; PTI retains 93/115 general seats.",
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 2170,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Assembly White Paper 2026-27 (pakp.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total development outlay",
+     "value": 524.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP White Paper 2026-27 (Table 19)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Provincial)",
+     "value": 264,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Devolved)",
+     "value": 52.8,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Investment Plan (AIP)",
+     "value": 52.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Newly Merged Districts allocation - CONFLICT: 151.1 (Finance Division) vs 179.9 (White Paper)",
+     "value": "151.1 / 179.9",
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "Finance Division post; KP White Paper",
+     "confidence": "conflict - verify"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (approved by cabinet)",
+     "value": 218,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Ibex Media / news reports",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Development Programme",
+     "value": 63.5,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "News reports (+10% vs prior year)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Federal development outlay proposed for GB",
+     "value": 37.92,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Federal budget reporting",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (announced)",
+     "value": 286,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK budget reporting (262.165 revised + 23.835 increase)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total national development outlay (Annual Plan)",
+     "value": 770,
+     "unit": "PKR billion",
+     "scope": "Federal",
+     "source": "Planning Commission Annual Plan 2026-27 (pc.gov.pk)",
+     "confidence": "high"
+    }
+   ],
+   "indicatorCount": 11,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "gb-ppp-2026",
+   "scope": "gb",
+   "executive": "Amjad Hussain (PPP)",
+   "from": "2026-07",
+   "until": null,
+   "status": "active",
+   "confidence": "high",
+   "note": "4th GB Assembly; PPP leads with 15/33 after the Jul 2026 election.",
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 2170,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Assembly White Paper 2026-27 (pakp.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total development outlay",
+     "value": 524.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP White Paper 2026-27 (Table 19)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Provincial)",
+     "value": 264,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Devolved)",
+     "value": 52.8,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Investment Plan (AIP)",
+     "value": 52.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Newly Merged Districts allocation - CONFLICT: 151.1 (Finance Division) vs 179.9 (White Paper)",
+     "value": "151.1 / 179.9",
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "Finance Division post; KP White Paper",
+     "confidence": "conflict - verify"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (approved by cabinet)",
+     "value": 218,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Ibex Media / news reports",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Development Programme",
+     "value": 63.5,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "News reports (+10% vs prior year)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Federal development outlay proposed for GB",
+     "value": 37.92,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Federal budget reporting",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (announced)",
+     "value": 286,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK budget reporting (262.165 revised + 23.835 increase)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total national development outlay (Annual Plan)",
+     "value": 770,
+     "unit": "PKR billion",
+     "scope": "Federal",
+     "source": "Planning Commission Annual Plan 2026-27 (pc.gov.pk)",
+     "confidence": "high"
+    }
+   ],
+   "indicatorCount": 11,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "gb-caretaker-2025",
+   "scope": "gb",
+   "executive": "GB caretaker setup",
+   "from": "2025-11",
+   "until": "2026-07",
+   "status": "caretaker",
+   "confidence": "high",
+   "note": "3rd Assembly term expired Nov 2025; election pending until Jul 2026.",
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - announced",
+     "value": 547,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "News reports of budget speech",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - revised",
+     "value": 444,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper (mid-year review)",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Expenditures booked by March 2026 (50% of budget)",
+     "value": 988,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 146.875,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "GB Budget 2025-26 presentation (GB Finance Dept)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Annual Development Programme (incl. Rs1bn foreign component; 52% ongoing)",
+     "value": 49,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "Dawn, 19 Jun 2025; AJK ADP 2025-26 document",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay (revised estimate)",
+     "value": 262.165,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK Finance Ministry figures as reported",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 2170,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Assembly White Paper 2026-27 (pakp.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total development outlay",
+     "value": 524.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP White Paper 2026-27 (Table 19)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Provincial)",
+     "value": 264,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Devolved)",
+     "value": 52.8,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Investment Plan (AIP)",
+     "value": 52.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Newly Merged Districts allocation - CONFLICT: 151.1 (Finance Division) vs 179.9 (White Paper)",
+     "value": "151.1 / 179.9",
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "Finance Division post; KP White Paper",
+     "confidence": "conflict - verify"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (approved by cabinet)",
+     "value": 218,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Ibex Media / news reports",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Development Programme",
+     "value": 63.5,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "News reports (+10% vs prior year)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Federal development outlay proposed for GB",
+     "value": 37.92,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Federal budget reporting",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (announced)",
+     "value": 286,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK budget reporting (262.165 revised + 23.835 increase)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total national development outlay (Annual Plan)",
+     "value": 770,
+     "unit": "PKR billion",
+     "scope": "Federal",
+     "source": "Planning Commission Annual Plan 2026-27 (pc.gov.pk)",
+     "confidence": "high"
+    }
+   ],
+   "indicatorCount": 17,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "ajk-haq",
+   "scope": "ajk",
+   "executive": "Chaudhry Anwarul Haq (PTI-aligned)",
+   "from": "2023-04",
+   "until": "2025-11-17",
+   "status": "completed",
+   "confidence": "high",
+   "note": "Removed by PPP-led no-confidence (36 votes) on 17 Nov 2025.",
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2023,
+     "indicator": "Employed labour force (Economic Survey vintage)",
+     "value": 67.25,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "Pakistan Economic Survey 2023-24, Population, Labour Force and Employment chapter (finance.gov.pk) — employed 67.25m, unemployed 4.51m, rate 6.3%",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "Unemployed persons",
+     "value": 4.51,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "Pakistan Economic Survey 2023-24 (finance.gov.pk); Business Recorder 12 Jun 2024 ('4.51 million unemployed population... 6.3 percent')",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "Annual population growth rate",
+     "value": 2.55,
+     "unit": "% per year",
+     "scope": "Pakistan",
+     "source": "PBS 2023 digital census results (approved 5 Aug 2023): 241.49 million, annual growth 2.55% (198.3% projected 2026 basis for flow model only)",
+     "confidence": "high"
+    },
+    {
+     "year": 2023,
+     "indicator": "KP literacy rate",
+     "value": 55,
+     "unit": "%",
+     "scope": "KP",
+     "source": "GPE country document citing census; district values in geojson are grade A (PBS)",
+     "confidence": "B"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (national, headline)",
+     "value": 7.1,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS Pakistan Labour Force Survey 2024-25 (The News, 26 Nov 2025: 'Unemployment rate up from 6.3% in 2020-21 to 7.1% in 2024-25'); APCDA notes 6.9% under the 13th ICLS framework",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Khyber Pakhtunkhwa — highest of all provinces)",
+     "value": 9.6,
+     "unit": "% of labour force",
+     "scope": "KP",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk: 'KP records the highest unemployment rate at 9.6%, Punjab 7.3%, Balochistan 5.5%, Sindh 5.3%'); echoed in The Nation / Chitral Times coverage of the PM's Rs160bn KP package (25-26 Oct 2026)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Punjab — context row)",
+     "value": 7.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Sindh — context row; women 8.7% per EUAA citing LFS)",
+     "value": 5.3,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk); EUAA country focus 7.2.2 (women's Sindh rate 8.7%)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Unemployment rate (Balochistan — context row)",
+     "value": 5.5,
+     "unit": "% of labour force",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 provincial table (pbs.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Employed labour force",
+     "value": 79.7,
+     "unit": "million persons",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 (pbs.gov.pk: 'out of 79.7 million employed labour force, 60.4 million (75.8%) are male')",
+     "confidence": "high"
+    },
+    {
+     "year": 2024,
+     "indicator": "Youth unemployment (ages 15-24)",
+     "value": 12.8,
+     "unit": "% of youth labour force",
+     "scope": "Pakistan",
+     "source": "ISSI Issue Brief (7 Oct 2026) — 'The 2024-25 Labour Force Survey puts youth unemployment among those aged 15-24 at 12.8%' (single reporting class citing LFS; treat as medium)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2024,
+     "indicator": "Informal employment share (latest national)",
+     "value": null,
+     "unit": "% of employment",
+     "scope": "Pakistan",
+     "source": "PBS LFS 2024-25 confirms the informal (non-agriculture formal?) sector is 'the main contributor to total employment', but the exact share was not extracted from fetched documents this session — value intentionally null (CIVITAS no-fabrication rule). ILO-stat series to be fetched next cycle.",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - announced",
+     "value": 547,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "News reports of budget speech",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - revised",
+     "value": 444,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper (mid-year review)",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Expenditures booked by March 2026 (50% of budget)",
+     "value": 988,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 146.875,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "GB Budget 2025-26 presentation (GB Finance Dept)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Annual Development Programme (incl. Rs1bn foreign component; 52% ongoing)",
+     "value": 49,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "Dawn, 19 Jun 2025; AJK ADP 2025-26 document",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay (revised estimate)",
+     "value": 262.165,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK Finance Ministry figures as reported",
+     "confidence": "medium"
+    }
+   ],
+   "indicatorCount": 18,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "ajk-rathore",
+   "scope": "ajk",
+   "executive": "PPP-supported interim executive (name pending document verification)",
+   "from": "2025-11",
+   "until": "2026-08",
+   "status": "completed",
+   "confidence": "low",
+   "note": "Executive identity for the Nov 2025 - Aug 2026 interim requires document verification; recorded as hypothesis, not fact.",
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - announced",
+     "value": 547,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "News reports of budget speech",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Development outlay - revised",
+     "value": 444,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper (mid-year review)",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Expenditures booked by March 2026 (50% of budget)",
+     "value": 988,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Finance Department FY2026-27 budget paper",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 146.875,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "GB Budget 2025-26 presentation (GB Finance Dept)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Annual Development Programme (incl. Rs1bn foreign component; 52% ongoing)",
+     "value": 49,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "Dawn, 19 Jun 2025; AJK ADP 2025-26 document",
+     "confidence": "high"
+    },
+    {
+     "year": 2025,
+     "indicator": "Public budget — Total budget outlay (revised estimate)",
+     "value": 262.165,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK Finance Ministry figures as reported",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 2170,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Assembly White Paper 2026-27 (pakp.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total development outlay",
+     "value": 524.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP White Paper 2026-27 (Table 19)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Provincial)",
+     "value": 264,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Devolved)",
+     "value": 52.8,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Investment Plan (AIP)",
+     "value": 52.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Newly Merged Districts allocation - CONFLICT: 151.1 (Finance Division) vs 179.9 (White Paper)",
+     "value": "151.1 / 179.9",
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "Finance Division post; KP White Paper",
+     "confidence": "conflict - verify"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (approved by cabinet)",
+     "value": 218,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Ibex Media / news reports",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Development Programme",
+     "value": 63.5,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "News reports (+10% vs prior year)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Federal development outlay proposed for GB",
+     "value": 37.92,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Federal budget reporting",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (announced)",
+     "value": 286,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK budget reporting (262.165 revised + 23.835 increase)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total national development outlay (Annual Plan)",
+     "value": 770,
+     "unit": "PKR billion",
+     "scope": "Federal",
+     "source": "Planning Commission Annual Plan 2026-27 (pc.gov.pk)",
+     "confidence": "high"
+    }
+   ],
+   "indicatorCount": 17,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  },
+  {
+   "id": "ajk-pmln-2026",
+   "scope": "ajk",
+   "executive": "PML(N) government (13th Assembly)",
+   "from": "2026-08",
+   "until": null,
+   "status": "active",
+   "confidence": "high",
+   "note": "PML-N 31/53 after Jul-Aug 2026 election; PTI boycotted.",
+   "indicatorsObservedInWindow": [
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay",
+     "value": 2170,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP Assembly White Paper 2026-27 (pakp.gov.pk)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total development outlay",
+     "value": 524.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP White Paper 2026-27 (Table 19)",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Provincial)",
+     "value": 264,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — ADP (Devolved)",
+     "value": 52.8,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Investment Plan (AIP)",
+     "value": 52.3,
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "KP budget documents",
+     "confidence": "high"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Newly Merged Districts allocation - CONFLICT: 151.1 (Finance Division) vs 179.9 (White Paper)",
+     "value": "151.1 / 179.9",
+     "unit": "PKR billion",
+     "scope": "KP",
+     "source": "Finance Division post; KP White Paper",
+     "confidence": "conflict - verify"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (approved by cabinet)",
+     "value": 218,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Ibex Media / news reports",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Annual Development Programme",
+     "value": 63.5,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "News reports (+10% vs prior year)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Federal development outlay proposed for GB",
+     "value": 37.92,
+     "unit": "PKR billion",
+     "scope": "GB",
+     "source": "Federal budget reporting",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total budget outlay (announced)",
+     "value": 286,
+     "unit": "PKR billion",
+     "scope": "AJK",
+     "source": "AJK budget reporting (262.165 revised + 23.835 increase)",
+     "confidence": "medium"
+    },
+    {
+     "year": 2026,
+     "indicator": "Public budget — Total national development outlay (Annual Plan)",
+     "value": 770,
+     "unit": "PKR billion",
+     "scope": "Federal",
+     "source": "Planning Commission Annual Plan 2026-27 (pc.gov.pk)",
+     "confidence": "high"
+    }
+   ],
+   "indicatorCount": 11,
+   "methodologyNote": "Indicators are observations whose reporting year falls inside the tenure window. No causal attribution is implied: economic cycles, disasters, census methodology and policy lags all intervene."
+  }
+ ]
+}

@@ -9,7 +9,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useTheme } from "next-themes";
 import {
-  LayoutDashboard, Eye, Map, Landmark, Vote, LandPlot, ScrollText, Wallet,
+  LayoutDashboard, Target, Map, Landmark, Vote, LandPlot, ScrollText, Wallet,
   HardHat, HeartPulse, GraduationCap, Briefcase, ShieldAlert, Users, MessageSquareQuote,
   Radar, Sparkles, LibraryBig, ClipboardCheck, Search, Sun, Moon, Menu, X,
   RefreshCw, ChevronRight, Crosshair,
@@ -61,7 +61,7 @@ const NAV: { group: string; items: { id: ModuleId; label: string; icon: React.Co
   {
     group: "Political intelligence",
     items: [
-      { id: "intel-eye", label: "Intel Eye", icon: Eye, dept: "01" },
+      { id: "intel-eye", label: "Bull Eye", icon: Target, dept: "01" },
       { id: "constituencies", label: "Constituencies", icon: LandPlot, dept: "02" },
       { id: "elections", label: "Elections", icon: Vote, dept: "04e" },
       { id: "government", label: "Government", icon: Landmark, dept: "03" },
@@ -97,22 +97,22 @@ const NAV: { group: string; items: { id: ModuleId; label: string; icon: React.Co
 ];
 
 const MODULE_TITLES: Record<ModuleId, { title: string; sub: string }> = {
-  overview: { title: "Northern Pakistan Overview", sub: "Situation, developments, gaps and data freshness" },
-  "intel-eye": { title: "Intel Eye", sub: "Political and institutional intelligence" },
-  territory: { title: "Territory Intelligence", sub: "Every administration, division, district and settlement" },
-  districts: { title: "District Intelligence Files", sub: "The complete dossier engine" },
-  constituencies: { title: "Constituency Intelligence", sub: "Electoral geography and representation" },
-  elections: { title: "Elections & Forecast", sub: "Verified results and disclosed models" },
-  government: { title: "Government Intelligence", sub: "Administrations, tenures and policy" },
+  overview: { title: "National Command Dashboard", sub: "Population, employment, budgets, politics and data freshness — one surface" },
+  "intel-eye": { title: "Bull Eye", sub: "Public-source political & institutional intelligence — WATCH command" },
+  territory: { title: "Territory — Geography, Events & Infrastructure", sub: "Every administration, division, district, settlement and public gathering" },
+  districts: { title: "District Intelligence Files", sub: "The complete district engine — every district, every problem, every play" },
+  constituencies: { title: "Constituency Intelligence", sub: "Electoral geography, representation and tenure growth" },
+  elections: { title: "Elections — Complete Electoral History", sub: "Verified results, cycles and disclosed models" },
+  government: { title: "Government — Tenure & Institutional Performance", sub: "Administrations, observed indicators and documented strategy" },
   finance: { title: "Financial Intelligence", sub: "Budgets, projects and the accountability chain" },
   development: { title: "Development Intelligence", sub: "Projects, infrastructure and delivery" },
   health: { title: "Health Intelligence", sub: "Facilities, capacity and access" },
   education: { title: "Education Intelligence", sub: "Literacy, institutions and human capital" },
-  economy: { title: "Economic & Employment", sub: "Labour market, migration and models" },
-  "law-safety": { title: "Law & Public Safety", sub: "Policing, security context and courts" },
+  economy: { title: "Employment Observatory", sub: "Labour force, unemployment, root causes and intervention scenarios" },
+  "law-safety": { title: "Law & Policy Intelligence", sub: "Statutes, constitutional architecture and public-safety context" },
   population: { title: "Population Intelligence", sub: "Census history, growth and service-capacity gaps" },
   sentiment: { title: "Public Sentiment", sub: "Published surveys, methodology disclosed" },
-  map: { title: "Intelligence Map", sub: "Unified geographic layers" },
+  map: { title: "Intelligence Map", sub: "Districts, settlements, mandates and leaders — unified geographic layers" },
   analyst: { title: "CIVITAS Analyst", sub: "Evidence-grounded research assistant" },
   compare: { title: "Historical Comparison & Root Cause", sub: "Administration, district and cause-effect intelligence" },
   research: { title: "Research & Evidence", sub: "Sources, catalogue and documents" },
@@ -379,14 +379,14 @@ export default function CivitasApp() {
 function IntelEyeWrapped() {
   const [tab, setTab] = useState<"eye" | "growth" | "plans" | "politics">("eye");
   const tabs = [
-    { id: "eye", label: "Intel Eye" },
+    { id: "eye", label: "Bull Eye" },
     { id: "politics", label: "Accountability" },
     { id: "growth", label: "Party Growth Planner" },
     { id: "plans", label: "Strategy Plays" },
   ] as const;
   return (
     <div>
-      <div className="mb-4 flex flex-wrap gap-1.5" role="tablist" aria-label="Intel Eye sections">
+      <div className="mb-4 flex flex-wrap gap-1.5" role="tablist" aria-label="Bull Eye sections">
         {tabs.map((t) => (
           <button key={t.id} role="tab" aria-selected={tab === t.id} onClick={() => setTab(t.id)}
             className={`rounded-[6px] border px-3 py-1.5 text-[11.5px] font-semibold ${tab === t.id ? "border-[var(--cv-gold)]/50 bg-[var(--cv-navy-2)] text-[var(--cv-gold)]" : "border-[var(--cv-line)] text-[var(--cv-ink-soft)] hover:text-[var(--cv-ink)]"}`}>
