@@ -1,0 +1,283 @@
+{{Multiple issues|
+{{cleanup|reason=sources and references need to be fixed|date=May 2016}}
+{{More citations needed|date=May 2011}}
+}}
+{{Infobox settlement
+| name                    = Hangu District
+| native_name             = {{lang|ur|{{nq|ضلع ہنگو}}}}<br>{{lang|ps|{{script/Arabic|هنګو ولسوالۍ}}}}
+| native_name_lang        = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]]
+| image                   = {{Photomontage
+|size = 250
+|photo1a = Mamu khora Road 11 - panoramio.jpg
+|photo2a = Thal Gambad Masjid 4 - panoramio.jpg
+}}
+| image_size              = 
+| alt                     = 
+| caption                 = Top: Mamu Khora road<br>Bottom: Thal Gambad Masjid
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Hangu District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Kohat Division|Kohat]]
+| founder                 = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Hangu, Pakistan|Hangu]]
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Irfan Ullah
+| leader_title1           = District Police Officer
+| leader_name1            = N/A
+| leader_title2           = District Health Officer
+| leader_name2            = N/A
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 1097
+| population_footnotes    = <ref name="2023 census"/>
+| population_as_of        = 2023
+| population_total        = 528,902
+| population_density_km2  = auto
+| population_urban        = 85727 (16.21%)
+| population_rural        = 443,175 (83.79%)
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{
+bulleted list
+|'''Total:'''<br />(43.15%)
+|'''Male:'''<br />(66.04%)
+|'''Female:'''<br />(22.02%)
+}}
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| established_title       = Established
+| established_date        = 
+| custom_label_sec1       = District Council
+| custom_data_sec1        = 
+| custom_label1_sec1      = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1       = 2
+| demographics1_title1    = Main language(s)
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_info1     = [[Urdu]], [[Pakistani English|English]], [[Pashto language|Pashto]], <br /> [[Khowar language|Khowar]]
+| website                 = {{URL|hangu.kp.gov.pk}}
+}}
+
+'''Hangu District''' ({{langx|ps|هنګو ولسوالۍ}}, {{langx|ur|{{nq|ضلع ہنگو}}}}) is a [[Districts of Pakistan|district]] within the [[Kohat Division]] of the [[Khyber Pakhtunkhwa]] province, Pakistan. It is located close to the [[Pak Afghan border|Pak-Afghan border]] with the [[Khost Province]], [[Afghanistan]]. The district takes its name from the town of [[Hangu, Pakistan|Hangu]], which is its administrative centre. The name Hangu may also sometimes be applied to the [[Miranzai Valley]] which is partly within the district, bordering the [[Samana Range]].
+
+==History==
+From 1540 to 1893, Hangu was ruled by two prominent figures: the Malak Khails and the [[Khan of Hangu|Khans of Hangu]]. The Malak Khails were centrally located in the [[Darsamand]] and Mammu regions. Historically, nomads from Afghanistan would travel southwards during the winters. However, this free movement was curtailed after the 1970s due to heightened border controls.
+
+On 30 June 1996, Hangu District was carved out from a section of the [[Kohat District]]. The demarcation of its territory commences from the village of Khawaja Khizer (Jawzara), a point line between the Kohat and Hangu Districts. The 13th and the final Khan of Hangu was Muzaffar Khan Bangash.{{Citation needed|date=August 2023}} Today, his descendants live in various districts of Khyber Pakhtunkhwa including Hangu.{{Citation needed|date=August 2023}}
+
+==Demographics==
+
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |55,167
+|1961 |87,163
+|1972 |125,721
+|1981 |182,474
+|1998 |314,529
+|2017 |518,811
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>|2023|528,902}}
+
+As of the [[2023 Pakistani census|2023 census]], Hangu district has 61,148 households and a population of 528,902. The district has a sex ratio of 96.91 males to 100 females and a literacy rate of 43.15%: 66.04% for males and 22.02% for females. 152,504 (29.01% of the surveyed population) are under 10 years of age. 85,727 (16.21%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref> [[Pashto]] was the predominant language, spoken by 99.59% of the population.<ref>{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref>
+
+=== Religion ===
+
+{{bar box
+|title=Religions in Hangu district (2023)<ref name="2023censusreligion">{{Cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+|titlebar=#FCD116
+|left1=Religion
+|right1=Percent
+|float=left
+|bars=
+{{bar percent|[[Islam]]|green|99.49}}
+{{bar percent|[[Christianity in Pakistan|Christianity]]|dodgerblue|0.43}}
+{{bar percent|Other or not stated|black|0.08}}
+}}
+
+{| class="wikitable sortable"
+|+ Religion in contemporary Hangu District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web |title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE |url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/ |access-date=14 October 2021}}</ref>
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Hangu |url=https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/011 |archive-url= |archive-date= |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion"/>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+|55,210
+|88.94%
+|517,878
+|99.82%
+|522,967
+|99.49%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+|5,909
+|9.52%
+|151
+|0.03%
+|159
+|0.03%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|650
+|1.05%
+|{{N/a}}
+|{{N/a}}
+|160
+|0.03%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+|0
+|0%
+|543
+|0.10%
+|2,256
+|0.43%
+|-
+|Others
+|310
+|0.49%
+|239
+|0.05%
+|81
+|0.02%
+|-
+! Total Population
+!62,079
+!100%
+! 518,811
+! {{Percentage | 518811 | 518811 | 2 }}
+!525,623{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Hangu tehsil of erstwhile Kohat district, which roughly corresponds to contemporary Hangu district. District and tehsil borders have changed since 1941.}}
+|}
+
+==Administrative divisions==
+Hangu District is divided into these [[List of tehsils of Khyber Pakhtunkhwa|tehsils]]:
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu) (Pashto)
+!Area
+(km<sup>2</sup>)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km<sup>2</sup>)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Doaba Tehsil]]
+|
+|...
+|...
+|...
+|...
+|
+|-
+|[[Hangu Tehsil]]
+|({{langx|ur|{{nq|تحصیل ہنگو}}}}) ({{langx|ps|{{script/Arabic|هنګو تحصیل}}}})
+|669
+|280,883
+|419.86
+|48.63%
+|
+|-
+|[[Tall Tehsil]]
+|({{langx|ur|{{nq|تحصیل ٹل}}}}) ({{langx|ps|{{script/Arabic|ټل تحصیل}}}})
+|428
+|248,019
+|579.48
+|36.70%
+|
+|}
+
+===Villages===
+<!---♦♦♦ Only add a location to this list if they already have their own article on the English Wikipedia ♦♦♦--->
+<!---♦♦♦ Please keep the list in alphabetical order ♦♦♦--->
+* [[Mardukhel Banda]]
+
+==Constituencies==
+The district comprises two constituencies for the [[Provincial Assembly of Khyber Pakhtunkhwa]].<ref name="mpa">{{cite web| url=http://www.panwfp.gov.pk/index.php/members/bydistrict/en/9/49| title=Hangu| publisher=Provincial Assembly of NWFP| access-date=2009-01-11}} {{Dead link|date=October 2010|bot=H3llBot}}</ref> The [[Pakistan Muslim League (N)]] (PML-N) has an overwhelming majority here. NA-9 and now NA-16 have been the stronghold of the party. Maulvi Naimatullah, [[Syed Iftikhar Hussain Gillani|Syed Ifthikhar Hussain Gilani]] and [[Javed Ibrahim Paracha|Javed Ibrahim Piracha]] have won consecutively since 1985. In the 2002 elections, PML-N did not run a candidate, but in 2008, Dr. Farooq Bangash, the PML-N NA-16 Candidate, who technically could not contest elections being British Citizen, surrendered to [[Awami National Party|ANP]] Syed Haider Ali Shah, who won marginally from [[Muttahida Majlis-e-Amal]] (MMA). Basically it was Bangash's strategy to ensure a Pir Haider win. Now the majority and whole control for PTI, In Local body election PTI also gain the main power, and there is still strong opposition of JUI.<ref>{{Cite web|title=National Assembly 272 Constituencies Profiles Election Pakistan|url=https://electionpakistan.com/constituencies-list/|access-date=2021-04-15|website=Election Pakistan|language=en-US}}</ref>
+
+=== National Assembly ===
+This district is represented by one elected MNA (Member of National Assembly) in [[Pakistan National Assembly]]. Its constituency is [[Constituency NA-16|NA-16]].<ref>{{Cite web |url=http://ecp.gov.pk/GE.aspx |title=Election Commission of Pakistan |access-date=2017-11-08 |archive-url=https://web.archive.org/web/20151110154333/http://ecp.gov.pk/GE.aspx |archive-date=2015-11-10 |url-status=bot: unknown }}</ref> Since 2002: [[Constituency NA-16|NA-16 (Hangu)]]
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Muttahida Majlis-e-Amal}}" |
+|| [[2002 Pakistani general election|2002]] || [[Akhunzada Muhammad Sadiq]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|ANP}}" |
+|| [[2008 Pakistani general election|2008]] || [[Haider Ali Shah (politician)|Haider Ali Shah]]
+| [[Awami National Party|ANP]]
+|-
+|style="background-color: {{party color|PTI}}" |
+|| [[2013 Pakistani general election|2013]] || [[Khayal Zaman Orakzai]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+|style="background-color: {{party color|PTI}}" |
+|| [[2018 Pakistani general election|2018]] || [[Khayal Zaman Orakzai]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+|style="background-color: {{party color|PTI}}" |
+|| 2022 || [[Nadeem Khayal]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| [[Shah Faisal Khan]]||[[Pakistan Tehreek-e-Insaf]] ||[[Constituency PK-42 (Hangu-I)|Hangu-I]]||2018
+|-
+| [[Muhammad Zahoor (politician)|Muhammad Zahoor]]||[[Pakistan Tehreek-e-Insaf]]||[[Constituency PK-43 (Hangu-II)|Hangu-II]]|| 2018
+|}
+
+==Education==
+Various public and private schools and colleges exist in district of Hangu. Hangu population is near by 0.8 million people and they demand for university in 2013. Agriculture University campus was to be built in Hangu City but still the project is pending while funds transfer to Charsada University during ANP government. Recently the government degree college Hangu started a BS Hons 4-year program under [[Kohat University of Science and Technology]].
+
+==See also==
+{{Portal|Pakistan}}
+* [[Khyber Pakhtunkhwa]]
+* [[Dallan, Khyber Pakhtunkhwa]]
+* [[Village Ibrahimzai, Hangu District|Village Ibrahimzai]], village known for being the home of [[Aitzaz Hasan]] in Hangu district 
+
+==References==
+{{Reflist}}
+
+{{Notelist}}
+
+==Further reading==
+* {{cite web|url=http://www.loujohnson.co.uk/essays_011/essay011a.shtml|title=Photo 101101 - Train passes cultivated fields between Kohat at Hangu - Pakistan|author=Lou Johnson|work=Worldwide Photo Essays|publisher=Walking Britain|date=2006–2008|access-date=2009-01-11|url-status=dead|archive-url=https://web.archive.org/web/20070311100627/http://www.loujohnson.co.uk/essays_011/essay011a.shtml|archive-date=2007-03-11}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Hangu-Union-Councils}}
+{{Authority control}}
+
+{{DEFAULTSORT:Hangu}}
+[[Category:Hangu District, Pakistan| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

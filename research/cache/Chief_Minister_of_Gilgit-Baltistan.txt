@@ -1,0 +1,182 @@
+{{Short description|Head of government of administrative territory of Gilgit Baltistan}}
+{{Infobox political post
+| post = Chief Minister
+| body = Gilgit Baltistan (GB)
+| insignia = 
+| insignia_size = 110px
+| insignia_caption = Seal of Gilgit-Baltistan
+| flag = 
+| flag_size = 120px
+| flag_caption = Flag of Gilgit-Baltistan
+| image = 
+| image_size = 
+| incumbent = [[Amjad Hussain Azar]]
+| incumbent_since = 6 July 2026
+| department = [[Government of Gilgit-Baltistan]]
+| style = His Excellency
+| member_of = {{bulleted list|[[Gilgit-Baltistan Assembly]]|[[Cabinet of Gilgit Baltistan]]}}
+| reports_to = {{bulleted list|[[Governor of Gilgit-Baltistan]]|[[Gilgit-Baltistan Assembly]]}}
+| residence = Chief Minister House Gilgit
+| seat = [[Gilgit]]
+| appointer = [[Gilgit Baltistan Assembly]]
+| term_length = 5 years
+| constituting_instrument = [[Government of Gilgit-Baltistan#Gilgit-Baltistan Empowerment and Self-Governance Order 2009|Gilgit-Baltistan Empowerment and Self-Governance Order 2009]]
+| formation = 2009
+| inaugural = 
+| website = {{URL|www.cmgb.gov.pk/}}
+| first = [[Syed Mehdi Shah]]
+| last = 
+}}
+
+The '''chief minister of Gilgit Baltistan''' is elected by the [[Gilgit Baltistan Assembly]] to serve as the head of the provincial government in [[Gilgit-Baltistan]] for a five-year term.<ref>{{Cite web |title=Third time lucky: Khalid Khurshid from Astore becomes new GB chief minister {{!}} Political Economy {{!}} thenews.com.pk |url=https://www.thenews.com.pk/tns/detail/754128-third-time-lucky |access-date=2022-05-19 |website=www.thenews.com.pk |language=en}}</ref>
+
+==List of chief ministers==
+
+{| class="wikitable"
+|-
+!No.
+! Name of Chief Minister
+! Entered office
+! Left office
+! Political party
+!Ref.
+|-
+|1
+|[[Syed Mehdi Shah]]
+
+|11 December 2009
+|11 December 2014
+|[[Pakistan Peoples Party|PPP]]
+|<ref name=":0">{{Cite web |title=Official Website for the Office of the Chief Minister of Gilgit Baltistan |url=http://www.cmgb.gov.pk/minister |access-date=2022-05-19 |website=www.cmgb.gov.pk}}</ref><ref>{{Cite web |date=2009-12-12 |title=Mehdi Shah sworn in as first chief minister of G-B |url=https://www.dawn.com/news/508064/mehdi-shah-sworn-in-as-first-chief-minister-of-g-b |access-date=2022-05-19 |website=DAWN.COM |language=en}}</ref>
+|-
+|2
+|''[[Sher Jehan Mir]]''
+|12 December 2014
+|26 June 2015
+|''Caretaker''
+|<ref name=":0" /><ref>{{Cite web |last=Nagri |first=Jamil |date=2014-12-10 |title=Sher Jahan Mir appointed GB’s caretaker chief minister |url=https://www.dawn.com/news/1149926 |access-date=2022-05-19 |website=DAWN|language=en}}</ref>
+|-
+|3
+|[[Hafiz Hafeezur Rehman]]
+|26 June 2015
+|23 June 2020
+|[[Pakistan Muslim League Nawaz|PML-N]]
+|<ref name=":0" /><ref>{{Cite web |last=Khan |first=M. I. |date=2015-06-28 |title=Profile: The new GB chief |url=https://www.dawn.com/news/1190910 |access-date=2022-05-19 |website=DAWN|language=en}}</ref>
+|-
+|4
+|''[[Mir Afzal]]''
+|24 June 2020
+|30 November 2020 
+|''Caretaker''
+|<ref name=":0" /><ref>{{Cite web |date=2020-06-24 |title=Mir Afzal sworn in as Gilgit-Baltistan caretaker chief minister |url=http://tribune.com.pk/story/2249601/mir-afzal-sworn-gilgit-baltistan-caretaker-chief-minister |access-date=2022-05-19 |website=The Express Tribune |language=en}}</ref>
+|-
+|5
+|[[Khalid Khurshid]]
+|1 December 2020
+| 4 July 2023
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|<ref name=":0" /><ref>{{Cite web |last=Nagri |first=Jamil |date=2020-12-01 |title=PTI’s Khalid elected chief minister of GB |url=https://www.dawn.com/news/1593358 |access-date=2022-05-19 |website=DAWN|language=en}}</ref>
+|-
+|6
+|[[Gulbar Khan]]
+|13 July 2023
+|24 November 2025
+|[[Pakistan Tehreek-e-Insaf|PTI]] forward block
+|<ref>{{Cite web |last=Shigri |first=Manzar |date=2023-07-13 |title=Haji Gulbar Khan takes oath as Gilgit Baltistan Chief Minister |url=https://www.samaaenglish.tv/news/40042094 |access-date=2023-09-10 |website=Samaa |language=en}}</ref>
+|-
+|7
+|''[[Yar Muhammad]]''
+|26 November 2025
+| 5 July 2026
+|''Caretaker''
+|<ref>{{Cite web |last=Rehman |first=Abdul |date=2025-11-24 |title=Justice (retd) Yar Muhammad Khan to be caretaker G-B CM |url=https://tribune.com.pk/story/2578944/justice-retd-yar-muhammad-khan-to-be-caretaker-g-b-cm?amp=1 |access-date=2025-11-25 |website=The Express Tribune |language=en}}</ref>
+|-
+|8
+|[[Amjad Hussain Azar]]
+| 6 July 2026
+|
+|[[Pakistan People's Party|PPP]]
+|<ref>{{Cite web |last=Nagri |first=Jamil |date=2026-06-22 |title=PPP's Amjad Hussain elected as GB chief minister after members take oath |url=https://www.dawn.com/news/2009973 |access-date=2026-06-22 |website=Dawn |language=en}}</ref>
+|}
+
+==Timeline==
+{{#tag:timeline|ImageSize = width:1600 height:auto barincrement:13
+PlotArea  = top:10 bottom:100 right:200 left:20
+AlignBars = late
+
+Define $today = {{#time:d/m/Y}}
+
+Colors =
+  id:independent value:gray(0.8) legend:None_(Independent)
+  id:PPP value:black legend: Pakistan_People's_Party
+  id:MLN value:rgb(0.32,0.60,0.29) legend: Pakistan_Muslim_League_(N)
+  id:PTI value:red legend: Pakistan_Tehreek-e-Insaf
+
+  id:gray1  value:gray(0.85)
+  id:gray2  value:gray(0.95)
+
+DateFormat = dd/mm/yyyy
+Period     = from:01/01/2009 till:$today
+TimeAxis   = orientation:horizontal
+ScaleMajor = unit:year increment:5 start:2010
+ScaleMinor = unit:year increment:1 start:2009
+
+Legend     = columns:3 left:150 top:70 columnwidth:150
+
+TextData =
+  pos:(20,75) textcolor:black fontsize:M
+  text:"Political Parties:"
+
+BarData =
+
+ bar:Mehdi
+ bar:Mir
+ bar:Hafeez
+ bar:Afzal
+ bar:Khurshid
+ bar:Gulbar
+ bar:Yar
+ bar:Azar
+
+PlotData =
+  width:5 align:left fontsize:9 shift:(5,-4) anchor:till
+ bar: Mehdi
+  from: 11/12/2009 till: 11/12/2014 color:PPP text:"[[Syed Mehdi Shah]]"
+ bar: Mir
+  from: 12/12/2014 till: 26/06/2015 color: independent text:"[[Sher Jehan Mir]]"
+ bar: Hafeez
+  from: 26/06/2015 till: 23/06/2020 color:MLN text:"[[Hafiz Hafeezur Rehman]]"
+ bar: Afzal
+  from: 24/06/2020 till: 01/12/2020 color: independent text:"[[Mir Afzal]]"
+ bar: Khurshid
+  from: 01/12/2020 till: 04/07/2023 color:PTI text:"[[Khalid Khurshid]]"
+ bar: Gulbar
+  from: 13/07/2023 till: 24/11/2025 color:PTI text:"[[Gulbar Khan]]"
+ bar: Yar
+  from: 26/11/2025 till: 05/07/2026 color: independent text:"[[Yar Muhammad]]"
+ bar: Azar
+  from: 06/07/2026 till: $today color:PPP text:"[[Amjad Hussain Azar]]"
+}}
+
+==See also==
+* [[Government of Gilgit-Baltistan]]
+* [[Cabinet of Gilgit-Baltistan]]
+* [[Gilgit-Baltistan Assembly]]
+* [[Governor of Gilgit-Baltistan]]
+* [[List of current Pakistani chief ministers]]
+* [[List of current Pakistani governors]]
+
+==References==
+{{Reflist}}
+
+==External links==
+* [http://www.cmgb.gov.pk/ Chief Minister's Website]
+* [https://gilgitbaltistan.gov.pk/ Government of Gilgit-Baltistan]
+* [http://gba.gov.pk/ Gilgit-Baltistan Assembly Website]
+
+{{Chief Minister of Gilgit-Baltistan}}
+{{Current Pakistani chief ministers}}
+
+{{DEFAULTSORT:Chief Minister of Gilgit-Baltistan}}
+[[Category:Lists of chief ministers of Pakistani provinces|Gilgit-Baltistan]]
+[[Category:Chief ministers of Gilgit-Baltistan| ]]

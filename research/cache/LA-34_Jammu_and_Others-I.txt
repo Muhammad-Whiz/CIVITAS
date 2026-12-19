@@ -1,0 +1,83 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-34 Jammu and Others-I
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Nasir Hussain Dar]]
+| image = LA-34 Jammu and Others-I.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Sindh]], [[Balochistan, Pakistan|Balochistan]], and [[Punjab, Pakistan|Punjab]] (excluding [[Gujranwala Division]] and [[Rawalpindi Division]])
+| elects_howmany = 
+| electorate = 18,542
+| previous = LA-30 Jammu and Others-I
+| next = 
+}}
+'''LA-34 Jammu and Others-I''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Nasir Hussain Dar]] of [[Pakistan Muslim League – Nawaz|Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Sindh]], [[Balochistan, Pakistan|Balochistan]], and [[Punjab, Pakistan|Punjab]] (excluding [[Gujranwala Division]] and [[Rawalpindi Division]]). Only refugees from [[Jammu Division|Jammu]] and [[Ladakh]] settled in Pakistan are eligible to vote in this constituency.<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-30.html|title=LA 29 Leepa Hattian Bala AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-30 Jammu and Others-I<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Nasir Hussain Dar]]
+|votes      = 5,668
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Maqsood Uz Zaman Khan|votes=1,816|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Chaudhary Mir Haidar|votes=1,068|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Zafar Iqbal|votes=672|percentage=|change=}}
+{{Election box candidate with party link|party=Muttahida Qaumi Movement – Pakistan|candidate=Muhammad Mansha Khan|votes=494|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Saeed Ahmad|votes=86|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Syed Asad Ali Naqvi|votes=14|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Abdur Rasheed Daar|votes=9|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ejaz Ahmad Kiyani|votes=8|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Zulfiqar Ali|votes=6|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Nadeem Ahmed|votes=6|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Nadeem|votes=5|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Aamir Jaral|votes=3|percentage=|change=}}
+{{Election box turnout|votes=9,875|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-34 Jammu and Others-I}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = Riaz Ahmed Gujjar
+|votes      = 4,320
+|percentage =41.41 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Nasir Hussain Dar]]|votes=3,545|percentage=33.98|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Zahid Iqbal|votes=1,489|percentage=14.27|change=}}
+{{Election box candidate|party=Others|candidate=Others (eleven candidates)|votes=1,079|percentage=10.34|change=}}
+{{Election box turnout|votes=10,433|percentage=56.54|change=}}
+{{Election box majority|votes=775|percentage=7.43|change=}}{{Election box registered electors|reg. electors=18,542}}{{Election box gain with party link no swing|loser=Pakistan Muslim League (N)|winner=Pakistan Tehreek-e-Insaf}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 2 August 2026. [[Nasir Hussain Dar]] won the election with 5,682 votes.<ref name=":32">{{Cite web |title=LA-34 Jammu & Others-I Form 26 (2026) |url=https://archive.org/details/la-34-form-26-2026 |access-date=2026-08-03 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-34 Jammu and Others-I}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Nasir Hussain Dar]]|votes=5,682|percentage=53.44|change={{increase}}19.46}}
+{{Election box candidate with party link|party=Independent politician|candidate=Riaz Ahmed Gujjar|votes=2,124|percentage=19.98|change=}}{{Election box candidate with party link|party=Pakistan People's Party|candidate=Abdul Qadeer Chauhan|votes=1,177|percentage=11.07|change={{decrease}}3.20}}{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Muhammad Saud Mukhtar|votes=713|percentage=6.71|change=}}{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Bilal Mukhtar Butt|votes=489|percentage=4.60|change=}}{{Election box candidate|party=Others|candidate=Others (twelve candidates)|votes=447|percentage=4.20|change=}}
+{{Election box turnout|votes=10,826|percentage=56.95|change={{increase}}0.41}}
+{{Election box total valid|votes=10,632|percentage=98.23|change=}}
+{{Election box rejected|votes=194|percentage=1.77|change=}}
+{{Election box majority|votes=3,558|percentage=33.46|change=}}
+{{Election box registered electors|reg. electors=19,008}}
+{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+<references />{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

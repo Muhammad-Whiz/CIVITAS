@@ -1,0 +1,3121 @@
+{
+  "meta": {
+    "title": "AJK LA winners 2001-2016",
+    "retrieved": "2026-12-19",
+    "policy": "Real winners only. null when not found — never invented.",
+    "sources": [
+      {
+        "name": "Wikipedia — 2001 Azad Kashmiri general election",
+        "url": "https://en.wikipedia.org/wiki/2001_Azad_Kashmiri_general_election",
+        "usedFor": "party totals, PM transition, leaders' seats"
+      },
+      {
+        "name": "Wikipedia — 2006 Azad Kashmiri general election",
+        "url": "https://en.wikipedia.org/wiki/2006_Azad_Kashmiri_general_election",
+        "usedFor": "party totals, PM transition, LA-33 postponed-poll note"
+      },
+      {
+        "name": "Wikipedia — 2011 Azad Kashmiri general election",
+        "url": "https://en.wikipedia.org/wiki/2011_Azad_Kashmiri_general_election",
+        "usedFor": "party totals, PM transition, MQM leader seat, LA-26+LA-28 double win"
+      },
+      {
+        "name": "Wikipedia — 2016 Azad Kashmiri general election",
+        "url": "https://en.wikipedia.org/wiki/2016_Azad_Kashmiri_general_election",
+        "usedFor": "party totals, PM transition"
+      },
+      {
+        "name": "Wikipedia — AJK Legislative Assembly constituency pages LA-1 to LA-45 (45 pages, 2016 election boxes with votes)",
+        "url": "https://en.wikipedia.org/wiki/LA-1_Mirpur-I",
+        "usedFor": "2016 constituency-level results (winner, votes, runner-up)",
+        "pages": [
+          "https://en.wikipedia.org/wiki/LA-1_Mirpur-I",
+          "https://en.wikipedia.org/wiki/LA-2_Mirpur-II",
+          "https://en.wikipedia.org/wiki/LA-3_Mirpur-III",
+          "https://en.wikipedia.org/wiki/LA-4_Mirpur-IV",
+          "https://en.wikipedia.org/wiki/LA-5_Bhimber-I",
+          "https://en.wikipedia.org/wiki/LA-6_Bhimber-II",
+          "https://en.wikipedia.org/wiki/LA-7_Bhimber-III",
+          "https://en.wikipedia.org/wiki/LA-8_Kotli-I",
+          "https://en.wikipedia.org/wiki/LA-9_Kotli-II",
+          "https://en.wikipedia.org/wiki/LA-10_Kotli-III",
+          "https://en.wikipedia.org/wiki/LA-11_Kotli-IV",
+          "https://en.wikipedia.org/wiki/LA-12_Kotli-V",
+          "https://en.wikipedia.org/wiki/LA-13_Kotli-VI",
+          "https://en.wikipedia.org/wiki/LA-14_Bagh-I",
+          "https://en.wikipedia.org/wiki/LA-15_Bagh-II",
+          "https://en.wikipedia.org/wiki/LA-16_Bagh-III",
+          "https://en.wikipedia.org/wiki/LA-17_Bagh-IV",
+          "https://en.wikipedia.org/wiki/LA-18_Poonch_%26_Sudhnoti-I",
+          "https://en.wikipedia.org/wiki/LA-19_Poonch_%26_Sudhnoti-II",
+          "https://en.wikipedia.org/wiki/LA-20_Poonch_%26_Sudhnoti-III",
+          "https://en.wikipedia.org/wiki/LA-21_Poonch_%26_Sudhnoti-IV",
+          "https://en.wikipedia.org/wiki/LA-22_Poonch_%26_Sudhnoti-V",
+          "https://en.wikipedia.org/wiki/LA-23_Poonch_%26_Sudhnoti-VI",
+          "https://en.wikipedia.org/wiki/LA-24_Poonch_%26_Sudhnoti-VII",
+          "https://en.wikipedia.org/wiki/LA-25_Neelum-I",
+          "https://en.wikipedia.org/wiki/LA-26_Neelum-II",
+          "https://en.wikipedia.org/wiki/LA-27_Muzaffarabad-I",
+          "https://en.wikipedia.org/wiki/LA-28_Muzaffarabad-II",
+          "https://en.wikipedia.org/wiki/LA-29_Muzaffarabad-III",
+          "https://en.wikipedia.org/wiki/LA-30_Muzaffarabad-IV",
+          "https://en.wikipedia.org/wiki/LA-31_Muzaffarabad-V",
+          "https://en.wikipedia.org/wiki/LA-32_Muzaffarabad-VI",
+          "https://en.wikipedia.org/wiki/LA-33_Muzaffarabad-VII",
+          "https://en.wikipedia.org/wiki/LA-34_Jammu_and_Others-I",
+          "https://en.wikipedia.org/wiki/LA-35_Jammu_and_Others-II",
+          "https://en.wikipedia.org/wiki/LA-36_Jammu_and_Others-III",
+          "https://en.wikipedia.org/wiki/LA-37_Jammu_and_Others-IV",
+          "https://en.wikipedia.org/wiki/LA-38_Jammu_and_Others-V",
+          "https://en.wikipedia.org/wiki/LA-39_Jammu_and_Others-VI",
+          "https://en.wikipedia.org/wiki/LA-40_Kashmir_Valley-I",
+          "https://en.wikipedia.org/wiki/LA-41_Kashmir_Valley-II",
+          "https://en.wikipedia.org/wiki/LA-42_Kashmir_Valley-III",
+          "https://en.wikipedia.org/wiki/LA-43_Kashmir_Valley-IV",
+          "https://en.wikipedia.org/wiki/LA-44_Kashmir_Valley-V",
+          "https://en.wikipedia.org/wiki/LA-45_Kashmir_Valley-VI"
+        ]
+      },
+      {
+        "name": "Azad Jammu & Kashmir Legislative Assembly — Former Members (official lists 2001–06, 2006–11, 2011–16, 2016–21)",
+        "url": "http://ajkassembly.gok.pk/former-members",
+        "usedFor": "2001 winners (names); cross-check of 2006/2011/2016 winners; by-election info"
+      },
+      {
+        "name": "Dawn, 13 July 2006 — \"Ruling MC secures 20 seats, AJKPP 7: Manipulation of results alleged\" (seat-wise successful candidates; source cited by Wikipedia's 2006 page)",
+        "url": "https://www.dawn.com/news/201154",
+        "usedFor": "2006 constituency-level winners with parties"
+      },
+      {
+        "name": "Paki Mag — \"Azad Kashmir Election Results 2011\" (Quick Result table, 26 June 2011)",
+        "url": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+        "usedFor": "2011 constituency-level winners, parties, votes, runner-ups"
+      },
+      {
+        "name": "electionpakistani.com — LA 18 Poonch Hajira AJK Election Result 2016",
+        "url": "https://www.electionpakistani.com/azad-kashmir/LA-18.html",
+        "usedFor": "resolving the 2016 LA-18/19 winner (Khan Bahadur Khan) vs official-list by-election successor (Amir Altaf)"
+      }
+    ],
+    "counts": {
+      "rows": 162,
+      "byElection": {
+        "2001": 40,
+        "2006": 41,
+        "2011": 40,
+        "2016": 41
+      }
+    },
+    "numbering": "Constituency numbering changed between cycles: 2001 used 40 seats (LA-I–XL, no separate Neelum seat); 2006 and 2011 used 41 seats (LA-1–41, identical numbering); 2016 used a redrawn 41-seat scheme; the current Wikipedia titles (LA-1–LA-45, 33 AJK + 12 refugee seats) date from the 2020 delimitation. Each election's rows keep the labels its own source uses.",
+    "districtMapping": "Platform AJK districts (admin_hierarchy.json): Muzaffarabad, Neelum, Hattian Bala, Bagh, Haveli, Poonch (AJK), Sudhnoti, Kotli, Mirpur, Bhimber. Refugee seats (Jammu & Others / Kashmir Valley) have district null. Districts follow each source's seat labels; for the Poonch & Sudhnoti group I–IV = Poonch (AJK) and V–VI/VII = Sudhnoti per Dawn's 2006 seat naming; LA-16 Bagh-IV (Forward Kahuta) mapped to Haveli for 2011 (Haveli District created 2009) and Bagh for 2001/2006; LA-28/29 (2011) additionally tagged Hattian Bala (Chukar/Leepa areas, districts created 2009) per successor constituencies LA-32/LA-33.",
+    "notes": [
+      "2001: winners are the members in the official AJK Assembly 2001–2006 list (July 2001 general election). Parties were not stated in fetched sources except the two leader seats (LA-III PPP, LA-IX MC per Wikipedia infobox).",
+      "2006: winner names/parties from Dawn's complete seat-wise list, which matches Wikipedia's 2006 party totals exactly (MC 20, PPP/PPAJK 7, PML 4, Ind 6, JKPP 1, MQM 2).",
+      "2011: winner names cross-verified against the official AJK Assembly 2011–16 list; PakiMag is a secondary aggregator but is contemporaneous (26 June 2011). Wikipedia's 2011 party totals (PPP 21, PML(N) 10, MC 4, MQM 2, Ind 3) include seats whose winners are only in the official list.",
+      "2016: winner names cross-verified against the official AJK Assembly 2016–21 list; where the official list differs, it reflects by-election successors, noted per row. Wikipedia's 2016 party totals (PML(N) 31, PPP 3, PTI 2, AJKMC 3, JKPP 1, Ind 1) match the 41 harvested rows exactly.",
+      "By-election successors are NOT listed as election winners anywhere in this file."
+    ],
+    "gaps": [
+      "2016: no 2016 result stated under current titles LA-10 Kotli-III, LA-20 Poonch & Sudhnoti-III, LA-26 Neelum-II and LA-30 Muzaffarabad-IV (seats created/reshaped by the 2020 delimitation; their 2016-era predecessor results are recorded under other current constituencies).",
+      "2011: polling postponed in LA-37 (Kashmir Valley-2) — no winner (Wikipedia 2011 page and blank row in official list).",
+      "2006: polling cancelled in LA 33 (Jammu and others IV) on election day; result included from official list + Wikipedia prose (confidence B).",
+      "2001: no seat-wise votes or runner-ups found in fetched sources; parties unknown for 38 of 40 seats.",
+      "Reserved seats (women, ulema, technocrats, overseas) are out of scope: no constituency."
+    ],
+    "ajkPremiers": [
+      {
+        "name": "Sultan Mehmood Chaudhry",
+        "party": "Pakistan Peoples Party",
+        "from": null,
+        "until": "2001-07",
+        "source": "https://en.wikipedia.org/wiki/2001_Azad_Kashmiri_general_election",
+        "confidence": "A",
+        "note": "Incumbent PM defeated at the 2001 election (infobox before_election/before_party)."
+      },
+      {
+        "name": "Sikandar Hayat Khan",
+        "party": "All Jammu and Kashmir Muslim Conference",
+        "from": "2001-07",
+        "until": "2006-07",
+        "source": "https://en.wikipedia.org/wiki/2001_Azad_Kashmiri_general_election",
+        "confidence": "A",
+        "note": "Elected PM after the 2001 election; successor Attique Ahmed Khan elected PM after the 2006 election."
+      },
+      {
+        "name": "Attique Ahmed Khan",
+        "party": "All Jammu and Kashmir Muslim Conference",
+        "from": "2006-07",
+        "until": "2011-07",
+        "source": "https://en.wikipedia.org/wiki/2006_Azad_Kashmiri_general_election",
+        "confidence": "A",
+        "note": "Elected PM after the 2006 election (35 votes vs 8 for Ishaq Zaffar); succeeded by Chaudhry Abdul Majid after 2011."
+      },
+      {
+        "name": "Chaudhry Abdul Majid",
+        "party": "Pakistan Peoples Party",
+        "from": "2011-07",
+        "until": "2016-07",
+        "source": "https://en.wikipedia.org/wiki/2011_Azad_Kashmiri_general_election",
+        "confidence": "A",
+        "note": "Elected PM after the 2011 election (35 votes vs 11 for Farooq Haider); succeeded by Raja Farooq Haider after 2016."
+      },
+      {
+        "name": "Raja Farooq Haider",
+        "party": "Pakistan Muslim League (N)",
+        "from": "2016-07",
+        "until": null,
+        "source": "https://en.wikipedia.org/wiki/2016_Azad_Kashmiri_general_election",
+        "confidence": "A",
+        "note": "Elected PM 31 July 2016 after the 2016 election."
+      }
+    ]
+  },
+  "rows": [
+    {
+      "constituency": "LA-I Mirpur-1",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Muhammad Masaud Khalid",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-II Mirpur-1I",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Abdul Majeed Ch.",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-III Mirpur-1II",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Barrister Sultan Mahmood Chaudhry",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Party per Wikipedia 2001 election infobox (party leader and leader's seat)"
+    },
+    {
+      "constituency": "LA-IV Mirpur-IV",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Ch. Arshad Hussain",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-V Bhimber-I",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": "Ch. Perveiz Ashraf",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-VI Bhimber-II",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": "Ch. Muhammad Rasheed",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-VII Bhimber-III",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": "Ch. Tariq Farooq",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-VIII Kotli-I",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Malik Muhammad Nawaz",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-IX Kotli-II",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Sardar Sikandar Hayat Khan",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Party per Wikipedia 2001 election infobox (party leader and leader's seat)"
+    },
+    {
+      "constituency": "LA-X Kotli-III",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Raja Muhammad Naseer",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XI Kotli-IV",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Ch. Muhammad Ameen",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XII Kotli-V",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Raja Nisar Ahmad Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XIII Bagh-I",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": "Sardar Muhammad Abdul Qayyum Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XIV Bagh-II",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": "Raja Muhammad Sabeel Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XV Bagh-III",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": "Mir Akbar Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XVI Bagh-IV",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": "Muhammad Aziz",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XVII Sudhnoti & Poonch-I",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Muhammad Yasin Gulshan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XVIII Sudhnoti & Poonch-II",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Ghulam Sadiq Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XIX Sudhnoti & Poonch-III",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Sardar Muhammad Yaqoob Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XX Sudhnoti & Poonch-IV",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Sardar Siab Khalid",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXI Sudhnoti & Poonch-V",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Sudhnoti"
+      ],
+      "winner": {
+        "name": "Sardar Muhammad Hussain Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXII Sudhnoti & Poonch-VI",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Sudhnoti"
+      ],
+      "winner": {
+        "name": "Sardar Akhtar Hussain Rabbani",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA XXIII Muzaffarabad-I",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Mufti Mansoor – Ur- Rehman",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA XXIV Muzaffarabad-II",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Mir Ali Akbar",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA XXV Muzaffarabad-III",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Syed Mumtaz Ali Gillani",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA XXVI Muzaffarabad-IV",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Abdul Qayyum Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA XXVII Muzaffarabad-V",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Sahibzada Muhammad Ishaque Zafar",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA XXVIII Muzaffarabad-VI",
+      "election": "2001",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Muhammad Munir Awan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXIX Jammu & Others –I",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Sardar Atique Ahmad Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXX Jammu & Others –II",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Chaudhry Muhammad Maqbool",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXXI Jammu & Others –III",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Hamid Raza",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXXII Jammu & Others-IV",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Shamim Akhtar",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXXIII Jammu & Others –V",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Ch. Javed Akhtar",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXXIV Jammu & Others –VI",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Mujahid Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXXV Kashmir Valley-I",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Amir Ghaffar Lone",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXXVI Kashmir Valley-II",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Ghulam Mohy-ud-Din Dewan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXXVII Kashmir Valley-III",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Syed Shoukat Ali Shah",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXXVIII Kashmir Valley-IV",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Shah Ghulam Qadir",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XXXIX Kashmir Valley-V",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Muhammad Sana Ullah Qadri",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-XL Kashmir Valley-VI",
+      "election": "2001",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Abdul Waheed Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 1, Mirpur I",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "successful candidates: Following is the complete list of successful candidates of the Azad Jammu and Kashmir Legislative Assembly’s unofficial results: LA 1, Mirpur I, Chaudhry Mohammad Yousaf",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 2, Mirpur II",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Chaudhry Abdul Majeed",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 3, Mirpur III",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": ", Barrister Sultan Mahmood",
+        "party": "People's Muslim League"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 4, Mirpur IV",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": ", Chaudhry Rukhsar Ahmed",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 5, Bhimber I",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": ", Mirza Shafiq Jaral",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 6, Bhimber II",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": ", Chaudhry Ali Shan Soni",
+        "party": "Independent"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 7, Bhimber III",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": ", Chaudhry Anwarul Haq",
+        "party": "People's Muslim League"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 8, Kotli I",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": ", Malick Mohammad Nawaz",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 9, Kotli II",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": ", Sardar Naeem Ahmed",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": "AJK Assembly official list records him as Muhammad Naeem Khan."
+    },
+    {
+      "constituency": "LA 10, Kotli III",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": ", Raja Naseer Ahmed",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 11, Kotli IV",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": ", Raja Munsif Dad",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 12, Kotli V",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": ", Raja Nisar Ahmed Khan",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 13, Bagh I",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": ", Sardar Attique Ahmed Khan",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 14, Bagh II",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": ", Col (retired) Raja Naseem",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": "AJK Assembly official list records him as Raja Muhammad Nasim Khan."
+    },
+    {
+      "constituency": "LA 15, Bagh III",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": ", Sardar Qamaruz Zaman",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 16, Bagh IV",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": ", Chaudhry Mohammad Aziz",
+        "party": "Independent"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 17, Poonch I",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": ", Abdul Qayyum Niazi",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 18, Poonch II",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": ", Sardar Ghulam Sadiq",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 19, Poonch III",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": ", Haji Yaqoob Khan",
+        "party": "Independent"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 20, Poonch IV",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": ", Sardar Khalid Ibrahim Khan",
+        "party": "Jammu Kashmir Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 21, Sudhnoti I",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Sudhnoti"
+      ],
+      "winner": {
+        "name": ", Dr Najeeb Naqi",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 22, Sudhnoti II",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Sudhnoti"
+      ],
+      "winner": {
+        "name": ", Sardar Farooq Tahir",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 23, Neelum I",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Neelum"
+      ],
+      "winner": {
+        "name": ", Mian Abdul Waheed",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 24, Muzaffarabad I",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": ", Noreen Arif",
+        "party": "Independent"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": "AJK Assembly official list records her as Begum Noreen Arif."
+    },
+    {
+      "constituency": "LA 25, Muzaffarabad II",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": ", Syed Murtaza Gillani",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 26, Muzaffarabad III",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": ", Mohammad Hanif Awan",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 27, Muzaffarabad IV",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": ", Chaudhry Latif Akbar",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 28, Muzaffarabad V",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": ", Sahibzada Ishaq Zaffar",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": "Sahibzada Ishaq Zaffar died in office (September 2006); Raja Muhammad Farooq Haider Khan won the subsequent by-election (AJK Assembly 2006–11 list)."
+    },
+    {
+      "constituency": "LA 29, Muzaffarabad VI",
+      "election": "2006",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": ", Chaudhry Mohammad Rasheed",
+        "party": "People's Muslim League"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 30, Jammu and others I",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": ", Tahir Mahmood Khokhar",
+        "party": "Muttahida Qaumi Movement – London"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 31, Jammu and others II",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": ", Chaudhry Ismail",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 32, Jammu and others III",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": ", Hafiz Hamid Raza",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 33, Jammu and others IV",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Chaudhry Muhammad Saddique",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "B",
+      "note": "Polling in this constituency was cancelled on 11 July 2006 and held days later; Wikipedia (2006 election page) states AJKMC won it; winner name from AJK Assembly official 2006–11 member list."
+    },
+    {
+      "constituency": "LA 34, Jammu and others V",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": ", Akbar Ibrahim",
+        "party": "Independent"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": "AJK Assembly official list records him as Muhammad Akbar Chaudhry (same MLA, Chaudhary Mohammad Akbar Ibrahim)."
+    },
+    {
+      "constituency": "LA 35, Jammu and others VI",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": ", Raja Mohammad Siddique",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 36, Valley I",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": ", Saleem Butt",
+        "party": "Muttahida Qaumi Movement – London"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 37, Valley II",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": ", Deevan G. Mohiuddin",
+        "party": "People's Muslim League"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 38, Valley III",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": ", Syed Shaukat Shah",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 39, Valley IV",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": ", Shah Ghulam Qadir",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 40, Valley V",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": ", Sanaullah Qadri",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA 41, Valley VI",
+      "election": "2006",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Valley VI, Abdul Majid Khan (Ind). 0 Newspaper 0 Read more 13 cops sacked over illegal peace bodies formation in KP Uproar in Senate over Fazl’s detention, family eviction Camera installation along highways ordered Comments Closed Branded Content Building an ecosystem for financial security and wellness EFU Life introduced Thrive, Pakistan’s first holistic digital insurance platform. Fatima Fertilizer’s Salam Kissan Initiative Is reshaping Pakistan’s agricultural future Since last seven years, Kissan Day has evolved into an annual national occasion, bringing together government institutions, agricultural businesses and other stakeholders in recognition of Pakistan’s farmers. Ride-hailing in Islamabad, Lahore and Karachi: Routes, districts and safety tools Frequently used pickup points and destinations across the three cities offer a snapshot of everyday travel patterns and the role of app-based transport in urban mobility. Building an ecosystem for financial security and wellness EFU Life introduced Thrive, Pakistan’s first holistic digital insurance platform. Fatima Fertilizer’s Salam Kissan Initiative Is reshaping Pakistan’s agricultural future Since last seven years, Kissan Day has evolved into an annual national occasion, bringing together government institutions, agricultural businesses and other stakeholders in recognition of Pakistan’s farmers. Ride-hailing in Islamabad, Lahore and Karachi: Routes, districts and safety tools Frequently used pickup points and destinations across the three cities offer a snapshot of everyday travel patterns and the role of app-based transport in urban mobility. Building an ecosystem for financial security and wellness EFU Life introduced Thrive, Pakistan’s first holistic digital insurance platform. Most Popular 01 Punjab CM Maryam inaugurates Pera body cam project 02 Pak Saudi Fertilizers not entirely govt-owned, cannot be taxed as public company, SC rules 03 CDF Munir emphasises indigenous production, inter-services synergy for strengthening defence capabilities: ISPR 04 Hyderabad Kingsmen owner Fawad Sarwar confirms Mitchell Marsh’s $8.4m deal, says contract paid in full 05 Ride-hailing in Islamabad, Lahore and Karachi: Routes, districts and safety tools 06 EU, India formally sign 'mother of all' trade deals 07 CM Maryam says India larger in size, population but recognises Pakistan’s ‘better’ infrastructure 08 Too many maps 09 Between SBP and IMF Latest Stories Cameras down: 'No phone' concerts catch on Punjab, Azerbaijan sign MoU to boost agriculture, livestock sectors Spanish hunter pays $52,500 for Markhor trophy hunt in Chitral Islamabad, Riyadh hail ‘special bond’ as Dar meets Saudi, British, French FMs in Berlin Rescuers make final push after deadly India mine blast Trump threatens to pull troops from South Korea, presses Seoul on trade gap Opinion GB: another broken promise? Afzal Ali Shigri Why has a party associated with GB’s empowerment not yet fulfilled its latest commitments? Updated 19 Dec, 2026 Winning creditors, losing trust Ehsan Malik Updated 19 Dec, 2026 Marriage visa freeze Rafia Zakaria 19 Dec, 2026 Hard reset Farooq Arby Updated 18 Dec, 2026 Reframing and reorganising Faisal Bari Editorial Updated 19 Dec, 2026 Delayed LG polls The trouble extends well beyond Punjab, which is merely the latest instance. 19 Dec, 2026 Produce them IT has been more than two months since the federal government imposed emergency and governor’s rule in KP. And yet,... 19 Dec, 2026 Journalists imprisoned WHAT is it about a journalist’s work that so often threatens the powerful? Of the 341 journalists behind bars... 18 Dec, 2026 Delayed devolution IT has taken 16 years for the federal government to get around to a task the landmark 18th Amendment set for it in... Updated 18 Dec, 2026 Going hungry Of the four provinces, Balochistan has the highest proportion of rural residents facing such hardship at 25pc. Updated 18 Dec, 2026 Petty behaviour THE Indian Premier Le",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://www.dawn.com/news/201154",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-1 (MIRPUR-1)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Muhammad Afsar Shahid",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 13974,
+      "runnerUp": {
+        "name": "Ch. Masood Adovcate",
+        "party": "Independent",
+        "votes": 12757
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-2 (MIRPUR-2)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Ch.Majeed",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 18376,
+      "runnerUp": {
+        "name": "Sarfraz Khan",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 10862
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-4 (MIRPUR-4)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Ch. Arshid Hussain",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 18528,
+      "runnerUp": {
+        "name": "Mrs. Avina Rukhsar",
+        "party": "Independent",
+        "votes": 17404
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-5 (BHIMBER-1)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": "Ch. Pervaz Ashraf",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 18801,
+      "runnerUp": {
+        "name": "M. Shafique Jarral",
+        "party": "All Jammu and Kashmir Muslim Conference",
+        "votes": 15302
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-7 (BHIMBER-3)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": "Ch. Tariq Farooq",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 31839,
+      "runnerUp": {
+        "name": "Ch. Anwar-ul-Haq",
+        "party": "Pakistan Peoples Party",
+        "votes": 25876
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-8 (KOTLI-1)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Malik Muhammad Nawaz Khan",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": 24405,
+      "runnerUp": {
+        "name": "Malik Muhammad yousaf",
+        "party": "Pakistan Peoples Party",
+        "votes": 19966
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-9 (KOTLI-2)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Javid Iqbal Budhanvi",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 29249,
+      "runnerUp": {
+        "name": "Sardar M, Farooq Khan",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 19791
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-10 (KOTLI-3)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Raja Naseer Ahmed Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 25321,
+      "runnerUp": {
+        "name": "Sardar M. Bashir Pehlwan",
+        "party": "Pakistan Peoples Party",
+        "votes": 24388
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-12 (KOTLI-5)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Muhammad Matloob Inqlabi",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 36221,
+      "runnerUp": {
+        "name": "Raja Nisar Ahmed Khan",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 20723
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-13 (BAGH-1)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": "Sardar Attique Ahmed Khan",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": 20440,
+      "runnerUp": {
+        "name": "Muhammad latif Khaleeq",
+        "party": "Jamaat-e-Islami (Pakistan)",
+        "votes": 16463
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-14 (BAGH-2)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": "Sardar Qamar-uz-Zaman Khan",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 24755,
+      "runnerUp": {
+        "name": "Col (r) M. Naseem Khan",
+        "party": "Independent",
+        "votes": 12984
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-15 (BAGH-3)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": "Sardar Mir Akber Khan",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": 17795,
+      "runnerUp": {
+        "name": "Zia Qamar",
+        "party": "Pakistan Peoples Party",
+        "votes": 15659
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-18 (SUNDHNOTI & POONCH-2)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Sardar Ghulam Sadiq Khan",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 18652,
+      "runnerUp": {
+        "name": "Sardar Khan Bhahadur Khan",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 16608
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-19 (SUNDHNOTI & POONCH-3)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Sardar Muhammad Yaqoob Khan",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 27655,
+      "runnerUp": {
+        "name": "Sardar Khalid Ibrahim",
+        "party": "Jammu Kashmir Peoples Party",
+        "votes": 17354
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": "AJK Assembly 2011–16 list shows Farzana Ahmed for this seat — likely by-election successor (unmarked); PakiMag (26 June 2011) recorded Sardar Muhammad Yaqoob Khan as the election winner."
+    },
+    {
+      "constituency": "LA-20 (SUNDHNOTI & POONCH-4)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Siab Khalid",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": 15210,
+      "runnerUp": {
+        "name": "Muhammad Iqbal",
+        "party": "Jammu Kashmir Peoples Party",
+        "votes": 13431
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-21 (SUNDHNOTI & POONCH-5)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Sudhnoti"
+      ],
+      "winner": {
+        "name": "Muhammad Najeeb Naqi",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 16924,
+      "runnerUp": {
+        "name": "Sardar Muhammad Hussain Khan",
+        "party": "Pakistan Peoples Party",
+        "votes": 16777
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-22 (SUNDHNOTI & POONCH-6)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Sudhnoti"
+      ],
+      "winner": {
+        "name": "AkhtarHussain Rabani",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 21702,
+      "runnerUp": {
+        "name": "Sardar Farooq Ahmed Tahir",
+        "party": "All Jammu and Kashmir Muslim Conference",
+        "votes": 21336
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-23 (NEELUM-1)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Neelum"
+      ],
+      "winner": {
+        "name": "Abdul Waheed",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 23168,
+      "runnerUp": {
+        "name": "Shah Ghulam Qadir",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 20049
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-24 (MUZAFFARABAD-1)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Sardar M. Javid",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 14698,
+      "runnerUp": {
+        "name": "Mrs. Noreen Arif",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 11550
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-25 (MUZAFFARABAD-2)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Syed Bazil Ali Naqvi",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 13398,
+      "runnerUp": {
+        "name": "Ch. Shehzad Mehmood",
+        "party": "Independent",
+        "votes": 9661
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-26 (MUZAFFARABAD-3)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Raja Muhammad Farooq Haider Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 13362,
+      "runnerUp": {
+        "name": "Khawaja Farooq",
+        "party": "Pakistan Peoples Party",
+        "votes": 11786
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": "Won both LA-26 (Muzaffarabad-III) and LA-28 (Muzaffarabad-V) per Wikipedia 2011 infobox; retained LA-28, and Syed Iftikhar Ali Gillani entered LA-26 later (AJK Assembly 2011–16 list)."
+    },
+    {
+      "constituency": "LA-27 (MUZAFFARABAD-4)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Chaudhary Latif Akber",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 23486,
+      "runnerUp": {
+        "name": "Raja Abdul Qayyum Khan",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 17934
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-28 (MUZAFFARABAD-5)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad",
+        "Hattian Bala"
+      ],
+      "winner": {
+        "name": "Raja Muhammad Farooq Haider Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 24909,
+      "runnerUp": {
+        "name": "Muhammad Ashfaq Zafar",
+        "party": "Pakistan Peoples Party",
+        "votes": 24333
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": "Won both LA-26 and LA-28; retained LA-28 (Wikipedia 2011 infobox lists both seats)."
+    },
+    {
+      "constituency": "LA-29 (MUZAFFARABAD-6)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad",
+        "Hattian Bala"
+      ],
+      "winner": {
+        "name": "Chaudhary Muhammad Rashid",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 25201,
+      "runnerUp": {
+        "name": "Dewan Ali Chughtai",
+        "party": "All Jammu and Kashmir Muslim Conference",
+        "votes": 16205
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-32 (JAMMU & OTHERS-3)",
+      "election": "2011",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Muhammad Ishaq",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 24590,
+      "runnerUp": {
+        "name": "Ch. Shoukat Ali",
+        "party": "Pakistan Peoples Party",
+        "votes": 18213
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-33 (JAMMU & OTHERS-4)",
+      "election": "2011",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Chaudhary Muhammad Hussain",
+        "party": "Independent"
+      },
+      "votes": 15115,
+      "runnerUp": {
+        "name": "Miam Muhammad Rashid",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 14568
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-34 (JAMMU & OTHERS-5)",
+      "election": "2011",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Muhammad Akber Chaudhary",
+        "party": "Independent"
+      },
+      "votes": 17705,
+      "runnerUp": {
+        "name": "Javed Akhtar",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 14998
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-38 (KASHMIR VALLEY-3)",
+      "election": "2011",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Syed Shoukat Ali Shah",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 1228,
+      "runnerUp": {
+        "name": "S. Muhammad Shah",
+        "party": "Pakistan Peoples Party",
+        "votes": 722
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-39 (KASHMIR VALLEY-4)",
+      "election": "2011",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Azhar Hussain Gillani",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 1397,
+      "runnerUp": {
+        "name": "Alhaj Zaffar Ali Magri",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 406
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-40 (KASHMIR VALLEY-5)",
+      "election": "2011",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Abdul Salam Butt",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 1800,
+      "runnerUp": {
+        "name": "Bashir Ahmed",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 1074
+      },
+      "source": "https://www.pakimag.com/misc/azad-kashmir-election-results-2011.html",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-3 (MIRPUR-3)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Barrister Sultan Mahmood Chaudhry",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Winner name from AJK Assembly 2011–16 member list; party and votes not stated in fetched sources."
+    },
+    {
+      "constituency": "LA-6 (BHIMBER-2)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": "Ali Shan Chaudhry",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Winner name from AJK Assembly 2011–16 member list; party and votes not stated in fetched sources."
+    },
+    {
+      "constituency": "LA-11 (KOTLI-4)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Ch. Muhammad Yaseen",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Winner name from AJK Assembly 2011–16 member list; party and votes not stated in fetched sources."
+    },
+    {
+      "constituency": "LA-16 (BAGH-4)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Haveli"
+      ],
+      "winner": {
+        "name": "Faisal Mumtaz Rathore",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Winner name from AJK Assembly 2011–16 member list; party and votes not stated in fetched sources."
+    },
+    {
+      "constituency": "LA-17 (SUNDHNOTI & POONCH-1)",
+      "election": "2011",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Ch. Muhammad Yasin Gulshan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Winner name from AJK Assembly 2011–16 member list; party and votes not stated in fetched sources."
+    },
+    {
+      "constituency": "LA-30 (JAMMU & OTHERS-1)",
+      "election": "2011",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Muhammad Tahir Khokhar",
+        "party": "Muttahida Qaumi Movement – London"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Winner name from AJK Assembly 2011–16 member list; MQM affiliation per Wikipedia 2011 election infobox (leader Tahir Khokhar, seat Jammu & Others-I)."
+    },
+    {
+      "constituency": "LA-31 (JAMMU & OTHERS-2)",
+      "election": "2011",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Chaudhry Muhammad Ismail",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Winner name from AJK Assembly 2011–16 member list; party and votes not stated in fetched sources."
+    },
+    {
+      "constituency": "LA-35 (JAMMU & OTHERS-6)",
+      "election": "2011",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Raja Muhammad Siddique",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Winner name from AJK Assembly 2011–16 member list; party and votes not stated in fetched sources."
+    },
+    {
+      "constituency": "LA-36 (KASHMIR VALLEY-1)",
+      "election": "2011",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Muhammad Saleem Butt",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Winner name from AJK Assembly 2011–16 member list; party and votes not stated in fetched sources."
+    },
+    {
+      "constituency": "LA-41 (KASHMIR VALLEY-6)",
+      "election": "2011",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Abdul Majid Khan",
+        "party": null
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "http://ajkassembly.gok.pk/former-members",
+      "confidence": "A",
+      "note": "Winner name from AJK Assembly 2011–16 member list; party and votes not stated in fetched sources."
+    },
+    {
+      "constituency": "LA-1 Mirpur-I",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Masood Khalid",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Muhammad Afsar Shahid",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-1_Mirpur-I",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-2 Mirpur-II",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Chaudhry Abdul Majid",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Muhammad Nazir",
+        "party": "Pakistan Muslim League (N)",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-2_Mirpur-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-3 Mirpur-III",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Muhammad Saeed",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Sultan Mehmood Chaudhry",
+        "party": "Pakistan Tehreek-e-Insaf",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-3_Mirpur-III",
+      "confidence": "A",
+      "note": "Ch. Muhammad Saeed won the 2016 general election; Sultan Mahmood Chaudhry later won this seat in a by-election (AJK Assembly 2016–21 list, appended by-election row)"
+    },
+    {
+      "constituency": "LA-4 Mirpur-IV",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Mirpur"
+      ],
+      "winner": {
+        "name": "Chaudhry Rukhsar Ahmed",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Chaudry Arshad Hussain",
+        "party": "Pakistan Tehreek-e-Insaf",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-4_Mirpur-IV",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-5 Bhimber-I",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": "Waqar Ahmed Noor",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Pervaiz Ashraf",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-5_Bhimber-I",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-6 Bhimber-II",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": "Chaudry Ali Shan Soni",
+        "party": "Independent politician"
+      },
+      "votes": 23322,
+      "runnerUp": {
+        "name": "Raja Maqsood Ahmed Khan",
+        "party": "Pakistan Muslim League (N)",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-6_Bhimber-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-7 Bhimber-III",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Bhimber"
+      ],
+      "winner": {
+        "name": "Chaudhry Tariq Farooq",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Chaudhry Anwarul Haq",
+        "party": "Independent politician",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-7_Bhimber-III",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-8 Kotli-I",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Malik Muhammad Nawaz",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Malik Muhammad Yusaf",
+        "party": "Pakistan Muslim League (N)",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-8_Kotli-I",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-9 Kotli-II",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Farooq Sikander Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Chaudhry Javed Iqbal Budhanvi",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-9_Kotli-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "LA-11 Kotli-IV",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Raja Muhammad Nasser",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Chaudry Muhammad Ikhlaq",
+        "party": "Pakistan Tehreek-e-Insaf",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-11_Kotli-IV",
+      "confidence": "A",
+      "note": "listed as “LA-10 Kotli-III” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-12 Kotli-V",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Chaudhry Muhammad Yasin",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Raja Muhammad Iqbal Khan",
+        "party": "Pakistan Muslim League (N)",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-12_Kotli-V",
+      "confidence": "A",
+      "note": "listed as “LA-11 (Kotli-IV)” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-13 Kotli-VI",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Kotli"
+      ],
+      "winner": {
+        "name": "Raja Nisar Ahmed Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Muhammad Matloob Inqalabi",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-13_Kotli-VI",
+      "confidence": "A",
+      "note": "listed as “LA-12 Kotli-V” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-14 Bagh-I",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": "Attique Ahmed Khan",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Raja Ifthikhar Ayub",
+        "party": "Pakistan Muslim League (N)",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-14_Bagh-I",
+      "confidence": "A",
+      "note": "listed as “LA-13 Bagh-I” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-15 Bagh-II",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": "Mushtaq Minhas",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Khursheed Ahmed Khan",
+        "party": "Pakistan Tehreek-e-Insaf",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-15_Bagh-II",
+      "confidence": "A",
+      "note": "listed as “LA-14 Bagh-II” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-16 Bagh-III",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Bagh"
+      ],
+      "winner": {
+        "name": "Mir Akbar Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Ziaul Qamar",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-16_Bagh-III",
+      "confidence": "A",
+      "note": "listed as “LA-15 Bagh-III” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-17 Bagh-IV",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Haveli"
+      ],
+      "winner": {
+        "name": "Chaudhary Muhammad Aziz",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Khawja Tariq Saeed",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-17_Bagh-IV",
+      "confidence": "A",
+      "note": "listed as “LA-16 Bagh-IV” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-18 Poonch & Sudhnoti-I",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Chaudhary Muhammad Yasin Gulshan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Abdul Qayyum Khan Niazi",
+        "party": "All Jammu and Kashmir Muslim Conference",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-18_Poonch_%26_Sudhnoti-I",
+      "confidence": "A",
+      "note": "listed as “LA-17 Poonch & Sudhnoti-I” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-19 Poonch & Sudhnoti-II",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Sardar Khan Bahadur Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Sardar Ghulam Sadiq Khan",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-19_Poonch_%26_Sudhnoti-II",
+      "confidence": "A",
+      "note": "listed as “LA-18 Poonch & Sudhnoti-II” (pre-2020 delimitation numbering) in the 2016 source; AJK Assembly 2016–21 list shows Sardar Amir Altaf Khan, who won a later by-election for this seat (Dawn: “PML-N’s Amir Altaf bags LA-18 seat … by-election”); electionpakistani.com 2016 page confirms Khan Bahadur Khan as the 2016 general-election winner"
+    },
+    {
+      "constituency": "LA-21 Poonch & Sudhnoti-IV",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Khalid Ibrahim Khan",
+        "party": "Jammu Kashmir Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Farzana Ahmad Yaqoob",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-21_Poonch_%26_Sudhnoti-IV",
+      "confidence": "A",
+      "note": "listed as “LA-19 Poonch & Sudhnoti-III” (pre-2020 delimitation numbering) in the 2016 source; AJK Assembly 2016–21 list shows Sardar Hassan Ibrahem, who won a later by-election for this seat (appended by-election row)"
+    },
+    {
+      "constituency": "LA-22 Poonch & Sudhnoti-V",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Poonch (AJK)"
+      ],
+      "winner": {
+        "name": "Sardar Muhammad Sagheer Chugtai",
+        "party": "All Jammu and Kashmir Muslim Conference"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Sardar Mehmood Iqbal",
+        "party": "Jammu Kashmir Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-22_Poonch_%26_Sudhnoti-V",
+      "confidence": "A",
+      "note": "listed as “LA-20 Poonch & Sudhnoti-IV” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-23 Poonch & Sudhnoti-VI",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Sudhnoti"
+      ],
+      "winner": {
+        "name": "Doctor Muhammad Najeeb Naqi Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Moulana Saeed Yousif",
+        "party": "Jamiat Ulema-e-Islam (F)",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-23_Poonch_%26_Sudhnoti-VI",
+      "confidence": "A",
+      "note": "listed as “LA-21 Pooch & Sudhnoti-V” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-24 Poonch & Sudhnoti-VII",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Sudhnoti"
+      ],
+      "winner": {
+        "name": "Sardar Farooq Ahmed Tahir",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Sardar Faheem Akhtar",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-24_Poonch_%26_Sudhnoti-VII",
+      "confidence": "A",
+      "note": "listed as “LA-22 Poonch & Sudhnoti-VI” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-25 Neelum-I",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Neelum"
+      ],
+      "winner": {
+        "name": "Shah Ghulam Qadir",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Abdul Waheed",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-25_Neelum-I",
+      "confidence": "A",
+      "note": "listed as “LA-23 Neelum” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-27 Muzaffarabad-I",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Noreen Arif",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Mir Atiq ur Rehman",
+        "party": "All Jammu and Kashmir Muslim Conference",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-27_Muzaffarabad-I",
+      "confidence": "A",
+      "note": "listed as “LA-24 Muzaffarabad-I” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-28 Muzaffarabad-II",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Chaudhary Shahzad Mehmood",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Syed Bazil Ali Naqvi",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-28_Muzaffarabad-II",
+      "confidence": "A",
+      "note": "listed as “LA-25 Muzaffarabad-II” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-29 Muzaffarabad-III",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Iftikhar Gilani",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Khawaja Farooq Ahmed",
+        "party": "Pakistan Tehreek-e-Insaf",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-29_Muzaffarabad-III",
+      "confidence": "A",
+      "note": "listed as “LA-26 Muzafarabad-III” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-31 Muzaffarabad-V",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Muzaffarabad"
+      ],
+      "winner": {
+        "name": "Raja Muhammad Abdul Qayyum Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Chaudhry Latif Akbar",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-31_Muzaffarabad-V",
+      "confidence": "A",
+      "note": "listed as “LA-27 Muzaffarabad-IV” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-32 Muzaffarabad-VI",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Hattian Bala"
+      ],
+      "winner": {
+        "name": "Farooq Haider Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Ishfaq Zafar",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-32_Muzaffarabad-VI",
+      "confidence": "A",
+      "note": "listed as “LA-28 Muzaffarabad-V” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-33 Muzaffarabad-VII",
+      "election": "2016",
+      "region": "AJK",
+      "district": [
+        "Hattian Bala"
+      ],
+      "winner": {
+        "name": "Mustafa Bashir Abbasi",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Chaudhry Muhammad Rasheed",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-33_Muzaffarabad-VII",
+      "confidence": "A",
+      "note": "listed as “LA-29 Muzaffarabad-VI” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-34 Jammu and Others-I",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Nasir Hussain Dar",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Maqsood Uz Zaman Khan",
+        "party": "Pakistan Tehreek-e-Insaf",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-34_Jammu_and_Others-I",
+      "confidence": "A",
+      "note": "listed as “LA-30 Jammu and Others-I” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-35 Jammu and Others-II",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Chaudhry Muhammad Ismail Gujjar",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Maqbool Ahmed Gujjar",
+        "party": "Pakistan Tehreek-e-Insaf",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-35_Jammu_and_Others-II",
+      "confidence": "A",
+      "note": "listed as “LA-31 Jammu and Others-II” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-36 Jammu and Others-III",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Muhammad Ishaq",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Hafiz Hamid Raza",
+        "party": "Pakistan Tehreek-e-Insaf",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-36_Jammu_and_Others-III",
+      "confidence": "A",
+      "note": "listed as “LA-32 Jammu and Others-III” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-37 Jammu and Others-IV",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Mian Muhammad Yasir Rasheed",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Muhammad Akmal Sargala",
+        "party": "Pakistan Tehreek-e-Insaf",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-37_Jammu_and_Others-IV",
+      "confidence": "A",
+      "note": "listed as “LA-33 Jammu and Others-IV” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-38 Jammu and Others-V",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Chaudry Javid Akhtar",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Chaudhary Mohammad Akbar Ibrahim",
+        "party": "Independent politician",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-38_Jammu_and_Others-V",
+      "confidence": "A",
+      "note": "listed as “LA-34 Jammu and Others-V” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-39 Jammu and Others-VI",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Raja Muhammad Siddique Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Chaudhary Fakhar Zaman",
+        "party": "Pakistan Peoples Party",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-39_Jammu_and_Others-VI",
+      "confidence": "A",
+      "note": "listed as “LA-35 Jammu & Others-VI” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-40 Kashmir Valley-I",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Amir Abdul Ghaffar Lone",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Muhammad Naeem Khan",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 507
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-40_Kashmir_Valley-I",
+      "confidence": "A",
+      "note": "listed as “LA-36 Kashmir Valley-I” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-41 Kashmir Valley-II",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Ghulam Mohiuddin Dewan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Ghulam Abbas Mir",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 909
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-41_Kashmir_Valley-II",
+      "confidence": "A",
+      "note": "listed as “LA-37 Kashmir Valley-II” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-42 Kashmir Valley-III",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Syed Shaukat Ali Shah",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Muhammad Shah",
+        "party": "Pakistan Tehreek-e-Insaf",
+        "votes": 657
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-42_Kashmir_Valley-III",
+      "confidence": "A",
+      "note": "listed as “LA-38 Kashmir Valley-III” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-43 Kashmir Valley-IV",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Asad Aleem Shah",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Azhar Hussain Gillani",
+        "party": "Pakistan Peoples Party",
+        "votes": 893
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-43_Kashmir_Valley-IV",
+      "confidence": "A",
+      "note": "listed as “LA-39 Kashmir Valley-IV” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-44 Kashmir Valley-V",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Muhammad Ahmed Raza Qadri",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Mehar un Nisa",
+        "party": "All Jammu and Kashmir Muslim Conference",
+        "votes": null
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-44_Kashmir_Valley-V",
+      "confidence": "A",
+      "note": "listed as “LA-40 Kashmir Valley-V” (pre-2020 delimitation numbering) in the 2016 source"
+    },
+    {
+      "constituency": "LA-45 Kashmir Valley-VI",
+      "election": "2016",
+      "region": "AJK",
+      "district": null,
+      "winner": {
+        "name": "Abdul Majid Khan (Pakistani politician)",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "runnerUp": {
+        "name": "Noor Ul Bari",
+        "party": "Jamaat-e-Islami",
+        "votes": 980
+      },
+      "source": "https://en.wikipedia.org/wiki/LA-45_Kashmir_Valley-VI",
+      "confidence": "A",
+      "note": "listed as “LA-41 Kashmir Valley-VI” (pre-2020 delimitation numbering) in the 2016 source"
+    }
+  ]
+}

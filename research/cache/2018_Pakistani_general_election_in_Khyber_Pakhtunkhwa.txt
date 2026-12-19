@@ -1,0 +1,1010 @@
+{{Short description|none}}
+{{Infobox election
+| country = Khyber Pakhtunkhwa
+| type = parliamentary
+| previous_election = 2013 Pakistani general election in Khyber Pakhtunkhwa
+| previous_year = 2013
+| election_date = 25 July 2018
+| next_election = 2023 Pakistani general election in Khyber Pakhtunkhwa
+| next_year = 2023
+| seats_for_election = 61 seats from [[Khyber Pakhtunkhwa]] in the [[National Assembly of Pakistan|National Assembly]]
+| majority_seats = 
+| opinion_polls = Opinion polling for the Pakistani general election, 2018
+| turnout = 44.31%
+| previous_mps = List of members of the 14th National Assembly of Pakistan
+| elected_mps = List of members of the 15th National Assembly of Pakistan
+| image_size = 130x130px
+| image1 = Imran Khan 2019 crop.jpg
+| leader1 = '''[[Imran Khan]]'''
+| leader_since1 = 25 April 1996
+| party1 = Pakistan Tehreek-e-Insaf
+| leaders_seat1 = [[NA-39 Bannu#2018 general election|Bannu]] (''vacated'')
+| seats1 = '''45'''
+| seat_change1 = {{increase}}24
+| last_election1 = '''29.9%, 21 seats'''
+| popular_vote1 = '''3,155,950'''
+| percentage1 = '''39.34%'''
+| swing1 = {{increase}} '''9.44'''
+| leader2 = [[Fazal-ur-Rehman (politician, born 1953)|Fazl-ur-Rahman]]
+| image2 = Maulana Fazal-ur-Rehman.png
+| leader_since2 = 2017
+| party2 = Muttahida Majlis-e-Amal
+| leaders_seat2 = [[NA-44 Dera Ismail Khan-I#2018 general election|Dera Ismail Khan-I]] (''lost'')
+[[NA-45 Dera Ismail Khan-II#2018 general election|Dera Ismail Khan-II]] (''lost'')
+| seats2 = 8
+| seat_change2 = {{decrease}}5
+| last_election2 = 24.6%, 13 seats
+| popular_vote2 = 1,514,683
+| percentage2 = 18.88%
+| swing2 = {{decrease}} 5.72
+| image3 = Shahbaz Sharif (cropped).jpg
+| leader3 = [[Shehbaz Sharif]]
+| party3 = Pakistan Muslim League (N)
+| leader_since3 = 13 March 2018
+| leaders_seat3 = [[NA-3 Swat-II#Election 2018|Swat-II]] (''lost'')
+| seats3 = 4
+| seat_change3 = {{decrease}}1
+| last_election3 = 17.3%, 5 seats
+| popular_vote3 = 854,493
+| percentage3 = 10.65%
+| swing3 = {{decrease}} 6.65
+| leader5 = [[Bilawal Bhutto Zardari]]
+| image5 = Bilawal Bhutto Zardari, Duane Baughman, Mark Siegel and Sanam Bhutto, May 2012 (cropped).jpg
+| leader_since5 = 30 December 2007
+| party5 = Pakistan Peoples Party
+| leaders_seat5 = [[NA-9 Malakand#2018 general election|Malakand]] (''lost'')
+| seats5 = 1
+| seat_change5 = {{increase}}1
+| last_election5 = 7.4%, 0 seats
+| popular_vote5 = 603,248
+| percentage5 = 7.52%
+| swing5 = {{increase}} 0.08
+| leader4 = [[Asfandyar Wali Khan|Asfandyar Wali]]
+| image4 = Asfandyar Wali Khan (cropped).jpg
+| leader_since4 = 2003
+| party4 = Awami National Party
+| leaders_seat4 = [[NA-25 Charsadda-II#2018 general election|Charsadda-II]] (''lost'')
+| seats4 = 1
+| seat_change4 = {{steady}}
+| last_election4 = 7.6%, 1 seat
+| popular_vote4 = 747,779
+| percentage4 = 9.32%
+| swing4 = {{increase}} 1.72
+| map_image = 2018 Pakistani general election in Khyber Pakhtunkhwa result.png
+| map_size = 350px
+}}
+
+[[2018 Pakistani general election|'''General elections''']] were held in [[Khyber Pakhtunkhwa]] on Wednesday, 25 July 2018 to elect the 51 members of [[List of members of the 15th National Assembly of Pakistan|15th National Assembly]] from Khyber Pakhtunkhwa. The [[Pakistan Tehreek-e-Insaf]] (PTI) obtained a landslide victory in the province by winning 37 general seats and increased their margin of victory from 2013. The PTI also won 8 out of 10 reserved seats while the [[Pakistan Muslim League (N)]] (PML-N) and [[Muttahida Majlis-e-Amal]] (MMA) won 1 reserved seat each.<ref>{{Cite web |title=National Assembly of Pakistan |url=https://na.gov.pk/en/mna_list.php?list=khyber |access-date=2022-07-22 |website=na.gov.pk}}</ref>
+
+== Background ==
+In the 2013 elections, the PTI emerged as the largest party in the province. The Pashtun nationalist and socialist [[Awami National Party]] (ANP) was reduced to only 1 seat because of allegations of corruption and poor leadership.<ref>{{Cite web |date=2013-09-04 |title=Rear view mirror: The fall, rise and reformation of Awami National Party |url=http://tribune.com.pk/story/599797/rear-view-mirror-the-fall-rise-and-reformation-of-awami-national-party |access-date=2022-08-19 |website=The Express Tribune |language=en}}</ref>
+
+In 2017, [[Jamaat-e-Islami Pakistan|Jamaat-e-Islami]] (JI) and [[Jamiat Ulema-e-Islam (F)]] (JUI-F) announced to restore [[Muttahida Majlis-e-Amal]], an electoral alliance of  Islamist Parties.<ref>{{Cite web |title=MMA restored, formal announcement to be made in Karachi: Siraj - Pakistan |url=http://dunyanews.tv/en/Pakistan/413734-MMA-restored,-formal-announcement-to-be-made-in-Karachi:-Siraj |access-date=2022-08-19 |website=Dunya News |language=en}}</ref> This alliance was created to reduce vote bank of the PTI.
+
+In May 2018, JI pulled out its support for the PTI-led provincial government just before the General Elections.<ref>{{Cite web |title=Jamaat-e-Islami pulls out of PTI-led coalition govt in KP |url=https://www.thenews.com.pk/latest/312205-jamaat-e-islami-pulls-out-of-pti-led-coalition-in-kp |access-date=2022-08-19 |website=www.thenews.com.pk |language=en}}</ref> They blamed the PTI for the fact that  JI was asked for support in the elections for the [[Chairman of the Senate of Pakistan|Chairman of the Senate]]. This statement was strongly condemned by the PTI.<ref>{{Cite web |title=Jamaat-e-Islami to part ways with Khyber Pakhtunkhwa government |url=https://www.geo.tv/latest/192739-jamaat-e-islami-to-part-ways-with-khyber-pakhtunkhwa-government |access-date=2022-08-19 |website=www.geo.tv |language=en}}</ref>
+
+[[Imran Khan]], the chairman of the PTI, showed support for a merger of the [[Federally Administered Tribal Areas]] (FATA) with Khyber Pakhtunkhwa. He also demanded to close the FATA Secretariat and also threatened to start a countrywide protest if FATA was not merged.<ref>{{Cite web |title=Imran Khan warns of protests if FATA not merged into KP by Dec 11 - Pakistan |url=http://dunyanews.tv/en/Pakistan/418288-PTI-to-stage-protests-FATA-not-merged-into-KP-by-Dec-11-warns-Imran-Khan |access-date=2022-08-19 |website=Dunya News |language=en}}</ref> The goal of merging FATA with Khyber Pakhtunkhwa was to ensure the function of Law enforcement authorities like the Judiciary and Police, Bureaucracy and other Provincial and Federal institutions like Health, Local Government, and Education may also function in the region like in the rest of [[Pakistan]].<ref>{{Cite web |last=Khan |first=Ousama Khurshid |date=2018-05-29 |title=Merger of FATA: Possible Outcomes and Reforms |url=https://cscr.pk/explore/themes/politics-governance/merger-of-fata-possible-outcomes-and-reforms/ |access-date=2022-08-19 |website=Centre for Strategic and Contemporary Research |language=en-US}}</ref>
+
+JUI(F) strongly condemned this merger but many political parties including the people of [[Khyber Pakhtunkhwa]] showed support for a future merger.<ref>{{Cite web |date=2017-01-04 |title=Protest rally: Tribesmen call for FATA's merger |url=http://tribune.com.pk/story/1284916/protest-rally-tribesmen-call-fatas-merger |access-date=2022-08-19 |website=The Express Tribune |language=en}}</ref><ref>{{Cite web |last=Hussain |first=Javed |date=2018-05-29 |title=National Assembly forced into taking Fata-KP merger decision, alleges Fazlur Rehman |url=https://www.dawn.com/news/1410750 |access-date=2022-08-19 |website=DAWN.COM |language=en}}</ref>
+
+In May 2018, FATA was merged with Khyber Pakhtunkhwa with the approval of legislators in the [[Parliament of Pakistan|Parliament]], [[Provincial Assembly of Khyber Pakhtunkhwa|Provincial Assembly]] and the [[President of Pakistan|President]].<ref>{{Cite web |last=Wasim |first=Amir |date=2018-05-31 |title=President signs KP-Fata merger bill into law |url=https://www.dawn.com/news/1411156 |access-date=2022-08-19 |website=DAWN.COM |language=en}}</ref><ref>{{Cite web |title=KP Assembly ratifies FATA bill amid protests - Pakistan |url=https://dunyanews.tv/en/Pakistan/441302-KP-Assembly-ratifies-FATA-bill-amid-protests |access-date=2022-08-19 |website=Dunya News |language=en}}</ref>
+
+The seats for Khyber Pakhtunkhwa in the National Assembly were increased from 35 to 39 general seats and from 8 to 10 reserved seats for women due to the [[2017 Census of Pakistan]].<ref>{{Cite web |date=2017-10-31 |title=Punjab NA Seats Will Decrease, KPK Seats will Increase – New Formula After Census 2017 |url=https://www.pakimag.com/politics/punjab-na-seats-will-decrease-kpk-seats-will-increase-new-formula-after-census-2017.html |access-date=2022-08-19 |website=Paki Mag |language=en-US}}</ref> After the merger of FATA with the province, its seats were further increased to 51.
+
+== Campaign ==
+After the dissolution of the National Assembly and the Provincial Assembly, political parties started their election campaigns in Khyber Pakhtunkhwa.
+
+=== Pakistan Tehreek-e-Insaf ===
+[[Pakistan Tehreek-e-Insaf]] (PTI) launched its campaign in [[Khyber Pakhtunkhwa]] by contesting every seat except for [[NA-50 (South Waziristan-II)]]. [[Imran Khan]], the chairman of the PTI, announced that he would be contesting from [[NA-35 (Bannu)]].<ref>{{Cite web |date=2018-06-08 |title=PTI finalises candidates for provincial and national assembly seats |url=https://dailytimes.com.pk/250894/pti-finalises-candidates-for-provincial-and-national-assembly-seats/ |access-date=2022-08-19 |website=Daily Times |language=en-US}}</ref> The PTI also expelled 20 MPAs from the party for selling their votes in the Senate Elections, which increased their popularity.<ref>{{Cite web |date=2018-04-18 |title=PTI initiate disciplinary action against its 20 lawmakers |url=http://tribune.com.pk/story/1688901/pti-expel-20-lawmakers-horse-trading-senate-polls |access-date=2022-08-19 |website=The Express Tribune |language=en}}</ref> The PTI enjoyed massive crowds in their political rallies in [[Peshawar]], [[Mardan]], [[Swabi]], [[Charsadda]], [[Mingora|Swat]], [[Bannu]], [[Abbottabad]] and [[Haripur District|Haripur]].<ref>{{Cite news |last=Mati |date=2018-07-01 |title=Imran Khan's schedule of visits across Country for elections 2018 campaign |url=https://dnd.com.pk/imran-khans-schedule-of-visits-across-country-for-elections-2018-campaign/143811 |access-date=2022-08-19 |website=Dispatch News Desk |language=en-US}}</ref> Opinion surveys showed that the PTI would emerge highly successful in not only [[Khyber Pakhtunkhwa]], but also in [[Hazara Division]], which was considered as a strong hold of the PML(N).<ref>{{Cite web |title=Election 2018: PTI to change the history to rule KP - Pakistan |url=https://dunyanews.tv/en/Pakistan/444238-Election-2018-PTI-to-change-the-history-to-rule-in-KP-again |access-date=2022-08-19 |website=Dunya News |language=en}}</ref>
+
+=== Muttahida Majlis-e-Amal ===
+[[Muttahida Majlis-e-Amal]] (MMA) started its campaign by contesting 47 seats in the province. [[Maulana Diesel|Fazal-ur-Rehman]], president of the MMA, contested from [[NA-38 (Dera Ismail Khan-I)]] and [[NA-39 (Dera Ismail Khan-II)]], while [[Siraj-ul-Haq|Siraj-ul Haq]], leader of [[Jamaat-e-Islami Pakistan|Jamaat-e-Islami]] (JI) and Deputy Leader of the MMA, contested from [[NA-7 (Lower Dir-II)]]. In [[NA-3 (Swat-II)]], the MMA announced its support for [[Shehbaz Sharif]], a candidate of the PML(N).<ref>{{Cite web |title=MMA has winning prospects on over a dozen seats in KP |url=https://www.thenews.com.pk/print/345467-mma-has-winning-prospects-on-over-a-dozen-seats-in-kp |access-date=2022-08-19 |website=www.thenews.com.pk |language=en}}</ref>
+
+The MMA held large political rallies in [[Malakand District|Malakand]] and [[Peshawar]].<ref>{{Cite web |title=MMA Jasla Schedule June/July Election 2018 |url=https://www.politicpk.com/mma-jasla-schedule-june-july-election-2018/ |access-date=2022-08-19 |website=Political and Sports News |language=en-US}}</ref>
+
+=== Pakistan Muslim League (Nawaz) ===
+The [[Pakistan Muslim League (N)]] (PML(N)) contested 42 seats. [[Shehbaz Sharif]], leader of the PML(N), contested [[NA-3 (Swat-II)]] and Provincial President [[Amir Muqam]] contested [[NA-2 (Swat-I)]] and [[NA-29 (Peshawar-III)]].<ref>{{Cite web |title=PMLN KPK National Assembly Ticket Holders List 2018 |url=https://www.politicpk.com/pmln-kpk-national-assembly-ticket-holders-list-2018/ |access-date=2022-08-19 |website=Political and Sports News |language=en-US}}</ref>
+
+The PML(N) held rallies in [[Mardan]], [[Swat District|Swat]], [[Mansehra]] and [[Haripur District|Haripur]].<ref>{{Cite web |title="PML-N Jalsa KPK 2018" |url=https://www.politicpk.com/search/PML-N%20Jalsa%20KPK%202018 |access-date=2022-08-19 |website=Political and Sports News |language=en-US}}</ref><ref>{{Cite web |title=" PML-N Jalsa Hazara 2018" |url=https://www.politicpk.com/search/%20PML-N%20Jalsa%20Hazara%202018 |access-date=2022-08-19 |website=Political and Sports News |language=en-US}}</ref>
+
+=== Awami National Party ===
+The [[Awami National Party]] (ANP), a Pashtun nationalist and [[Socialism in Pakistan|socialist]] party, contested 41 Seats in the province under the leadership of [[Asfandyar Wali Khan]]. Khan Contested [[NA-24 (Charsadda-II)]] while other seniors leaders, such as [[Ghulam Ahmad Bilour|Ghulam Ahmed Bilour]] and [[Haider Khan Hoti]] contested from [[NA-32 (Peshawar-V)|NA-31 (Peshawar-V)]] and [[NA-22 (Mardan-II)|NA-21 (Mardan-II)]], respectively.<ref>{{Cite web |last=Irfan |first=Muhammad |date=2018-07-24 |title=Sherpao's QWP up against Asfandyar's ANP in Charsadda |url=http://www.samaaenglish.tv/news/1494077 |access-date=2022-08-19 |website=Samaa |language=en}}</ref>
+
+=== Other Political Parties ===
+Other smaller and regional parties also launched their campaigns a well. [[Aftab Ahmad Khan Sherpao|Aftab Ahmed Sherpao]], leader of the [[Qaumi Watan Party]] (QWP), contested from [[NA-23 (Charsadda-I)]].<ref>{{Cite web |last=Irfan |first=Muhammad |date=2018-07-24 |title=Sherpao's QWP up against Asfandyar's ANP in Charsadda |url=http://www.samaaenglish.tv/news/1494077 |access-date=2022-08-19 |website=Samaa |language=en}}</ref> [[Bilawal Bhutto Zardari]], the chairman of the [[Pakistan People's Party|Pakistan People’s Party]] (PPP), contested from [[NA-8 (Malakand Protected Area)|NA-8 (Malakand)]].<ref>{{Cite web |title=Bilawal to contest general elections from Lyari, Larkana, Malakand |url=https://www.thenews.com.pk/latest/326906-bilawal-to-contest-general-elections-from-lyari-larkana-malakand |access-date=2022-08-19 |website=www.thenews.com.pk |language=en}}</ref>
+
+For the first time, political parties started campaigns in the former Tribal Districts. The people living in these districts gave positive response to political workers and National Assembly candidates.<ref>{{Cite web |last=Shinwari |first=Ibrahim |date=2018-05-16 |title=Tirah people showing political maturity |url=https://www.dawn.com/news/1407938 |access-date=2022-08-19 |website=DAWN.COM |language=en}}</ref>
+
+== Results ==
+{{Pie chart
+|caption = '''Vote Share of different parties in the election.'''
+|value1 = 39.34
+|label1 = [[Pakistan Tehreek-e-Insaf|PTI]]
+|color1 = {{party color|Pakistan Tehreek-e-Insaf}}
+|value2 = 18.88
+|label2 = [[Muttahida Majlis-e-Amal|MMA]] 
+|color2 = #528d6b
+|value3 = 10.65
+|label3 = [[Pakistan Muslim League (N)|PML-N]] 
+|color3 = {{party color|Pakistan Muslim League (N)}}
+|value4 = 9.32
+|label4 = [[Awami National Party|ANP]]
+|color4 = #9b2b2b
+|value5 = 7.52
+|label5 = [[Pakistan Peoples Party|PPP]]
+|color5 = {{party color|Pakistan Peoples Party}}
+|value6 = 3.47
+|label6 = Other Parties
+|color6 = Silver
+|value7 = 10.82
+|label7 = [[Independent politician|IND]]
+|color7 = #a6caf0
+}}
+
+{{Pie chart
+|caption = '''Seat Share of different parties in the election.'''
+|value1 = 73.78
+|label1 = [[Pakistan Tehreek-e-Insaf|PTI]]
+|color1 = {{party color|Pakistan Tehreek-e-Insaf}}
+|value2 = 13.11
+|label2 = [[Muttahida Majlis-e-Amal|MMA]] 
+|color2 = #528d6b
+|value3 = 6.55
+|label3 = [[Pakistan Muslim League (N)|PML-N]] 
+|color3 = {{party color|Pakistan Muslim League (N)}}
+|value4 = 1.64
+|label4 = [[Awami National Party|ANP]]
+|color4 = #9b2b2b
+|value5 = 1.64
+|label5 = [[Pakistan Peoples Party|PPP]]
+|color5 = {{party color|Pakistan Peoples Party}}
+|value6 = 3.28
+|label6 = [[Independent politician|IND]]
+|color6 = #a6caf0
+}}
+
+{{Election results
+|seattype1=General|seattype2=Women|seattype3=Total
+|party1=[[Pakistan Tehreek-e-Insaf]]|votes1=3155950|st1t1=37|st2t1=8|st3t1=45
+|party2=[[Muttahida Majlis-e-Amal]]|votes2=1514683|st1t2=7|st2t2=1|st3t2=8
+|party3=[[Pakistan Muslim League (N)]]|votes3=854493|st1t3=3|st2t3=1|st3t3=4
+|party4=[[Awami National Party]]|votes4=747779|st1t4=1|st2t4=0|st3t4=1
+|party5=[[Pakistan Peoples Party]]|votes5=603248|st1t5=1|st2t5=0|st3t5=1
+|party6=Other parties|votes6=278004|st1t6=0|st2t6=0|st3t6=0
+|party7=Independents|votes7=867655|st1t7=2|st2t7=0|st3t7=2
+|invalid=277834
+|electorate=18729510
+|source=Election Pakistani<ref>{{Cite web |title=Election Results - Election Pakistan - Elections in Pakistan |url=https://electionpakistan.com/election-results/ |access-date=2022-08-19 |website=Election Pakistan |language=en-US}}</ref><ref>{{Cite web |last=Carr |first=Adam |title=Election Result |url=http://psephos.adam-carr.net/countries/p/pakistan/pakistan20182.txt |website=psephos Adam-carr Election Archive}}</ref>
+}}
+
+===By constituency===
+{{Static row numbers}}
+{|class="sortable wikitable nowrap mw-datatable static-row-numbers" style=text-align:left
+|-class="wrap static-row-header" style="text-align:center;vertical-align:bottom"
+! rowspan="3" |Division
+! rowspan="3" |Assembly Constituency
+! colspan="5" |Winner
+! colspan="5" |Runner-up
+! colspan="2" rowspan="2" |Margin
+! rowspan="2" |Turnout
+|-
+! rowspan="2" |Candidate
+! colspan="2" rowspan="2" |Party
+! colspan="2" |Votes
+! rowspan="2" |Candidate
+! colspan="2" rowspan="2" |Party
+! colspan="2" |Votes
+|-
+!No.
+!%
+!No.
+!%
+!No.
+!%
+!%
+|-
+| rowspan="10" |[[Malakand Division|Malakand]]
+|[[NA-1 (Chitral)|NA-1 Chitral]]
+|[[Abdul Akbar Chitrali]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|49,035
+|29.65
+|[[Abdul Latif (Pakistani politician)|Abdul Latif]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|38,819
+|43.27
+|10,216
+|6.18
+|61.36
+|-
+|[[NA-2 (Swat-I)|NA-2 Swat-I]]
+|[[Haider Ali Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|61,834
+|37.14
+|[[Amir Muqam]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}} " |
+|[[Pakistan Muslim League (N)|PML-N]]
+|41,366
+|24.84
+|20,468
+|12.29
+|43.48
+|-
+|[[NA-3 (Swat-II)|NA-3 Swat-II]]
+|[[Salim Rehman|Saleem Rehman]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|68,280
+|42.02
+|[[Shehbaz Sharif|'''Shebaz Sharif''']]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML-N]]
+|22,758
+|14.01
+|45,522
+|28.02
+|40.50
+|-
+|[[NA-4 (Swat-III)|NA-4 Swat-III]]
+|[[Murad Saeed]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|71,663
+|44.51
+|Saleem Khan
+| style="color:inherit;background:#9b2b2b" |
+|[[Awami National Party|ANP]]
+|31,209
+|19.39
+|40,454
+|25.13
+|39.36
+|-
+|[[NA-5 (Upper Dir)|NA-5 Upper Dir]]
+|[[Sahibzada Sibghatullah]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|66,654
+|30.71
+|[[Sahabzada Tariq Ullah]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|58,307
+|26.86
+|8,347
+|3.85
+|48.52
+|-
+|[[NA-6 (Lower Dir-I)|NA-6 Lower Dir-I]]
+|[[Mehboob Shah]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|63,717
+|36.54
+|Asad Ullah
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|37,687
+|21.61
+|26,030
+|14.93
+|49.65
+|-
+|[[NA-7 (Lower Dir-II)|NA-7 Lower Dir-II]]
+|[[Muhammad Bashir Khan|Bashir Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|63,071
+|42.81
+|'''[[Siraj-ul-Haq]]'''
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|46,927
+|31.85
+|16,144
+|10.96
+|44.57
+|-
+|[[NA-8 (Malakand Protected Area)|NA-8 Malakand]]
+|[[Junaid Akbar]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|81,788
+|43.59
+|[[Bilawal Bhutto Zardari|'''Bilawal Bhutto''']]
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|44,091
+|23.50
+|37,697
+|20.09
+|48.56
+|-
+|[[NA-9 (Buner)|NA-9 Buner]]
+|[[Sher Akbar Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|58,317
+|31.59
+|Kamran Khan
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML-N]]
+|39,213
+|21.24
+|19,104
+|10.35
+|41.44
+|-
+|[[NA-10 (Shangla)|NA-10 Shangla]]
+|[[Ibadullah Khan|Ibadullah]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML-N]]
+|35,178
+|26.83
+|Sadid-ur-Rehman
+| style="color:inherit;background:#9b2b2b" |
+|[[Awami National Party|ANP]]
+|33,650
+|25.67
+|1,528
+|1.17
+|35.02
+|-
+| rowspan="7" |[[Hazara Division|Hazara]]
+|[[NA-11 (Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan)|NA-11 Kohistan]]
+|[[Afreen Khan]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|16,480
+|25.34
+|Dost Muhammad Shakir
+| style="color:inherit;background:#a6caf0" |
+|[[Independent politician|IND]]
+|14,536
+|22.35
+|1,944
+|2.99
+|42.07
+|-
+|[[NA-12 (Battagram)|NA-12 Battagram]]
+|[[Muhammad Nawaz Khan Allai|Nawaz Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|35,120
+|37.57
+|[[Qari Muhammad Yousuf]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|24,307
+|26.00
+|10,813
+|11.57
+|36.21
+|-
+|[[NA-13 (Mansehra-I)|NA-13 Mansehra-I]]
+|[[Saleh Muhammad Khan|Saleh Muhammad]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|1,08,950
+|41.43
+|[[Shahjahan Yousuf]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML-N]]
+|1,07,114
+|40.74
+|1,836
+|0.70
+|49.90
+|-
+|[[NA-14 (Mansehra-cum-Torghar)|NA-14 Mansehra-cum-Torghar]]
+|[[Muhammad Sajjad Awan|Muhammad Sajjad]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML-N]]
+|75,220
+|35.31
+|[[Zar Gul Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|59,918
+|28.13
+|15,302
+|7.18
+|41.69
+|-
+|[[NA-15 (Abbottabad-I)|NA-15 Abbottabad-I]]
+|[[Murtaza Javed Abbasi]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML-N]]
+|95,348
+|39.32
+|[[Ali Asghar Khan (Pakistani politician)|Ali Asghar Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|82,073
+|33.85
+|13,275
+|5.47
+|50.69
+|-
+|[[NA-16 (Abbottabad-II)|NA-16 Abbottabad-II]]
+|[[Ali Khan Jadoon]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|85,763
+|47.50
+|Mohabat Khan
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML-N]]
+|55,102
+|30.52
+|30,661
+|16.98
+|50.10
+|-
+|[[NA-17 (Haripur)|NA-17 Haripur]]
+|[[Omar Ayub Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|1,73,125
+|50.26
+|[[Babar Nawaz Khan]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML-N]]
+|1,33,158
+|38.66
+|39,967
+|11.60
+|52.38
+|-
+| rowspan="5" |[[Mardan Division|Mardan]]
+|[[NA-18 (Swabi-I)|NA-18 Swabi-I]]
+|[[Asad Qaiser]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|79,428
+|40.47
+|[[Fazal Ali Haqqani]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|34,684
+|17.67
+|44,744
+|22.80
+|43.72
+|-
+|[[NA-19 (Swabi-II)|NA-19 Swabi-II]]
+|[[Usman Khan Tarakai]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|84,489
+|39.58
+|Waris Khan
+| style="color:inherit;background:#9b2b2b" |
+|[[Awami National Party|ANP]]
+|54,080
+|25.33
+|30,409
+|14.24
+|46.05
+|-
+|[[NA-20 (Mardan-I)|NA-20 Mardan-I]]
+|[[Mujahid Ali]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|78,188
+|40.17
+|Gul Nawaz Khan
+| style="color:inherit;background:#9b2b2b" |
+|[[Awami National Party|ANP]]
+|38,741
+|19.91
+|39,447
+|20.27
+|45.20
+|-
+|[[NA-21 (Mardan-II)|NA-21 Mardan-II]]
+|[[Haider Khan Hoti|Haider Hoti]]
+| style="color:inherit;background:#9b2b2b" |
+|[[Awami National Party|ANP]]
+|79,151
+|41.00
+|[[Atif Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|78,999
+|40.92
+|152
+|0.08
+|45.99
+|-
+|[[NA-22 (Mardan-III)|NA-22 Mardan-III]]
+|[[Ali Muhammad Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|58,652
+|29.06
+|[[Muhammad Qasim (Mardan politician)|Maulana Muhammad Qasim]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|56,587
+|28.04
+|2,065
+|1.02
+|51.80
+|-
+| rowspan="9" |[[Peshawar Division|Peshawar]]
+|[[NA-23 (Charsadda-I)|NA-23 Charsadda-I]]
+|[[Malik Anwar Taj|Anwar Taj]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|61,911
+|33.42
+|Zafar Ullah Khan
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|43,541
+|23.50
+|18,370
+|9.92
+|44.38
+|-
+|[[NA-24 (Charsadda-II)|NA-24 Charsadda-II]]
+|[[Fazal Muhammad Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|83,596
+|39.72
+|[[Asfandyar Wali Khan|'''Asfandyar Wali''']]
+| style="color:inherit;background:#9b2b2b" |
+|[[Awami National Party|ANP]]
+|59,809
+|28.42
+|23,787
+|11.30
+|45.41
+|-
+|[[NA-25 (Nowshera-I)|NA-25 Nowshera-I]]
+|[[Pervez Khattak|Pervaiz Khattak]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|82,208
+|44.42
+|Khan Pervaiz
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|35,661
+|19.27
+|46,547
+|25.15
+|48.83
+|-
+|[[NA-26 (Nowshera-II)|NA-26 Nowshera-II]]
+|[[Imran Khattak]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|90,298
+|47.94
+|Jamal Khan Khattak
+| style="color:inherit;background:#9b2b2b" |
+|[[Awami National Party|ANP]]
+|47,124
+|25.02
+|43,174
+|22.92
+|49.92
+|-
+|[[NA-27 (Peshawar-I)|NA-27 Peshawar-I]]
+|[[Noor Alam Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|71,242
+|46.04
+|[[Haji Ghulam Ali]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|39,358
+|25.43
+|31,884
+|20.60
+|45.87
+|-
+|[[NA-28 (Peshawar-II)|NA-28 Peshawar-II]]
+|[[Arbab Amir Ayub]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|74,525
+|49.44
+|Sabir Hussain Awan
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|27,395
+|18.17
+|47,130
+|31.26
+|44.79
+|-
+|[[NA-29 (Peshawar-III)|NA-29 Peshawar-III]]
+|[[Nasir Khan Musazai|Nasir Khan Mosazai]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|49,779
+|38.21
+|Naeem Jan
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|29,415
+|22.58
+|20,364
+|15.63
+|40.67
+|-
+|[[NA-30 (Peshawar-IV)|NA-30 Peshawar-IV]]
+|[[Sher Ali Arbab]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|73,885
+|58.75
+|Arbab Najeebullah Khan
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|18,197
+|14.47
+|55,688
+|44.28
+|40.72
+|-
+|[[NA-31 (Peshawar-V)|NA-31 Peshawar-V]]
+|[[Shokat Ali (politician)|Shaukat Ali]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|87,975
+|53.37
+|[[Ghulam Ahmad Bilour|Ghulam Ahmed Bilour]]
+| style="color:inherit;background:#9b2b2b" |
+|[[Awami National Party|ANP]]
+|42,526
+|25.80
+|45,449
+|27.57
+|42.24
+|-
+| rowspan="3" |[[Kohat Division|Kohat]]
+|[[NA-32 (Kohat)|NA-32 Kohat]]
+|[[Shehryar Khan Afridi|Shehryar Afridi]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|82,952
+|41.73
+|Gohar Muhamad Khan Bangash
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|47,825
+|24.06
+|35,127
+|17.67
+|39.23
+|-
+|[[NA-33 (Hangu)|NA-33 Hangu]]
+|[[Khayal Zaman Orakzai|Khial Zaman]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|28,882
+|35.30
+|Atiq ur Rehman
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|28,154
+|34.41
+|728
+|0.89
+|29.65
+|-
+|[[NA-34 (Karak)|NA-34 Karak]]
+|[[Shahid Ahmed Khattak]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|77,270
+|38.37
+|Mir Zakim Khan
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|28,548
+|14.18
+|48,722
+|24.20
+|49.79
+|-
+| rowspan="2" |[[Bannu Division|Bannu]]
+|[[NA-35 (Bannu)|NA-35 Bannu]]
+|'''[[Imran Khan]]'''
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|1,13,843
+|46.21
+|[[Akram Khan Durrani|Akram Durrani]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|1,06,842
+|43.37
+|7,001
+|2.84
+|42.56
+|-
+|[[NA-36 (Lakki Marwat)|NA-36 Lakki Marwat]]
+|[[Mohammad Anwar Khan (Lakki Marwat politician)|Muhammad Anwar]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|91,396
+|43.34
+|Ishfaq Ahmed Khan
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|81,859
+|38.82
+|9,537
+|4.52
+|50.06
+|-
+| rowspan="3" |[[Dera Ismail Khan Division|D I Khan]]
+|[[NA-37 (Tank)|NA-37 Tank]]
+|[[Asad Mehmood]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|28,563
+|35.62
+|Habib Ullah Khan
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|16,659
+|20.77
+|11,904
+|14.84
+|44.34
+|-
+|[[NA-38 (Dera Ismail Khan-I)|NA-38 D I Khan-I]]
+|[[Ali Amin Gandapur]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|81,032
+|37.41
+|[[Maulana Diesel|'''Fazal-ur-Rehman''']]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|45,796
+|21.15
+|35,236
+|16.27
+|55.31
+|-
+|[[NA-39 (Dera Ismail Khan-II)|NA-39 D I Khan-II]]
+|[[Muhammad Yaqoob Sheikh|Muhammad Yaqub Sheikh]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|79,672
+|47.73
+|[[Maulana Diesel|'''Fazal-ur-Rehman''']]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|52,327
+|31.35
+|27,345
+|16.37
+|50.83
+|-
+| rowspan="12" |[[Federally Administered Tribal Areas|Former]]
+[[Federally Administered Tribal Areas|FATA]]
+|[[NA-40 (Bajaur-I)|NA-40 Bajaur-I]]
+|[[Gul Dad Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|34,683
+|32.97
+|Sardar Khan
+| style="color:inherit;background:#a6caf0" |
+|[[Independent politician|IND]]
+|18,025
+|17.13
+|16,658
+|15.83
+|41.16
+|-
+|[[NA-41 (Bajaur-II)|NA-41 Bajaur-II]]
+|[[Gul Zafar Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|22,767
+|25.03
+|Qari Abdul Majeed
+| style="color:inherit;background:#a6caf0" |
+|[[Independent politician|IND]]
+|14,960
+|16.45
+|7,807
+|8.58
+|38.35
+|-
+|[[NA-42 (Mohmand)|NA-42 Mohmand]]
+|[[Sajid Khan Mohmand|Sajid Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|22,742
+|24.45
+|[[Bilal Rehman]]
+| style="color:inherit;background:#a6caf0" |
+|[[Independent politician|IND]]
+|21,106
+|22.69
+|1,636
+|1.76
+|36.11
+|-
+|[[NA-43 (Khyber-I)|NA-43 Khyber-I]]
+|[[Noor-ul-Haq Qadri]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|33,871
+|38.98
+|[[Shahjee Gul Afridi]]
+| style="color:inherit;background:#a6caf0" |
+|[[Independent politician|IND]]
+|30,428
+|35.02
+|3,443
+|3.96
+|38.34
+|-
+|[[NA-44 (Khyber-II)|NA-44 Khyber-II]] 
+|[[Mohammed Iqbal Khan|Muhammad Iqbal Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|12,580
+|18.61
+|[[Hameed Ullah Jan Afridi|Hameed Ullah Jan]]
+| style="color:inherit;background:#a6caf0" |
+|[[Independent politician|IND]]
+|9,184
+|13.58
+|3,396
+|5.02
+|25.49
+|-
+|[[NA-45 (Kurram-I)|NA-45 Kurram-I]] 
+|[[Munir Khan Orakzai|Munir Orakzai]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|16,255
+|28.03
+|Said Jamal
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|13,495
+|23.27
+|2,760
+|4.76
+|35.07
+|-
+|[[NA-46 (Kurram-II)|NA-46 Kurram-II]]
+|[[Sajid Hussain Turi]]
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|21,506
+|28.76
+|Syed Iqbal Manan
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|17,004
+|22.74
+|4,502
+|6.02
+|43.35
+|-
+|[[NA-47 (Orakzai)|NA-47 Orakzai]]
+|[[Jawad Hussain (politician)|Jawad Hussain]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|11,523
+|20.55
+|Qasim Gul
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|6,988
+|12.46
+|4,535
+|8.09
+|33.53
+|-
+|[[NA-48 (North Waziristan)|NA-48 North Waziristan]]
+|[[Mohsin Dawar]]
+| style="color:inherit;background:#a6caf0" |
+|[[Independent politician|IND]]
+|16,526
+|25.80
+|[[Misbahuddin|Misbah Uddin]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|15,363
+|23.98
+|1,163
+|1.82
+|23.36
+|-
+|[[NA-49 (South Waziristan-I)|NA-49 South Waziristan-I]]
+|[[Muhammad Jamal ud Din|Muhammad Jamal Ud din]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|7,778
+|20.93
+|Dost Muhammad Khan
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|6,591
+|17.74
+|1,187
+|3.19
+|20.84
+|-
+|[[NA-50 (South Waziristan-II)|NA-50 South Waziristan-II]]
+|[[Ali Wazir]]
+| style="color:inherit;background:#a6caf0" |
+|[[Independent politician|IND]]
+|23.589
+|48.85
+|Tariq Gilani
+| style="color:inherit;background:#a6caf0" |
+|[[Independent politician|IND]]
+|8,254
+|17.09
+|15,335
+|31.76
+|33.10
+|-
+|[[NA-51 (Tribal Area-XII)|NA-51 Frontier Regions]]
+|[[Mufti Abdul Shakoor|Abdul Shakor]]
+| style="color:inherit;background:#528d6b" |
+|[[Muttahida Majlis-e-Amal|MMA]]
+|21,962
+|31.26
+|[[Qaiser Jamal]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|18,754
+|26.70
+|3,208
+|4.57
+|42.16
+|}
+
+=== Notable Losses ===
+Results from [[Khyber Pakhtunkhwa]] surprised the country as many Party Leaders and famous politicians lost by huge margin.
+
+[[Maulana Diesel|'''Fazal-ur-Rehman''']] Leader of '''[[Jamiat Ulema-e-Islam (F)|Jamiat Ulema-e-Islam F]]''' and President of '''[[Muttahida Majlis-e-Amal]]''' lost from both [[NA-38 (Dera Ismail Khan-I)|'''NA-38''']] and '''[[NA-39 (Dera Ismail Khan-II)|NA-39]] [[Dera Ismail Khan District|Dera Ismail Khan]]''' by 35,236 and 27,345 votes by '''[[Pakistan Tehreek-e-Insaf]]''' Candidates.<ref>{{Cite web |title=Elections 2018: Political bigwigs face major upsets |url=https://dunyanews.tv/en/Pakistan/449736-Elections-2018-Prominent-Leaders-Face-Shock-Defeats |access-date=2022-08-19 |website=Dunya News |language=en}}</ref>
+
+'''[[Shehbaz Sharif]]''' Leader of [[Pakistan Muslim League (N)|'''Pakistan Muslim League N''']] lost from [[NA-3 (Swat-II)|'''NA-3 Swat''']] by 45,522 votes by '''[[Pakistan Tehreek-e-Insaf]]''' candidate.<ref>{{Cite web |title=Shehbaz Sharif loses three of four NA seats nationwide |url=https://www.geo.tv/latest/205031-shehbaz-sharif-loses-three-na-seats |access-date=2022-08-19 |website=www.geo.tv |language=en}}</ref>
+
+'''[[Bilawal Bhutto Zardari]]''' Leader of '''[[Pakistan People's Party]]''' lost from [[NA-8 (Malakand Protected Area)|'''NA-8 Malakand''']] by 37,697 votes by  '''[[Pakistan Tehreek-e-Insaf]]''' candidate.<ref>{{Cite web |title=Bilawal Bhutto Zardari manages to win only one of three NA seats |url=https://www.geo.tv/latest/205043-bilawal-bhutto-zardari-manages-to-win-only-one-of-three-na-seats |access-date=2022-08-19 |website=www.geo.tv |language=en}}</ref>
+
+'''[[Asfandyar Wali Khan]]''' Leader of '''[[Awami National Party]]''' and Grandson of [[Abdul Ghaffar Khan]] lost from NA-24 Charsadda by 23,787 votes by '''[[Pakistan Tehreek-e-Insaf]]''' candidate.
+
+[[Ghulam Ahmad Bilour|'''Ghulam Ahmed Bilour''']] another prominent Leader of '''[[Awami National Party]]''' lost from [[NA-31 (Peshawar-V)|'''NA-31 Peshawar''']] by 45,449 votes by '''[[Pakistan Tehreek-e-Insaf]]''' candidate.<ref>{{Cite web |title=Most ANP leaders lose election in KP |url=https://www.thenews.com.pk/print/346896-most-anp-leaders-lose-election-in-kp |access-date=2022-08-19 |website=www.thenews.com.pk |language=en}}</ref>
+
+[[Siraj-ul-Haq|'''Siraj ul Haq''']] Leader of [[Jamaat-e-Islami Pakistan|'''Jamat-e-Islami''']] and deputy Leader of '''[[Muttahida Majlis-e-Amal]]''' lost from the strong hold of [[NA-7 (Lower Dir-II)|'''NA-7 Lower Dir''']] by 16,114 votes by [[Pakistan Tehreek-e-Insaf|'''Pakistan tehreek-e-Insaf''']] Candidate.<ref>{{Cite web |title=PTI man who defeated JI chief Sirajul Haq |url=https://www.thenews.com.pk/print/348495-the-man-who-defeated-ji-chief-sirajul-haq |access-date=2022-08-19 |website=www.thenews.com.pk |language=en}}</ref>
+
+'''[[Amir Muqam]]''' President of [[Pakistan Muslim League (N)|'''Pakistan Muslim League N''']] Khyber Pakhtunkhwa Chapter lost from both [[NA-2 (Swat-I)|'''NA-2 Swat''']] and '''[[NA-29 (Peshawar-III)|NA-29 Peshawar]]''' by 20,468 votes and stood 4th in '''[[NA-29 (Peshawar-III)|NA-29]] [[Peshawar]]''' by '''[[Pakistan Tehreek-e-Insaf]]''' Candidates.<ref>{{Cite web |title=Major setbacks in 2018 General Election |url=https://www.geo.tv/latest/204970-major-set-backs-in-2018-general-election |access-date=2022-08-19 |website=www.geo.tv |language=en}}</ref>
+
+'''[[Aftab Ahmad Khan Sherpao|Aftab Sherpao]]''' Leader of '''[[Qaumi Watan Party]]''' lost from '''[[NA-23 (Charsadda-I)|NA-23 Charsadda]]''' by '''[[Pakistan Tehreek-e-Insaf]]''' Candidate and stood on 3rd Position.<ref>{{Cite web |title=NA-23 Results (final) for Charsadda-I - Anwar Taj of PTI leads... |url=https://www.thenews.com.pk/latest/347022-na-23-charsadda-i-result-is-announced |access-date=2022-08-19 |website=www.thenews.com.pk |language=en}}</ref>
+
+'''[[Atif Khan]]''' Provincial Minister of '''[[Government of Khyber Pakhtunkhwa|Khyber Pakhtunkhwa]]''' and one of the leaders of '''[[Pakistan Tehreek-e-Insaf]]''' lost from NA-21 Mardan by '''[[Awami National Party]]''' Candidate and former '''[[Chief Minister of Khyber Pakhtunkhwa|Chief Minister]]''' '''[[Haider Khan Hoti|Haider Hoti]]''' by just 152 votes.<ref>{{Cite web |title=Amir Haider Khan Hoti Of ANP Wins NA-21 Election |url=https://www.urdupoint.com/en/pakistan/amir-haider-khan-hoti-of-anp-wins-na-21-elect-399227.html |access-date=2022-08-19 |website=UrduPoint |language=en}}</ref>
+
+'''[[Akram Khan Durrani]]''' former '''[[Chief Minister of Khyber Pakhtunkhwa|Chief Minister]] of [[Khyber Pakhtunkhwa]]''' and one of the leaders of '''[[Muttahida Majlis-e-Amal]]''' lost from '''[[NA-35 (Bannu)|NA-35 Bannu]]''' by 7001 votes by '''[[Pakistan Tehreek-e-Insaf]]''' Leader '''[[Imran Khan]]'''.<ref>{{Cite web |last=Hussainy |first=Faizanullah |date=2018-10-08 |title=NA-35 Bannu by-election 2018 candidates list, result expectation |url=https://enews.hamariweb.com/pakistan/na-35-bannu-by-election-2018-candidates-list-result-expectation/ |access-date=2022-08-19 |website=Hamariweb.com News |language=en-US}}</ref>
+
+== References ==
+<references />{{Pakistani general election, 2018}}{{Khyber Pakhtunkhwa elections}}
+
+[[Category:2018 Pakistani general election|Khyber Pakhtunkhwa]]
+[[Category:Pakistani general elections in Khyber Pakhtunkhwa]]
+[[Category:2018 in Khyber Pakhtunkhwa]]
+[[Category:July 2018 in Pakistan]]

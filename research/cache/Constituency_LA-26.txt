@@ -1,0 +1,99 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-29 Muzaffarabad-III
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Peoples Party]]
+| member = [[Mukhtar Ahmad Khan Abbasi]]
+| image = LA-29 Muzaffarabad-III.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Muzaffarabad District]]
+| elects_howmany = 
+| electorate = 63,594
+| previous = LA-29 Muzaffarabad-III
+| next = 
+}}
+'''LA-29 Muzaffarabad-III''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Mukhtar Ahmad Khan Abbasi]] of the [[Pakistan Peoples Party]] (PPP). It covers the area of [[Muzaffarabad]] city in [[Muzaffarabad District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-26.html|title=LA 26 Muzaffarabad city Muzaffarabad AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-26 Muzafarabad-III<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Iftikhar Gilani]]
+|votes      = 20,506
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Khawaja Farooq Ahmed|votes=12,090|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Muhammad Hanif Awan|votes=4,103|percentage=|change=}}
+{{Election box candidate
+|party      = KTI
+|candidate  = Lutfur Rehman Nayyar
+|votes      = 323
+|percentage = 
+|change     = 
+}}
+{{Election box candidate 
+|party      = KNP
+|candidate  = Mir Afzal Sulhiria
+|votes      = 212
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Rafiq Khan|votes=139|percentage=|change=}}
+{{Election box candidate with party link|party=Jammu Kashmir Peoples Party|candidate=Muhammad Tasleem|votes=103|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Israr Ahmad Awan|votes=59|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Abdul Qayyum Mughal|votes=35|percentage=|change=}}
+{{Election box candidate
+|party      = Aam Admi Party
+|candidate  = Sardar Zahid Musadiq
+|votes      = 33
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=All Pakistan Muslim League|candidate=Syed Ejaz Ul Hassan Bukhari|votes=27|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mazhar Ullah Chaudhary|votes=23|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mushtaq Ahmad Rathore|votes=19|percentage=|change=}}
+{{Election box candidate with party link|party=Majlis Wahdat-e-Muslimeen|candidate=Syed Arsalan Aftab Shah|votes=11|percentage=|change=}}
+{{Election box turnout|votes=37,683|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-29 Muzafarabad-III}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = Khawaja Farooq Ahmed
+|votes      = 13,337
+|percentage =30.83 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Iftikhar Gilani]]|votes=10,557|percentage=24.40|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Mukhtar Khan|votes=10,323|percentage=23.86|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Sardar Mubarak Haider|votes=6,436|percentage=14.88|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (twenty-two candidates)
+|votes      = 2,610
+|percentage =6.03 
+|change     = 
+}}
+{{Election box turnout|votes=43,263|percentage=68.03|change=}}
+{{Election box majority|votes=2,780|percentage=6.43|change=}}{{Election box registered electors|reg. electors=63,594}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}{{Election box end}}
+
+== References ==
+<references />
+
+[[Category:Muzaffarabad District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}

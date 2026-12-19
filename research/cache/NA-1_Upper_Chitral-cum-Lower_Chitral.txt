@@ -1,0 +1,386 @@
+{{Short description|Constituency for the National Assembly of Pakistan}}
+{{Infobox constituency
+|type=
+|name=NA-1 Upper Chitral-cum-Lower Chitral<br />{{nobold|{{lang|ur|{{Nastaliq|این اے-۱ چترال بالا-بمع-چترال زیریں}}}}}}
+|year=
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|member=Vacant
+|party=
+|image=NA-1 Chitral Upper-cum-Chitral Lower (2024).svg
+|map1=
+|map2=
+|map3=
+|district=[[Upper Chitral District|Upper Chitral]]<br />[[Lower Chitral District|Lower Chitral]]
+|region_label=Province
+|region=[[Khyber Pakhtunkhwa]]
+|elects_howmany=
+|electorate=313,550<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous= NA-1 Chitral
+|next=
+}}
+
+'''NA-1 Upper Chitral-cum-Lower Chitral''' ({{langx|ur|{{Nastaliq|این اے-۱ چترال بالا-بمع-چترال زیریں}}}}) is a constituency for the [[National Assembly of Pakistan]], covering the entire districts of [[Upper Chitral District|Upper]] and [[Lower Chitral District|Lower Chitral]].
+
+==Historical composition==
+Previously, it was recognized as NW-15 [[Chitral District|Chitral]] from 1970 to 1977 and NA-24 Chitral from 1977 to 1997. In 2002, it was redefined as NA-32 Chitral. Following the 2018 delimitation, the constituency's name was altered to NA-1 Chitral.<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=2022-11-26 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Members of Parliament==
+
+===1977–2002: NA-24 Chitral===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[1977 Pakistani general election|1977]] ||Muhammad Wali Khan
+|[[Pakistan People's Party]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] 
+|[[Shahzada Mohiuddin]]
+|[[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|Pakistan People's Party}}" |
+|| [[1988 Pakistani general election|1988]] || [[Nusrat Bhutto]]
+|[[Pakistan People's Party]]
+|-
+|style="background-color: {{party color|Islami Jamhoori Ittehad}}" |
+|| [[1990 Pakistani general election|1990]] || [[Shahzada Mohiuddin]]
+|[[Islami Jamhuri Ittihad]]
+|-
+|style="background-color: {{party color|Jamaat-e-Islami Pakistan}}" |
+|| [[1993 Pakistani general election|1993]] || Molana Abdur Raheem
+|[[Jamaat-e-Islami Pakistan|Pakistan Islamic Front]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+| [[1997 Pakistani general election|1997]] || [[Shahzada Mohiuddin]]
+|[[Pakistan Muslim League (N)]]
+|}
+
+===2002–2018: NA-32 Chitral===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Muttahida Majlis-e-Amal}}" |
+|| [[2002 Pakistani general election|2002]] || [[Abdul Akbar Chitrali]]
+| [[Muttahida Majlis-e-Amal]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (Q)}}" |
+|| [[2008 Pakistani general election|2008]] || [[Shahzada Mohiuddin]]
+| [[Pakistan Muslim League (Q)]]
+|-
+|style="background-color: {{party color|All Pakistan Muslim League}}" |
+|| [[2013 Pakistani general election|2013]] || [[Shahzada Iftikhar Uddin]]
+| [[All Pakistan Muslim League]]
+|}
+
+===2018: NA-1 Chitral===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Muttahida Majlis-e-Amal}}" |
+|| [[2018 Pakistani general election|2018]] || [[Abdul Akbar Chitrali]]
+| [[Muttahida Majlis-e-Amal]]
+|}
+
+===2024-2025: NA-1 Upper Chitral-cum-Lower Chitral===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2024 Pakistani general election|2024]] || [[Abdul Latif (Pakistani politician)|Abdul Latif]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+== Election 2024 ==
+{{further|2024 Pakistani general election}}
+In the general elections held on 8 February 2024, PTI-backed Independent candidate [[Abdul Latif (Pakistani politician)|Abdul Latif]] won the seat by getting 61,834 votes. He later joined [[Sunni Ittehad Council|SIC]] as per party policy.<ref>{{cite web
+ |url= https://www.electionpakistani.com/ge2024/NA-1.htm
+ |title= NA-1 Chitral Election 2024 Full Result
+ |publisher= Election Pakistani
+ |access-date=4 March 2024
+}}</ref><ref>{{cite web | url=https://chitraltoday.net/2024/02/08/election-results-2024-in-chitral/ | title=PTI-backed candidates make clean sweep in Chitral | date=8 February 2024 }}</ref><ref>{{Cite web |title=NA-1 Election Result 2024 Chitral Upper-cum- Lower, Candidates List |url=https://www.geo.tv/election/NA-1 |access-date=2024-10-16 |website=www.geo.tv |language=en}}</ref><ref>{{Cite web |title=NA-12 Election Result 2024 Kohistan-cum-Kolai Palas, Candidates List |url=https://www.geo.tv/election/NA-12 |access-date=2025-03-18 |website=www.geo.tv |language=en}}</ref>
+
+{{Election box begin|title=[[2024 Pakistani general election|General election 2024]]: NA-1 Upper Chitral-cum-Lower Chitral}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Abdul Latif (Pakistani politician)|Abdul Latif]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}|votes=61,834|percentage=38.16|change={{increase}}14.75}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=[[Muhammad Talha Mahmood]]|votes=42,987|percentage=26.53|change=N/A}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Fazali Rabbi|votes=23,723|percentage=14.64|change={{decrease}}5.22}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Shahzada Iftikhar Uddin]]|votes=20,007|percentage=12.35|change={{decrease}}0.44}}
+{{Election box candidate with party link|party=Jamaat-e-Islami Pakistan|candidate=[[Abdul Akbar Chitrali]]|votes=9,253|percentage=5.71|change=N/A}}
+{{Election box candidate with party link|party=Awami National Party|candidate=Khadija Bibi|votes=2,411|percentage=1.49|change={{increase}}1.49}}
+{{Election box candidate|party=Others|candidate=Others (four candidates)|votes=1,838|percentage=1.13|change=}}
+{{Election box valid no change
+  |votes = 1,62,053
+  |percentage =97.15
+}}
+{{Election box rejected
+|votes = 4,755
+|percentage = 2.85
+|change     =
+}}
+{{Election box turnout|votes=1,66,808|percentage=53.19|change={{decrease}}7.78}}
+{{Election box majority|votes=18,847|percentage=11.63|change=}}
+{{Election box registered electors
+|reg. electors  = 3,13,550
+}}
+{{Election box gain with party link no swing
+|winner   = Pakistan Tehreek-e-Insaf
+|loser      = Jamiat Ulema-e-Islam (F)
+}}
+{{Election box end}}
+
+== Election 2018 ==
+{{further|2018 Pakistani general election}}
+General elections were held on 25 July 2018.
+
+;Contest overview
+Shahzada Iftikhar Uddin previously ran twice from this constituency, first in 2002 on Pakistan Muslim League (Q) ticket and then in 2013 on All Pakistan Muslim League ticket. He was runner up in 2002 and winner in 2013. He ran on Pakistan Muslim League (N) ticket in 2018 and lost. Former dictator and president of Pakistan, [[Pervez Musharraf]] initially expressed intention to run from this constituency being head of All Pakistan Muslim League but he resigned as APML head thus [[Mohammad Amjad]], his replacement ran from this constituency from APML.<ref>{{cite web|url=https://pakobserver.net/pervez-musharraf-to-contest-elections-from-na-1-chitral/|title=Pervez Musharraf to contest elections from NA-1 Chitral – Daily Pakistan Observer -Daily Pakistan Observer –|website=pakobserver.net|access-date=8 August 2018|archive-url=https://web.archive.org/web/20180705180525/https://pakobserver.net/pervez-musharraf-to-contest-elections-from-na-1-chitral/|archive-date=5 July 2018|url-status=dead}}</ref><ref>{{cite web|url=https://www.tribune.com.pk/story/1739914/1-musharraf-resigns-apml-chairman/|title=Pervez Musharraf resigns as APML chairman – The Express Tribune|date=22 June 2018|website=tribune.com.pk|access-date=8 August 2018}}</ref> [[Saleem Khan (politician)|Saleem Khan]] of Pakistan Peoples Party Parliamentarians had been a member of [[Khyber Pakhtunkhwa Assembly]] from 2008 to 2018 but he ran for National Assembly from this constituency in 2018.
+
+;Results
+{{Election box begin|title=[[2018 Pakistani general election|General election 2018]]: NA-1 Chitral<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-1&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=8 August 2018}}{{Dead link|date=July 2025 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>}}
+{{Election box winning candidate with party link|party=Muttahida Majlis-e-Amal|candidate=[[Abdul Akbar Chitrali]]|votes=48,616|percentage=29.58|change={{increase}}0.41<sup>†</sup>}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Abdul Latif (Pakistani politician)|Abdul Latif]]|votes=38,481|percentage=23.41|change={{increase}}4.06}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=[[Saleem Khan (politician)|Saleem Khan]]|votes=32,635|percentage=19.86|change={{increase}}3.95}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Shahzada Iftikhar Uddin]]|votes=21,016|percentage=12.79|change={{increase}}10.82}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (seven candidates)
+|votes      = 18,177
+|percentage = 11.06
+|change     = 
+}}
+{{Election box turnout|votes=164,355|percentage=60.97|change={{decrease}}2.69}}
+{{Election box rejected
+|votes = 5,430
+|percentage = 3.30
+|change     =
+}}
+{{Election box majority|votes=10,135|percentage=6.17|change=}}
+{{Election box registered electors
+|reg. electors  = 269,579
+}}
+{{Election box gain with party link no swing
+|winner     = Muttahida Majlis-e-Amal
+|loser      = All Pakistan Muslim League
+}}
+{{Election box end}}
+<sup>†</sup><small>''JI and JUI-F contested as part of MMA''</small>
+
+==Election 2013==
+{{further|Pakistani general election, 2013}}
+General Elections were held on 11 May 2013. [[Shahzada Iftikhar Uddin]] won this seat with 29,772 votes.
+{{Election box begin no change|title=[[2013 Pakistani general election|General Election 2013]]: NA-32 Chitral<ref>{{cite web|title=Election Commission of Pakistan: List of Elections with their Bye Elections|url=http://www.ecp.gov.pk/AllResults.aspx}}</ref>}}{{Election box winning candidate with party link no change
+   |party      = All Pakistan Muslim League
+   |candidate  = [[Shahzada Iftikhar Uddin]]
+   |votes      = 29,772
+   |percentage = 23.83
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Tehreek-e-Insaf
+   |candidate  = [[Abdul Latif (Pakistani politician)|Abdul Latif]]
+   |votes      = 24,182
+   |percentage = 19.35
+ }}
+{{Election box candidate with party link no change
+   |party      = Jamaat-e-Islami
+   |candidate  = [[Abdul Akbar Chitrali]]
+   |votes      = 20,520
+   |percentage = 16.42
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Peoples Party
+   |candidate  = Muhammad Hakeem Khan
+   |votes      = 19,877
+   |percentage = 15.91
+ }}
+{{Election box candidate with party link no change
+   |party      = Jamiat Ulema-e-Islam (F)
+   |candidate  = [[Hidayat ur Rehman]]
+   |votes      = 15,928
+   |percentage = 12.75
+ }}
+{{Election box candidate with party link no change
+   |party      = Awami National Party
+   |candidate  = Syed Muzafar Ali Shah Jahan
+   |votes      = 6,728
+   |percentage = 5.38
+ }}
+{{Election box candidate no change
+   |party      = TPAP
+   |candidate  = Irshad Alam Khan
+   |votes      = 3,948
+   |percentage = 3.16
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Muslim League (N)
+   |candidate  = Muhammad Younas
+   |votes      = 2,463
+   |percentage = 1.97
+ }}
+{{Election box candidate with party link no change
+   |party      = Independent (politician)
+   |candidate  = Muhammad Yahya
+   |votes      = 941
+   |percentage = 0.75
+ }}
+{{Election box candidate with party link no change
+   |party      = Independent (politician)
+   |candidate  = Asma Mehmood
+   |votes      = 587
+   |percentage = 0.47
+ }}
+{{Election box candidate with party link no change
+   |party      = Independent (politician)
+   |candidate  = Kamal Abdul Jamil
+   |votes      = 0
+   |percentage = 0.00
+ }}
+{{Election box valid no change
+  |votes = 124,946
+  |percentage =95.00
+}}
+{{Election box rejected no change
+  |votes= 6,574
+  |percentage=5.00
+}}
+{{Election box turnout no change
+  |votes      = 131,520
+  |percentage = 63.66
+}}
+{{Election box majority no change
+  |votes      = 5,590
+  |percentage = 4.48
+}}
+{{Election box gain with party link no swing
+  |winner     = All Pakistan Muslim League
+  |loser      = Pakistan Muslim League (Q)
+}}
+{{Election box end}}
+
+==Election 2008==
+{{further|Pakistani general election, 2008}}
+General Elections were held on 18 February 2008. [[Shahzada Mohiuddin]] won this seat with 33,278 votes.
+{{Election box begin no change|title=[[2008 Pakistani general election|General Election 2008]]: NA-32 Chitral<ref>{{cite web|title=Election Commission of Pakistan: List of Elections with their Bye-Elections|url=http://www.ecp.gov.pk/AllResults.aspx}}</ref>}}
+{{Election box winning candidate with party link no change
+   |party      =Pakistan Muslim League (Q)
+   |candidate  = [[Shahzada Mohiuddin]]
+   |votes      = 33,278
+   |percentage = 38.53
+ }}
+{{Election box candidate with party link no change
+   |party      = Independent (politician)
+   |candidate  = Sardar Muhammad Khan
+   |votes      = 31,120
+   |percentage = 36.03
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Peoples Party
+   |candidate  = Ghulam Muhyuddin
+   |votes      = 18,516
+   |percentage = 21.44
+ }}
+{{Election box candidate with party link no change
+   |party      = Muttahida Majlis-e-Amal
+   |candidate  = Molvi Muhammad Jehangir Khan
+   |votes      = 2,759
+   |percentage = 3.19
+}}
+{{Election box candidate with party link no change
+   |party      = Independent (politician)
+   |candidate  = Nadir Khawaja
+   |votes      = 695
+   |percentage = 0.80
+}}
+{{Election box valid no change
+  |votes = 86,368
+  |percentage =96.42
+}}
+{{Election box rejected no change
+  |votes = 3,208
+  |percentage =3.58
+}}
+{{Election box turnout no change
+  |votes      = 89,576
+  |percentage = 45.46
+}}
+{{Election box majority no change
+  |votes      = 2,158
+  |percentage = 2.50
+}}
+{{Election box gain with party link no swing
+  |winner     = Pakistan Muslim League (Q)
+  |loser      = Muttahida Majlis-e-Amal
+}}
+{{Election box end}}
+
+==Election 2002==
+{{further|Pakistani general election, 2002}}
+General Elections were held on 10 October 2002. Abdul Akbar Khan won this seat with 36,130 votes.<ref>{{cite web |url=https://electionpakistani.com/ge2002/NA-32.htm |title=NA-32 Chitral Detail Election Result 2002 | website=Election Pakistani |access-date=30 June 2021}}</ref>
+{{Election box begin no change |title=[[2002 Pakistani general election|General Election 2002]]: NA-32 Chitral<ref>{{cite web|title=Constituency-Wise Detailed Results|url=http://www.ecp.gov.pk/Documents/General%20Election%202002/National.pdf}}</ref>}}
+{{Election box winning candidate with party link no change
+   |party      = Muttahida Majlis-e-Amal
+   |candidate  = [[Abdul Akbar Chitrali]]
+   |votes      = 36,130
+   |percentage = 44.38
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Muslim League (Q)
+   |candidate  = [[Shahzada Iftikhar Uddin]]
+   |votes      = 23,907
+   |percentage = 29.37
+ }}
+{{Election box candidate with party link no change
+   |party      =Pakistan Peoples Party
+   |candidate  = Sardar Ali S. Aman
+   |votes      = 20,862
+   |percentage = 25.62
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Tehreek-e-Insaf
+   |candidate  = [[Abdul Latif (Pakistani politician)|Abdul Latif]]
+   |votes      = 516
+   |percentage = 0.63
+ }}
+{{Election box valid no change
+  |votes = 81,415
+  |percentage=96.94
+}}
+{{Election box rejected no change
+  |votes= 2,572
+  |percentage=3.06
+}}
+{{Election box turnout no change
+  |votes      = 83,987
+  |percentage = 49.13
+}}
+{{Election box majority no change
+  |votes      = 12,223
+  |percentage = 15.01
+}}
+{{Election box gain with party link no swing
+  |winner     = Muttahida Majlis-e-Amal
+  |loser      = Independent (politician)
+}}
+{{Election box end}}
+
+==See also==
+*[[NA-266 Killa Abdullah-cum-Chaman]]
+*[[NA-2 Swat-I]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+*[https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|1]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|1]]

@@ -1,0 +1,96 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-28 Muzaffarabad-II
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Syed Bazil Ali Naqvi]]
+| image = LA-28 Muzaffarabad-II.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Muzaffarabad District]]
+| elects_howmany = 
+| electorate = 81,511
+| previous = LA-25 Muzaffarabad-II
+| next = 
+}}
+'''LA-28 Muzaffarabad-II''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Syed Bazil Ali Naqvi]] of the [[Pakistan People's Party]] (PPP). It covers the area of Pattika in [[Muzaffarabad District]] of [[Azad Kashmir]], [[Pakistan]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-25.html|title=LA 25 Lachrat Muzaffarabad AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-25 Muzaffarabad-II<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Chaudhary Shahzad Mehmood
+|votes      = 23,432
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=[[Syed Bazil Ali Naqvi]]|votes=13,171|percentage=|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Syed Murtaza Gillani|votes=8,363|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Javid|votes=320|percentage=|change=}}
+{{Election box candidate with party link|party=Muttahida Qaumi Movement – Pakistan|candidate=Shahid Ahmad|votes=82|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sajid Khan|votes=53|percentage=|change=}}
+{{Election box candidate
+|party      = National Labour Council
+|candidate  = Din Muhammad Shah
+|votes      = 50
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Shabana Saqi|votes=48|percentage=|change=}}
+{{Election box candidate with party link|party=Majlis Wahdat-e-Muslimeen|candidate=Syed Mohsin Raza Shah|votes=40|percentage=|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Muhammad Asif Yaqoob|votes=0|percentage=|change=}}
+{{Election box turnout|votes=45,523|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-28 Muzaffarabad-II}}
+{{Election box winning candidate with party link
+|party      = Pakistan People's Party
+|candidate  = [[Syed Bazil Ali Naqvi]]
+|votes      = 26,011
+|percentage =43.32 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Chaudhry Shahzad Mehmood|votes=21,873|percentage=36.43|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Syed Murtaza Gillani|votes=7,671|percentage=12.78|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Muhammad Asif Yaqoob|votes=2,261|percentage=3.77|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Syed Shabeer Hussain Kazmi|votes=1,248|percentage=2.08|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (thirteen candidates)
+|votes      = 973
+|percentage =1.62 
+|change     = 
+}}
+{{Election box turnout|votes=60,037|percentage=73.66|change=}}
+{{Election box majority|votes=4,138|percentage=6.89|change=}}{{Election box registered electors|reg. electors=81,511}}{{Election box gain with party link no swing|loser=Pakistan Muslim League (N)|winner=Pakistan People's Party}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+Elections were held on 2 August 2026. [[Syed Bazil Ali Naqvi]] won the election with 27,731 votes.<ref name=":27">{{Citation |title=LA-28 Muzaffarabad-II Form 26 (2026) |date=2026-08-02 |url=http://archive.org/details/la-28-form-26-2026 |access-date=2026-08-03}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-28 Muzaffarabad-II}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Syed Bazil Ali Naqvi]]|votes=27,731|percentage=47.72|change={{increase}}4.40}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Chaudhry Shahzad Mehmood|votes=26,518|percentage=45.63|change={{increase}}32.85}}{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Syed Yasir Hussain Naqvi|votes=858|percentage=1.48|change={{decrease}}2.29}}{{Election box candidate with party link|party=Independent politician|candidate=Nadeem Alam Awan|votes=596|percentage=1.03|change=}}{{Election box candidate|party=Others|candidate=Others|votes=2,410|percentage=4.15|change=}}
+{{Election box turnout|votes=59,228|percentage=59.25|change={{decrease}}14.41}}
+{{Election box total valid|votes=58,113|percentage=98.12|change=}}
+{{Election box rejected|votes=1,115|percentage=1.88|change=}}
+{{Election box majority|votes=1,213|percentage=2.09|change=}}
+{{Election box registered electors|reg. electors=99,971}}
+{{Election box end}}
+
+== References ==
+<references />
+
+[[Category:Muzaffarabad District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}

@@ -1,0 +1,288 @@
+{{Short description|Administrative sub-division in Pakistan}}
+{{Use Pakistani English|date=December 2016}}
+{{Use dmy dates|date=July 2021}}
+{{Infobox settlement
+| name                    = Tank District
+| official_name           = 
+| native_name             = {{lang|ur|{{nq|ضلع ٹانک}}}}<br>{{lang|ps|{{script/Arabic|ټانک ولسوالۍ}}}}
+| native_name_lang        = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = Out side view from Station's building.jpg
+| image_size              = 
+| alt                     = 
+| caption                 = View from Tank Railway Station
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Tak District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Dera Ismail Khan Division|Dera Ismail Khan]]
+| founder                 = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Tank (city)|Tank]]
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = N/A
+| leader_title1           = District Police Officer
+| leader_name1            = N/A
+| leader_title2           = District Health Officer
+| leader_name2            = N/A
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 2900
+| population_footnotes    = <ref name="2023 census"/>
+| population_as_of        = 2023
+| population_total        = 470293
+| population_density_km2  = auto
+| population_urban        = 49172 (10.46%)
+| population_rural        = 421,121 (89.54%)
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{ bulleted list| '''Total:'''<br />40.67% | '''Male:'''<br />56.89% | '''Female:'''<br />23.18% }}
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| established_title       = Established
+| established_date        = 
+| custom_label_sec1       = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data_sec1        = 1
+| custom_label1_sec1      = Number of [[Union councils of Pakistan|Union councils]]
+| custom_data1_sec1       = 16
+| demographics1_title1    = Main language(s)
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_info1     = [[Pashto language]], [[Saraiki language|Saraiki]], [[Urdu language|Urdu]],
+| website                 = {{URL|tank.kp.gov.pk}}
+}}
+'''Tank District''' ({{langx|ps|ټانک ولسوالۍ}}, {{langx|ur|{{nq|ضلع ٹانک}}}} ''{{Transliteration|ur|ṭāṅk}}''; {{langx|skr|{{nq|ٹاک}}}} ''{{Transliteration|skr|ṭāk}}'') is a [[Districts of Pakistan|district]] in the [[Dera Ismail Khan Division]] of the [[Khyber Pakhtunkhwa]] province of [[Pakistan]].
+
+== History ==
+===Ancient history===
+At the [[Battle of the Hydaspes]] (now the [[Beas River]]), fought between [[Alexander the Great]]'s army and the Indian king [[Purushotthama]] (better known as [[Porus]]), the [[Macedon]]ian army refused to go any further. It is said that the Alexander's army was at risk of being trapped, or was faced by an enemy army too big to defeat, and had to retreat southwards through the [[Makran]] desert.{{Citation needed|date=August 2023}}
+
+Islam came in the Tank region in the eighth century A.D., when [[Umayyad]] general [[Muhammad Bin Qasim]] attacked the [[Multan]] region and the nearby areas. The tribe known as [[Arain]] in the Tank district is the generation of those Arab soldiers who came towards Multan with Muhammad Bin Qasim.
+
+=== Modern history ===
+[[File:Portrait of Nawab Allahdad Khan of Tank State, sketched by G. T. Vigne, published by The Illustrated London News, 25 April 1846.jpg|thumb|Portrait of Nawab Allahdad Khan of Tank, sketched by G. T. Vigne, published by The Illustrated London News, 25 April 1846]]
+Finally, the Sikhs from the south overran the local tribes. They annexed the land in 1838. Somewhere in the midst of this turmoil, the British were assembling against the Pashtuns and the [[First Anglo-Afghan War|First British-Afghan War]] commenced. The British took over in 1848. The British regiments weren't able to occupy the entire territory and remained in the camps at the foothills of the mountains, while the harsh and dangerous upland terrain remained unexplored.
+: "...even the shadows of the hills were hazardous."<ref>''Tank: Crossroad to the Frontier Tribes''</ref>
+The eastern border of the Kingdom of [[Kabul]] was undefined until 1893 when the Durand Line was established. Under the same agreement, the tribes of [[Waziristan]] were clearly designated as being under the [[United Kingdom|British]] rule.
+
+The British negotiated with the tribes through their agents in the border towns and Tank was a centre of negotiation with the [[Mahsud|Mahsud tribe]]. For the Britishers, the Mahsud tribe was the most difficult to control. In 1860, when the Mullah Shaleem Kaka Machi Khel Mahsud's army attacked the British with a 3000 strong armed-men, the British were forced to penetrate into the territory of Tank to control them.{{Citation needed|date=August 2023}}
+
+In January 1899, [[Lord Curzon]] was appointed as the [[Viceroy of India]]. Reaching India shortly after the suppression of the frontier risings of 1897–98, he paid special attention to the independent tribes of the north-west frontier and inaugurated a new province called the [[Khyber Pakhtunkhwa|North-West Frontier Province (now Khyber Pakhtunkhwa)]], and pursued a policy of forceful control mingled with conciliation.{{Citation needed|date=August 2023}} The only major armed outbreak on this frontier during the period of his administration was the [[Mahsud Waziri blockade|Mahsud Waziri campaign]] of 1901.
+
+=== Post-independence ===
+After the partition of the subcontinent, the Tank district became a part of Pakistan. In 2018, the [[Tank Subdivision|Frontier Region Tank]] was formally merged with Tank district.
+
+==Geography==
+The city of [[Tank (city)|Tank]] is the headquarter of the district, which consists of Union Council City I and Union Council City II. There are sixteen Union councils in the district Tank. Until 1992, Tank was a tehsil within [[Dera Ismail Khan District|Dera Ismail Khan district]].<ref name="1998census">{{Cite book| title = 1998 District Census report of Tank| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  84| date = 2000}}</ref>{{rp|1}} Tank is bordered with the district of [[Lakki Marwat District|Lakki Marwat]] in the northeast, [[Dera Ismail Khan District|Dera Ismail Khan]] in the east, [[FR Tank]] in the north and the [[South Waziristan Agency|South Waziristan district]] in the west. The temperature of Tank reaches 110–120&nbsp;°F in summer. However, in the winter, it is normal. People of the mountainous regions of the west usually come to Tank to avoid cold weather and then return during the summer.{{Cn|date=April 2026}}
+
+==Administration==
+The district contains two [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]] - Tank and Jandola. And is represented in the [[Provincial Assembly of Khyber Pakhtunkhwa|Provincial Assembly]] by one elected MPA, who represents the PK-108 (Tank) constituency.<ref>{{cite web|url=http://www.panwfp.gov.pk/index.php/members/bydistrict/en/9/52|title= Constituencies and MPAs |website= Provincial Assembly of Khyber Pakhtunkhwa website| archive-url=https://web.archive.org/web/20080327234009/http://www.panwfp.gov.pk/index.php/members/bydistrict/en/9/52 |archive-date=2008-03-27|access-date=26 October 2023}}</ref>
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Muhammad Usman ||[PTI]||[[Constituency PK-108 (Tank)|Tank]]||2024
+|}
+
+=== Tehsils ===
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+!Name
+(Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Jandola Tehsil]]
+|تحصیل جنڈولہ
+|({{langx|ps|{{script/Arabic|جنډوله تحصیل}}}})
+|1,221
+|44,794
+|36.69
+|33.63%
+|
+|-
+|[[Tank Tehsil]]
+|تحصیل ٹانک
+|({{langx|ps|{{script/Arabic|ټانک تحصیل}}}})
+|1,679
+|425,499
+|253.42
+|41.43%
+|
+|}
+
+==Demographics==
+
+=== Population ===
+{{Historical populations
+|align=right
+|percentages=pagr
+|1951 |...
+|1961 |...
+|1972 |120,005
+|1981 |171,245
+|1998 |265,432
+|2017 |427,044
+|2023 |470,293
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher =Pakistan Bureau of Statistics, Government of Pakistan website}}</ref>}}
+
+As of the [[2023 Pakistani census|2023 census]], Tank district has 70,563 households and a population of 470,293. The district has a sex ratio of 105.63 males to 100 females and a literacy rate of 40.67%: 56.89% for males and 23.18% for females. 162,761 (34.61% of the surveyed population) are under 10 years of age. 49,172 (10.46%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+=== Religion ===
+{| class="wikitable sortable"
+|+ Religion in contemporary Tank District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web |title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE |url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/ |access-date=14 October 2021}}</ref>
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Charsadda |url=https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/011 |archive-url= |archive-date= |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=Pakistan Census 2023 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+|49,847
+|89.55%
+| 426,541
+|99.89%
+|469,033
+|99.73%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+|5,279
+|9.48%
+| 5
+|~0%
+|2
+|~0%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|390
+|0.70%
+|{{N/a}}
+|{{N/a}}
+|6
+|~0%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+|81
+|0.15%
+| 267
+|0.06%
+|1,164
+|0.25%
+|-
+|Others
+|67
+|0.12%
+|231
+|0.05%
+|88
+|0.02%
+|-
+! Total Population
+!55,664
+!100%
+! 427,044
+! {{Percentage | 1693594 | 1693594 | 2 }}
+!470,293{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Tank tehsil of erstwhile Dera Ismail Khan district, which roughly corresponds to contemporary Tank district, excluding the former Frontier Region Tank. District and tehsil borders have changed since 1941.}}
+|}
+
+=== Languages ===
+{{Pie chart
+| thumb = right
+| caption = Languages of Tank district (2023)<ref name="2023censuslanguage"/>
+| label1 = [[Pashto language|Pashto]]
+| value1 = 83.32
+| color1 = olive
+| label2 = [[Saraiki language|Saraiki]]
+| value2 = 16.30
+| color2 = steelblue
+| label3 = Others
+| value3 = 0.38
+| color3 = grey
+}}
+
+At the time of the 2023 census, 83.32% of the population spoke [[Pashto language|Pashto]] and 16.30% [[Saraiki language|Saraiki]] as their first language.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+
+People make their livelihood by farming, falcon catching, migration for employment to the Persian Gulf, or through businesses in Tank.{{Citation needed|date=August 2023}}
+
+"Jirga" means ''council''. These are the religious circles and a group of people that decide the fate of the dwellers and rule the people by their sets of laws and principles.
+
+==Tourism==
+
+=== Shrines ===
+The Shrine of Pir Sabir Shah Baba is one of the most visited places in the city.{{citation needed|date=May 2018}} A number of devotees from the city and adjacent districts including Bannu, Lakki and Dera Ismail Khan visit this shrine. The three-day Urs of Pir Sabir Shah Baba is annually organized from June 2 to June 5. Earlier, the Urs was considered to be one of the big festivals of the city and a large number of people attended the Urs.{{Citation needed|date=August 2023}} The Shrine Custodian still distribute foods among people visiting the shrine and Halwa (a traditional sweet) is usually given on every Wednesday. Second popular shrine in the Tank region is the Mama Pir Ziarat which is located near Umar Adda and a number of devotees visit the shrine of Mama Pir. The Urs of Mama Pir is also organized annually.
+
+=== Nawab Qilla ===
+Nawab Qilla is a mud fort built most probably by Nawab Katal Khan with views over an area of more than two hundred Kanals of land.{{citation needed|date=May 2018}} The Qilla is situated at one corner of the Tank city and that is the imaginary line-dividing Tank into upper and lower part.{{citation needed|date=May 2018}} The mud walls are several feet high approximately equal to a modern-day three-story building. Huge trunks of trees can be seen poking out from the walls of Qilla. These were used to give strength and stability to the mud walls. There were four huge burgs at each corner of the Qilla with several intervening pickets at regular distance all around. The four main burgs were used as an entrance for armed men who could move around and reach guard posts from within the Qilla without being seen from outside. The Qilla had three gigantic gates. The diameter or thickness of the wall from the top was initially equal to so that a Tanga (Horse Cart) could easily move over it. The residence of the Nawab Sahib was in the center of Qilla.
+
+=== Nawab of Tank Garden ===
+The Nawab Bagh was situated at the back of Nawab Qilla, spread over an area of more than five hundred Kanals of land.
+This bagh was well looked after before, during Nawab Qasim Khan time and perhaps in the early days of Qutbuddin Khan. 
+Nawab Qutbuddin Khan had kept large herd of buffalos, cows and it was not unusual to see a herd of two hundred or more buffalos, cows moving toward Nawab Qilla every day. Nawab Bagh as said before even in the sixties was deserted, has now completely disappeared as the land was sold by Qutbuddin s’ sons and a housing colony named Qutub colony has been constructed over its place right up to city police station and Pir Sabir Shah mausoleum.
+
+==See also==
+*[[Federally Administered Tribal Areas]]
+*[[Kakka Khel]]
+*[[Khwajikhel]]
+*[[Kot Allah Dad]]
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+** [[List of districts in Gilgit-Baltistan|Districts of Gilgit-Baltistan]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Balochistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+** [[Divisions of Punjab, Pakistan]]
+** [[Divisions of Sindh]]
+** [[Divisions of Azad Kashmir]]
+** [[Divisions of Gilgit-Baltistan]]
+
+==References==
+{{Reflist}}
+{{cite EB1911 |wstitle=Tonk |volume=27 |page=10}}
+
+{{Notelist}}
+
+==External links==
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Tank-Union-Councils}}
+{{Authority control}}
+
+{{Coord|32.1300|N|70.2300|E|source:wikidata|display=title}}
+
+[[Category:Tank District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]
+
+[[pt:Tank (Paquistão)]]
+[[simple:Tank (Pakistan)]]
+[[ur:ٹانک]]

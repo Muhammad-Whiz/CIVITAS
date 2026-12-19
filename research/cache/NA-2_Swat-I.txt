@@ -1,0 +1,386 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Infobox constituency
+|type=
+|name=NA-2 Swat-I<br/>{{nobold|{{lang|ur|{{Nastaliq|این-۲ سوات-۱}}}}}}
+|year=
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|party=[[Pakistan Tehreek-e-Insaf]]|member=[[Amjad Ali Khan (Pakistani politician)|Amjad Ali Khan]]
+|image=NA-2 Swat-I (2024).svg
+|map1=
+|map2=
+|map3=
+|district=[[Bahrain, Pakistan|Bahrain Tehsil]], [[Khwazakhela|Khwazakhela Tehsil]], [[Charbagh Tehsil]] and [[Babuzai Tehsil]] (partly) of [[Swat District]]
+|region_label=Province
+|region=[[Khyber Pakhtunkhwa]]
+|elects_howmany=
+|electorate=485,400<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous=NA-30 (Swat-II)
+|next=
+}}
+
+'''NA-2 Swat-I''' ({{Nastaliq|این اے-۲ سوات-۱}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. The constituency was known as  NA-30 (Swat-II) from 2002 to 2018, the name was changed to NA-2 (Swat-I) after the delimitation in 2018 and [[Matta Tehsil|tehsil Matta]] was carved out of it to create [[NA-4 (Swat-III)]]; it was merged with [[Kabal Tehsil|tehsil Kabal]] to form the constituency.<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=2022-11-26 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Members of Parliament==
+
+===1977–2002: NA-30 (Swat-II)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1970 Pakistani general election|1970]] || Mian Gul Aurangzaib
+|Pakistan Muslim League
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[1977 Pakistani general election|1977]] || Mian Gul Aurangzaib
+|Pakistan Peoples Party
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] || Miangul Aurangzeb
+|Independent
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[1988 Pakistani general election|1988]] || Shahzada Amani Room
+|Pakistan Peoples Party
+|-
+|style="background-color: {{party color|Islami_Jamhoori_Ittehad}}" |
+|| [[1990 Pakistani general election|1990]] || Khaliq Dad Khan
+ |Pakistan Muslim League
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1993 Pakistani general election|1993]] || Dr. Mehboob ur Rahman
+|Pakistan People Party
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1997 Pakistani general election|1997]] || Mian Gul Aurungzaib
+|Pakistan Muslim League
+|}
+
+===2002–2018: NA-30 (Swat-II)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Muttahida Majlis-e-Amal}}" |
+|| [[2002 Pakistani general election|2002]] || Fazal-e-Subhan
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[2008 Pakistani general election|2008]] || [[Alla-ud-Din|Syed Allauddin]]
+| [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2013 Pakistani general election|2013]] || [[Salim Rehman]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+===2018–2023: NA-2 (Swat-I)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PTI}}" |
+|[[2018 Pakistani general election|2018]]
+| [[Haider Ali Khan]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+=== 2024–present: NA-2 Swat-I ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2024 Pakistani general election|2024]]
+| [[Amjad Ali Khan (Pakistani politician)|Amjad Ali Khan]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+==Election 2002==
+{{further|Pakistani general election, 2002}}
+General Elections were held on 10 October 2002. Fazal-e-Subhan won this seat with 67,085 votes.
+{{Election box begin no change|title=[[2002 Pakistani general election|General Election 2002]]: NA-30 (Swat-II)<ref>[http://www.ecp.gov.pk/Documents/General%20Election%202002/National.pdf Constituency wise election results] Retrieved 21 February 2023</ref>}}
+{{Election box winning candidate with party link no change
+   |party      =Muttahida Majlis-e-Amal
+   |candidate  = Fazal-e-Subhan
+   |votes      = 67,085
+   |percentage = 67.65
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Muslim League (Q)
+   |candidate  = Shujaat Ali Khan
+   |votes      = 15,680
+   |percentage = 15.81
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Peoples Party
+   |candidate  = Salim Rehman
+   |votes      = 10,867
+   |percentage = 10.96
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Awami Party
+   |candidate  = Shaukat Ali
+   |votes      = 2,592
+   |percentage = 2.61
+ }}
+{{Election box candidate with party link no change
+   |party      = Pashtunkhwa Milli Awami Party
+   |candidate  = Muhammad Mukhtar
+   |votes      = 2,134
+   |percentage = 2.15
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Tehreek-e-Insaf
+   |candidate  = Liaqat Ali Khan
+   |votes      = 811
+   |percentage = 0.82
+ }}
+{{Election box valid no change
+  |votes=99,169
+  |percentage=96.94
+}}
+{{Election box rejected no change
+  |votes=3,134
+  |percentage=3.06
+}}
+{{Election box turnout no change
+  |votes      = 102,303
+  |percentage = 32.41
+  |change     = 
+}}
+{{Election box majority no change
+  |votes      = 51,405
+  |percentage = 51.84
+}}
+{{Election box gain with party link no swing
+  |winner     = Muttahida Majlis-e-Amal
+  |loser      = Pakistan Muslim League (N)
+}}
+{{Election box end}}
+
+==Election 2008==
+{{further|Pakistani general election, 2008}}
+General Elections were held on 18 February 2008. Syed Allaudinn won this seat with 24,063 votes.
+{{Election box begin no change |title=[[2008 Pakistani general election|General Election 2008]]: NA-30 (Swat-II)<ref>[http://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-30&type=NA Constituency results] {{Dead link|date=February 2022}}</ref>}}
+{{Election box winning candidate with party link no change
+   |party      = Pakistan Peoples Party
+   |candidate  = Syed Allauddin
+   |votes      = 24,063
+   |percentage = 34.72
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Muslim League (Q)
+   |candidate  = Shujaat Ali Khan
+   |votes      = 16,337
+   |percentage = 23.57
+ }}
+{{Election box candidate with party link no change
+   |party      = Independent (politician)
+   |candidate  = Sher Bahader
+   |votes      = 7,894
+   |percentage = 11.39
+ }}
+{{Election box candidate with party link no change
+   |party      = Muttahida Majlis-e-Amal
+   |candidate  = Mohammad Hafiz-ur-Rehman
+   |votes      = 7,363
+   |percentage = 10.62
+ }}
+{{Election box candidate with party link no change
+   |party      = Awami National Party
+   |candidate  = Mohammad Ayub Khan
+   |votes      = 3,804
+   |percentage = 5.49
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Muslim League (N)
+   |candidate  = Mohammad Riyaz
+   |votes      = 3,014
+   |percentage = 4.35
+ }}
+{{Election box candidate with party link no change
+   |party      = Independent (politician)
+   |candidate  = Mufti Hussain Ahmad
+   |votes      = 1,639
+   |percentage = 2.36
+ }}
+{{Election box candidate with party link no change
+   |party      = Independent (politician)
+   |candidate  = Moulana Altafullah
+   |votes      = 1,031
+   |percentage = 1.49
+ }}
+{{Election box candidate with party link no change
+   |party      = Independent (politician)
+   |candidate  = Shakirullah
+   |votes      = 490
+   |percentage = 0.71
+ }}
+{{Election box valid no change
+  |votes=69,314
+  |percentage=95.96
+}}
+{{Election box rejected no change
+  |votes=2,918
+  |percentage=4.04
+}}
+{{Election box turnout no change
+  |votes      = 72,232
+  |percentage = 17.86
+}}
+{{Election box majority no change
+  |votes      = 7,726
+  |percentage = 11.15
+}}
+{{Election box gain with party link no swing
+  |winner     = Pakistan Peoples Party
+  |loser      = Muttahida Majlis-e-Amal
+}}
+{{Election box end}}
+
+==Election 2013==
+{{further|Pakistani general election, 2013}}
+General Elections were held on 11 May 2013. Salim Rehman from [[Pakistan Tehreek-e-Insaf]] won this seat with 49,976 votes.
+{{Election box begin no change |title=[[2013 Pakistani general election|General Election 2013]]: NA-30 (Swat-II)<ref>[http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-30&type=NA Constitutency results] {{Dead link|date=September 2022}}</ref>}}
+{{Election box winning candidate with party link no change
+   |party      = Pakistan Tehreek-e-Insaf
+   |candidate  = [[Salim Rehman]]
+   |votes      = 49,976
+   |percentage = 31.49
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Muslim League (N)
+   |candidate  = [[Amir Muqam]]
+   |votes      = 33,027
+   |percentage = 20.81
+ }}
+{{Election box candidate with party link no change
+   |party      = Jamiat Ulema-e-Islam (F)
+   |candidate  = Muhammad Hafiz-ur-Rahman
+   |votes      = 16,704
+   |percentage = 10.52
+ }}
+{{Election box candidate with party link no change
+   |party      = Pakistan Peoples Party
+   |candidate  = Syed Allauddin
+   |votes      = 16,373
+   |percentage = 10.32
+ }}
+{{Election box candidate with party link no change
+   |party      = Awami National Party
+   |candidate  = Khurshid
+   |votes      = 15,595
+   |percentage = 9.83
+ }}
+{{Election box candidate with party link no change
+   |party      = Jamaat-e-Islami
+   |candidate  = Fazal-e-Subhan
+   |votes      = 11,367
+   |percentage = 7.16
+ }}
+{{Election box valid no change
+  |votes      = 158,717
+  |percentage = 95.64
+}}
+{{Election box rejected no change
+  |votes      = 7,228
+  |percentage = 4.36
+}}
+{{Election box turnout no change
+  |votes      = 165,945
+  |percentage = 35.88
+}}
+{{Election box majority no change
+  |votes      = 16,949
+  |percentage = 10.68
+}}
+{{Election box gain no swing
+  |winner     = Pakistan Tehreek-e-Insaf
+  |loser      = Pakistan Peoples Party
+}}
+{{Election box end}}
+
+==Election 2018==
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018. [[Pakistan Tehreek-e-Insaf]]'s candidate [[Haider Ali Khan]] win the election from NA-2 Swat by securing 61,687 votes while [[Amir Muqam]] from [[Pakistan Muslim League (N)]] obtained 41,125 votes.<ref>{{cite web|url=http://www.electionpakistani.com/ge2018/NA-2.htm|title=All Candidate Votes Election 2018 of NA2 Swat|website=www.electionpakistani.com|access-date=30 June 2021}}</ref>
+
+{{Election box begin|title=[[2018 Pakistani general election|General election 2018]]: NA-2 (Swat-I)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-2&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=8 August 2018}}</ref>}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate='''[[Haider Ali Khan]]'''|votes='''61,687'''|percentage='''37.21'''|change={{increase}}'''5.72'''}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Amir Muqam]]|votes=41,125|percentage=24.81|change={{increase}}4.00}}
+{{Election box candidate with party link|party=Muttahida Majlis-e-Amal|candidate=Naveed Iqbal|votes=18,055|percentage=10.89|change={{decrease}}24.47<sup>†</sup>}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=[[Amjad Ali Khan (Pakistani politician)|Amjad Ali Khan]]|votes=16,018|percentage=9.66|change={{decrease}}0.66}}
+{{Election box candidate with party link|party=Awami National Party|candidate=Mumtaz Ahmed Chamoot|votes=14,618|percentage=8.82|change={{decrease}}1.01}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (five candidates)
+|votes      = 5,557
+|percentage = 3.35
+|change     = 
+}}
+{{Election box turnout|votes=165,781|percentage=43.29|change={{increase}}7.41}}
+{{Election box rejected
+|votes = 8,721
+|percentage = 5.26
+|change     =
+}}
+{{Election box majority|votes=20,562|percentage=12.40|change=}}
+{{Election box registered electors
+|reg. electors  = 382,974
+}}
+{{Election box hold with party link
+  |winner = Pakistan Tehreek-e-Insaf
+  |swing = {{increase}} 0.86
+ }}
+{{Election box end}}
+<sup>†</sup><small>''JI and JUI-F contested as part of MMA''</small>
+
+== Election 2024 ==
+{{further|Pakistani general election, 2024}}In the [[2024 Pakistani general election]], [[Pakistan Tehreek-e-Insaf|PTI]] backed independent [[Amjad Ali Khan (Pakistani politician)|Amjad Ali Khan]] won the election by 51,174 votes by bagging 88,938 votes while his closest competitor, [[Amir Muqam]] could only get 37,764 votes.<ref>{{Cite web |title=NA-2 Election Result 2024 Swat 1, Candidates List |url=https://www.geo.tv/election/NA-2 |access-date=2024-04-12 |website=www.geo.tv |language=en}}</ref><ref>{{Cite web |title=NA-2 Election Result 2024 Swat 1, Candidates List |url=https://www.geo.tv/election/NA-2 |access-date=2024-10-16 |website=www.geo.tv |language=en}}</ref><ref>{{Cite AV media |url=https://www.youtube.com/watch?v=d6S8b-wkvNA |title=NA-02, Independent candidaates wins {{!}} Elections Result {{!}} Elections 2024 |date=2024-02-08 |last=ARY News |access-date=2024-10-16 |via=YouTube}}</ref>{{Election box begin|title=[[2024 Pakistani general election|General election 2024]]: NA-2 Swat-I}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Amjad Ali Khan (Pakistani politician)|Amjad Ali Khan]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}|votes=88,938|percentage=52.22|change={{increase}}15.01}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Amir Muqam]]|votes=37,764|percentage=22.17|change={{decrease}}2.64}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Abdul Ghafoor|votes=15,522|percentage=9.11|change=N/A}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=[[Haider Ali Khan]]|votes=11,632|percentage=6.83|change={{decrease}}2.83}}
+{{Election box candidate with party link|party=Awami National Party|candidate=Muhammad Ayub Khan|votes=9,158|percentage=5.38|change={{decrease}}3.44}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (four candidates)
+|votes      = 8,336
+|percentage = 4.89
+|change     = 
+}}
+{{Election box turnout|votes=170,360|percentage=35.11|change={{decrease}}8.18}}
+{{Election box rejected
+|votes = 6,006
+|percentage = 3.50
+|change     =
+}}
+{{Election box majority|votes=51,174|percentage=30.03|change={{increase}}17.63}}
+{{Election box registered electors
+|reg. electors  = 485,400
+}}
+{{Election box end}}
+
+==See also==
+*[[NA-1 Upper Chitral-cum-Lower Chitral]]
+*[[NA-3 Swat-II]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[http://www.electionpakistani.com/ge2018/NA-2.htm NA 2 Swat General Election 2018 Result]
+*[https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|2]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|2]]
+[[Category:Long stubs with short prose]]
+
+
+{{KhyberPakhtunkhwa-constituency-stub}}

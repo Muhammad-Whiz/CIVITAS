@@ -1,0 +1,184 @@
+{{Short description|District & City in Khyber Pakhtunkhwa, Pakistan}}
+{{Infobox settlement
+| name = Battagram
+| native_name = {{lang|ur|{{nq|ضلع بٹگرام}}}}<br>{{lang|ps|{{script/Arabic|بټګرام ولسوالۍ}}}}
+| native_name_lang = Pashto
+| type = [[List of districts in Khyber Pakhtunkhwa|District]]
+| image = Shingli bala.jpg
+| image_size = 300px
+| alt = 
+| caption = Shingli Bala village in Battagram tehsil
+| image_map = {{wikidata|property|raw|P242}}
+| map_size = 
+| map_alt = 
+| map_caption = Battagram District (red) in [[Khyber Pakhtunkhwa]]
+| coordinates = {{coord|34.41|73.1|region:PK_type:city|display=inline}}
+| subdivision_type = Country
+| subdivision_name = {{flag|Pakistan}}
+| subdivision_type1 = [[Provinces of Pakistan|Province]]
+| subdivision_name1 = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2 = [[Divisions of Pakistan|Division]]
+| subdivision_name2 = [[Hazara Division|Hazara]]
+| subdivision_type3 = Region
+| subdivision_name3 = [[Hazara region]]
+| seat_type = City Hall
+| seat = [[Battagram]]
+| established_title = Established
+| established_date = July 1993
+| government_type = District Administration
+| leader_party = Pakistan Tehreek Insaf
+| leader_title = MNA
+| leader_name = [[Muhammad Nawaz Khan Allai|Prince Nawaz Khan Swati]]
+| leader_title1 = MPA Battagram-I
+| leader_name1 = [[Zubair Khan (Pakistani politician)
+| Engr Zubair Khan Swati]]
+| leader_title2 = MPA Battagram-II
+| leader_name2 = [[Taj Muhammad (politician)|Taj Muhammad Khan Swati of Trand]]
+| area_total_km2 = 497
+| elevation_m = 1038
+| elevation_m_min = 
+| elevation_m_max = 
+| population_footnotes = <ref name="2023 census"/>
+| population_as_of = 2023
+| population_total = 335,984
+| population_density_km2 = auto
+| population_urban = 0
+| population_rural = 335,984 (100%)
+| demographics2_title1 = Literacy rate
+| demographics2_info1 = {{
+bulleted list
+|'''Total:'''<br />(39.09%)
+|'''Male:'''<br />(54.69%)
+|'''Female:'''<br />(23.34%)
+}}
+| time_zone1 = [[Time in Pakistan|PST]]
+| utc_offset1 = 5
+| postal_code_type = [[Battagram|Zip/Postal Code]]
+| postal_code = 21040
+| area_code = 0997
+| custom_label_sec1 = District Council
+| custom_data_sec1 = 
+| custom_label1_sec1 = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1 = 1
+| demographics1_title1 = Main language(s)
+| demographics_type2 = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_info1 = [[Pashto language|Pashto]], [[Hindko]], [[Urdu]], [[Pakistani English|English]]
+| website = {{URL|Battagram.kp.gov.pk}}
+}}
+
+'''Battagram''' ({{langx|ps|بټګرام ولسوالۍ}}, {{langx|ur|{{nq|ضلع بٹگرام}}}}) is a tribal [[Districts of Pakistan|district]] in [[Hazara Division]] of [[Khyber Pakhtunkhwa]] province in [[Pakistan]].<ref name=":0" /><ref>{{Cite news|url=https://www.dawn.com/news/1360758|title=Hazara varsity campus sought in Battagram|date=2017-09-29|work=DAWN.COM|access-date=2017-12-02|language=en-US}}</ref><ref>{{Cite news|url=http://nation.com.pk/19-Jun-2011/abaseen-division-to-be-approved-after-population-census-hoti|title=Abaseen division to be approved after population census: Hoti|work=The Nation|access-date=2017-12-02|language=en-US}}</ref> The headquarters is [[Battagram]], which is about 75&nbsp;km from [[Mansehra|Mansehra city]].<ref name=":0" /> It was part of historic [[Yaghistan]] (Independent Territory) before 1955. Later in 1955, It was merged into Pakistan and made part of neighboring [[Mansehra District]] with the status of Tehsil. It was officially separated from Mansehra District in July 1993 and was given the status of district.
+
+== Geography ==
+The district of Battagram is located at a latitude of 34.41 and longitude of 73.1. It is surrounded by [[Kolai-Palas District|Kohistan District]] to the north, [[Mansehra District]] to the east, ([[Torghar District]]) to the south, and [[Shangla District]] to the west.<ref name=":0" />
+
+It has a land area of {{convert|1301|km2}}. Battagram obtained the status of a district in July 1993, when it was upgraded from a [[Tehsil]] and separated from [[Mansehra District]].{{sfn|PCO|1998|p=18}}
+
+=== Location and Altitude ===
+* Battagram is situated at 34°41'N 73°1'E and has an altitude of approximately 1,038 meters (3,408 feet) above sea level.
+* It is nestled amidst the picturesque mountains of northern Pakistan.
+[[File:Thakot 2019.jpg|thumb|Thakot Bridge, Battagram]]
+
+=== Climate ===
+* Battagram experiences a mild and generally warm climate.
+* The average temperature hovers around 18.5&nbsp;°C (65.3&nbsp;°F), and the annual precipitation averages about 1,427 millimeters (56.18 inches).
+* June is the hottest month, while January is the coldest.
+
+== Demographics ==
+
+=== Population ===
+{{Historical populations|1951|...|1961|72394|1972|117909|1981|204164|1998|185626|2017|296,247|2023|335,984|align=center|percentages=pagr|footnote=Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://repository.lahoreschool.edu.pk/xmlui/bitstream/handle/123456789/13673/Administrative%20Units.pdf |publisher=[[Pakistan Bureau of Statistics]] }}{{Dead link|date=August 2025 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>}}As of the [[2023 Pakistani census|2023 census]], Batagram district has 51,366 households and a population of 335,984. The district has a sex ratio of 101.26 males to 100 females and a literacy rate of 39.09%: 54.69% for males and 23.34% for females. 103,719 (30.89% of the surveyed population) are under 10 years of age. The entire population lives in rural areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1|url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf|website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]|access-date=2024-08-01|archive-date=2024-07-26|archive-url=https://web.archive.org/web/20240726060615/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf|url-status=live}}</ref> 799 (0.24%) people in the district are from religious minorities, mainly [[Christians]].<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]] |access-date=2024-08-01 |archive-date=2024-08-19 |archive-url=https://web.archive.org/web/20240819163309/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |url-status=live }}</ref>
+
+===Social groups===
+Major ethnic groups in the districts are:
+*[[Muslim Gurjars|Gujjar]]<ref name=":1">{{Cite book |last=Bergen |first=Peter |url=https://www.google.com/books/edition/Talibanistan/Y7aImvTNBWwC?hl=en |title=Talibanistan: Negotiating the Borders Between Terror, Politics, and Religion |last2=Tiedemann |first2=Katherine |date=2013-01-04 |publisher=Oxford University Press |isbn=978-0-19-998677-4 |pages=279 |language=en |quote=Battagram District: The major ethnic groups of the district are Gujjar, Swati, Akhunkhel, and Medakhel.}}</ref>
+*[[Swati people (Pakistan)|Swati]]<ref name=":1" /> (pashtuns)
+*Akundkhel<ref name=":1" /> (pashtuns)
+*Medakhel<ref name=":1" /> (pashtuns)
+
+=== Language ===
+{{Pie chart
+| thumb = right
+| caption = Languages of Battagram district (2023)<ref name="2023censuslanguage"/><ref name="KPKGov"/>
+| label1 = [[Pashto]]
+| value1 = 80
+| color1 = olive
+| label2 = [[Gujari]]
+| value2 = 18
+| color2 = lightblue
+| label3 = [[Hindko]] & [[Dardic languages|Kohistani]]
+| value3 = 2
+| color3 = salmon
+}}
+
+At the time of the 2023 census, 80% of the population spoke [[Pashto]], 18% [[Gujari]], and 2% speak [[Hindko]] and [[Dardic languages|Kohistani]] languages.<ref name="KPKGov">{{Cite website |title=Battagaram District |url=https://battagram.kp.gov.pk/page/about_us |work=[[Government of Khyber Pakhtunkhwa]] |quote=Battagaram District: 80% population speak Pashto,18% Gujri. 2% population speak Hindko and Kohistani About 100 population of Hindu community also living in village Batagram and Shamlai.}}</ref> 11.88% of the population spoke languages classified as 'Others', mainly other [[Kohistani languages]].<ref name="2023censuslanguage">{{cite web |title=Pakistan Census 2023 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]] |access-date=2024-08-01 |archive-date=2024-08-19 |archive-url=https://web.archive.org/web/20240819163312/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |url-status=live }}</ref>
+
+==Administration==
+The district has geographical borders with the districts of [[Kohistan District (Pakistan)|Kohistan]] to the north, [[Mansehra District|Mansehra]] to the east and southeast, [[Torghar District|Torghar]] to the south and [[Shangla District|Shangla]] to the west. The district consists of only one sub-division or [[List of tehsils of Khyber Pakhtunkhwa|Tehsil]], containing 12 in total [[Union Councils of Pakistan|Union Councils]]:<ref>{{citation|url=http://www.nrb.gov.pk/lg_election/union.asp?district=72&dn=Battagram |title=Tehsils & Unions in the District of Battagram – Government of Pakistan |publisher=NRB |access-date=19 March 2012 |url-status=dead |archive-url=https://web.archive.org/web/20120209042910/http://www.nrb.gov.pk/lg_election/union.asp?district=72&dn=Battagram |archive-date=9 February 2012 }}</ref>
+
+In 2022, [[Allai Tehsil]] was separated and upgraded to District status.
+
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+|-
+! Tehsil
+! [[Urdu language|Urdu name]]
+! [[Pashto language|Pashto name]]
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+! No. of Unions
+! Name of Unions
+|-
+| [[Battagram Tehsil]]
+|{{lang|ur|{{nq|تحصیل بٹگرام}}}}
+|{{lang|ps|{{script/Arabic|بټګرام تحصیل}}}}
+|497
+|335,984
+|676.02
+|41.20%
+| 12
+| [[Ajmera]], [[Banian (Battagram)|Banian]], [[Battagram]], [[Batamori]], [[Gijbori]], [[Kuza Banda]], [[Paimal Sharif]], [[Peshora]], [[Rajdhari]], [[Shumlai]], [[Thakot]] and [[Trand]]
+|}
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Zubair Khan Swati (Allai Khan)  ||[[Pakistan Tehreek-e-Insaf]] ||[[PK-34 Battagram-I]]||2024
+|-
+| [[Taj Muhammad (politician)|Taj Muhammad Khan Swati (Trand Khan)]]||[[Pakistan Tehreek-e-Insaf]]||[[PK-35 Battagram-II]]|| 2024
+|}
+
+== Education ==
+* Several schools and colleges contribute to improving the literacy rate in the area but majority of Private schools are miss leading children as they provide Copy/Paste Answers to students during exam.
+* NGOs and foreign funds have played a role in building schools to enhance education.
+[[File:Govt Degree College Battagram 2019.jpg|thumb|Govt Degree College Chappargram, Battagram]]
+
+==2005 earthquake==
+{{main|2005 Kashmir earthquake}}
+Battagram was one of the areas affected by the Pakistan earthquake of October 8, 2005 when more than 4,500 people were killed and approximately 35,000 were injured.<ref name=":0">{{Cite web|url=http://www.erra.pk/Reports/KMC/BattagramProfile200907.pdf|title=District Profile BATTAGRAM (PDF)|website=www.erra.pk|access-date=2017-12-02|archive-url=https://web.archive.org/web/20120430192243/http://www.erra.pk/Reports/KMC/BattagramProfile200907.pdf|archive-date=2012-04-30|url-status=dead}}</ref><ref>{{Cite news|url=https://tribune.com.pk/story/413271/aftermath-what-if-a-killer-earthquake-were-to-strike-karachi/|title=Aftermath: What if a killer earthquake were to strike Karachi - The Express Tribune|date=2012-07-29|work=The Express Tribune|access-date=2017-12-02|language=en-US}}</ref> Many residents of the area were rendered homeless and without shelter. Since October 8, 2005, the NGOs and the governmental organization [[Earthquake Reconstruction and Rehabilitation Authority]] have been engaged in reconstruction work but as of 2009, the reconstruction work is not completed. In some cases residents have rebuilt houses themselves.<ref>{{Cite web|url=http://www.humanitarianinfo.org/hic-pakistan/documents/NRCsitrep_5Feb.pdf|title=NRC PAKISTAN EARTHQUAKE SITUATION REPORT – WEEK ENDING 5TH FEB 2006|archive-url=https://web.archive.org/web/20110608055850/http://www.humanitarianinfo.org/hic-pakistan/documents/NRCsitrep_5Feb.pdf|archive-date=2011-06-08|url-status=dead|access-date=2017-12-02}}</ref>
+
+==References==
+{{Reflist}}
+
+==Bibliography==
+* {{Cite book| title = 1981 District Census report of Mansehra| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = District Census Report | volume = 23| date = 1983| ref = {{harvid|PCO|1981}} }}
+* {{Cite book| title = 1998 District Census report of Batagram| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  18| date = 1999| ref = {{harvid|PCO|1998}} }}
+{{Portal|Pakistan}}
+{{Commons}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Battagram-Union-Councils}}
+{{Authority control}}
+
+[[Category:Battagram District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

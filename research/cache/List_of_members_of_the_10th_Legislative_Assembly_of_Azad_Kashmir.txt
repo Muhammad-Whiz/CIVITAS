@@ -1,0 +1,279 @@
+{{Short description|10th assembly of Azad Kashmir}}
+{{Infobox Legislature
+| name = 10th Assembly of Azad Kashmir
+| native_name = 
+| legislature = 10th term of the Azad Kashmir Legislative Assembly
+| coat_of_arms = 
+| coat_of_arms_size = 
+| coat_of_arms_alt = 
+| logo = 
+| logo_size = 
+| logo_alt = 
+| house_type = Unicameral
+| leader1_type = Speaker
+| leader1 = [[Chaudhry Latif Akbar]]
+| party1 = PPP
+| election1 = 3 June 2023
+| leader2_type = Deputy Speaker
+| leader2 = [[Riaz Gujar]]
+| party2 = PTI
+| election2 = 4 August 2021
+| leader3_type = Leader of the House
+| leader3 = [[Chaudhry Anwar-ul-Haq]]
+| party3 = PTI
+| election3 = 20 April 2023
+| leader4_type = Leader of the Opposition
+| leader4 = [[Khawaja Farooq Ahmad]]
+| party4 = PTI
+| election4 = 11 July 2023
+| seats = 53
+| structure1_image = 
+| structure1_size = 
+| structure1_alt = 
+| political_groups1 = '''[[Government of Azad Kashmir|Government]](43)'''
+* PTI (21)
+* {{Color box|{{party color|Pakistan Peoples Party}}|border=darkgray}} [[Pakistan Peoples Party|PPP]] (13)
+* {{Color box|{{party color|Pakistan Muslim League (N)}}|border=darkgray}} [[Pakistan Muslim League (N)|PML (N)]]  (8)
+* AJKMC (1)
+'''Opposition (10)'''
+* {{Color box|{{party color|Pakistan Tehreek-e-Insaf}}|border=darkgray}} [[Pakistan Tehreek-e-Insaf|PTI]] (9)
+* {{Color box|{{party color|Jammu Kashmir Peoples Party}}|border=darkgray}} [[Jammu Kashmir Peoples Party|JKPP]] (1)
+| last_election1 = 25 July 2021
+| next_election1 = July 2026
+| meeting_place = Muzaffarabad, Azad Jammu and Kashmir, Pakistan
+| website = 
+| footnotes = 
+}}
+
+The 10th Assembly of Azad Kashmir is the current legislative body of the autonomous region of Azad Jammu and Kashmir in Pakistan, formed as a result of the [[2021 Azad Kashmiri general election]]. The elections were held on 25 July 2021 after the 5-year term of the previous Legislative Assembly expired.<ref>{{cite web | url=https://www.dawn.com/news/1628623 | title=AJK general elections to be held on July 25 | date=10 June 2021 | access-date=3 March 2024 | archive-date=3 March 2024 | archive-url=https://web.archive.org/web/20240303043822/https://www.dawn.com/news/1628623 | url-status=live }}</ref> The [[Pakistan Tehreek-e-Insaf]] (PTI) was successful, winning with a simple majority and subsequently forming a government in the region.
+
+==Members==
+{| class="wikitable sortable"
+|+
+!Constituency
+!Name<ref name="ajkassembly.gok.pk/list">{{cite web|title=List of Members AJK Legislative Assembly|url=https://ajkassembly.gok.pk/list-of-members-ajk-legislative-assembly/|website=ajkassembly.gok.pk|publisher=AJK Legislative Assembly|accessdate=3 March 2024|archive-date=3 March 2024|archive-url=https://web.archive.org/web/20240303060752/https://ajkassembly.gok.pk/list-of-members-ajk-legislative-assembly/|url-status=live}}</ref>
+!Political Party
+|-
+|[[LA-1 Mirpur-I]]
+|[[Azhar Sadiq]]
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+|[[LA-2 Mirpur-II]]
+|[[Chaudhry Qasim Majeed]]
+|[[Pakistan Peoples Party|PPP]]
+|-
+|[[LA-3 Mirpur-III]]
+|[[Choudhry Yasir Sultan]]
+|PTI
+|-
+|[[LA-4 Mirpur-IV]]
+|[[Ch. Arshad Hussain]]
+|PTI
+|-
+|[[LA-5 Bhimber-I]]
+|[[Waqar Ahmed Noor]]
+|[[Pakistan Muslim League (N)|PML-N]]
+|-
+|[[LA-6 Bhimber-II]]
+|[[Ali Shan Chaudhry]]
+|PTI
+|-
+|[[LA-7 Bhimber-III]]
+|[[Chaudhry Anwarul Haq]]
+|PTI
+|-
+|[[LA-8 Kotli-I]]
+|[[Zaffar Iqbal Malik]]
+|PTI
+|-
+|[[LA-9 Kotli-II]]
+|[[Ch. Javaid Iqbal Badhanvi]]
+|PPP
+|-
+|[[LA-10 Kotli-III]]
+|[[Choudhary Muhammad Yasin]]
+|PPP
+|-
+|[[LA-11 Kotli-IV]]
+|[[Ch. Muhammad Ikhlaq]]
+|PTI
+|-
+|[[LA-12 Kotli-V]]
+|[[Amir Yasin]]
+|PPP
+|-
+|[[LA-13 Kotli-VI]]
+|[[Nisar Ansar]]
+|PTI
+|-
+|[[LA-14 Bagh-I]]
+|[[Sardar Attique Ahmed Khan]]
+|[[All Jammu and Kashmir Muslim Conference|AJKMC]]
+|-
+|[[LA-15 Bagh-II]]
+|[[Sardar Ziaul Qamar]]
+|PPP
+|-
+|[[LA-16 Bagh-III]]
+|[[Sardar Mir Akbar Khan]]
+|PTI
+|-
+|[[LA-17 Bagh-IV]]
+|[[Raja Faisal Mumtaz Rathore]]
+|PPP
+|-
+|[[LA-18 Poonch & Sudhnoti-I]]
+|[[Abdul Qayyum Khan Niazi]]
+|PTI
+|-
+|[[LA-19 Poonch & Sudhnoti-II]]
+|[[Sardar Amir Altaf]]
+|PML-N
+|-
+|[[LA-20 Poonch & Sudhnoti-III]]
+|[[Sardar Muhammad Yaqoob Khan]]
+|PPP
+|-
+|[[LA-21 Poonch & Sudhnoti-IV]]
+|[[Sardar Hassan Ibrahem]]
+|[[Jammu Kashmir Peoples Party|JKPP]]
+|-
+|[[LA-22 Poonch & Sudhnoti-V]]
+|[[Shahida Saghir]]
+|PTI
+|-
+|[[LA-23 Poonch & Sudhnoti-VI]]
+|[[Sardar Muhammad Hussain]]
+|PTI
+|-
+|[[LA-24 Poonch & Sudhnoti-VII]]
+|[[Faheem Akhter]]
+|PTI
+|-
+|[[LA-25 Neelum-I]]
+|[[Shah Ghulam Qadir]]
+|PML-N
+|-
+|[[LA-26 Neelum-II]]
+|Abdul Waheed
+|PPP
+|-
+|[[LA-27 Muzaffarabad-I]]
+|[[Sardar Muhammad Javed]]
+|PPP
+|-
+|[[LA-28 Muzaffarabad-II]]
+|[[Syed Bazal Ali Naqvi]]
+|PPP
+|-
+|[[LA-29 Muzaffarabad-III]]
+|[[Kh. Farooq Ahmed]]
+|PTI
+|-
+|[[LA-30 Muzaffarabad-IV]]
+|[[Muhammad Rasheed]]
+|PTI
+|-
+|[[LA-31 Muzaffarabad-V]]
+|[[Ch. Latif Akbar]]
+|PPP
+|-
+|[[LA-32 Muzaffarabad-VI]]
+|[[Farooq Haider Khan]]
+|PML-N
+|-
+|[[LA-33 Muzaffarabad-VII]]
+|[[Dewan Ali Khan]]
+|PTI
+|-
+|[[LA-34 Jammu and Others-I]]
+|Riaz Ahmed
+|PTI
+|-
+|[[LA-35 Jammu and Others-II]]
+|
+|
+|-
+|[[LA-36 Jammu and Others-III]]
+|Hafiz Hamid Raza
+|PTI
+|-
+|[[LA-37 Jammu and Others-IV]]
+|[[Muhammad Akmal Sargala]]
+|PTI
+|-
+|[[LA-38 Jammu and Others-V]]
+|[[Muhammad Akbar Chaudhry]]
+|PTI
+|-
+|[[LA-39 Jammu and Others-VI]]
+|[[Raja Muhammad Siddique]]
+|PML-N
+|-
+|[[LA-40 Kashmir Valley-I]]
+|[[Amir Abdul Ghaffar Lone]]
+|PPP
+|-
+|[[LA-41 Kashmir Valley-II]]
+|[[Ghulam Mohhi ud Din Dewan]]
+|PTI
+|-
+|[[LA-42 Kashmir Valley-III]]
+|[[Muhammad Asim Shrif]]
+|PTI
+|-
+|[[LA-43 Kashmir Valley-IV]]
+|[[Javed Butt]]
+|PTI
+|-
+|[[LA-44 Kashmir Valley-V]]
+|[[Muhammad Ahmed Raza Qadri]]
+|PML-N
+|-
+|[[LA-45 Kashmir Valley-VI]]
+|Abdul Majid Khan
+|PTI
+|-
+|Reserved seat for women
+|[[Imtiz Nasim]]
+|PTI
+|-
+|Reserved seat for women
+|[[Sabiha Saddique Ch.]]
+|PTI
+|-
+|Reserved seat for women
+|[[Kausar Taqdees Gillani]]
+|PTI
+|-
+|Reserved seat for women
+|[[Nabela Ayoub Khan]]
+|PPP
+|-
+|Reserved seat for women
+|[[Nisaran Abbasi]]
+|
+|-
+|Reserved seat for Ulema-e-Din or Mushaikh
+|[[Muhammad Mazhir Saeed]]
+|
+|-
+|Reserved seat for overseas
+|Muhammad Iqbal
+|
+|-
+|Reserved seat for Technocrats
+|[[Muhammad Rafique Nayyar]]
+|
+|}
+
+== References ==
+<references />
+
+{{Azad Kashmiri elections}}
+
+{{DEFAULTSORT:Members of the 10th Legislative Assembly of Azad Kashmir}}
+[[Category:2021 in Pakistan]]
+[[Category:2021 in Pakistani politics]]
+[[Category:Elections in Azad Kashmir|2021]]
+[[Category:Lists of political office-holders in Pakistan|10th Legislative Assembly of Azad Kashmir]]

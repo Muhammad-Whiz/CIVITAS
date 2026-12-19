@@ -1,0 +1,138 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-16 Diamer-II
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Attaullah Shah]]
+| image = File:GBA-16 Diamer-II Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Diamer District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 27,935
+| previous = 
+| next = 
+}}
+
+'''GBA-16 Diamer-II''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by [[Imam Malik (Pakistani politician)|Imam Malik]] of [[Istehkam-e-Pakistan Party]].
+
+==Members==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+!Votes received
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2009 Gilgit Baltistan Assembly election|2009]] ||[[Jabaz Khan|Janbaz Khan]]||[[Pakistan Muslim League (N)]]
+|2,403 votes
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2015 Gilgit Baltistan Assembly election|2015]] ||Janbaz Khan||[[Pakistan Muslim League (N)]]
+|3,327 votes
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2020 Gilgit-Baltistan Assembly election|2020]]||[[Muhammad Anwar (Pakistani politician)|Muhammad Anwar]]||[[Pakistan Muslim League (N)]]
+|4,813 votes
+|-
+|style="background-color: {{party color|Istehkam-e-Pakistan Party}}" |
+| rowspan="2" |[[2026 Gilgit Baltistan Assembly election|2026]]{{Efn|[[Imam Malik]] was initially notified as the winner of the election and took oath as a member of the Assembly. However, on 11 September 2026, an election tribunal suspended his notification and ordered the counting of postal ballots in the constituency. After these ballots were counted, [[Attaullah Shah]] was notified as the winner of the election, defeating Malik by 13 votes.}}
+|[[Imam Malik (Pakistani politician)|''Imam Malik'']]
+|''[[Istehkam-e-Pakistan Party]]{{Efn|Imam Malik was elected as an independent, but later joined IPP.<ref name="Malik-join-IPP">{{Cite web |last= |first= |date=2026-06-19 |title=IPP declared eligible for GB reserved seats |url=https://www.samaa.tv/2087352302-ipp-declared-eligible-for-reserved-seats-in-gb |access-date=2026-06-20 |website=SAMAA TV |language=en}}</ref>}}''
+|''6,320 votes''
+|-
+|style="background-color: {{party color|Pakistan People's Party}}" |
+|[[Attaullah Shah]]
+|[[Pakistan People's Party]]
+|6,618 votes
+|-
+|}
+
+==Election results==
+===2009===
+Janbaz Khan of [[Pakistan Muslim League (N)]] became member of assembly by getting 2,403 votes.<ref>{{Cite web|title = Gilgit Baltistan Election Results 2009|url = https://sadani.wordpress.com/2009/11/13/gilgit-baltistan-election-results-2009/|website = Welcome To Adeel Danish's Weblog|access-date = 2016-02-18}}</ref>
+
+===2015===
+Janbaz Khan of [[Pakistan Muslim League (N)]] won this seat again by getting 3,327 votes.<ref>{{Cite web|title = Result GBLA 16 – DIAMER 2|url = http://www.gbvotes.pk/english/result-gbla-16-diamer-2/|website = GBVotes|access-date = 2016-02-18|language = en-US}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Diamir-II}}
+{{Election box candidate no change| 
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Janbaz Khan
+   |votes      = 3,327
+   |percentage = 21.83
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Abdul Aziz
+   |votes      = 3,109
+   |percentage = 20.40
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Attaullah
+   |votes      = 2,918
+   |percentage = 19.15
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPP]]
+   |candidate  = Dilbar Khan
+   |votes      = 2,011
+   |percentage = 13.19
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Atiqullah
+   |votes      = 1,486
+   |percentage = 9.75
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independents]] & others
+   |candidate  = 
+   |votes      = 2,387
+   |percentage = 15.67
+ }}
+{{Election box turnout|
+   |votes      = 15,238
+   |percentage = 54.55
+   |change     = 
+ }}
+{{Election box hold with party link|
+   |winner     = Pakistan Muslim League (N)
+   |loser      = 
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. [[Muhammad Anwar (politician)|Muhammad Anwar]], a candidate of PML(N), won the election 4,813 votes.<ref>{{Cite web |title=Gilgit-Baltistan Legislative Assembly Election 2020 Results- dunyanews.tv |url=https://dunyanews.tv/gbla2020/ |access-date=2026-06-26 |website=Dunya News |language=en}}</ref>
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Imam Malik (Pakistani politician)|Imam Malik]], an independent candidate, was initially declared the victor with 6,320 votes.<ref>{{Citation |title=GBA-16 Form 47 (2026) |date=2026-06-07 |url=http://archive.org/details/gba-16-form-47-2026 |access-date=2026-06-26}}</ref> He later joined [[Istehkam-e-Pakistan Party]] (IPP).<ref name="Malik-join-IPP" /> However, on 11 September 2026, after a petition filed by [[Attaullah Shah]], the runner-up from [[Pakistan People's Party]] (PPP), an election tribunal suspended Malik's membership and ordered the returning officer to verify and count postal ballots. On 14 September, Shah was declared the winner with 6,618 votes, defeating Malik by a margin of 13 votes.<ref>{{Cite web |last=Nagri |first=Jamil |date=2026-09-14 |title=PPP’s Attaullah Shah edges past IPP's Imam Malik after counting of postal ballots for Diamer seat |url=https://www.dawn.com/news/2029832 |access-date=2026-10-06 |website=Dawn |language=en}}</ref><ref>{{Citation |title=GBA-16 Diamer-II Form 49 (2026) |date=2026-09-13 |url=http://archive.org/details/gba-16-form-49 |access-date=2026-10-06}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-21 Ghizer-III}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Attaullah Shah]]|votes=6,618|percentage=26.04|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=[[Imam Malik (Pakistani politician)|Imam Malik]]|votes=6,605|percentage=25.99|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Muhammad Anwar (politician)|Muhammad Anwar]]|votes=6,161|percentage=24.25|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Atiqullah|votes=5,633|percentage=22.17|change=}}
+{{Election box candidate|party=Others|candidate=Others (ten candidates)|votes=393|percentage=1.55|change=}}
+{{Election box valid no change|votes=25,410|percentage=98.87}}
+{{Election box rejected|votes=290|percentage=1.13|change=}}
+{{Election box turnout|votes=25,700|percentage=55.53|change=}}
+{{Election box majority|votes=13|percentage=0.05|change=}}
+{{Election box registered electors|reg. electors=46,282}}
+{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

@@ -1,0 +1,100 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-1 Mirpur-I
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Chaudhry Azhar Sadiq]]
+| image = LA-1 Mirpur-I.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Mirpur District]]
+| elects_howmany = 
+| electorate = 93,480
+| previous = 
+| next = 
+}}
+'''LA-1 Mirpur-I''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Chaudhry Azhar Sadiq]]. It covers the area of [[Dadyal Tehsil|Dadyal]] in [[Mirpur District]].<ref>{{Cite web|url=https://ec.ajk.gov.pk/election-results|website=www.ec.ajk.gov.pk|access-date=2021-07-25|title=General Elections, 2021-Election Commission of AJ&K }}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-1 Mirpur-I<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Masood Khalid
+|votes      = 12,606
+|percentage =36.95 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Muhammad Afsar Shahid|votes=7,590|percentage=22.25|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Chaudhry Azhar Sadiq]]|votes=6,435|percentage=18.86|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Wajid Ur Rehman|votes=3,363|percentage=9.86|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Aftab Ahmed|votes=2,956|percentage=8.67|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Gulham Rabbani Baraq|votes=849|percentage=2.49|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sagheer Hussain|votes=89|percentage=0.26|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Waqar Ahmed|votes=76|percentage=0.22|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Luqman Anjum Sultan|votes=67|percentage=0.20|change=}}
+{{Election box candidate 
+|party      = Sunni Ittehad Council
+|candidate  = Luqman Hussain
+|votes      = 39
+|percentage =0.11 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Arif Gulzair|votes=14|percentage=0.04|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Zafar Khan|votes=9|percentage=0.03|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Zahoor Ahmed|votes=8|percentage=0.02|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Tahir Qayyum|votes=7|percentage=0.02|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Khadim Hussain|votes=5|percentage=0.01|change=}}
+{{Election box turnout|votes=34,113|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.
+{{Election box begin |title=[[2021 Azad Kashmiri general election|General election 2021]]: LA-1 Mirpur-I<ref>{{Cite web|url=https://www.electionpakistani.com/ajk2021/LA-1.html|website=www.electionpakistani.com| title=LA 1 Mirpur AJK Election 2021 Result |access-date=2021-07-25}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Chaudhry Azhar Sadiq]]
+|votes      = 14,233
+|percentage =37.08 
+|change     ={{increase}}18.22 
+}}{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Chaudhry Masood Khalid|votes=7,609|percentage=19.82|change={{decrease}}17.13}}
+{{Election box candidate with party link|party=Independent politician|candidate=Shoaib Abid|votes=5,802|percentage=15.11|change=}}{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Muhammad Afsar Shahid|votes=4,168|percentage=10.86|change={{decrease}}11.39}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Faisal Ahmed Mushtaq|votes=2,433|percentage=6.34|change={{increase}}6.34}}
+{{Election box candidate with party link|party=Independent politician|candidate=Raja Ali Zaman|votes=1,189|percentage=3.10|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Ghulam Rabbani|votes=1,121|percentage=2.92|change={{increase}}2.92}}{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Jahangir Akbar|votes=1,052|percentage=2.74|change=}}
+{{Election box candidate|party=Others|candidate=Others (twelve candidates)|votes=779|percentage=2.03|change=}}{{Election box turnout|votes=38,386|percentage=41.06|change=}}{{Election box majority|votes=6,624|percentage=17.26|change=}}{{Election box registered electors|reg. electors=93,480}}{{Election box gain with party link no swing|loser=Pakistan Muslim League (N)|winner=Pakistan Tehreek-e-Insaf}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 27 July 2026. [[Chaudhry Azhar Sadiq]] of [[Pakistan Muslim League (N)]] (PML(N)) won the election with 15,427 votes.<ref>{{Citation |title=LA-1 Mirpur-I Form 27 (2026) |date=2026-07-27 |url=http://archive.org/details/la-1-form-27-2026 |access-date=2026-07-28}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-1 Mirpur-I}}
+
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Chaudhry Azhar Sadiq]]|votes=15,427|percentage=57.44|change={{increase}}37.62}}
+
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Muhammad Afsar Shahid|votes=9,832|percentage=36.61|change={{increase}}25.75}}
+
+{{Election box candidate with party link|party=Independent politician|candidate=Junaid Ali|votes=860|percentage=3.20|change=}}
+
+{{Election box candidate|party=Others|candidate=Others (seventeen candidates)|votes=738|percentage=2.75|change=}}
+
+{{Election box total valid|votes=26,857|percentage=95.22}}
+
+{{Election box rejected|votes=1,347|percentage=4.78}}
+
+{{Election box turnout|votes=28,204|percentage=26.82|change={{decrease}}14.24}}{{Election box majority|votes=5,595|percentage=20.83|change=}}{{Election box registered electors|reg. electors=105,174}}
+
+{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan Muslim League (N)}}{{Election box end}}
+
+==References==
+{{reflist}}
+{{Pakistan-gov-stub}}
+{{Constituencies of AJK Legislative Assembly}}
+[[Category:Mirpur District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

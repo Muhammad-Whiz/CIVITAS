@@ -1,0 +1,83 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-9 Kotli-II
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan People's Party]]
+| member = Chaudhry Javed Iqbal Budhanvi
+| image = LA-9 Kotli-II.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Kotli District]]
+| elects_howmany = 
+| electorate = 84,622
+| previous = 
+| next = 
+}}
+'''LA-9 Kotli-II''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by Chaudhry Javed Iqbal Budhanvi of the [[Pakistan People's Party]] (PPP). It covers the area of [[Fatehpur Thakiala|Fatehpur Thakiala (Nakyal)]] in [[Kotli District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-9.html|title=LA 9 Kotli AJK Election Result 2016 Information Fathepur Thakiala|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-9 Kotli-II<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Farooq Sikander Khan
+|votes      = 26,877
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Chaudhry Javed Iqbal Budhanvi|votes=24,183|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Muhammad Naeem Khan|votes=2,168|percentage=|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Sikandar Khizer Hayat Khan|votes=265|percentage=|change=}}
+{{Election box candidate 
+|party      = Pakistan Tehreek-e-Insaf Nazariati
+|candidate  = Abdur Rehman 
+|votes      = 310
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Malik Karamat Hussain|votes=110|percentage=|change=}}
+{{Election box turnout|votes=54,273|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-9 Kotli-II}}
+{{Election box winning candidate with party link
+|party      = Pakistan People's Party
+|candidate  = Chaudhry Javed Iqbal Budhanvi
+|votes      = 24,276
+|percentage =43.35 
+|change     = 
+}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Sardar Muhammad Naeem Khan|votes=19,484|percentage=34.79|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Asif Hanif|votes=5,273|percentage=9.42|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Muhammad Shabeer Tabassum|votes=3,029|percentage=5.41|change=}}{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Munir Hussain Khan|votes=2,164|percentage=3.86|change=}}{{Election box candidate with party link|party=Independent politician|candidate=Sardar Khizar Hayat Khan|votes=1,453|percentage=2.59|change=}}{{Election box candidate|party=Others|candidate=Others (nine candidates)|votes=321|percentage=0.57|change=}}
+{{Election box turnout|votes=56,000|percentage=66.18|change=}}{{Election box majority|votes=4,792|percentage=8.56|change=}}{{Election box registered electors|reg. electors=84,622}}{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 27 July 2026. [[Umair Naeem]] of [[Pakistan Muslim League (N)]] (PML(N)) won the election with 31,680 votes.<ref>{{Citation |title=LA-9 Kotli-II Form 27 (2026) |date=2026-07-28 |url=http://archive.org/details/la-9-form-27-2026 |access-date=2026-07-29}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-9 Kotli-II}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Umair Naeem]]|votes=31,680|percentage=51.61|change={{increase}}47.75}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Chaudhry Javed Iqbal Budhanvi|votes=29,098|percentage=47.40|change={{increase}}4.05}}{{Election box candidate|party=Others|candidate=Others (nine candidates)|votes=604|percentage=0.98|change=}}
+{{Election box turnout|votes=61,425|percentage=59.51|change={{decrease}}6.67}}
+{{Election box total valid|votes=61,382|percentage=99.93|change=}}
+{{Election box rejected|votes=43|percentage=0.07|change=}}
+{{Election box majority|votes=2,582|percentage=4.21|change=}}
+{{Election box registered electors|reg. electors=103,211}}
+{{Election box gain with party link no swing|loser=Pakistan People's Party|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+<references />
+{{Constituencies of AJK Legislative Assembly}}
+[[Category:Kotli District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+{{Pakistan-gov-stub}}

@@ -1,0 +1,169 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Infobox constituency
+|type=
+|name=NA-51 (Tribal Area-XII)
+|year=
+|abolished=2022
+|parl_name=[[National Assembly of Pakistan]]
+|member=''Vacant''
+|image=Frontier Regions (Pakistan).svg
+|map1=
+|map2=
+|map3=
+|region=[[Bannu Subdivision]]<br />[[Peshawar Subdivision]]<br />[[Lakki Marwat Subdivision]]<br />[[Dera Ismail Khan Subdivision]]<br />[[Tank Subdivision]]<br />[[Kohat Subdivision]]
+|elects_howmany=
+|electorate=166,632
+|previous=NA-47 (Tribal Area-XII)
+|next=[[NA-30 Peshawar-III]]<br>[[NA-35 Kohat]]<br>[[NA-39 Bannu]]<br>[[NA-41 Lakki Marwat]]<br>[[NA-42 Tank]]<br>[[NA-45 Dera Ismail Khan-II]]
+}}
+
+'''NA-51 (Tribal Area-XII)''' ({{nastaliq|این اے-۴۷، قباَئلی علاقہ-۱۲}}) was a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]] comprising [[Bannu Subdivision|Bannu]], [[Peshawar Subdivision|Peshawar]], [[Lakki Marwat Subdivision|Lakki Marwat]], [[Dera Ismail Khan Subdivision|Dera Ismail Khan]], [[Tank Subdivision|Tank]], and [[Kohat Subdivision|Kohat]] subdivisions.
+
+==Members of Parliament==
+
+===1997–1999: NA-34 (Tribal Area-XII)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[1997 Pakistani general election|1997]] || [[Haji Baz Gul Afridi]]
+| [[Independent (politician)|Independent]]
+|}
+
+===2002–2018: NA-47 (Tribal Area-XII)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2002 Pakistani general election|2002]] || Naseem Afridi
+| [[Independent (politician)|Independent]]
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2008 Pakistani general election|2008]] || [[Zafar Beg Bhittani]]
+| [[Independent (politician)|Independent]]
+|-
+|style="background-color: {{party color|PTI}}" |
+|| [[2013 Pakistani general election|2013]] || [[Qaiser Jamal]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+===Since 2018-2023: NA-51 (Tribal Area-XII)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Muttahida Majlis-e-Amal}}" |
+|| [[2018 Pakistani general election|2018]] || [[Mufti Abdul Shakoor]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|}
+
+== Election 1997 ==
+{{further|Pakistani general election, 1997}}
+The national assembly elections were held on 03 Feb 1997. Haji Baz Gul Afridi an [[independent candidate]] won by a big majority in NA-34 Tribal
+Area-VIII.<ref>{{cite web |url=https://electionpakistan.com/candidate-profile/?assembly=5&election=3958&constituency=1502&candidate=36109&assemblyName=National%20Assembly&electionType=General%20Election%201997&constituencyName=NA-34%20Tribal%20Area-VIII%20%28Tribal%20areas%20attached%20to%20Peshawar%2C%20Kohat%2C%20Bannu%2C%20Dera%20Ismail%20Khan%2C%20Tank%20and%20Lakki%20Marwat%20districts%29&candidateName=Malik%20Haji%20Baz%20Gul%20Afridi |title=Candidate Profile - Election Pakistan |access-date=2018-07-24 |archive-url=https://web.archive.org/web/20180806204726/https://electionpakistan.com/candidate-profile/?assembly=5&election=3958&constituency=1502&candidate=36109&assemblyName=National%20Assembly&electionType=General%20Election%201997&constituencyName=NA-34%20Tribal%20Area-VIII%20%28Tribal%20areas%20attached%20to%20Peshawar%2C%20Kohat%2C%20Bannu%2C%20Dera%20Ismail%20Khan%2C%20Tank%20and%20Lakki%20Marwat%20districts%29&candidateName=Malik%20Haji%20Baz%20Gul%20Afridi |archive-date=2018-08-06 |url-status=live }}</ref>
+
+== Election 2002 ==
+{{further|Pakistani general election, 2002}}
+General elections were held on 10 October 2002. Naseem Afridi, an [[independent candidate]], won by 10,341 votes.<ref>{{cite web |url=http://election2013.geo.tv/constituency/results/47/NA-47.html |title=Election Result NA-47 Fata FATA &#124; Pakistan Election 2013 - geo.tv |access-date=2014-03-25 |url-status=dead |archive-url=https://web.archive.org/web/20140325143123/http://election2013.geo.tv/constituency/results/47/NA-47.html |archive-date=2014-03-25 }}</ref>
+
+== Election 2008 ==
+{{further|Pakistani general election, 2008}}
+The result of general election 2008 in this constituency is given below.
+
+=== Result ===
+[[Zafar Beg Bhittani]] succeeded in the election 2008 and became the member of National Assembly.<ref name=Result>{{cite web|title=Election result 2008 for NA-47|url=http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-47|publisher=[[Election Commission of Pakistan|ECP]]|access-date=October 17, 2012 |archive-url=https://web.archive.org/web/20130219181919/http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-47 |archive-date=February 19, 2013}}</ref>
+
+{{Election box begin no change |title=[[2008 Pakistani general election|General Election 2008]]: Tribal Area-XII}}
+{{Election box candidate no change|
+   |party      = [[Independent candidate]]
+   |candidate  = [[Zafar Beg Bhittani]]
+   |votes      = 21,426
+   |percentage = 45
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent candidate]]
+   |candidate  = Doctor Nasim Afridi
+   |votes      = 10,468
+   |percentage = 23
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent candidate]]
+   |candidate  = [[Haji Baz Gul Afridi]]
+   |votes      = 9,213
+   |percentage = 20
+ }}
+{{Election box candidate no change|
+   |party      = Others
+   |candidate  = Others
+   |votes      = 6,599
+   |percentage = 12
+ }}
+ {{Election box end}}
+
+== Election 2013 ==
+{{further|Pakistani general election, 2013}}
+General election 2013 were held on May 11, 2013. The election was won by [[Qaiser Jamal]] of [[Pakistan Tehreek-e-Insaf]].
+{{Election box begin |title=[[2013 Pakistani general election|General election 2013]]: NA-47 (Tribal Area-XII)}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Qaiser Jamal]]|votes=11,328|percentage=23.53|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=[[Mufti Abdul Shakoor]]|votes=10,240|percentage=21.27|change=}}{{Election box candidate with party link|party=Independent politician|candidate=[[Sher Azam Khan]]|votes=5,028|percentage=10.45|change=}}{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Baz Gul Afridi]]|votes=4,310|percentage=8.95|change=}}{{Election box candidate with party link|party=Independent (politician)|candidate=[[Abdullah Nangyal]]|votes=4,131|percentage=8.58|change=}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (thirty-one candidates)
+  |votes      = 13,100
+  |percentage = 27.21
+  |change     =
+}}
+{{Election box turnout|votes=48,137|percentage=39.70|change=}}
+{{Election box majority|votes=1,088|percentage=2.26|change=}}
+{{Election box registered electors|reg. electors=121,265}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Independent politician}}{{Election box end}}
+
+== Election 2018 ==
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-51 (Tribal Area-XIII)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-51&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=6 August 2018|archive-url=https://web.archive.org/web/20180806204729/https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-51&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|archive-date=6 August 2018|url-status=live|df=dmy-all}}</ref>}}
+{{Election box winning candidate with party link|party=Muttahida Majlis-e-Amal|candidate=[[ Abdul Shakoor]]|votes=21,962|percentage=31.46|change={{increase}}8.68<sup>†</sup>}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Qaiser Jamal]]|votes=18,754|percentage=26.87|change={{increase}}3.34}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=[[Haji Baz Gul Afridi]]|votes=14,662|percentage=21.00|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=[[Abdullah Nangyal]]|votes=5,172|percentage=7.41|change={{decrease}}1.17}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (fifteen candidates)
+|votes      = 8,494
+|percentage = 12.17
+|change     = 
+}}
+{{Election box turnout|votes=69,803|percentage=41.89|change={{increase}}2.19}}
+{{Election box rejected
+|votes = 1,023
+|percentage = 1.47
+|change     =
+}}
+{{Election box majority|votes=3,142|percentage=4.52|change=}}
+{{Election box registered electors
+|reg. electors  = 166,632
+}}
+{{Election box gain with party link no swing
+|winner     = Muttahida Majlis-e-Amal
+|loser      = Pakistan Tehreek-e-Insaf
+}}
+{{Election box end}}<sup>†</sup><small>''[[Jamiat Ulema-e-Islam (F)|JUI-F]], and [[Jamaat-e-Islami (Pakistan)|JI]] contested as part of MMA''</small>
+
+==See also==
+*[[NA-50 (Tribal Area-XI)]]
+*[[NA-52 (Islamabad-I)]]
+
+== References ==
+{{Reflist|2}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|51]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|51]]
+
+
+{{KhyberPakhtunkhwa-constituency-stub}}

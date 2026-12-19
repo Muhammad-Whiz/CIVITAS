@@ -1,0 +1,98 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-5 Bhimber-I
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| member = Waqar Ahmad Noor ([[Pakistan Muslim League (N)|PML (N)]])
+| image = LA-5 Bhimber-I.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Bhimber District]]
+| elects_howmany = 
+| electorate = 75,004
+| previous = 
+| next = 
+}}
+'''LA-5 Bhimber-I''' is a constituency of [[Azad Kashmir Legislative Assembly]] which is currently represented by Waqar Ahmad Noor of the [[Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Barnala, Azad Kashmir|Barnala Tehsil]] in [[Bhimber District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-5.html|title=LA 5 Bhimber AJK Election 2016 Result|website=General Elections of Pakistan|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}General elections were held on 21 July 2016.{{Election box begin |title=[[2016 Azad Kashmiri general election|General election 2016]]: LA-5 Bhimber-I}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Waqar Ahmed Noor]]
+|votes      = 21,026
+|percentage =41.15 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Pervaiz Ashraf|votes=17,350|percentage=33.95|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Muhammad Shafique Jarral|votes=11,293|percentage=22.10|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Malik|votes=1,048|percentage=2.05|change=}}
+{{Election box candidate
+|party      = Awami Tehreek
+|candidate  = Allah Ditta
+|votes      = 125
+|percentage =0.24 
+|change     = 
+}}
+{{Election box candidate 
+|party      = Sunni Ittehad Council
+|candidate  = Hafiz Kabir Hussain
+|votes      = 106
+|percentage =0.21 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Laiq Mehmmod Amir|votes=42|percentage=0.08|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Shafeeq ur Rehman|votes=29|percentage=0.06|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Rashid Ali|votes=26|percentage=0.05|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Mushtaq Rahi|votes=23|percentage=0.05|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Sadiq Jaral|votes=21|percentage=0.04|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ifthikhar Hussain|votes=10|percentage=0.02|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Waleed Ashraf|votes=0|percentage=0.00|change=}}
+{{Election box turnout|votes=51,099|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.
+{{Election box begin |title=[[2021 Azad Kashmiri general election|General election 2021]]: LA-5 Bhimber-I}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Waqar Ahmed Noor]]
+|votes      = 21,799
+|percentage =36.54 
+|change     ={{decrease}}4.61 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Pervaiz Ashraf|votes=15,583|percentage=26.12|change={{decrease}}7.83}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Muhammad Shafique Jarral|votes=14,911|percentage=24.99|change={{increase}}2.89}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Chaudhry Anwaar-ul-Haq Noor|votes=3,481|percentage=5.83|change={{increase}}5.83}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Muhammad Khurshid|votes=3,084|percentage=5.17|change={{increase}}5.17}}
+{{Election box candidate|candidate=Others (nine candidates)|party=Others|votes=808|percentage=1.35|change=}}
+{{Election box turnout|votes=59,666|percentage=72.22|change=}}{{Election box majority|votes=6,216|percentage=10.42|change=}}{{Election box registered electors|reg. electors=82,620}}
+{{Election box hold with party link no swing|winner=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 27 July 2026. [[Waqar Ahmed Noor]] of [[Pakistan Muslim League (N)]] (PML(N)) won the election with 29,821 votes.<ref>{{Citation |title=LA-5 Bhimber-I Form 26 (2026) |date=2026-07-27 |url=http://archive.org/details/la-5-form-26-2026 |access-date=2026-07-29}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-5 Bhimber-I}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Waqar Ahmed Noor]]|votes=29,821|percentage=48.36|change={{increase}}11.82}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Chaudhry Pervaiz Ashraf|votes=29,100|percentage=47.19|change={{increase}}21.07}}{{Election box candidate|party=Others|candidate=Others (sixteen candidates)|votes=2,747|percentage=4.45|change=}}
+{{Election box turnout|votes=62,546|percentage=60.17|change={{decrease}}12.05}}
+{{Election box total valid|votes=61,668|percentage=98.60|change=}}
+{{Election box rejected|votes=878|percentage=1.40|change=}}
+{{Election box majority|votes=721|percentage=1.17|change=}}
+{{Election box registered electors|reg. electors=103,956}}
+{{Election box hold with party link no swing|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+==References==
+<references />
+
+{{Constituencies of AJK Legislative Assembly}}
+
+[[Category:Bhimber District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+{{Pakistan-gov-stub}}

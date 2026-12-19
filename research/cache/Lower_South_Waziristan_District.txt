@@ -1,0 +1,124 @@
+{{Infobox settlement
+| name                    = Lower South Waziristan
+| native_name             = {{lang|ur|{{nq|ضلع زیریں جنوبی وزیرستان}}}}<br>{{lang|ps|{{script/Arabic|ښکته جنوبي وزیرستان ولسوالۍ}}}}
+| native_name_lang        = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = 
+| image_size              = 
+| alt                     = 
+| caption                 = 
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Lower South Waziristan District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Dera Ismail Khan Division|Dera Ismail Khan]]
+| subdivision_type3       = 
+| subdivision_name3       = 
+| founder                 = PTI Government
+| seat_type               = [[Headquarters]]
+| seat                    = [[Wana, Pakistan| Wana ]]
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Mohammad Nasir Khan (BPS-18 PCS)
+| leader_title1           = District Police Officer
+| leader_name1            = Farmanullah Khan ([[Police Service of Pakistan|BPS-18 PSP]])
+| leader_title2           = [[Mayor]]
+| leader_name2            = N/A
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 3805
+| population_footnotes    = <ref name="2017census"/>
+| population_as_of        = 2017
+| population_total        = 307851
+| population_density_km2  = auto
+| demographics_type1      = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1    = Literacy rate
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| established_title       = Established
+| established_date        = 13 April 2022
+| custom_label_sec1       = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data_sec1        = 4
+| custom_label_sec2       = languages
+| custom_data_sec2        = [[Hindko]]{{*}}[[Pashto]]{{*}}[[Urdu]]
+| website                 = 
+| demographics1_info1     = {{ bulleted list| '''Total:'''<br />31.96% | '''Male:'''<br />42.63% | '''Female:'''<br />20.38% }}
+}}
+'''Lower South Waziristan District''' ({{langx|ur|{{nq|ضلع زیریں جنوبی وزیرستان}}}}; {{langx|ps|ښکته جنوبي وزیرستان ولسوالۍ}}) ("Mahsood Waziristan" now),  is a [[Districts of Pakistan|district]] located in the [[Dera Ismail Khan Division]] of the [[Khyber Pakhtunkhwa]] province of [[Pakistan]]. The Lower [[South Waziristan District]] was created in April 2022 after the [[South Waziristan District]] was bifurcated into Lower South Waziristan and [[Upper South Waziristan District|Upper South Waziristan]].<ref>{{Cite web|url=https://www.dawn.com/news/1684725/kp-cabinet-approves-south-waziristans-bifurcation-for-effective-management|title=KP Cabinet approves South Waziristan's bifurcation for effective management|date=13 April 2022}}</ref> [[Wanna, Pakistan|Wana]] city serves as its capital and district headquarters.<ref>{{cite web | url=https://www.samaaenglish.tv/news/40019265 | title=South Waziristan split into two districts - Upper and Lower | date=14 October 2022 }}</ref><ref>{{cite web | url=https://www.dawn.com/news/1714876 | title=South Waziristan divided into two districts | date=14 October 2022 }}</ref><ref>{{cite web | url=https://khybernews.tv/south-waziristan-divided-into-two-districts/ | title=South Waziristan divided into two districts | date=14 October 2022 }}</ref>
+
+== Demographics ==
+At the time of the 2017 census, the area that would become Lower South Waziristan district had 28,938 households and a population of 307,851. The entire population was rural. Lower South Waziristan had a sex ratio of 887 females per 1000 males and a literacy rate of 29.27% - 42.49% for males and 14.06% for females. 115,795 (37.61%) were under 10 years of age. 252 (0.08%) were from religious minorities. [[Pashto]] was the predominant language, spoken by 97.82% of the population.<ref name="2017census">{{cite web |title=District Wise Results / Tables (Census - 2017) |url=https://www.pbs.gov.pk/census-2017-district-wise |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+== Administration ==
+The district is divided into the following four tehsils:
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+(Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+|-
+|[[Birmil Tehsil]]
+|({{langx|ur|{{nq|تحصیل برمل}}}})({{langx|ps|{{script/Arabic|برمل تحصیل}}}})
+|923
+|112,757
+|122.16
+|23.06%
+|-
+|[[Shakai Tehsil]]
+|
+|...
+|...
+|...
+|...
+|-
+|[[Toi Khulla Tehsil]]
+|({{langx|ur|{{nq|تحصیل توئی خلہ}}}})({{langx|ps|{{script/Arabic|توي خولا تحصیل}}}})
+|567
+|102,835
+|181.37
+|7.81%
+|-
+|[[Wana Tehsil]]
+|({{langx|ur|{{nq|تحصیل وانا}}}})({{langx|ps|{{script/Arabic|واڼه تحصیل}}}})
+|2,315
+|184,645
+|79.76
+|31.29%
+|}
+==See also==
+* [[Upper South Waziristan District]]
+
+==References==
+{{reflist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+
+{{coord missing|Pakistan}}
+
+[[Category:Lower South Waziristan District]]
+[[Category:Districts of Khyber Pakhtunkhwa]]
+
+
+[[Category:2022 establishments in Pakistan]]
+
+
+{{DeraIsmailKhan-geo-stub}}

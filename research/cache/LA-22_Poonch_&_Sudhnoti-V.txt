@@ -1,0 +1,74 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-22 Poonch & Sudhnoti-V
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Tehreek-e-Insaf]]
+| member = Shahida Saghir
+| image = LA-22 Poonch & Sudhnoti-V.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Poonch District, Pakistan|Poonch District]]
+| elects_howmany = 
+| electorate = 84,676
+| previous = LA-20 Poonch & Sudhnoti-IV
+| next = 
+}}
+'''LA-22 Poonch & Sudhnoti-V''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by Shahida Saghir of the [[Pakistan Tehreek-e-Insaf]] (PTI). It covers the area of [[Thorar|Thorar Tehsil]] in [[Poonch District, Pakistan|Poonch District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-20.html|title=LA 20 Thorar Poonch AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-20 Poonch & Sudhnoti-IV<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Sardar Muhammad Sagheer Chugtai|votes=17,467|percentage=|change=}}
+{{Election box candidate with party link|party=Jammu Kashmir Peoples Party|candidate=Sardar Mehmood Iqbal|votes=15,978|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Begum Shamshad Aziz|votes=1,618|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sajid Mehmood|votes=989|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Shaukat Mehmood Khan|votes=569|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Syed Habib Hussain Shah Advocate|votes=312|percentage=|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Basharat Ahmad Naveed|votes=305|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Abdul Qadeer Khan|votes=133|percentage=|change=}}
+{{Election box candidate
+|party      = Sunni Ittehad Council
+|candidate  = Muhammad Zubair Qadri
+|votes      = 129
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Seiyab Khalid Advocate|votes=67|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Abid Rasheed|votes=33|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Azkar Ahmed|votes=0|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Asadullah Khan|votes=0|percentage=|change=}}
+{{Election box turnout|votes=37,600|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-22 Poonch & Sudhnoti-V}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Shahida Saghir|votes=16,962|percentage=38.11|change=}}
+{{Election box candidate with party link|party=Jammu Kashmir Peoples Party|candidate=Asad Ibrahim Khan|votes=10,582|percentage=23.77|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Sardar Abdul Khaliq Wasi|votes=7,064|percentage=15.87|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Tahir Akram Khan|votes=3,364|percentage=7.56|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sajid Mehmood|votes=1,516|percentage=3.41|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Muhammad Sajjad Khan|votes=1,389|percentage=3.12|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Manzoor Ahmed Kiani|votes=1,229|percentage=2.76|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (ten candidates)
+|votes      = 2,405
+|percentage =5.40 
+|change     = 
+}}
+{{Election box turnout|votes=44,511|percentage=52.57|change=}}{{Election box majority|votes=6,380|percentage=14.33|change=}}{{Election box registered electors|reg. electors=84,676}}
+{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=All Jammu and Kashmir Muslim Conference}}{{Election box end}}
+
+==References==
+<references />
+
+{{Constituencies of AJK Legislative Assembly}}
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+[[Category:Poonch District, Pakistan]]
+{{Pakistan-gov-stub}}

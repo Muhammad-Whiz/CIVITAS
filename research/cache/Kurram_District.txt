@@ -1,0 +1,292 @@
+{{Short description|District in Pakistan}}
+{{Use Pakistani English|date=January 2024}}
+{{Use dmy dates|date=January 2024}}
+{{Infobox settlement
+| name        = Kurram District
+| native_name = {{lang|ps|کورمې ولسوالۍ}}
+
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = {{Photomontage
+|size = 280
+|photo1a = Kurram Agency of Pakistan from Paktia Border line (19923108).jpg
+|photo2a = Parachinar 3.jpg
+}}
+| image_size              = 
+| alt                     = 
+| caption                 = Top: View of Kurram from Paktia Border<br />Bottom: Mountains near [[Parachinar]]
+<!-- maps and coordinates ------>
+| image_map               = {{wikidata|property|raw|P242}}
+| map_alt                 = 
+| map_caption             = Kurram District (red) in [[Khyber Pakhtunkhwa]]
+| coordinates             = <!-- location ------------------>
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}<!--the name of the country-->
+| subdivision_type1       = [[Subdivisions of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Kohat Division|Kohat]]
+<!-- established --------------->
+| established_title       = Established
+| established_date        = <!-- seat, smaller parts ------->
+| seat_type               = Headquarter
+| seat                    = [[Parachinar]]
+| parts_type              = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| parts_style             = para
+| p1                      = 3
+| p2                      = <!-- etc., up to p50: for separate parts to be listed-->
+<!-- major towns----------------->
+<!-- government type, leaders -->
+| government_footnotes    = <!-- for references: use <ref> tags -->
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = 
+| leader_title1           = District Police Officer
+| leader_name1            = 
+| leader_title2           = District Health Officer
+| leader_name2            = N/A
+<!-- area ---------------------->
+| area_footnotes          = <ref name="1998census">{{Cite book| title = 1998 Census report of Kurram Agency| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  140| date = 2000}}</ref>
+| area_total_km2          = 3,380
+<!-- elevation ----------------->
+| elevation_footnotes     = <!-- for references: use <ref> tags -->
+| elevation_m             = 
+| elevation_max_footnotes = <!-- for references: use <ref> tags -->
+| elevation_max_m         = 
+| elevation_min_footnotes = <!-- for references: use <ref> tags -->
+| elevation_min_m         = <!-- population ---------------->
+| population_footnotes    = <ref name="2023 census"/>
+| population_total        = 785,434
+| population_as_of        = [[2023 Census of Pakistan|2023]]
+| population_density_km2  = 232.4
+<!-- time zone(s) -------------->
+| population_urban        = 45471 (5.79%)
+| population_rural        = 739,963 (94.21%)
+| demographics_type1      = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1    = Literacy rate
+| time_zone1              = [[Pakistan Standard Time|PST]]
+| utc_offset1             = +5
+<!-- postal codes, area code --->
+| postal_code_type        = <!-- enter ZIP code, Postcode, Post code, Postal code... -->
+| postal_code             = 
+| iso_code                = <!-- twin cities --------------->
+| custom_label_sec1       = Main language
+| custom_data_sec1        = [[Pashto language|Pashto]] (98.6%) (1998 census)<ref name="1998census"/>{{rp|20}}
+<!-- website, footnotes -------->
+| website                 = {{url|kurram.kp.gov.pk}}
+| footnotes               = 
+| demographics1_info1     = {{
+bulleted list
+|'''Total:'''<br />(35.22%)
+|'''Male:'''<br />(49.39%)
+|'''Female:'''<br />(20.65%)
+}}
+}}
+'''Kurram District''' ({{langx|ps|کورمې ولسوالۍ}}) is a [[Districts of Pakistan|district]] of [[Kohat Division]] in the [[Khyber Pakhtunkhwa]] province of [[Pakistan]]. Until 2018, it functioned as an [[Federally Administered Tribal Areas#Administrative divisions|agency]] of the [[Federally Administered Tribal Areas]], however, with the merger of the Tribal Areas with Khyber Pakhtunkhwa, it attained the status of a district. Geographically, it covers the [[Kurram Valley Field Force|Kurram Valley]] in northwestern Pakistan.<ref>[http://www.kurram.net.tc The Kurram Valley] {{Webarchive|url=https://web.archive.org/web/20131020233422/http://www.kurram.net.tc/ |date=2013-10-20 }}.</ref>
+
+Up until the year 2000, when the previous administrative divisions were abolished, the Kurram District was part of the [[Peshawar Division]] in the [[Khyber Pakhtunkhwa|North-West Frontier Province]] (Now Khyber Pakhtunkhwa) of [[Pakistan]].{{Citation needed|date=February 2010}}
+
+==Etymology==
+The name Kurram comes from the river ''Kwarma'' ({{langx|ps|کورمه}}) in [[Pashto]], which itself derives from the [[Sanskrit]] word ''Krumu'' ({{Langx|sa|क्रुमु}}).<ref name=":0">{{cite journal|author=Rigvida|title=The Northwestern Rivers.|url=http://www.tri-murti.com/ancientindia/rigHistory/ch4.htm|journal=The Geography of the Rigveda-Chapter 4|access-date=2024-01-08|archive-date=2018-01-15|archive-url=https://web.archive.org/web/20180115044119/http://www.tri-murti.com/ancientindia/rigHistory/ch4.htm|url-status=usurped}}</ref><ref>{{Cite book|last=Morgenstierne|first=Georg|url=https://books.google.com/books?id=YXEMAQAAMAAJ|title=A New Etymological Vocabulary of Pashto|date=2003|publisher=Reichert|isbn=978-3-89500-364-6|pages=39|language=en|quote=Kuram'a f. - "the river Kurram". Early Loanword < Indo-Aryan, Rig-Veda krumu - f.}}</ref><ref>{{Cite web|title=Sanskritdictionary.com: Definition of krumuḥ|url=https://sanskritdictionary.com/krumu%E1%B8%A5/12855/4|access-date=2021-02-16|website=sanskritdictionary.com}}</ref>
+
+It is also believed name Kurram comes from the river Kurram, which flows along the valley. These mountains also border Afghanistan with the district. Geographically, the Kurram District is a connecting bridge as it interfaces with three provinces of Afghanistan: [[Khost]], [[Paktia Province|Paktia]] and [[Nangarhar Province|Nangarhar]] (Tora bora).{{Cn|date=April 2026}}
+
+The [[Kurram River]] drains the southern flanks of the Safed Koh mountain range, and enters the [[Indus River|Indus]] plains north of [[Bannu]].<ref name="EB1911">{{EB1911 |wstitle=Kurram |volume=15 |page=953 |inline=1}}</ref> It flows west to east and crosses the [[Paktia Province]] [[Afghanistan|Afghan]]-Pakistan border at {{Coord|display=title|33|49|N|69|58|E|}} about {{cvt|80|km}} southwest of [[Jalalabad]], and joins the Indus near [[Isa Khel]] after a course of more than {{convert|320|km|mi|abbr=on}}. The district has an area of {{convert|3,310|km2|sqmi|abbr=on}};<ref name="EB1911" /> the population according to the 1998 census was 448,310.<ref>{{Cite web |url=http://www.fata.gov.pk/index.php?link=6 |title=Population (FATA, 1998) - Fata.gov.pk |access-date=2008-09-30 |archive-url=https://web.archive.org/web/20071125095708/http://www.fata.gov.pk/index.php?link=6 |archive-date=2007-11-25 |url-status=dead }}</ref> It lies between the [[Miranzai Valley]].
+
+== History ==
+[[File:Tari Mengal Pewar Kurram Agency.jpg|thumbnail|left|Tari Mengal, Pewar]]In the [[Rigveda]], the Kurrum is mentioned as ''Krumu''.<ref name=":0" /> The Kurram Valley in ancient times offered the most direct route to [[Kabul]] and [[Gardez]]. The route crossed a pass {{convert|3,439|m}} high, just over {{cvt|20|km}} west of modern [[Parachinar]] and Sadda, that was blocked by snow for several months of the year.
+
+The valley is highly irrigated, well populated and crowded with small fortified villages, orchards, and groves, to which a fine background is afforded by the dark pine forests and alpine snows of the Safed Koh. The beauty and climate of the valley attracted some of the [[Mughal Empire|Mughal]] emperors of Delhi, and the remains exist of a garden planted by [[Shah Jahan]].<ref name=EB1911/> According to the Gazetteer of Kurram, the richness of the land gradually weaned the [[Turkish people|Turks]] from their nomadic life. Sections built villages and settled permanently; they ceased to be [[Kochis|Kuchi]] and became Kothi this abandonment of their nomadic habits by the majority of the resulted, as it was bound to do, in a contraction of the area in effective possession. The upper Kurram plain was safe as their headquarters, but hills and slopes below the [[Safed Koh]] and Mandher over which their graziers had kept an efficient watch, now afforded a menace as a place in which an encroaching tribe could establish itself. To guard against this settlements of [[Mangal (Pashtun tribe)|Mangals]] and [[Muqbil]]s were half invited half allowed to push themselves in conditions of vassalage, and on promise to afford a buttress against any enemy aggression. In the lower Kurram, where for climatic reasons candidates for settlements were fewer, the problem was not easily solved. The Chardi Turis seem to have been the first to abandon their nomadic life. As the numbers who went down to graze every year became less, the area under control contracted. Sangroba and Hadmela were left far behind and as the [[Turi (Pashtun tribe)|Turis]] receded the Watizai Zaimushts gradually pushed in, until all that was left was a settlement at and about Alizai. On the western side the Saragallas retained, and still largely retain their habits. They too put in settlements around Biliamin and after much intervening warfare had finally to admit Bangashes brother not as vassals, but for the rest they retain unimpaired the rights on the western bank which they acquired at the time the conquest.
+[[File:Connecting Bridge Tari Mengal Kurram Agency.jpg|thumbnail|Bridge in Tari Mengal]]
+With Chardis this was for from being the course left unsupported by their Kuchis they maintained a precarious existence at Alizai until even then they had to give three-fifths of their land to the Watizai Zaimushts in return for their assistance in a feud they had entered upon with Bilyamin. Consequently, the hills and the grazing grounds passed from the Turizun to the Zaimushtzun and as the other Zaimushts section being unopposed had settled themselves on the left bank below Sadda.
+
+In the early 19th century the Kurram Valley was under the government of [[Kabul]], and every five or six years a military expedition was sent to collect the revenue, the soldiers living meanwhile at free quarters on the people. It was not until about 1848 that the Turis were brought directly under the control of Kabul, when a governor was appointed, who established himself in Kurram. The Turis, being [[Shia Islam|Shias]], never liked Afghan rule.<ref name=EB1911/>
+
+During the second Afghan War, when Sir [[Frederick Roberts, 1st Earl Roberts|Frederick Roberts]] advanced by way of the Kurram Valley and the Peiwar Kotal to Kabul, the Turis lent him every assistance in their power, and in consequence, their independence was granted them in 1880.<ref name=EB1911/>
+
+The administration of the Kurram Valley was finally rendered to British authorities, at the request of the Turis themselves, in 1890. Technically it ranked, not as a British district, but as an agency or administered area. Two expeditions in the Kurram Valley also require mention:<ref name=EB1911/>
+
+(1) The Kurram expedition of 1856 under Brigadier-General Sir Neville Chamberlain. The Turis, on the first annexation of the Kohat district by the British, had repeatedly leagued with other tribes to infest the Miranzai valley, harbouring fugitives, encouraging resistance, and frequently attacking [[Bangash]] and Khattak villages in the [[Kohat]] district. Accordingly, in 1856 British forces numbering 4,896 troops traversed their country, and the tribe entered into engagements for future good conduct.<ref name="EB1911" />
+
+(2) The Kohat-Kurram expedition of 1897 under Colonel W. Hill. During the frontier risings of 1897 the inhabitants of the Kurram valley, chiefly the Massozai section of the [[Orakzai]]s, were infected by the general excitement, and attacked the British camp at [[Sadda, Khyber Pakhtunkhwa|Sadda]] and other posts. A force of 14,230 British troops traversed the country, and the tribesmen were severely punished. In [[Lord Curzon]]'s reorganization of the frontier in 1900–1901, British troops were withdrawn from the forts in the Kurram Valley and were replaced by the Kurram militia, reorganized in two battalions, and chiefly drawn from the Turi tribe.<ref name="EB1911" />
+[[File:Makay is part of Malana which is a small village of Kurram Agency, Pakistan 1.jpg|thumbnail|View at Makay near Malana]]
+In recent years the Kurram Valley has once again assumed a strategic position and has been the site of intense [[Taliban]] activities. The armed forces of Pakistan extended their major offensive against [[Al-Qaeda]] and Taliban elements in [[FATA]] dubbed [[Operation Rah-e-Nijat]] to Kurram in December 2009.<ref>{{Cite news
+ | last = Tariq
+ | first = Saeed
+ | title = Operation Rah-e-Nijat, 38 more militants killed.
+ | newspaper = The Pakistan Observer
+ | location = Pakistan
+ | publisher = HURMAT GROUP
+ | date = December 17, 2009
+ | url = http://pakobserver.net/200912/17/news/topstories11.asp
+ | access-date = February 25, 2010
+ | archive-date = June 15, 2010
+ | archive-url = https://web.archive.org/web/20100615172535/http://pakobserver.net/200912/17/news/topstories11.asp
+ | url-status = dead
+ }}</ref>
+
+===Archeological findings===
+[[Ahmad Hasan Dani]] has recorded several findings in the [[North Waziristan]] area.{{Cquote|The nearest [[Kharoshti]] finds are the Kurram Casket inscription of the year 20, recovered from the Kurram Valley.<ref>Senarat Paranavitana, Leelananda Prematilleke, Karthigesu Indrapala, and Johanna Engelberta Lohuizen-De Leeuw, Senarat Paranavitana commemoration volume, Vol. 7 (EJ Brill), p. 47.</ref>
+}}
+
+== Demographics ==
+
+=== Population ===
+{{Historical populations
+|align=right
+|percentages=pagr
+|1951 |99,908
+|1961 |121,199
+|1972 |191,204
+|1981 |249,681
+|1998 |430,796
+|2017 |705,362
+|2023 |785,434
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref><ref name="2023 census"/>}}
+
+As of the [[2023 Pakistani census|2023 census]], Kurram district has 94,548 households and a population of 785,434. The district has a sex ratio of 107.51 males to 100 females and a literacy rate of 35.22%: 49.39% for males and 20.65% for females. 275,458 (35.07% of the surveyed population) are under 10 years of age. 45,471 (5.79%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref> 
+
+=== Religion ===
+Majority of people are mainly [[Sunni Muslims]] and nearly half the population of nearly 800,000 are [[Shia Muslims]].<ref name=":2">{{Cite news |last=ur-Rehman |first=Zia |date=November 21, 2024 |title=At Least 38 Killed as Gunmen Ambush Shiite Convoys in Pakistan |url=https://www.nytimes.com/2024/11/21/world/asia/kurram-pakistan-attack.html}}</ref> remaining 2,642 (0.34%) people in the district are from religious minorities, mainly Christians.<ref>{{Cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref> 
+=== Language ===
+[[Pashto]] was the predominant language, spoken by 99.19% of the population.<ref>{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref> As per 2023 estimates by [[Tablue Public]] in Kurram District [[Shina language|Shina]] is spoken by 0.50%, [[Hindko]] is spoken by 0.30% and Urdu is spoken by 0.36% of the population.<ref>{{Cite web |title=Language map of Pakistan: Kurram district |url=https://public.tableau.com/shared/BBMNPXRNT?:display_count=n&:origin=viz_share_link |website=Tableau Public|quote=0.50% of people in Kurram district speak Shena (Shina).  That's about 2,952 people. A total of 4 languages are spoken in this area. The most common language here spoken is Pashto and it is spoken by 98.80% of the population.}}</ref>
+== Administrative divisions ==
+Kurram District is currently subdivided into three [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]].<ref name="census">{{cite web|url=http://www.pbscensus.gov.pk/sites/default/files/bwpsr/fata/KURRAM_AGENCY_SUMMARY.pdf|title=DISTRICT AND TEHSIL LEVEL POPULATION SUMMARY WITH REGION BREAKUP [PDF]|publisher=Pakistan Bureau of Statistics, Government of Pakistan website|date=2018-01-03|access-date=2024-01-08|archive-url=https://web.archive.org/web/20180326141534/http://www.pbscensus.gov.pk/sites/default/files/bwpsr/fata/KURRAM_AGENCY_SUMMARY.pdf|archive-date=2018-03-26|url-status=dead}}</ref>
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+(Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Central Kurram Tehsil]]
+|({{langx|ur|{{nq|تحصیل کرم وسطی}}}})({{langx|ps|{{script/Arabic|منځنی کرم تحصیل}}}})
+|1,470
+|358,670
+|243.99
+|20.97%
+|
+|-
+|[[Lower Kurram Tehsil]]
+|({{langx|ur|{{nq|تحصیل کرم زیریں}}}})({{langx|ps|{{script/Arabic|ښکته کرم تحصیل}}}})
+|940
+|150,945
+|160.58
+|38.15%
+|
+|-
+|[[Upper Kurram Tehsil]]
+|({{langx|ur|{{nq|تحصیل کرم بالا}}}})({{langx|ps|{{script/Arabic|پورتنۍ کرم تحصیل}}}})
+|970
+|275,819
+|284.35
+|49.07%
+|
+|}
+
+===Parachinar Čoṇə́i (Cantonment)===
+[[Parachinar]] is the administrative headquarter of Kurram valley. It has offices of Deputy Commissioner, Assistant Commissioner, Kurram Police, and Kurram Militia, a part of the Frontier Corps (FC) and Pak Army. It is located northwest of the valley. This makes it a part of Upper Kurram. Governor cottage, Shalozan House, Circuit House and Passport office are also located in cantonment area.
+The name of Parachinar comes from 'Para' (Paarha), one of the tribes of the valley and 'Chinar', the maple trees which are found in abundance in the region and Parachinar in particular. The old name of Parchinar was Tutki and the inhabitants of Tutki were called Tutkiwal and even still, the Afghans call it Tutki. The town (sometimes listed as a city) of Parachinar has a population of around five thousand predominantly {Turi}, {Bangash} and {jaji}.<ref>{{Citation
+ | last = Al-Jazeera News
+ | title = Parachinar placed under curfew
+ | newspaper = Al-Jazeera Online
+ | date = April 7, 2007
+ | url = http://english.aljazeera.net/news/asia/2007/04/2008525143211273493.html
+}}
+</ref> The town has government hospital and many government schools.
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Muhammad Riaz||[[Jamiat Ulema-e-Islam (F)]] ||PK-108 Kurram-I||2018
+|-
+| Syed Iqbal Mian ||[[Pakistan Tehreek-e-Insaf]]||PK-109 Kurram-II|| 2018
+|}
+
+
+== Climate ==
+Climate of the valley remains pleasant most of the summer however in winters minimum temperature is usually below freezing point, occasionally mercury drop below -10 degree Celsius.<ref>{{Citation
+ | last = Bureau report
+ | title = Weather to remain dry, cold
+ | newspaper = The News International
+ | pages = Online
+ | date = January 26, 2010
+ | url = http://www.thenews.com.pk/updates.asp?id=97117
+ | access-date = February 26, 2010
+}}
+</ref> Parachinar is ranked the fourth-coldest location in Pakistan<ref>{{Citation
+ | last = Casey
+ | first = Joseph B.
+ | title = Climates Charts: Parachinar, Pakistan
+ | newspaper = World Climate Home
+ | url = http://www.climate-charts.com/Locations/p/PK41560.php
+ | access-date = 2010-02-26
+ | archive-date = 2018-12-26
+ | archive-url = https://web.archive.org/web/20181226142528/https://www.climate-charts.com/Locations/p/PK41560.html
+ | url-status = dead
+ }}</ref> by the weather charts website "Climate-Charts" that uses data available from the [[World Meteorological Organization]].
+
+The northern and western heights of the valley receive snowfalls in winters. Much of the precipitations occur during spring and summer season. Autumn and winter are usually dry. Due to its climatic condition Kurram Agency is known for certain agricultural products throughout Pakistan such as peanut, bean, tomatoes and coarse rice. Wild olive trees are abundantly found along other trees and plants. Maple (chinar) is the identity of Kurram Agency especially Parachinar.
+
+==Militancy==
+=== Taliban ===
+Kurram was a stronghold of the [[Tehrik-i-Taliban Pakistan|TTP]] till 2008 when the [[Pakistani Army]] ordered a military operation in the Agency to flush out the militants. The military offensives [[Operation Khwakh Ba De Sham]] and [[Operation Koh-e-Sufaid|Operation Koh-e-Safaid]], ended in 2011 with the Lower and Upper Subdivisions of the agency falling back into the Pakistani control. In August, 2012, the Upper and Lower Subdivisions were de-notified as Conflict zones while as a military operation continued in Masozai Area of Central Kurram Agency. The writ of the Government of Pakistan was restored more or less whole of the Kurram Agency by 2012 as result of the military operations that pushed back militants back into the Afghanistan.<ref>{{cite news|first=Zulfiqar|last=Ali|date=6 August 2012|title=South Waziristan operation: Only Sararogha cleared in three years |url=https://www.dawn.com/news/740145/south-waziristan-operation-only-sararogha-cleared-in-3-years|website=Dawn}}</ref><ref>{{cite news|title=Operation Koh-e-Sufaid: Kayani visits Kurram to mark end of campaign |url=https://tribune.com.pk/story/234290/operation-koh-e-sufaid-concludes-in-kurram-agency/|date=2011-08-18|newspaper=[[The Express Tribune]]|access-date=2018-04-09|place=Karachi, Pakistan}}</ref>
+
+The Kurram faction of [[Haqqani network|Haqqani Network]] is commanded by the notorious Fazal Saeed Haqqani who is known for his bloody ambushes against Shia community of Kurram Agency. He has thousands of armed supporters from local tribes of [[Bangash]], Watizai, and Daudzai.<ref>{{cite web|url=https://www.ctc.usma.edu/posts/the-significance-of-fazal-saeed%E2%80%99s-defection-from-the-pakistani-taliban|title=The Significance of Fazal Saeed's Defection from the Pakistani Taliban|first=Daud|last=Khattak|date=1 July 2011|website=Combating Terrorism Center|access-date=9 August 2017}}</ref>
+
+=== Sectarianism ===
+Kurram Agency has become increasingly victimized by [[sectarian violence]] as tensions grew between the [[Shia|Shiites]] and [[Sunnis]] of the agency since the [[Soviet–Afghan War]]. During the war, Kurram was the safe passage for the both Shia and Sunni [[Afghan Mujahideen|Mujahideen]] to carry out cross-border attacks on Soviet forces in Afghanistan, but at the end of the war, Sunni Mujahideen attacked the Shia villages. In retaliation, Shia Mujahideen launched retaliatory attacks on Sunni villages. Their fighting continues to this date, with [[Kurram Agency War April 2007|major battles being fought in 2007]].<ref>[http://www.longwarjournal.org/archives/2010/10/siraj_haqqani_shelte.php Siraj Haqqani sheltering in Kurram, near area of US helicopter strikes], www.longwarjournal.org</ref><ref>[https://www.bbc.co.uk/news/world-south-asia-11625216 Pakistan army blockades anti-Taliban tribe in Kurram], BBC</ref><ref>[http://www.google.co.nz/search?hl=en&safe=off&client=firefox-a&rls=org.mozilla%3Aen-US%3Aofficial&tbs=nws%3A1&q=turi+fighting+taliban+kurram&aq=f&aqi=&aql=&oq=&gs_rfai= Recent news stories on conflict]</ref><ref>{{cite news |author=Dawn |title=Army ends operation in Central Kurram |url=https://www.dawn.com/news/652841/army-ends-operation-in-central-kurram|date=18 August 2011|access-date=9 August 2017}}</ref><ref>{{cite news|url=https://www.theguardian.com/world/2013/jul/27/pakistan-bomb-attacks-kill-injure|title=Pakistan bomb attacks kill at least 57 and injure many more|date=27 July 2013|website=The Guardian|access-date=9 August 2017}}</ref><ref>{{cite news|url=https://www.bbc.com/news/world-south-asia-11486528|title=The Pakistani tribe that is taking on the Taliban|date=21 October 2010|website=BBC|access-date=9 August 2017}}</ref><ref>{{cite news|url=http://www.mcclatchydc.com/news/nation-world/world/article24605659.html|title=Al Qaida-allied Afghan fighters seek new Pakistan haven|date=24 December 2010|first=Saeed|last=Shah|website=McClatchy Washington Bureau|access-date=9 August 2017}}</ref>
+
+==Notable people==
+<!---♦♦♦ Only add a person to this list if they already have their own article on the English Wikipedia ♦♦♦--->
+<!---♦♦♦ Please keep the list in alphabetical order by LAST NAME ♦♦♦--->
+* [[Arif Hussain Hussaini|Allama Syed Arif Hussain al-Hussaini]], revolutionary religious leader and politician 
+* [[Munir Shakir|Mufti Munir Shakir]], Islamic preacher and member of the [[Pashtun National Jirga]]
+* [[Muhammad Nawaz Irfani]], religious leader and politician
+* [[Ali Hadi (politician)|Ali Hadi]], politician<ref>{{cite web | url=https://www.geo.tv/election/PK-96 | title=PK-96 Election Result 2024 Kurram 2, Candidates List }}</ref>
+* [[Hameed Hussain]], politician
+* [[Munir Khan Orakzai]], politician
+* [[Sajid Hussain Turi]], politician
+* [[Saqib Haider Karbalai]], militant commander
+
+==See also== 
+* [[Peiwar Pass]]
+* [[Bangash]]
+* [[Thall, Hangu District, Khyber Pakhtunkhwa|Thall]]
+* [[Karakhela]]
+* [[Tari Mangal]]
+
+==References==
+{{Reflist}}
+
+==Bibliography==
+* Martin, Gerald (1879). "Survey Operations of the Afghanistan Expedition; The Kurram Valley." In ''Proceedings of the Royal Geographical Society and Monthly Record of Geography'', New Monthly Series, Vol. 1, No. 10 (Oct. 1879), pp. [https://books.google.com/books?id=bPFKAAAAYAAJ&pg=PA617 617]-645.
+* Bowles, Gordon T. (1977). ''The People of Asia''. London. Weidenfeld & Nicolson.
+* Scott-Moncrieff, Major-General Sir George K. "The Roads of the North-West Frontier." ''Blackwood's Magazine'', No. MCCCIV, Vol. CCXV, June 1924, pp.&nbsp;743–757.
+* Swinson, Arthur (1967). ''North-West Frontier''. Frederick A. Praeger, New York, Washington.
+
+== External links ==
+* [https://web.archive.org/web/20071125095708/http://www.fata.gov.pk/index.php?link=6 Fata's official site]
+* {{usurped|1={{Deprecated archive|url=https://archive.today/20070814040907/http://www.khyber.org/places/2005/KurramAgeny.shtml|title=Short description of Kurram Agency|sec=el}}}}
+* {{usurped|1={{Deprecated archive|url=https://archive.today/20030324170043/http://www.khyber.org/pashtohistory/frontiercorps/kurrammilitia.shtml|title=Brief and partial history of Kurram Agency|sec=el}}}}
+* [https://web.archive.org/web/20080915040827/http://www.kurramvalley.8k.com/ Briefly All about Kurram Agency]
+{{Federally Administered Tribal Areas}}
+{{Authority control}}
+
+[[Category:Kurram District| ]]
+[[Category:Valleys of Khyber Pakhtunkhwa]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

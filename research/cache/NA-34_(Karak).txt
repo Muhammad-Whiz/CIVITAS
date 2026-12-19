@@ -1,0 +1,415 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type           = 
+| name           = NA-38 Karak
+| year           = 
+| abolished      = 
+| parl_name      = [[National Assembly of Pakistan]]
+| party          = [[Pakistan Tehreek-e-Insaf]]
+| member         = [[Shahid Ahmed Khattak]]
+| image          = NA-38 Karak (2024).svg
+| map1           = 
+| map2           = 
+| map3           = 
+| region         = [[Karak District]]
+| elects_howmany = 
+| electorate     = 486,754 <ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+| previous       = NA-15 Karak
+| next           = 
+}}
+'''NA-38 Karak''' ({{Nastaliq|این اے-38، کرک}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. It covers whole of district [[Karak District|Karak]]. The constituency was formerly known as NA-15 Karak from 1977 to 2018. The name changed to NA-34 Karak after the delimitation in 2018 and to NA-38 Karak after the delimitation in 2022.<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=26 November 2022 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+== Members of Parliament ==
+
+=== 1977–2002: NA-15 Karak ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PPPP}}" |
+|| [[1977 Pakistani general election|1977]] || M. Haneef Khan
+| [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] || Al-Haj Syed Qasim Shah 
+|| [[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|PPPP}}" |
+|| [[1988 Pakistani general election|1988]] || Nawabzada Salahuddin Saeed
+|| [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|Islamic Democratic Alliance}}" |
+|| [[1990 Pakistani general election|1990]] || Nawabzada Salahuddin Saeed || [[Islami Jamhoori Ittehad|IJI]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1993 Pakistani general election|1993]] || Nawabzada Salahuddin Saeed || [[Pakistan Muslim League (N)|PML-N]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1997 Pakistani general election|1997]] || Nawabzada Salahuddin Saeed || [[Pakistan Muslim League (N)|PML-N]]
+|}
+
+=== 2002–2018: NA-15 Karak ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || [[Shah Abdul Aziz (politician)|Shah Abdul Aziz]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2008 Pakistani general election|2008]] || [[Mufti Ajmal Khan]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|PTI}}" |
+|| [[2013 Pakistani general election|2013]] || [[Nasir Khan Khattak]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+=== 2018–2022: NA-34 Karak ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PTI}}" |
+|[[2018 Pakistani general election|2018]]
+| [[Shahid Ahmed Khattak]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+=== 2023–present: NA-38 Karak ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2024 Pakistani general election|2024]]
+| [[Shahid Ahmed Khattak]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+== Elections since 2002 ==
+=== 2002 general election ===
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-15 Karak <ref>{{cite web|title=Pakistan GE Results 2002|url=http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf|website=ECP.gov.pk|publisher=Election Commission of Pakistan |access-date=2016-05-10 |archive-url=https://web.archive.org/web/20151222124528/http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf |archive-date=2015-12-22 |url-status=dead }}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''[[Shah Abdul Aziz (politician)|Shah Abdul Aziz]]'''
+   |votes      = '''31,325'''
+   |percentage = '''32.75'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Masood Sharif Khattak
+   |votes      = 17,712
+   |percentage = 18.52
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Rehmat Salam
+   |votes      = 13,381
+   |percentage = 13.99
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = [[Imran Khan]]
+   |votes      = 9,972
+   |percentage = 10.43
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=[[Mufti Ajmal Khan]]|votes=9,443|percentage=9.87|change=}}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Muhammad Amin Khattak
+   |votes      = 9,110
+   |percentage = 9.52
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Qaumi Watan Party|PPP (S)]]
+   |candidate  = Said Ullah Shah
+   |votes      = 3,237
+   |percentage = 3.38
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Zakim Khan|votes=1,113|percentage=1.17|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pashtunkhwa Milli Awami Party.svg|20px]] [[Pakhtunkhwa Milli Awami Party|PkMAP]]
+   |candidate  = Badshah Jan
+   |votes      = 193
+   |percentage = 0.20
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Farzana Masood|votes=83|percentage=0.09|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Iqbal|votes=75|percentage=0.08|change=}}
+{{Election box majority||votes=13,613|percentage=14.23|change=}}
+{{Election box turnout||votes=95,644|percentage=38.74|change=}}
+{{Election box gain|
+  |winner     = MMA
+  |loser      = PML-N
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''1,780''' votes were rejected.''
+
+=== 2008 general election===
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-15 Karak <ref>{{cite web | title=Untitled Page | url=http://ecp.gov.pk/electionresult2008/Search2008.aspx?constituency=NA&constituencyid=NA-15 | archive-url=https://web.archive.org/web/20160603131358/http://ecp.gov.pk/electionresult2008/Search2008.aspx?constituency=NA&constituencyid=NA-15 | archive-date=3 June 2016 }}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''[[Mufti Ajmal Khan]]'''
+   |votes      = '''28,665'''
+   |percentage = '''25.92'''
+   |change     = '''-6.83'''
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Shams ur Rehman Khattak
+   |votes      = 22,053
+   |percentage = 19.94
+   |change     = +5.95
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League|PML]]
+   |candidate  = Muhammad Ayub Khan Khattak
+   |votes      = 21,497
+   |percentage = 19.44
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Nawabzada Mohsin Ali Khan|votes=21,002|percentage=18.99|change=}}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Sher Nawaz Khattak
+   |votes      = 14,808
+   |percentage = 13.39
+   |change     = +3.87
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Sher Qanoos Advocate
+   |votes      = 2,313
+   |percentage = 2.09
+   |change     = -16.43
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Muttahida Qaumi Movement.svg|20px]] [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Shahinshah Khuddar
+   |votes      = 178
+   |percentage = 0.16
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Gul Taz Ali Khattak|votes=72|percentage=0.07|change=}}
+{{Election box majority||votes=6,612|percentage=5.98|change=}}
+{{Election box turnout||votes=110,588|percentage=38.78|change=+0.04}}
+{{Election box hold|
+  |winner     = MMA
+  |loser      = 
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''2,636''' votes were rejected.''
+
+=== 2013 general election===
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-15 Karak <ref>http://test1947.ecp.gov.pk/frmConstResult.aspx?Const_Id=NA-15&type=NA {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = '''[[Nasir Khan Khattak]]'''
+   |votes      = '''51,481'''
+   |percentage = '''32.25'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Rehmat Salam Khattak
+   |votes      = 29,815
+   |percentage = 18.68
+   |change     = -1.26
+ }}
+{{Election box candidate|
+   |party      = [[Mutahida Deeni Mahaz|MDM]]
+   |candidate  = [[Shah Abdul Aziz (politician)|Shah Abdul Aziz]]
+   |votes      = 29,224
+   |percentage = 18.31
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Masood Sharif Khan Khattak|votes=15,678|percentage=9.82|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = Muhammad Sardar
+   |votes      = 13,226
+   |percentage = 8.29
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Muhammad Sharif Khattak
+   |votes      = 7,559
+   |percentage = 4.74
+   |change     = -8.65
+ }}
+{{Election box candidate|
+   |party      = [[Image:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Jamaat-e-Islami Pakistan|JI]]
+   |candidate  = Muhammad Tasleem Iqbal
+   |votes      = 5,105
+   |percentage = 3.20
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Muhammad Shah Jehan
+   |votes      = 2,263
+   |percentage = 1.42
+   |change     = -0.67
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Altaf Qadir|votes=1,123|percentage=0.71|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Umer|votes=1,097|percentage=0.69|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Munir Khan|votes=572|percentage=0.36|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Asif Noor|votes=453|percentage=0.28|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Shaki Marjan|votes=409|percentage=0.26|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pashtunkhwa Milli Awami Party.svg|20px]] [[Pakhtunkhwa Milli Awami Party|PkMAP]]
+   |candidate  = Rafi Ullah
+   |votes      = 387
+   |percentage = 0.24
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      =  [[Tehreek-e-Tahaffuz-e-Pakistan|TTP]]
+   |candidate  = Muhammad Sadiq
+   |votes      = 343
+   |percentage = 0.21
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Muttahida Qaumi Movement.svg|20px]] [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Asad Ullah Shah
+   |votes      = 327
+   |percentage = 0.20
+   |change     = +0.04
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Shahenshah|votes=211|percentage=0.13|change=}}
+{{Election box candidate|
+   |party      = Tehrik-e-Masawaat
+   |candidate  = Jamal Khan
+   |votes      = 99
+   |percentage = 0.06
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Jamiat Ulema-e-Pakistan|JUP-N]]
+   |candidate  = Shad Mohammad Khan
+   |votes      = 93
+   |percentage = 0.06
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Altaf Ahmad|votes=83|percentage=0.05|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Shams ur Rehman Khattak|votes=67|percentage=0.04|change=}}
+{{Election box candidate|
+   |party      = Millat Party
+   |candidate  = Mohammad Shah Jehan
+   |votes      = 0
+   |percentage = 0.00
+   |change     = 
+ }}
+{{Election box majority||votes=21,666|percentage=13.57|change=}}
+{{Election box turnout||votes=159,615|percentage=51.64|change=+12.86}}
+{{Election box gain|
+  |winner     = PTI
+  |loser      = MMA
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''4,284''' votes were rejected.''
+
+=== 2018 general election ===
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-34 Karak <ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-34&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=20 August 2018}}</ref>}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Shahid Ahmed Khattak]]|votes=77,270|percentage=39.63|change=}}
+{{Election box candidate with party link|party=Muttahida Majlis-e-Amal|candidate=Mir Zaqeem Khan|votes=28,548|percentage=14.64|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Nawabzada Mohsin Ali Khan|votes=28,188|percentage=14.46|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (S)|candidate=[[Shah Abdul Aziz (politician)|Shah Abdul Aziz]]|votes=16,954|percentage=8.70|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Rehmat Salam Khattak|votes=14,431|percentage=7.40|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=[[Gul Sahib Khan]]|votes=13,626|percentage=6.99|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (twelve candidates)
+|votes      = 15,963
+|percentage = 8.19
+|change     = 
+}}
+{{Election box turnout|votes=201,367|percentage=49.79|change=}}
+{{Election box total valid
+|votes = 194,980
+|percentage = 96.83
+|change = 
+}}
+{{Election box rejected
+|votes = 6,387
+|percentage = 3.17
+|change     =
+}}
+{{Election box majority|votes=48,722|percentage=24.99|change=}}
+{{Election box registered electors
+|reg. electors  = 404,458
+}}
+{{Election box hold with party link
+|winner = Pakistan Tehreek-e-Insaf
+|swing = N/A
+}}
+{{Election box end}}
+
+=== 2024 general election ===
+{{further|Pakistani general election, 2024}}
+General elections were held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Shahid Ahmed Khattak]] won the election with 117,998 votes.{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-38 Karak}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Shahid Ahmed Khattak]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}|votes=117,998|percentage=54.56|change={{increase}}14.93}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=[[Shah Abdul Aziz]]|votes=40,949|percentage=18.94|change=N/A}}
+{{Election box candidate with party link|party=Independent politician|candidate=Nawabzada Mohsin Ali Khan|votes=16,538|percentage=7.65|change=N/A}}
+{{Election box candidate with party link|party=Awami National Party|candidate=Hamid Khan Toofan|votes=16,083|percentage=7.44|change=N/A}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (twenty-seven candidates)
+|votes      = 24,690
+|percentage = 11.42
+|change     = 
+}}
+{{Election box turnout|votes=221,005|percentage=45.40|change={{decrease}}2.29}}
+{{Election box total valid
+|votes = 216,258
+|percentage = 97.85
+|change = 
+}}
+{{Election box rejected
+|votes = 4,747
+|percentage = 2.15
+|change     =
+}}
+{{Election box majority|votes=77,049|percentage=35.63|change=}}
+{{Election box registered electors
+|reg. electors  = 486,754
+}}
+{{Election box end}}
+
+== See also ==
+* [[NA-37 Kurram]]
+* [[NA-39 Bannu]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|34]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|34]]

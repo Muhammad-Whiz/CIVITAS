@@ -1,0 +1,103 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-33 Muzaffarabad-VII
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Dewan Ali Khan Chughtai]]
+| image = LA-33 Muzaffarabad-VII.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Hattian Bala District]]
+| elects_howmany = 
+| electorate = 67,868
+| previous = LA-29 Muzaffarabad-VI
+| next = 
+}}
+'''LA-33 Muzaffarabad-VII''' is a constituency of [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Dewan Ali Khan Chughtai]] of the [[Pakistan People's Party]] (PPP). It covers the area of [[Leepa|Leepa Tehsil]] in [[Hattian Bala District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-29.html|title=LA 29 Leepa Hattian Bala AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-29 Muzaffarabad-VI<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Mustafa Bashir Abbasi]]
+|votes      = 22,186
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Chaudhry Muhammad Rasheed|votes=18,777|percentage=|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=[[Dewan Ali Khan Chughtai]]|votes=15,360|percentage=|change=}}
+{{Election box candidate
+|party      = KTI
+|candidate  = Liaqat Qayyum Abbasi
+|votes      = 92
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muneer Akhtar|votes=82|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Chaudhary Muhammad Shafi|votes=64|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Naveed Ahmad Abbasi|votes=40|percentage=|change=}}
+{{Election box candidate with party link|party=Majlis Wahdat-e-Muslimeen|candidate=Syed Iftikhar Hussain Shah|votes=20|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Atiq Ur Rehman Awan|votes=15|percentage=|change=}}
+{{Election box turnout|votes=53,636|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-33 Muzaffarabad-VII}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Dewan Ali Khan Chughtai]]
+|votes      = 26,474
+|percentage =54.08 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Raja Farooq Haider Khan]]|votes=14,384|percentage=29.38|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Muhammad Javed|votes=5,739|percentage=11.72|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (seven candidates)
+|votes      = 2,356
+|percentage =4.81 
+|change     = 
+}}
+{{Election box turnout|votes=48,953|percentage=72.13|change=}}
+{{Election box majority|votes=12,090|percentage=24.70|change=}}{{Election box registered electors|reg. electors=67,868}}{{Election box gain with party link no swing|loser=Pakistan Muslim League (N)|winner=Pakistan Tehreek-e-Insaf}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+Elections were held on 2 August 2026. [[Dewan Ali Khan Chughtai]] won the election with 25,882 votes.<ref name=":31">{{Citation |title=LA-33 Muzaffarabad-VII Form 26 (2026) |date=2026-08-02 |url=http://archive.org/details/la-33-form-26-2026 |access-date=2026-08-03}}</ref>{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-33 Muzaffarabad-VII}}
+{{Election box winning candidate with party link
+|party      = Pakistan People's Party
+|candidate  = [[Dewan Ali Khan Chughtai]]
+|votes      = 25,882
+|percentage =50.63 
+|change     ={{increase}}38.91 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Rasheed|votes=21,481|percentage=42.02|change={{increase}}12.64}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Abdul Jabbar|votes=1,204|percentage=2.36|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Saadat Danish|votes=1,059|percentage=2.07|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (sixteen candidates)
+|votes      = 1,491
+|percentage =2.92 
+|change     = 
+}}
+{{Election box turnout|votes=51,117|percentage=58.90|change={{decrease}}13.23}}
+{{Election box majority|votes=4,401|percentage=8.61|change=}}{{Election box registered electors|reg. electors=86,790}}{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan People's Party}}{{Election box end}}
+
+== References ==
+<references />
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}
+[[Category:Hattian Bala District]]

@@ -1,0 +1,84 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-17 Bagh-IV
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Faisal Mumtaz Rathore]]
+| image = LA-17 Bagh-IV.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Haveli District]]
+| elects_howmany = 
+| electorate = 97,902
+| previous = LA-16 Bagh-IV
+| next = 
+}}
+'''LA-17 Bagh-IV''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Faisal Mumtaz Rathore]] of [[Pakistan People's Party]] (PPP). It covers the whole area of [[Haveli District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-16.html|title=LA 1 Mirpur Dadyal AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-16 Bagh-IV<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Chaudhary Muhammad Aziz
+|votes      = 34,313
+|percentage =58.04 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Khawja Tariq Saeed|votes=24,124|percentage=40.81|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Zahid Iqbal Hashmi|votes=380|percentage=0.64|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Syed Majid Gillani|votes=94|percentage=0.16|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Baba Nazeer|votes=84|percentage=0.14|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Syed Aftab Hussain Shah|votes=82|percentage=0.14|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ikhlaq ur Rehman Khan|votes=37|percentage=0.06|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mukhtar Ahmad Awan|votes=6|percentage=0.01|change=}}
+{{Election box turnout|votes=59,120|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-17 Bagh-IV}}
+{{Election box winning candidate with party link
+|party      = Pakistan People's Party
+|candidate  = [[Faisal Mumtaz Rathore]]
+|votes      = 30,085
+|percentage =41.96 
+|change     ={{increase}}1.15 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Chaudhry Muhammad Aziz|votes=25,421|percentage=35.45|change={{decrease}}22.59}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Amir Nazir Chaudhry|votes=12,734|percentage=17.76|change={{increase}}17.12}}
+{{Election box candidate|party=Others|candidate=Others (nine candidates)|votes=2,795|percentage=3.90|change=}}
+{{Election box turnout|votes=71,035|percentage=72.56|change=}}{{Election box majority|votes=4,664|percentage=6.50|change=}}{{Election box registered electors|reg. electors=97,902}}{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 10 August 2026. [[Faisal Mumtaz Rathore]] won the election with 33,872 votes.<ref name=":47">{{Citation |title=LA-17 Bagh-IV Form 27 (2026) |date=2026-08-11 |url=http://archive.org/details/la-17-form-27-2026 |access-date=2026-08-12}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-17 Bagh-IV}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Faisal Mumtaz Rathore]]|votes=33,872|percentage=39.99|change={{decrease}}1.97}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Chaudhry Mohsin Aziz|votes=32,354|percentage=38.20|change={{increase}}2.75}}
+{{Election box candidate with party link|party=Independent politician|candidate=Khawaja Tariq Saeed|votes=12,538|percentage=14.80|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Amir Nazir Chaudhry|votes=5,405|percentage=6.38|change=}}
+{{Election box candidate|party=Others|candidate=Others (five candidates)|votes=533|percentage=0.63|change=}}
+{{Election box turnout|votes=85,166|percentage=72.47|change={{decrease}}0.09}}
+{{Election box total valid|votes=84,702|percentage=99.46|change=}}
+{{Election box rejected|votes=464|percentage=0.54|change=}}
+{{Election box majority|votes=1,518|percentage=1.79|change=}}
+{{Election box registered electors|reg. electors=117,514}}
+{{Election box hold with party link no swing|winner=Pakistan People's Party}}
+{{Election box end}}
+
+== References ==
+<references />
+
+[[Category:Haveli District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}

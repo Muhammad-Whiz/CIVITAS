@@ -1,0 +1,171 @@
+{{Infobox settlement
+| name                    = Upper South Waziristan
+| native_name             = {{lang|ur|{{nq|ضلع بالائی جنوبی وزیرستان}}}}<br>{{lang|ps|{{script/Arabic|پورتنۍ جنوبي وزیرستان ولسوالۍ}}}}
+| native_name_lang        = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = Pir Ghar, Baddar, South Waziristan Agency, FATA, Pakistan.jpg
+| image_size              = 
+| alt                     = 
+| caption                 = Pir Ghar, Baddar
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Upper South Waziristan District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Dera Ismail Khan Division|Dera Ismail Khan]]
+| subdivision_type3       = 
+| subdivision_name3       = 
+| founder                 = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Spinkai]]
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Mayor]]
+| leader_name             = N/A
+| leader_title1           = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name1            = Mr. Ashfaq Khan (BPS-18 PCS)
+| leader_title2           = District Police Officer
+| leader_name2            = Niaz Muhammad ([[Police Service of Pakistan|BPS-18 PSP]])
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 2815
+| population_footnotes    = <ref name="2017census"/>
+| population_as_of        = 2017
+| population_total        = 367,364
+| population_density_km2  = auto
+| demographics_type1      = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1    = Literacy rate
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| established_title       = Established
+| established_date        = 13 April 2022
+| custom_label_sec1       = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data_sec1        = 5
+| custom_label_sec2       = Languages
+| custom_data_sec2        = [[Pashto]]{{*}}[[Urdu]]
+| website                 = 
+| demographics1_info1     = {{ bulleted list| '''Total:'''<br />31.96% | '''Male:'''<br />42.63% | '''Female:'''<br />20.38% }}
+}}
+'''Upper South Waziristan District''' ({{langx|ur|{{nq|ضلع بالائی جنوبی وزیرستان}}}}; {{langx|ps|پورتنۍ جنوبي وزیرستان ولسوالۍ}})  is a [[Districts of Pakistan|district]] located in the [[Khyber Pakhtunkhwa]] province of Pakistan. The Upper South Waziristan District was established on 13 April 2022 when the [[South Waziristan District]] was bifurcated into [[Lower South Waziristan District|Lower South Waziristan]] and Upper South Waziristan.<ref>{{Cite web|url=https://www.dawn.com/news/1684725/kp-cabinet-approves-south-waziristans-bifurcation-for-effective-management|title=KP Cabinet approves South Waziristan's bifurcation for effective management|date=13 April 2022}}</ref> Spinkai ragzai region was declared as its capital.<ref>{{cite web | url=https://www.samaaenglish.tv/news/40019265 | title=South Waziristan split into two districts - Upper and Lower | date=14 October 2022 }}</ref><ref>{{cite web | url=https://www.dawn.com/news/1714876 | title=South Waziristan divided into two districts | date=14 October 2022 }}</ref><ref>{{cite web | url=https://khybernews.tv/south-waziristan-divided-into-two-districts/ | title=South Waziristan divided into two districts | date=14 October 2022 }}</ref>
+
+== Demographics ==
+
+=== Population ===
+{{Historical populations|1951|...|1961|...|1972|...|1981|...|1998|...|2017|367,364|2023|...|align=center|percentages=pagr|footnote=Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://repository.lahoreschool.edu.pk/xmlui/bitstream/handle/123456789/13673/Administrative%20Units.pdf?isAllowed=y&sequence=1 |publisher=[[Pakistan Bureau of Statistics]] |access-date=2025-06-03 |archive-date=2025-07-23 |archive-url=https://web.archive.org/web/20250723012012/https://repository.lahoreschool.edu.pk/xmlui/bitstream/handle/123456789/13673/Administrative%20Units.pdf?sequence=1&isAllowed=y |url-status=dead }}</ref>}}At the time of the 2017 census, the area that would become the Upper South Waziristan district had 50,745 households and a population of 367,364, entirely rural. Upper South Waziristan had a sex ratio of 908 females per 1000 males and a literacy rate of 38.65% - 57.01% for males and 18.58% for females. 129,568 (37.61%) were under 10 years of age. 110 (0.03%) were from religious minorities. [[Pashto]] was the predominant language, spoken by 95.48% of the population. 3.21% of the population spoke 'Other' languages, most likely [[Ormuri]].<ref name="2017census">{{cite web |title=District Wise Results / Tables (Census - 2017) |url=https://www.pbs.gov.pk/census-2017-district-wise |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+== Administration ==
+The district is divided into the following tehsils:
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+(Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Ladha Tehsil]]
+|({{langx|ur|{{nq|تحصیل لدھا}}}})({{langx|ps|{{script/Arabic|لده تحصیل}}}})
+|289
+|108,344
+|374.89
+|47.95%
+|
+|-
+|[[Makin Tehsil]]
+|({{langx|ur|{{nq|تحصیل مکین}}}})({{langx|ps|{{script/Arabic|مکین تحصیل}}}})
+|404
+|66,042
+|163.47
+|48.71%
+|
+|-
+|[[Sararogha Tehsil]]
+|
+|813
+|145,118
+|178.5
+|35.07%
+|
+|-
+|[[Sarwakai Tehsil]]
+|({{langx|ur|{{nq|تحصیل سرویکائی}}}})({{langx|ps|{{script/Arabic|سروکۍ تحصیل}}}})
+|398
+|58,804
+|147.75
+|37.67%
+|
+|-
+|[[Shaktoi Tehsil]]
+|
+|177
+|44,332
+|250.46
+|32.93%
+|
+|-
+|[[Shawal Tehsil]]
+|
+|...
+|...
+|...
+|...
+|
+|-
+|[[Tiarza Tehsil]]
+|({{langx|ur|{{nq|تحصیل تیارزه}}}})({{langx|ps|{{script/Arabic|تیارزه تحصیل}}}})
+|734
+|65,798
+|89.64
+|27.31%
+|
+|}
+
+==Geography==
+* [[Lower South Waziristan District]]
+
+==See also==
+
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+** [[List of districts in Gilgit-Baltistan|Districts of Gilgit-Baltistan]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Balochistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+** [[Divisions of Punjab, Pakistan]]
+** [[Divisions of Sindh]]
+** [[Divisions of Azad Kashmir]]
+** [[Divisions of Gilgit-Baltistan]]
+
+==References==
+{{reflist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+
+{{coord missing|Pakistan}}
+
+[[Category:Upper South Waziristan District]]
+[[Category:Districts of Khyber Pakhtunkhwa]]
+[[Category:2022 establishments in Pakistan]]
+
+
+{{DeraIsmailKhan-geo-stub}}

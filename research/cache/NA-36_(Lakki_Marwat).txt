@@ -1,0 +1,524 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type           = 
+| name           = NA-41 Lakki Marwat
+| year           = 
+| abolished      = 
+| parl_name      = [[National Assembly of Pakistan]]
+| party          = [[Pakistan Tehreek-e-Insaf]]
+| member         = [[Sher Afzal Marwat]]
+| image          = NA-41 Lakki Marwat (2024).svg
+| map1           = 
+| map2           = 
+| map3           = 
+| region         = [[Lakki Marwat District]]
+| elects_howmany = 
+| electorate     = 516,745
+| previous       = NA-36 Lakki Marwat
+| next           = 
+}}
+'''NA-41 Lakki Marwat''' ({{Nastaliq|این اے-41، لکی مروت}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. It covers the entire district [[Lakki Marwat District|Lakki Marwat]]. The constituency was known as NA-27 from 1977 to 2018. The name changed to NA-36 Lakki Marwat after the delimitation in 2018 and to NA-41 (Lakki Marwat) after the delimitation in 2022.<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=2022-11-26 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=live }}</ref>
+
+== Members of Parliament ==
+
+=== 1977–2002: NA-27 Lakki Marwat ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1977 Pakistani general election|1977]] || Haji Baroz Khan
+|[[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] || Malik Fazle Manon Mehmand
+|[[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1988 Pakistani general election|1988]] || Haji Qadar Gul Khan
+|[[Independent politician|Independent]]
+|-
+|rowspan=3 style="background-color: {{party color|Independent}}" |
+|| [[1990 Pakistani general election|1990]] || rowspan=3|Haji Baroz Khan ||[[Independent politician|Independent]]
+|-
+|| [[1993 Pakistani general election|1993]] ||[[Independent politician|Independent]]
+|-
+|| [[1997 Pakistani general election|1997]]||[[Independent politician|Independent]]
+|}
+
+=== 2002–2018: NA-27 Lakki Marwat ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || Maulana Amanullah Khan
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2008 Pakistani general election|2008]] || [[Humayun Saifullah Khan]]
+| [[Pakistan Muslim League|PML]]
+|-
+|style="background-color: {{party color|JUI-F}}" |
+|| [[2013 Pakistani general election|2013]] || [[Fazal-ur-Rehman (politician, born 1953)|Fazal-ur-Rehman]]
+| [[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+|-
+|style="background-color: {{party color|PTI}}" |
+|| 2013 By-election || [[Amirullah Marwat]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+=== 2018–2022: NA-36 Lakki Marwat ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Muttahida Majlis-e-Amal}}" |
+|| [[2018 Pakistani general election|2018]] || [[Mohammad Anwar Khan (Lakki Marwat politician)|Mohammad Anwar Khan]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|}
+
+=== 2024–present: NA-41 Lakki Marwat ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2024 Pakistani general election|2024]] || [[Sher Afzal Marwat]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]<ref>{{cite web
+|url=https://na.gov.pk/en/profile.php?uid=1656
+|title=Personal Profile: Mr. Sher Afzal Khan Marwat
+|date=9 April 2024
+|website=[[National Assembly of Pakistan]]
+|access-date=11 April 2024
+}}</ref>
+|}
+
+== Elections since 2002 ==
+=== 2002 general election ===
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-27 Lakki Marwat <ref>{{Cite web |url=http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf |title={title} |access-date=2017-04-22 |archive-url=https://web.archive.org/web/20151222124528/http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf |archive-date=2015-12-22 |url-status=dead }}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''Maulana Amanullah Khan'''
+   |votes      = '''65,938'''
+   |percentage = '''61.56'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (Q)|PML-Q]]
+   |candidate  = [[Anwar Saifullah Khan]]
+   |votes      = 41,171
+   |percentage = 38.44
+   |change     = 
+ }}
+{{Election box majority||votes=24,767|percentage=23.12|change=}}
+{{Election box turnout||votes=107,109|percentage=46.54|change=}}
+{{Election box gain|
+  |winner     = MMA
+  |loser      = Independent (politician) 
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''2,078''' votes were rejected.''
+
+=== 2008 general election ===
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-27 Lakki Marwat <ref name="ecp.gov.pk">http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-27&type=NA {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League|PML]]
+   |candidate  = '''[[Humayun Saifullah Khan]]'''
+   |votes      = '''61,303'''
+   |percentage = '''49.62'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = Dr Muhammad Khalid Raza Pir Zakori Sharif
+   |votes      = 52,315
+   |percentage = 42.34
+   |change     = -19.22
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Khan Bahader Marwah|votes=5,949|percentage=4.82|change=}}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Hamidullah Khan
+   |votes      = 1,597
+   |percentage = 1.29
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Hidayatullah Khan|votes=989|percentage=0.80|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Nasir Muhammad Khan|votes=697|percentage=0.56|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Maulana Hidayatullah|votes=164|percentage=0.13|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Manzoor Ahmad|votes=122|percentage=0.10|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Imran Nawab|votes=108|percentage=0.09|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Munawar Khan|votes=100|percentage=0.08|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Pir Zada Muhammad Raees Khan|votes=75|percentage=0.06|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Rooh ul Amin|votes=69|percentage=0.06|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Tariq Ahmad Khan|votes=59|percentage=0.05|change=}}
+{{Election box majority||votes=8,988|percentage=7.28|change=}}
+{{Election box turnout||votes=123,547|percentage=47.44|change=+0.90}}
+{{Election box gain|
+  |winner     = PML
+  |loser      = MMA
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''3,874''' votes were rejected.''
+
+=== 2013 general election ===
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-27 Lakki Marwat <ref name="ecp.gov.pk"/>}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = '''[[Fazal-ur-Rehman (politician, born 1953)|Fazal-ur-Rehman]]'''
+   |votes      = '''85,051'''
+   |percentage = '''52.95'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Salim Saifullah Khan]]
+   |votes      = 46,824
+   |percentage = 29.15
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = [[Amirullah Marwat]]
+   |votes      = 18,405
+   |percentage = 11.46
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhamad Halim|votes=4,046|percentage=2.52|change=}}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Ali Sarwar
+   |votes      = 2,909
+   |percentage = 1.81
+   |change     = +0.52
+ }}
+{{Election box candidate|
+   |party      =  [[Tehreek-e-Tahaffuz-e-Pakistan|TTP]]
+   |candidate  = Ikramullah
+   |votes      = 986
+   |percentage = 0.61
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Faridullah Khan|votes=675|percentage=0.42|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Quadratullah Khan|votes=448|percentage=0.28|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Haji Muhammad Akram Khan|votes=264|percentage=0.16|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Ashgar Ali|votes=219|percentage=0.14|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pashtunkhwa Milli Awami Party.svg|20px]] [[Pakhtunkhwa Milli Awami Party|PkMAP]]
+   |candidate  = Abdullah Khan
+   |votes      = 121
+   |percentage = 0.08
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Qabool Bibi|votes=120|percentage=0.08|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Amir Nawaz Khan|votes=118|percentage=0.07|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League|PML]]
+   |candidate  = Muhammad Javed Anwar Khan
+   |votes      = 114
+   |percentage = 0.07
+   |change     = -49.55
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Nisar Ahmad|votes=75|percentage=0.05|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Zahid Ur Rehman|votes=75|percentage=0.05|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Khan Bahader Marwat|votes=54|percentage=0.03|change=-4.79}}
+{{Election box candidate|
+   |party      = [[Jamiat Ulama-e-Islam Nazryati|JUI-N]]
+   |candidate  = Sakhi Mar Jan
+   |votes      = 45
+   |percentage = 0.03
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Ishfaq Ahmad Khan|votes=39|percentage=0.02|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Abdur Rahim|votes=37|percentage=0.02|change=}}
+{{Election box majority||votes=38,227|percentage=23.80|change=}}
+{{Election box turnout||votes=160,625|percentage=53.00|change=+5.56}}
+{{Election box gain with party link|
+  |winner     = Jamiat Ulema-e-Islam (F)
+  |loser      = Pakistan Muslim League
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''5,277''' votes were rejected.''
+
+=== 2013 By-election ===
+A by-election took place on 22 August 2013.
+
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-27 Lakki Marwat <ref name="ecp.gov.pk"/>}}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = '''[[Amirullah Marwat]]'''
+   |votes      = '''63,922'''
+   |percentage = '''52.03'''
+   |change     = '''+40.57'''
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = [[Atta-ur-Rehman (politician)|Atta-ur-Rehman]]
+   |votes      = 56,948
+   |percentage = 46.35
+   |change     = -6.60
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pashtunkhwa Milli Awami Party.svg|20px]] [[Pakhtunkhwa Milli Awami Party|PkMAP]]
+   |candidate  = Doctor Abdullah Khan
+   |votes      = 450
+   |percentage = 0.36
+   |change     = +0.28
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Engineer Amir Nawaz 
+   |votes      = 437
+   |percentage = 0.36
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Naseer Ali
+   |votes      = 290
+   |percentage = 0.24
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Nawab Ali Khan
+   |votes      = 289
+   |percentage = 0.23
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Asmatullah
+   |votes      = 275
+   |percentage = 0.23
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Muhammad Halim
+   |votes      = 64
+   |percentage = 0.05
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Hazrat Ali
+   |votes      = 56
+   |percentage = 0.04
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Ali Sarwar
+   |votes      = 38
+   |percentage = 0.03
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Muhammad Raees Khan
+   |votes      = 38
+   |percentage = 0.03
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Mutahida Deeni Mahaz|MDM]]
+   |candidate  = Molana Hidayat Ullah Khan Chishti
+   |votes      = 30
+   |percentage = 0.02
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Haji Muhammad Akram Khan
+   |votes      = 10
+   |percentage = 0.01
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Quadrat Ullah Khan
+   |votes      = 10
+   |percentage = 0.01
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Professor Zarwali Khan
+   |votes      = 3
+   |percentage = 0.01 
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Akhtar Munir Khan
+   |votes      = 0
+   |percentage = 0.00
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 6,974
+  |percentage = 5.68
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 122,860
+  |percentage = 37.13
+  |change     = -16.13
+}}
+{{Election box gain|
+  |winner     = PTI
+  |loser      = JUI (F)
+  |swing      = 
+}}
+{{Election box end}}
+
+=== 2018 general election ===
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-36 Lakki Marwat<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-36&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=24 August 2018|archive-date=24 August 2018|archive-url=https://web.archive.org/web/20180824200131/https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-36&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|url-status=live}}</ref>}}
+{{Election box candidate with party link
+|party      = Muttahida Majlis-e-Amal
+|candidate  = '''[[Mohammad Anwar Khan (Lakki Marwat politician)|Mohammad Anwar Khan]]'''
+|votes      = '''91,065'''
+|percentage = '''45.15'''
+|change     = '''+1.2'''✞
+}}
+{{Election box candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = Ashfaq Ahmed Khan
+|votes      = 81,849
+|percentage = 40.58
+|change     = +.01
+}}
+{{Election box candidate
+|party      = Others
+|candidate  = {{nobr|Others (fifteen candidates)}}
+|votes      = 28,693
+|percentage = 14.23
+|change     = 
+}}
+{{Election box candidate with party link
+|party      = Independent
+|candidate  = [[Sher Afzal Marwat]]
+|votes      = 92
+|percentage = .05
+|change     = 
+}}
+{{Election box turnout
+|votes      = 210,866
+|percentage = 50.06
+|change     = +12.93
+}}
+{{Election box total valid
+|votes = 201,699
+|percentage = 95.65
+|change = 
+}}
+{{Election box rejected
+|votes = 9,167
+|percentage = 4.35
+|change     =
+}}
+{{Election box majority
+|votes = 9,216
+|percentage = 4.57
+|change     = -1.11
+}}
+{{Election box registered electors
+|reg. electors  = 421,224
+}}
+{{Election box gain with party link no swing
+|winner     = Muttahida Majlis-e-Amal
+|loser      = Pakistan Tehreek-e-Insaf
+}}
+{{Election box end}}
+✞Showing change from JUI-F in 2013 to MMA in 2018, of which JUI-F was a component.
+
+=== 2024 general election ===
+{{main|2024 Pakistani general election}}
+General elections were held on 8 February 2024.
+{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-41 Lakki Marwat<ref>{{cite web|url=https://drive.google.com/drive/mobile/folders/1hMaWubTtVo-X9I8Pem9t8qpcoozIxqC7|title=NA-41 Lakki Marwat|website=[[Election Commission of Pakistan]]|access-date=11 April 2024|archive-date=11 April 2024|archive-url=https://web.archive.org/web/20240411191447/https://drive.google.com/drive/folders/1hMaWubTtVo-X9I8Pem9t8qpcoozIxqC7|url-status=live}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Sher Afzal Marwat]]
+|votes      = 117,988
+|percentage = 48.76
+|change     = +8.17✞
+}}
+{{Election box candidate with party link
+|party      = Jamiat Ulema-e-Islam (F)
+|candidate  = Asjad Mehmood
+|votes      = 68,303
+|percentage =28.23
+|change     = -16.92✞✞
+}}
+{{Election box candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Salim Saifullah Khan]]
+|votes      = 46,070
+|percentage = 19.04
+|change     = 
+}}
+{{Election box candidate
+|party      = Others
+|candidate  = {{nobr|Others (thirty six candidates)}}
+|votes      = 9,608
+|percentage =3.97
+|change     = 
+}}
+{{Election box turnout
+|votes      = 249,057
+|percentage = 48.10
+|change     = -1.96
+}}
+{{Election box total valid
+|votes = 241,969
+|percentage = 97.15
+|change = +1.5
+}}
+{{Election box rejected
+|votes = 7,088
+|percentage = 2.85
+|change     = -1.5
+}}
+{{Election box majority
+|votes = 49,685
+|percentage = 20.53
+|change     = 
+}}
+{{Election box registered electors
+|reg. electors  = 516,745
+}}
+{{Election box gain with party link no swing
+|winner     = Pakistan Tehreek-e-Insaf
+|loser      = Pakistan Muslim League (N)
+}}
+{{Election box end}}
+✞Showing change from PTI in 2018 to Sher Afzal Marwat in 2024 who was backed by PTI
+<br/>
+✞✞Showing change from MMA in 2018, of which JUI-F was part, to JUI-F in 2024
+
+== See also ==
+* [[NA-40 North Waziristan]]
+* [[NA-42 South Waziristan Upper-cum-South Waziristan Lower]]
+
+== References ==
+{{Reflist|2}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|36]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|36]]

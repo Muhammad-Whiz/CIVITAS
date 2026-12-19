@@ -1,0 +1,498 @@
+{{Short description|District in Khyber Pakhtunkhwa, Pakistan}}
+{{Use Pakistani English|date=May 2023}}
+{{Use dmy dates|date=September 2020}}
+{{Infobox settlement
+| name                    = Mardan District
+| native_name             = {{lang|ur|{{nq|ضلع مردان}}}}<br>{{lang|ps|{{script/Arabic|مردان ولسوالۍ}}}}
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = {{Photomontage
+|size = 280
+|photo1a = A Portion of Takht-i-Bahi Buddhist ruins and Takht-i-Bahi View from top.jpg
+|photo2a = Village Miankhan.Mardan - panoramio.jpg
+}}
+| image_size              = 
+| alt                     = 
+| caption                 = Top: [[Takht-i-Bahi]] Buddhist ruins<br>Bottom: Hills near Mian Khan
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Mardan District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Mardan Division|Mardan]]
+| established_title       = Established
+| established_date        = 
+| founder                 = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Mardan]]
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Mr. Habibullah Arif
+| leader_title1           = Assistant Commissioner
+| leader_name1            = Mr. Muhammad Shojain Vistro
+| leader_title2           = 
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 1632
+| population_footnotes    = <ref name="2023 census"/>
+| population_as_of        = [[2023 Census of Pakistan|2023]]
+| population_total        = 2744898
+| population_rural        = 2,291,441
+| population_urban        = 453,457 (16.52%)
+| population_density_km2  = auto
+| demographics_type1      = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1    = Literacy rate
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| custom_label1_sec1      = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1       = 6
+| website                 = {{URL|mardan.kp.gov.pk}}
+| demographics1_info1     = {{ bulleted list| '''Total:'''<br />55.79% | '''Male:'''<br />68.31% | '''Female:'''<br />42.66% }}
+| official_name           = Mardan
+| total_type              = Total
+}}
+
+'''Mardan District''' ({{langx|ps|مردان ولسوالۍ}}, {{langx|ur|{{nq|ضلع مردان}}}}) is a [[Districts of Pakistan|district]] in the [[Mardan Division]] of the [[Khyber Pakhtunkhwa]] province of [[Pakistan]].<ref>{{Cite web|url=http://kp.gov.pk/page/mardandistrictdemographics|title=Mardan District Demographics|website=Government of Khyber Pakhtunkhwa website|access-date=2023-05-02|archive-url=https://web.archive.org/web/20171201023935/http://kp.gov.pk/page/mardandistrictdemographics|archive-date=1 December 2017|url-status=dead}}</ref><ref>{{Cite news|url=https://www.dawn.com/news/1342468|title=Mardan district council approves budget|date=2017-07-01|newspaper=Dawn (newspaper)|access-date=2023-05-02|language=en-US}}</ref> The district is named after [[Mardan]] city, which is also the headquarters of the district. The district is famous for its agriculture industry and its archaeological sites, specifically of [[Takht-i-Bahi|Takht-i-Bhai]],<ref name=":0">{{Cite news|url=https://www.dawn.com/news/1185519|title=Takht-i-Bhai: A Buddhist monastery in Mardan|last=Khaliq|first=Fazal|date=2015-06-01|work=DAWN.COM|access-date=2017-11-29|language=en-US}}</ref><ref name=":2">{{Cite news|url=https://www.thenews.com.pk/archive/print/102485|title=Unesco, Norway to preserve archaeological sites in NWFP|website=The News International (newspaper)|language=en|access-date=2023-05-02}}</ref> [[Jamal Garhi]]<ref name=":1">{{Cite news|url=https://www.dawn.com/news/711253|title=KP launches awareness campaign on archeological sites|last=APP|date=2012-04-17|work=DAWN.COM|access-date=2017-11-29|language=en-US}}</ref> and [[Sawal Dher]].<ref name=":2" /><ref>{{Cite news|url=https://tribune.com.pk/story/1549311/1-mining-posing-major-threat-archaeological-site-mardan/|title=Mining posing major threat to archaeological site in Mardan - The Express Tribune|date=2017-11-04|work=The Express Tribune|access-date=2017-11-29|language=en-US}}</ref><ref>{{Cite news|url=https://www.dawn.com/news/300050|title=MARDAN: Illegal digging at archaeological sites continues|date=2008-04-27|work=DAWN.COM|access-date=2017-11-29|language=en-US}}</ref>
+
+==History==
+The literal meaning of Mardan is the "Land of Brave Men". The district lies from 34° 05' to 34° 32' north latitudes and 71" 48' to 72° 25' east longitudes.<ref>[https://web.archive.org/web/20230406055259/https://kp.gov.pk/page/mardan/page_type/town_place Mardan]</ref> It is bordered with [[Buner District|Buner]] on the east, [[Malakand District|Malakand]] on the north, [[Swabi District|Swabi]] on the south east, [[Nowshera District|Nowshera]] on the south and the [[Charsadda District, Pakistan|Charsadda]] and [[Mohmand District|Mohmand]] districts on the west and north west respectively. The total area of the district is 1632 square kilometres.
+
+===Ancient history===
+Mardan District is a part of the ancient [[Valley of Peshawar|Peshawar valley]]. The whole area was once part of the ancient kingdom of [[Gandhara]], the remains of which are scattered throughout the district.<ref name=":0" /><ref name=":1" />
+
+The armies of the [[Alexander the Great]] reached the Indus Valley by two separate routes. One through the [[Khyber Pass]] and the other through [[Kunar Province|Kunar]], [[Bajaur District|Bajaur]], Swat, and Buner in 326 BCE. After Alexander's death, the valley came under the rule of [[Chandragupta Maurya|Chandragupta]], who ruled the valley from 297 to 321 BCE. During the reign of the Buddhist emperor [[Ashoka]] (the grandson of Chandragupta), Buddhism became the religion of the Peshawar Valley. The valley saw the revival of Hinduism after the Greeks took over in the time of King Mehanda. The [[Scythians]] and Indians followed and retained control of the valley till the 7th century CE.
+
+===Arrival of Afghans===
+By the 11th century, the [[Dilzak]] [[Pashtuns]] had appeared in the valley. At that time, the Peshawar valley was under the control of the rulers of [[Lahore]]. The [[Dilzak]] [[Pashtuns]] joined the [[Gakkhars]] who held the country between the [[Indus]] and the [[Jhelum River|Jhelum]] rivers and compelled the [[Lahore]] rulers to cede to them the hill country, west of the [[Indus River|Indus]] and south of the [[Kabul River]].
+
+===Ghaznavid Era===
+In the 10th century the area came under the control of Sultan [[Sabuktigin]] who defeated Raja Jaipal, the Hindu ruler of Lahore. Sabuktgin's son Sultan [[Mahmud of Ghazni]] made this area the rallying point for his numerous raids into the interior of India. In the 12th century the Ghaurid empire of the Turkic origin overthrew the [[Ghaznavids|Ghaznavi]]s and the era of Ghaznavis came to an end.{{Citation needed|date=August 2023}}
+
+===Mughal Era===
+In 1505, the Mughal emperor [[Babur]] invaded the area through Khyber Pass. Baber swiftly captured the area. The people of Swat in those days were of mix origins. On one side of the river lived [[Pashtuns]] along with [[Gujjar]], Syriake people of whom many were Sikhs, Hindus and Muslims. In the [[Bajaur massacre|Battle of Bajaur]] in 1519, Baber defeated a Gibar Swati Tajik dynasty. Due to the military strength of the Yusufzai, Babur needed security from their location in the hills that threatened his empire. As part of a treaty of peace between Babur and the Yusufzai tribe to establish mutual security and ties, Babur then married [[Bibi Mubarika]]. During the Aurangzeb regime, the Pashtun tribes revolted and Aurangzeb himself led his army to re-establish his authority as struggle which lasted for two years, he finally subdued the Pashtuns. In the same war the prominent rebel leader, [[Darya Khan Afridi]] was killed and the revolt was crushed.
+
+===British Era===
+[[Ranjit Singh]] occupied the [[Attock District|Attock region]] in 1814 and [[Peshawar]] city in 1822. He left Hari Singh Nalwa in command and withdrew himself to Lahore. Peshawar city, Nowshera and Hazara were under Sikh rule for a while. Hazara was set free by [[Tanoli]] clan from Sikhs but fell to Britain in 1838. Peshawar city also fell to Pashtuns in 1834 and Nalwa died in the [[Battle of Jamrud]]. Soon the British took over. The British then went after the Sikhs and the Sikhs were defeated by the British in the [[Second Sikh War]]. Major Lawrence was appointed first Deputy Commissioner of Peshawar. From that time Peshawar city and Attock regions only (This does not include most of what is Khyber-Pakhtunkhwa today) became an administrative district under the Punjab Government. In 1909, the [[North-West Frontier Province]] (now known as Khyber-Pakhtunkhwa) was constituted and in 1937, Peshawar District was bifurcated into Peshawar and Mardan districts. Britain tried its best to include FATA, Dir, Swat and other region into Khyber-Pakhtunkhwa but they suffered heavy setback and finally came to an agreement in the 1920s that Britain will no longer bother the tribes and Swat region.{{Citation needed|date=August 2023}}
+
+== Geography ==
+Mardan district may broadly be divided into two parts, north eastern mountenious area and south western plain area. The entire northern side of the district is bounded by small hills. In the district, the highest points in these hills are Pajja or Sakra, 2056 meters high and Garo or Pato, 1816 meters high. The south western half of the district is mostly composed of fertile plain with low hills strewn across it. It is generally accepted that this plain once formed the bed of a lake which was gradually filled up by the load of the river flowing into from the surrounding hills. From the foothills the plain runs down at first with a steep slope which carried the rain water to the lower levels and ultimately to the Kabul river.
+
+===Rivers and streams===
+
+Generally stream flows from north to the south. Most of the streams drain into Kabul river. Kalpani, an important stream of the district rises in the Baizai and flowing southwards join Kabul river. Other important streams which join Kalpani are Baghiari Khawar on the west and Muqam Khawar, coming from Sudham valley and Naranji Khawar from the Narangi hills on the left.
+
+===Climate===
+
+The summer season is extremely hot. A steep rise of temperature observed from May to June. Even July, August and September record quite high temperatures. During May and June dust storms are frequent at night. The temperature reaches to its maximum in the month of June i.e. {{convert|43.5|C|F}}. Due to intensive cultivation and artificial irrigation the tract is humid and heat is oppressive (Heat Index 69 on 7 July 2006). However, a rapid fat! of temperature has been recorded from October onwards. The coldest months are December and January. The mean minimum temperature recorded for the month of January the coldest month is {{convert|0.5|C|F}}.
+
+Most of the rainfall occurs in the month of July, August, December and January. Maximum rainfall recorded for the month of August the rainiest month is 12S.8Smm. Towards the end of cold weather there are occasional thunder storms and hail storms. The relative humidity is quite high throughout the year while maximum humidity has been recorded in December i.e. 73.33 percent.
+
+===Flora===
+
+The present flora of the irrigated areas is exotic. The common trees are mesquite, ber, different species of acacia and jand. The most common shrubs are tarmariax, articulata, spands, akk, small red poppy, spera, pueghambrigul, drab grass,eamelthorl and pohli chaulai etc.
+
+===Fauna===
+
+The district has a variety of fauna including 18 mammals, 120 birds and 3 reptiles.
+{| class="wikitable"
+|+The mammals of Mardan district.
+|[[Indian wolf]],''Canis lupus pallipes''
+|-
+|[[Golden jackal]],''Canis aureus''
+|-
+|[[Red fox]],''Vulpes vulpes''
+|-
+|[[Jungle cat]],''Felis chaus''
+|-
+|[[Leopard cat]],''Prionailurus bengalensis''
+|-
+|[[Striped hyena]],''Hyaena hyaena''
+|-
+|[[Himalayan black bear]],''Ursus thibetanus laniger''
+|-
+|[[Indian grey mongoose]],''Herpestes edwardssi''
+|-
+|[[Kashmir field mouse]],''Apodemus rusiges''
+|-
+|[[Himalayan goral]],''Naemorhedus goral''
+|-
+|[[Indian muntjac]],''Muntiacus muntjak''
+|}
+
+{| class="wikitable"
+|+ The birds of Mardan district
+|-
+|[[Chukar partridge]],''Alectoris chukar''
+|-
+|[[See-see partridge]],''Ammoperdix griseogularis''
+|-
+|[[Black francolin]],''Francolinus francolinus''
+|-
+|[[Grey francolin]],''Francolinus pondicerianus''
+|-
+|[[Common wood pigeon]],''Columba palumbus''
+|}
+
+== Demographics ==
+
+=== Population===
+
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |357,455
+|1961 |481,297
+|1972 |696,622
+|1981 |881,465
+|1998 |1,460,100
+|2017 |2,373,061
+|2023 |2,744,898
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref><ref name="2023 census"/>}}
+
+As of the [[2023 Pakistani census|2023 census]], Mardan district has 400,859 households and a population of 2,744,898. The district has a sex ratio of 105.44 males to 100 females and a literacy rate of 55.79%: 68.31% for males and 42.66% for females. 786,360 (28.69% of the surveyed population) are under 10 years of age. 453,342 (16.52%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref> [[Pashto]] was the predominant language, spoken by 99.07% of the population.<ref name="2017census2">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+===Ethnic groups===
+[[Pashtun]], [[Muslim Gurjars|Gujjar]] and Sayeds are Major ethnic groups in Mardan district.<ref>{{Cite book |last=Organization (Pakistan) |first=Census |url=https://www.google.com/books/edition/Population_Census_of_Pakistan_1961_Montg/vPHZ0w-8eCkC?hl=en |title=Population Census of Pakistan, 1961: Montgomery |date=1962 |publisher=Manager of Publications |pages=11 |language=en |quote=Besides Pashtun tribes, Awan, Sayed and Gujars are also found in the district . The Gujars are found in considerable number and some historians have ...}}</ref><ref>Commissioner Mardan – Government of Khyber Pakhtunkhwa ''[https://commissionermardan.kp.gov.pk/page/history_of_mardan/page_type/message History of Mardan]''</ref><ref>Peter Bergen, Katherine Tiedemann (2012) ''Talibanistan: Negotiating the Borders Between Terror, Politics, and Religion'' Oxford University Press</ref>{{Qn|date=April 2026}}
+
+=== Religion ===
+{| class="wikitable sortable"
+|+ Religion in contemporary Mardan District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web |title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE |url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/ |access-date=14 October 2021}}</ref>{{rp|22}}
+! colspan="2" |2017<ref name="2017census">{{cite web |title=District Wise Results / Tables (Census - 2017) |url=http://www.pbscensus.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf |url-status=dead |archive-url=https://web.archive.org/web/20171107021641/http://www.pbscensus.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf |archive-date=7 November 2017 |access-date=2 May 2023 |website=Pakistan Bureau of Statistics, Government of Pakistan website}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+|281,161
+|93.91%
+| 2,370,304
+|{{Percentage | 2370304 | 2373399 | 2 }}
+|2,732,331
+|99.69%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|9,091
+|3.04%
+|{{N/a}}
+|{{N/a}}
+|167
+|0.01%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+|8,709
+|2.91%
+| 329
+|{{Percentage | 329 | 2373399 | 2 }}
+|379
+|0.01%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+|360
+|0.12%
+| 2,021
+|{{Percentage | 2021 | 2373399 | 2 }}
+|7,567
+|0.28%
+|-
+|Others
+|63
+|0.02%
+|745
+|0.03%
+|248
+|0.01%
+|-
+! Total Population
+! 299,384 
+! {{Percentage | 506539 | 506539 | 2 }}
+! 2,373,399
+! {{Percentage | 2373399 | 2373399 | 2 }}
+!2,740,692
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Mardan tehsil of erstwhile Mardan district, which roughly corresponds to contemporary Mardan district. District and tehsil borders have changed since 1941.}}
+|}
+
+{| class="wikitable sortable"
+|+ Religious groups in Mardan District ([[British North-West Frontier Province]] era)
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1911<ref name="Census1911B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25394102 |jstor=saoa.crl.25394102 |access-date=23 September 2021 |title=Census of India 1911. Vol. 13, North-west Frontier Province : part I, Report; part II, Tables. |year=1911 |pages=306}}</ref>
+! colspan="2" |1921<ref name="Census1921B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25430163 |jstor=saoa.crl.25430163 |access-date=2 February 2023 |title=Census of India 1921. Vol. 14, North-west Frontier Province : part I, Report; part II, Tables. |year=1921 |pages=344}}</ref>
+! colspan="2" |1931<ref name="Census1931B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25793233|jstor=saoa.crl.25793233 |access-date=7 February 2023 |title=Census of India, 1931, vol. XV. North-west frontier province. Part I-Report. Part II-Tables |last1=Mallam |first1=G. L. |last2=Dundas |first2=A. D. F. |year=1933 |publisher=Peshawar, Printed by the manager, Government stationery and printing, 1933. |pages=373}}</ref>
+! colspan="2" |1941<ref name="Census1941B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.28215543 |jstor=saoa.crl.28215543 |access-date=23 September 2021 |title=Census of India, 1941. Vol. 10, North-West Frontier Province |year=1941 |pages=22}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+! [[Islam]] [[File:Star and Crescent.svg|15px]]
+| 293,695
+| {{Percentage | 293695 | 307056 | 2 }}
+| 316,842
+| {{Percentage | 316842 | 330884 | 2 }}
+| 341,109
+| {{Percentage | 341109 | 356972 | 2 }}
+| 483,575
+| {{Percentage | 483575 | 506539 | 2 }}
+|-
+! [[Hinduism]] [[File:Om.svg|15px]]
+| 7,344
+| {{Percentage | 7344 | 307056 | 2 }}
+| 9,909
+| {{Percentage | 9909 | 330884 | 2 }}
+| 7,367
+| {{Percentage | 7367 | 356972 | 2 }}
+| 10,677
+| {{Percentage | 10677 | 506539 | 2 }}
+|-
+! [[Sikhism]] [[File:Khanda.svg|15px]]
+| 5,889
+| {{Percentage | 5889 | 307056 | 2 }}
+| 3,936
+| {{Percentage | 3936 | 330884 | 2 }}
+| 8,204
+| {{Percentage | 8204 | 356972 | 2 }}
+| 11,838
+| {{Percentage | 11838 | 506539 | 2 }}
+|-
+! [[Christianity]] [[File:Christian cross.svg|15px]]
+| 126
+| {{Percentage | 126 | 307056 | 2 }}
+| 197
+| {{Percentage | 197 | 330884 | 2 }}
+| 292
+| {{Percentage | 292 | 356972 | 2 }}
+| 449
+| {{Percentage | 449 | 506539 | 2 }}
+|-
+! [[Jainism]] [[File:Jain_Prateek_Chihna.svg|15px]]
+| 1
+| {{Percentage | 1 | 307056 | 2 }}
+| 0
+| {{Percentage | 0 | 330884 | 2 }}
+| 0
+| {{Percentage | 0 | 356972 | 2 }}
+| 0
+| {{Percentage | 0 | 506539 | 2 }}
+|-
+! [[Zoroastrianism]] [[File:Faravahar.svg|15px]]
+| 1
+| {{Percentage | 1 | 307056 | 2 }}
+| 0
+| {{Percentage | 0 | 330884 | 2 }}
+| 0
+| {{Percentage | 0 | 356972 | 2 }}
+| 0
+| {{Percentage | 0 | 506539 | 2 }}
+|-
+! [[Buddhism]] [[File:Dharma_Wheel_(2).svg|15px]]
+| 0
+| {{Percentage | 0 | 307056 | 2 }}
+| 0
+| {{Percentage | 0 | 330884 | 2 }}
+| 0
+| {{Percentage | 0 | 356972 | 2 }}
+| 0
+| {{Percentage | 0 | 506539 | 2 }}
+|-
+! [[Judaism]] [[File:Star_of_David.svg|15px]]
+| 0
+| {{Percentage | 0 | 307056 | 2 }}
+| 0
+| {{Percentage | 0 | 330884 | 2 }}
+| 0
+| {{Percentage | 0 | 356972 | 2 }}
+| 0
+| {{Percentage | 0 | 506539 | 2 }}
+|-
+! Others
+| 0
+| {{Percentage | 0 | 307056 | 2 }}
+| 0
+| {{Percentage | 0 | 330884 | 2 }}
+| 0
+| {{Percentage | 0 | 356972 | 2 }}
+| 0
+| {{Percentage | 0 | 506539 | 2 }}
+|-
+! Total population
+! 307,056
+! {{Percentage | 307056 | 307056 | 2 }}
+! 330,884
+! {{Percentage | 330884 | 330884 | 2 }}
+! 356,972
+! {{Percentage | 356972 | 356972 | 2 }}
+! 506,539
+! {{Percentage | 506539 | 506539 | 2 }}
+|- class="sortbottom"
+| colspan="9" | {{small|Note: [[British North-West Frontier Province]] era district borders are not an exact match in the present-day due to various bifurcations to district borders — which since created new districts — throughout the region during the post-independence era that have taken into account population increases.<br><br>Note2: 1911, 1921, and 1931 figures are for [[Mardan Tehsil]] and [[Swabi Tehsil]], with Mardan District being created in 1937, having been bifurcated from [[Peshawar District]].}}
+|}
+
+==Food==
+
+The most common diet of the people is bread which is mainly made of wheat flour but maize bread is also eaten. Generally the foods are spicy. The people of the area are fond of meat, especially various forms of beef cooked in shape of ''[[chapli kebab]], [[seekh kebab]]'' and ''tikkas'' etc. Mostly black tea with milk is taken as hot drink but ''Qahwa'' (green tea) is also popular and is liked by most of the people.
+
+The oranges are a local famous fruit which is grown in Rustam valley in Palay, Palo Dheray, Pirsai, Baroch and Malandray villages. These oranges are transported to various parts of the country. A new access road to these villages is being constructed via Rustam through Kaludheri Srakabroona Baringan Malandry to [[Buner District]].
+
+==Dwellings==
+
+The villages are divided into Kandis have congested house. Each Kandi is further occupied by sub-section. The division of Kandis are on the pattern of agricultural lands. Their houses are generally consists of two or three rooms and a courtyard turned as ghollai and verandah. The cattle and poultry are also accommodated beside the shelter for family.
+
+Each Kandi of the village has its own mosque and its own Maulvi and a place of meeting or for public assembly called Hujra. In most cases it is the property of elders of the Kandi who is expected to feed and give shelter to the visitors and travellers. These Hujras are commonly used for the settlement of public disputes/business beside public meetings. Residents of Kandi assemble there to smoke, hear news of the day and discuss their problems and politics. Nowadays the people in service abroad have accumulated sufficient wealth which brought a distinct change in the life of the villagers who construct pacca houses of cement, bricks and timber.
+
+A Tandoor (Oven) is also found for baking bread in many houses and some time women of three or four houses assembled on one Tandoor (Oven) for baking bread on their turn. The houses have huge compound walls around with gates. Chairs and tables are used in the houses of well-to-do persons whereas others use the ordinary cot (Charpoy).
+
+==Occupations==
+
+Most of the people are farmers in profession in villages. They are engaged in agriculture either directly or indirectly. Industrial labour has increased after the establishment of factories in different places of the district. Some people are engaged in-business and Government service also.
+
+== Economy ==
+Mardan is far famous for its economy and business mind people. Recent project of China Pakistan Economic Corridor bring more importance to this era. The border of Mardan, Rashakai is one of the major [[Rashakai Special Economic Zone|Economic Zone]] of this project which strengthen the Economy of Mardan.<ref>{{Cite web|url=https://rashakai.com/|archive-url=https://web.archive.org/web/20170809213006/http://rashakai.com/|url-status=usurped|archive-date=9 August 2017|title=Rashakai Technology City - A Special Economic Zone - CPEC|website=Rashakai Technology City|language=en-US|access-date=2017-11-29}}</ref>
+
+==Administration==
+
+The district of Mardan is administratively subdivided into five [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]].<ref>{{Cite web|url=http://www.pbscensus.gov.pk/sites/default/files/admin_districts/Admn_census_Unit/kpk.pdf|title=DIVISION, DISTRICT AND TEHSIL/CENSUS DISTRICT KHYBER PAKHTOONKHWA PROVINCE (PDF)|website=Pakistan Bureau of Statistics, Government of Pakistan website|access-date=2023-05-02|archive-url=https://web.archive.org/web/20171201031007/http://www.pbscensus.gov.pk/sites/default/files/admin_districts/Admn_census_Unit/kpk.pdf|archive-date=1 December 2017|url-status=dead}}</ref><ref name=":3">{{Cite web|url=http://www.pbscensus.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf|title=Pakistan Tehsil Wise Census 2017 [PDF]|website=Pakistan Bureau of Statistics, Government of Pakistan website|archive-url=https://web.archive.org/web/20171107021641/http://www.pbscensus.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf|archive-date=2017-11-07|url-status=dead|access-date=2023-05-02}}</ref><ref>{{cite web|url=http://www.nrb.gov.pk/lg_election/union.asp?district=53&dn=Mardan# |title=Tehsils & Unions in the District of Mardan|website=National Reconstruction Bureau, Government of Pakistan website |archive-url=https://archive.today/20120805105450/http://www.nrb.gov.pk/lg_election/union.asp?district=53&dn=Mardan |archive-date=5 August 2012 |access-date=2 May 2023}}</ref>
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu) (Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Ghari Kapura Tehsil]]
+|({{langx|ur|{{nq|تحصیل گڑھی کپورہ}}}})({{langx|ps|{{script/Arabic|ګړۍ کپوره تحصیل}}}})
+|143
+|319,465
+|2,234.02
+|51.70%
+|
+|-
+|[[Katlang Tehsil]]
+|({{langx|ur|{{nq|تحصیل کاٹلنگ}}}})({{langx|ps|{{script/Arabic|کاټلنګ تحصیل}}}})
+|422
+|377,535
+|894.63
+|61.47%
+|
+|-
+|[[Mardan Tehsil]]
+|({{langx|ur|{{nq|تحصیل مردان}}}})({{langx|ps|{{script/Arabic|مردان تحصیل}}}})
+|335
+|1,040,893
+|3,107.14
+|56.41%
+|
+|-
+|[[Rustam Tehsil]]
+|({{langx|ur|{{nq|تحصیل رستم}}}})({{langx|ps|{{script/Arabic|رستم تحصیل}}}})
+|379
+|279,527
+|737.54
+|49.98%
+|
+|-
+|[[Takht Bhai Tehsil]]
+|({{langx|ur|{{nq|تحصیل تخت بھائی}}}})({{langx|ps|{{script/Arabic|تخت بای تحصیل}}}})
+|353
+|727,478
+|2,060.84
+|56.02%
+|
+|}
+
+== Provincial and National Assembly Seats ==
+The district is represented in the [[Provincial Assembly of Khyber Pakhtunkhwa|provincial assembly]] by eight elected MPAs who represent the following constituencies:<ref name=":4">{{Cite news|url=https://www.dawn.com/news/51800|title=PESHAWAR: Peshawar gets 4 NA, 11 PA seats|last=Report|first=Bureau|date=2002-08-09|work=DAWN.COM|access-date=2017-11-29|language=en-US}}</ref><ref>[http://www.pakp.gov.pk/index.php/members/bydistrict/en/19/71 Constituencies and MPAs - Website of the Provincial Assembly of Khyber-Pakhtunkhwa] {{webarchive|url=https://web.archive.org/web/20100710153940/http://www.pakp.gov.pk/index.php/members/bydistrict/en/19/71 |date=10 July 2010 }}</ref>
+
+=== National Assembly ===
+District Mardan is represented by three MNAs in national assembly.<ref name=":4" />
+
+{| class="wikitable sortable"
+|-
+! Member of National Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Mujahid Ali|| PTI ||[[NA-21 (Mardan-I)]]|| rowspan="3" |[[2023 Pakistani general election in Khyber Pakhtunkhwa|2023]]
+|-
+| Atif Khan || PTI ||[[NA-22 (Mardan-II)]]
+|-
+| Ali Muhammad Khan || PTI ||[[NA-23 (Mardan-III)]]
+|-
+|}
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| || ||[[PK-54 (Mardan-I)|PK-54 Mardan-I]]
+| rowspan="8" |[[2023 Khyber Pakhtunkhwa provincial election|2023]]
+|-
+|
+| ||[[PK-55 (Mardan-II)|PK-55 Mardan-II]]
+|-
+|
+| ||[[PK-56 (Mardan-III)|PK-56 Mardan-III]]
+|-
+|
+| ||[[PK-57 (Mardan-IV)|PK-57 Mardan-IV]]
+|-
+|
+| ||[[PK-58 (Mardan-V)|PK-58 Mardan-V]]
+|-
+|
+| ||[[PK-59 (Mardan-VI)|PK-59 Mardan-VI]]
+|-
+|
+| ||[[PK-60 (Mardan-VII)|PK-60 Mardan-VII]]
+|-
+| || ||[[PK-61 (Mardan-VIII)|PK-61 Mardan-VIII]]
+|}
+
+== See also ==
+* [[Takkar massacre]]
+* [[Takht-i-Bahi]]
+* [[Jamal Garhi]] 
+* [[Jamila Gilani]]
+* [[Sawal Dher]]
+
+==References==
+{{notelist}}
+{{Reflist}}
+
+==External links==
+*{{usurped|1={{Deprecated archive|url=https://archive.today/20030809220748/http://www.khyber.org/images/maps/mardancitymap.gif|title=Mardan City Map|sec=el}}}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Mardan-Union-Councils}}
+{{Authority control}}
+
+{{Coord|34|15|00|N| 72|15|00|E|region:PK_type:adm3rd_source:GNS-enwiki|display=title}}
+
+[[Category:Mardan District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

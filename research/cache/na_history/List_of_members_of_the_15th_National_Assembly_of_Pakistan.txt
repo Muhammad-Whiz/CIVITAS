@@ -1,0 +1,2542 @@
+{{Short description|Members of the National Assembly of Pakistan (2018–2023)}}
+{{Use British English|date=June 2020}}
+{{Use dmy dates|date=June 2020}}
+{{Infobox legislative session
+| name                  = 15th National Assembly
+| before                = [[List of members of the 14th National Assembly of Pakistan|14th National Assembly]]
+| after                 = [[List of members of the 16th National Assembly of Pakistan|16th National Assembly]]
+| image_size            =
+| caption               =
+| body                  = [[National Assembly of Pakistan]]
+| country               = [[Pakistan]]
+| state                 =
+| meeting_place         = Parliament House, [[Islamabad]]-44030
+| election              = [[2018 Pakistani general election]]
+| government            = [[Government of Pakistan]]
+| term_start            = 2018
+| term_end              = 2023
+| image                 = PK National Assembly.jpg
+| website               = {{official website|http://www.na.gov.pk}}
+| chamber1              = [[National Assembly of Pakistan]]
+| membership1           = 342
+| control1              =
+| chamber1_leader1_type = [[Speaker of the National Assembly of Pakistan|Speaker]]
+| chamber1_leader1      =[[Ayaz Sadiq]]<br>[[Asad Qaiser]]<br>[[Raja Pervaiz Ashraf]]
+| chamber1_leader2_type = [[Prime Minister of Pakistan|Prime Minister]]
+| chamber1_leader2      = [[Imran Khan]]<br>[[Shehbaz Sharif]]
+| chamber1_leader4_type = [[President of Pakistan|President]]
+| chamber1_leader4      = [[Mamnoon Hussain]]<br>[[Arif Alvi]]
+| chamber1_leader3_type = [[Leader of the Opposition (Pakistan)|Leader of the Opposition]]
+| chamber1_leader3      = [[Shehbaz Sharif]]<br>[[Raja Riaz]]
+}}
+
+{| class ="wikitable floatright" 
+| colspan=8  | [[File:15th National Assembly of Pakistan.svg|center|400px|15th National Assembly of Pakistan]]
+|-
+|colspan=2 style="text-align: center"|'''Party'''
+|style="text-align: center"|'''Seats'''
+|colspan=2 style="text-align: center"|'''Party'''
+|style="text-align: center"|'''Seats'''
+|-
+|bgcolor="#D0F0C0"| ||  [[Pakistan Tehreek-e-Insaf|PTI]]   ||  style="text-align: center"| '''157''' || bgcolor="#EDE7F6"| ||  [[Pakistan Muslim League (Q)|PML (Q)]] ||  style="text-align: center"| '''5'''
+|-
+|bgcolor="#FFEBEE"| || [[Pakistan Muslim League (N)|PML(N)]] ||  style="text-align: center"| '''84''' || bgcolor="#FBE9E7"| || [[Grand Democratic Alliance|GDA]]  ||  style="text-align: center"| '''3''' 
+|-
+|bgcolor="#E3F2FD"| || [[Pakistan Peoples Party|PPP]] ||  style="text-align: center"| '''54''' || bgcolor="#E1F5FE"| || [[Awami National Party|ANP]]  ||  style="text-align: center"| '''1''' 
+|-
+|bgcolor="#F3E5F5"| || [[Muttahida Majlis-e-Amal|MMA]] ||  style="text-align: center"| '''16''' || bgcolor="#F1F8E9"| || [[Awami Muslim League (Pakistan)|AML]]  ||  style="text-align: center"| '''1''' 
+|-
+|bgcolor="#FDE0FF"| || [[Muttahida Qaumi Movement – Pakistan|MQM-P]]  ||  style="text-align: center"| '''7''' || bgcolor="#FFDDDD"| || [[Jamhoori Wattan Party|JWP]] ||  style="text-align: center"| '''1''' 
+|-
+|bgcolor="#F4FFDD"| || [[Balochistan Awami Party|BAP]] ||  style="text-align: center"| '''5''' || bgcolor="White"| || Independents ||  style="text-align: center"| '''4''' 
+|-
+|bgcolor="#FFF8E1"| || [[Balochistan National Party (Mengal)|BNP (M)]] ||  style="text-align: center"| '''4''' || colspan=4 style="text-align: center" | '''Total = 342'''
+|}
+
+The '''15th [[National Assembly of Pakistan]]''' was the legislature of Pakistan following the [[2018 Pakistani general election|2018 general election]] of members of parliament (MPs) to the [[National Assembly of Pakistan]], the lower house of the bicameral [[Parliament of Pakistan]]. The National Assembly is a democratically elected body which consisted of 342 members during the 2018–2023 tenure, the members are referred to as Members of the National Assembly (MNAs), of which 272 were directly elected members; 70 reserved seats for women and religious minorities were allocated to the political parties according to their proportion of the total vote.<ref>{{cite news |title=Pakistan General Election 2018: Over 11,000 candidates in fray for 849 national, provincial assembly seats - Firstpost |url=https://www.firstpost.com/world/pakistan-general-election-2018-over-11000-candidates-in-fray-for-849-national-provincial-assembly-seats-4655661.html |accessdate=4 August 2018 |work=Firstpost |archive-url=https://web.archive.org/web/20180716053948/https://www.firstpost.com/world/pakistan-general-election-2018-over-11000-candidates-in-fray-for-849-national-provincial-assembly-seats-4655661.html |archive-date=16 July 2018 |url-status=live |df=dmy-all }}</ref>
+
+Elections for 270 directly-elected seats in the National Assembly took place on 25 July 2018. The elections for the remaining two directly electable seats were postponed.<ref>{{cite news |date=2018-07-28 |title=Imran Khan's PTI leads as ECP declares results of all 270 NA seats |work=[[Geo News]] |url=https://www.geo.tv/latest/205011-ecp-declares-results-of-260-of-270-na-seats-imran-khans-pti-leads-with-115 |url-status=live |access-date=4 August 2018 |archive-url=https://web.archive.org/web/20180727212311/https://www.geo.tv/latest/205011-ecp-declares-results-of-260-of-270-na-seats-imran-khans-pti-leads-with-115 |archive-date=27 July 2018}}</ref> As a result of the election, the [[Pakistan Tehreek-e-Insaf]] (PTI) became the single largest party, though without an overall majority. PTI won 149 seats in the National Assembly. [[Pakistan Muslim League (N)]] (PML-N) and [[Pakistan Peoples Party]] (PPP) secured 82 and 53 seats, respectively.<ref>{{cite news |last1=Chaudhry |first1=Fahad |date=11 August 2018 |title=PTI's NA tally up to 158 as it bags 33 reserved seats |work=[[Dawn (newspaper)|Dawn]] |location=Pakistan |url=https://www.dawn.com/news/1426386 |access-date=12 August 2018}}</ref> Following the election, nine independent candidates joined PTI.<ref>{{cite news |last=Tanoli |first=Qadeer |date=13 August 2018 |title=Nine out of 13 independents join PTI {{!}} The Express Tribune |work=[[The Express Tribune]] |url=https://tribune.com.pk/story/1779415/1-nine-13-independents-join-pti/ |access-date=14 August 2018}}</ref> Members of the 15th National Assembly took an oath on 13 August 2018, and marked the constitutional transition of power from one democratically-elected government to another for the second time in the history of Pakistan.<ref>{{Cite web |last1=Chaudhry |first1=Fahad |last2=Hayat |first2=Arif |last3=Shah |first3=Syed Ali |last4=Hussain |first4=Javed |date=2018-08-13 |title=328 MNAs sworn in to 15th National Assembly |url=https://www.dawn.com/news/1426761 |access-date=2022-11-15 |website=DAWN.COM |language=en}}</ref> It marked the constitutional transition of power from one democratically-elected government in Pakistan to another for the first time following the [[2013 Pakistani general election|2013 general election]].<ref>{{cite news |date=1 June 2013 |title=Country's 14th National Assembly comes to life |work=[[Pakistan Today]] |url=http://www.pakistantoday.com.pk/2013/06/01/national/countrys-14th-national-assembly-comes-to-life/ |url-status=live |access-date=15 October 2015 |archive-url=https://web.archive.org/web/20160305011351/http://www.pakistantoday.com.pk/2013/06/01/national/countrys-14th-national-assembly-comes-to-life/ |archive-date=5 March 2016}}</ref>
+[[Asad Qaiser]] and [[Qasim Khan Suri]] of PTI were elected as the legislature's speaker and deputy speaker, respectively.<ref>{{cite news |last1=Hussain |first1=Javed |last2=Chaudhry |first2=Fahad |date=15 August 2018 |title=PTI's Asad Qaiser, Qasim Suri elected NA speaker and deputy speaker amid opposition ruckus |work=[[Dawn (newspaper)|Dawn]] |location=Pakistan |url=https://www.dawn.com/news/1427135 |access-date=18 August 2018}}</ref> On 17 August 2018, [[Imran Khan]] of PTI secured 176 votes and was elected the new [[Prime Minister of Pakistan]] for the first time, with the support of allied parties.<ref>{{cite news |date=17 August 2018 |title=Imran Khan elected 22nd Prime Minister of Pakistan |language=en |work=[[The News International]] |url=https://www.thenews.com.pk/latest/356506-imran-khan-elected-22nd-prime-minister-of-pakistan |access-date=18 August 2018}}</ref> [[Shahbaz Shareef]] won a PML-N leadership vote to succeed [[Syed Khurshid Ahmed Shah]] as permanent [[Leader of the Opposition (Pakistan)|Leader of the Opposition]] in the National Assembly.<ref>{{cite news |last1=Raza |first1=Syed Irfan |date=18 August 2018 |title=Shahbaz set to become opposition leader in National Assembly |work=[[Dawn (newspaper)|Dawn]] |location=Pakistan |url=https://www.dawn.com/news/1427708 |access-date=18 August 2018}}</ref>
+
+On 14 October 2018, by-election were held on 11 National Assembly seats. PTI and PML-N won four seats, each. Two were bagged by PML-Q and one seat was won by MMA.<ref>{{cite news |date=15 October 2018 |title=By-Election 2018: PTI, PML-N win four NA seats each |work=[[Geo News]] |url=https://www.geo.tv/latest/214780-by-election-2018-pti-pml-n-win-four-na-seats-each |access-date=22 October 2018}}</ref>
+On 3 April 2022, in an address to the nation, Prime Minister [[Imran Khan]] announced that he has advised President [[Arif Alvi]] to dissolve the assemblies. Hence, on the same day, the President dissolved the National Assembly on the Prime Minister's advice under Article 58 of the [[Constitution of Pakistan|Constitution]].<ref>{{Cite web |last=Khan |first=Sanaullah |date=2022-04-03 |title=President Alvi dissolves National Assembly on PM Imran's advice |url=https://www.dawn.com/news/1683230 |access-date=2022-11-15 |website=[[Dawn (newspaper)|Dawn]] |language=en}}</ref> Earlier in the day, National Assembly Deputy Speaker [[Qasim Khan Suri]] dismissed the [[no-confidence motion against Imran Khan]], terming it against Article 5 of the [[Constitution of Pakistan|Constitution]].<ref>{{Cite web |last1=Gurmani |first1=Nadir |last2=Chaudhry |first2=Fahad |date=2022-04-03 |title=NA speaker dismisses no-trust move against PM Imran, terms it contradictory to Article 5 |url=https://www.dawn.com/news/1683067 |access-date=2022-11-15 |website=[[Dawn (newspaper)|Dawn]] |language=en}}</ref> On 7 April 2022, the [[Supreme Court of Pakistan]] ruled that the dismissal of the no-confidence motion by the deputy speaker and the subsequent dissolution of the National Assembly as [[2022 Pakistani constitutional crisis|unconstitutional]] and thus restored the assembly.<ref>{{Cite web |date=2011-04-07 |title=Pakistan court rules blocking vote to oust PM Imran Khan illegal |url=https://www.aljazeera.com/news/2022/4/7/pakistan-court-rules-blocking-vote-to-oust-khan-unconstitutional |access-date=2022-04-09 |website=[[Al Jazeera English|Al Jazeera]] |language=en}}</ref> After the no-confidence motion succeeded in ousting Khan from prime ministership, 123 MNAs of the PTI resigned from the assembly on 14 April 2022 as directed by Khan using a mass printed letterhead instead of individually written letters of resignation by all individual members, a few members resigned on 10 April 2022 a day after no-confidence motion.<ref>{{Cite web |last= |date=2022-04-14 |title=Resignations of 123 PTI lawmakers accepted by acting NA speaker: Farrukh Habib |url=https://www.dawn.com/news/1684984 |access-date=2022-11-15 |website=[[Dawn (newspaper)|Dawn]] |language=en}}</ref> Their resignations were accepted in phases on 17, 20 and 25 January 2023.
+
+The 15th National Assembly was dissolved on 9 August 2023.<ref>{{Cite web |last=Khan |first=Sanaullah |date=2023-08-09 |title=Govt tenure comes to end as President Alvi signs off on NA dissolution |url=https://www.dawn.com/news/1769231 |access-date=2023-08-09 |website=DAWN.COM |language=en}}</ref>
+
+==Members==
+{| class="wikitable sortable" style="width: 100%;"
+! | Region 
+!  class="unsortable"  | Constituency 
+! | Political party 
+!  class="unsortable" | Member  
+! | Assumed office 
+! | Term duration
+! class="unsortable"  | {{Tooltip|Ref.|References}} 
+|- style="background:#F3E5F5" |
+! rowspan="51" | Khyber Pakhtunkhwa
+| [[NA-1 (Chitral)]]
+| Muttahida Majlis-e-Amal
+| [[Abdul Akbar Chitrali]]
+| 13 August 2018
+| 
+|<ref name="aljazeera/26july2018">{{Cite news|url=https://interactive.aljazeera.com/aje/2018/live-results-pakistan-election-day-2018/index.html|title=Pakistan elections 2018 live results|date=26 July 2018|work=Al Jazeera English|access-date=27 July 2018|archive-url=https://web.archive.org/web/20180726023516/https://interactive.aljazeera.com/aje/2018/live-results-pakistan-election-day-2018/index.html|archive-date=26 July 2018|url-status=live|df=dmy-all}}</ref>
+|- style="background:#D0F0C0"
+| [[NA-2 (Swat-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Haider Ali Khan]]
+| 13 August 2018
+| 
+| <ref name="Nation/27july2018">{{cite news |title=Tehreek-e-Insaf wins all NA, PA seats from Swat |url=https://nation.com.pk/27-Jul-2018/tehreek-e-insaf-wins-all-na-pa-seats-from-swat |accessdate=14 November 2018 |work=The Nation |date=27 July 2018}}</ref>
+|- style="background:#D0F0C0"
+| [[NA-3 (Swat-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Salim Rehman]]
+| 13 August 2018
+| 
+|<ref name="Nation/27july2018" />
+|- style="background:#D0F0C0"
+| [[NA-4 (Swat-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Murad Saeed]]
+| 13 August 2018
+| Resigned (10 April 2022)
+|<ref name="Nation/27july2018" />
+|- style="background:#D0F0C0"
+| [[NA-5 (Upper Dir)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sahibzada Sibghatullah]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018">{{cite news |title=General Election 2018: Results of all the constituencies (from NA-1 to NA-272) |url=https://dunyanews.tv/en/Pakistan/450639-ECP-Pakistan-general-election-results-NA-1-to-NA-272-all-constituencies |accessdate=14 November 2018 |work=Dunya News |date=1 August 2018}}</ref>
+|- style="background:#D0F0C0"
+| [[NA-6 (Lower Dir-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Mehboob Shah]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-7 (Lower Dir-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Muhammad Bashir Khan]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|-style="background:#D0F0C0" 
+| [[NA-8 (Malakand)|NA-8 (Malakand Protected Area)]]
+| Pakistan Tehreek-e-Insaf
+| [[Junaid Akbar]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|-style="background:#D0F0C0" 
+| [[NA-9 (Buner)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sher Akbar Khan]]
+| 13 August 2018
+| 
+|<ref name="aljazeera/26july2018" />
+|- style="background:#FFEBEE"
+| [[NA-10 (Shangla)]]
+| Pakistan Muslim League (N)
+| [[Ibadullah Khan]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#F3E5F5"
+| [[NA-11 (Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan)]]
+|Muttahida Majlis-e-Amal
+| [[Afreen Khan]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-12 (Battagram)]]
+| Pakistan Tehreek-e-Insaf
+| [[Muhammad Nawaz Allai]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-13 (Mansehra-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Saleh Muhammad Khan|Saleh Muhammad]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#FFEBEE"
+| [[NA-14 (Mansehra-cum-Torghar)]]
+| Pakistan Muslim League (N) 
+| [[Muhammad Sajjad Awan]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#FFEBEE"
+| [[NA-15 (Abbottabad-I)]]
+| Pakistan Muslim League (N)
+| [[Murtaza Javed Abbasi]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-16 (Abbottabad-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Ali Khan Jadoon]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-17 (Haripur)]]
+| Pakistan Tehreek-e-Insaf
+| [[Omar Ayub]]
+| 13 August 2018
+| Resigned (10 April 2022)
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-18 (Swabi-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Asad Qaiser]]
+| 13 August 2018
+| Resigned (10 April 2022)
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-19 (Swabi-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Usman Khan Tarrakai]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|-style="background:#D0F0C0"
+| [[NA-20 (Mardan-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Mujahid Ali]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#E1F5FE"
+| [[NA-21 (Mardan-II)]]
+| Awami National Party
+| [[Ameer Haider Khan Hoti]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-22 (Mardan-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Ali Muhammad Khan]]
+| 13 August 2018
+| Resigned (10 April 2022)
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-23 (Charsadda-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Malik Anwar Taj]]
+| 13 August 2018
+| 
+|<ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-24 (Charsadda-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Fazal Muhammad Khan]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-25 (Nowshera-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Pervez Khattak]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-26 (Nowshera-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Imran Khattak]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-27 (Peshawar-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Noor Alam Khan]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-28 (Peshawar-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Arbab Amir Ayub]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-29 (Peshawar-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Nasir Khan Yousafzai]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-30 (Peshawar-IV)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sher Ali Arbab]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-31 (Peshawar-V)]]
+| Pakistan Tehreek-e-Insaf
+| [[Shokat Ali (politician)|Shokat Ali]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-32 (Kohat)]]
+| Pakistan Tehreek-e-Insaf
+| [[Shehryar Khan Afridi]]
+| 13 August 2018
+|Resigned (10 April 2022)
+| <ref name="ECP">{{cite web|url=https://www.ecp.gov.pk/resultdashboard/ge2018.aspx|title=General elections dashboard|website=ECP|archive-url=https://web.archive.org/web/20180728030351/https://www.ecp.gov.pk/resultdashboard/ge2018.aspx|archive-date=28 July 2018|url-status=live|accessdate=28 July 2018|df=dmy-all}}</ref>
+|- style="background:#D0F0C0"
+| [[NA-33 (Hangu)]]
+| Pakistan Tehreek-e-Insaf
+| [[Khayal Zaman Orakzai]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-34 (Karak)]]
+| Pakistan Tehreek-e-Insaf
+| [[Shahid Ahmed Khattak]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#F3E5F5" | 
+| [[NA-35 (Bannu)]]
+| Muttahida Majlis-e-Amal
+| [[Zahid Akram Durrani]]
+| 29 October 2018
+| 
+| <ref name="geo/14oct2018">{{cite news |title=By-election 2018: Unofficial, partial results |url=https://www.geo.tv/latest/214780-by-election-2018-unofficial-unverified-results |accessdate=14 October 2018 |work=Geo News |date=14 October 2018}}</ref>
+|- style="background:#F3E5F5" |
+| [[NA-36 (Lakki Marwat)]]
+| Muttahida Majlis-e-Amal
+| [[Mohammad Anwar Khan (Lakki Marwat politician)|Mohammad Anwar Khan]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#F3E5F5" |
+| [[NA-37 (Tank)]]
+| Muttahida Majlis-e-Amal
+| [[Asad Mehmood]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-38 (Dera Ismail Khan-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Ali Amin Gandapur]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-39 (Dera Ismail Khan-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Muhammad Yaqoob Sheikh]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-40 (Tribal Area-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Gul Dad Khan]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-41 (Tribal Area-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Gul Zafar Khan]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-42 (Tribal Area-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sajid Khan (politician)|Sajid Khan]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-43 (Tribal Area-IV)]]
+| Pakistan Tehreek-e-Insaf
+| [[Noor-ul-Haq Qadri]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-44 (Tribal Area-V)]]
+| Pakistan Tehreek-e-Insaf
+| [[Mohammed Iqbal Khan Afridi|Mohammed Iqbal Khan]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#F3E5F5"
+| [[NA-45 (Tribal Area-VI)]]
+| Muttahida Majlis-e-Amal
+| [[Munir Khan Orakzai]]
+| 13 August 2018
+| 
+| <ref name="dawn/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-46 (Tribal Area-VII)]]
+| Pakistan Peoples Party
+| [[Sajid Hussain]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+| [[NA-47 (Tribal Area-VIII)]]
+| Pakistan Tehreek-e-Insaf
+| [[Jawad Hussain (politician)|Jawad Hussain]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:White"
+| [[NA-48 (Tribal Area-IX)]]
+| Independent
+| [[Mohsin Dawar]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#F3E5F5"
+| [[NA-49 (Tribal Area-X)]]
+| Muttahida Majlis-e-Amal
+| [[Muhammad Jamal ud Din]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:White"
+| [[NA-50 (Tribal Area-XI)]]
+| Independent 
+| [[Muhammad Ali (Pakistani politician)|Muhammad Ali]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#F3E5F5" |
+| [[NA-51 (Tribal Area-XII)]]
+| Muttahida Majlis-e-Amal
+| [[Abdul Shakoor (politician)|Abdul Shakoor]]
+| 13 August 2018
+| 
+| <ref name="dunyanews/1aug2018" />
+|- style="background:#D0F0C0"
+! rowspan="3" | Islamabad Capital Territory 
+| [[NA-52 (Islamabad-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Khurram Shehzad Nawaz]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018">{{cite news |title=LIVE UPDATES: PTI leads in election 2018 results |url=https://www.pakistantoday.com.pk/2018/07/25/live-updates-polling-ends-counting-of-votes-begins/ |accessdate=14 November 2018 |work=Pakistan Today |date=25 July 2018}}</ref>
+|- style="background:#D0F0C0"
+| [[NA-53 (Islamabad-II)]] 
+| Pakistan Tehreek-e-Insaf
+| [[Ali Nawaz Awan]]
+| 29 October 2018
+| Resigned (10 April 2022)
+| <ref name="geo/14oct2018"/>
+|- style="background:#D0F0C0"
+| [[NA-54 (Islamabad-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Asad Umar]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+! rowspan="141" | Punjab 
+| [[NA-55 (Attock-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Tahir Sadiq]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE"
+| [[NA-56 (Attock-II)]]
+| Pakistan Muslim League (N)
+| [[Malik Sohail Khan]]
+| 29 October 2018
+| 
+| <ref name="geo/14oct2018"/>
+|- style="background:#D0F0C0"
+| [[NA-57 (Rawalpindi-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sadaqat Ali Abbasi]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#E3F2FD"
+| [[NA-58 (Rawalpindi-II)]]
+| Pakistan Peoples Party
+| [[Raja Pervaiz Ashraf]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+| [[NA-59 (Rawalpindi-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Ghulam Sarwar Khan]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0" | 
+| [[NA-60 (Rawalpindi-IV)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sheikh Rashid Shafique]]
+| 29 October 2018 
+| 
+| <ref name="geo/14oct2018"/>
+|- style="background:#D0F0C0" 
+| [[NA-61 (Rawalpindi-V)]]
+| Pakistan Tehreek-e-Insaf
+| [[Aamir Mehmood Kiani]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#F1F8E9"
+| [[NA-62 (Rawalpindi-VI)]]
+| Awami Muslim League (Pakistan)
+| [[Sheikh Rasheed Ahmad]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="pakistantoday/25july2018" />
+|-style="background:#D0F0C0" | 
+| [[NA-63 (Rawalpindi-VII)]]
+| Pakistan Tehreek-e-Insaf
+| [[Mansoor Hayat Khan]]
+| 29 October 2018 
+| 
+| <ref name="geo/14oct2018"/>
+|- style="background:#D0F0C0" 
+| [[NA-64 (Chakwal-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sardar Zulfiqar Ali Khan Dullah]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#EDE7F6"
+| [[NA-65 (Chakwal-II)]]
+| Pakistan Muslim League (Q)
+|[[Chaudhry Salik Hussain]]
+| 29 October 2018 
+| 
+| <ref name="geo/14oct2018"/>
+|- style="background:#D0F0C0"
+| [[NA-66 (Jhelum-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Chaudhry Farrukh Altaf]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+| [[NA-67 (Jhelum-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Fawad Chaudhry]]
+|  13 August 2018
+| Resigned (10 April 2022)
+| <ref name="dawn/26july2018">{{cite web |title=Live Blog - DAWN.COM |url=https://www.dawn.com/elections/blog/ |website=www.dawn.com |publisher=Dawn |access-date=26 July 2018 |ref=26 July 2018 |archive-url=https://web.archive.org/web/20180705024742/https://www.dawn.com/elections/blog/ |archive-date=5 July 2018 |url-status=dead |df=dmy-all }}</ref>
+|- style="background:#EDE7F6"
+| [[NA-68 (Gujrat-I)]]
+| Pakistan Muslim League (Q)
+| [[Chaudhry Hussain Elahi]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#EDE7F6"
+| [[NA-69 (Gujrat-II)]]
+| Pakistan Muslim League (Q)
+| [[Moonis Elahi]]
+| 29 October 2018
+| Resigned (10 April 2022)
+| <ref name="geo/14oct2018" />
+|- style="background:#D0F0C0"
+| [[NA-70 (Gujrat-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Syed Faizul Hassan Shah]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE"
+| [[NA-71 (Gujrat-IV)]]
+| Pakistan Muslim League (N)
+| [[Chaudhry Abid Raza]]
+| 13 August 2018
+| 
+| <ref name="ECP" />
+|-  style="background:#FFEBEE"
+| [[NA-72 (Sialkot-I)]]
+| Pakistan Muslim League (N)
+| [[Armaghan Subhani]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE"
+| [[NA-73 (Sialkot-II)]]
+| Pakistan Muslim League (N)
+| [[Khawaja Asif]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE"
+| [[NA-74 (Sialkot-III)]]
+| Pakistan Muslim League (N)
+| [[Ali Zahid]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE"
+| [[NA-75 (Sialkot-IV)]]
+| Pakistan Muslim League (N)
+| [[Syed Iftikhar Ul Hassan]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE"
+| [[NA-76 (Sialkot-V)]]
+| Pakistan Muslim League (N)
+| [[Rana Shamim Ahmed Khan|Shamim Ahmed]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE" 
+| [[NA-77 (Narowal-I)]]
+| Pakistan Muslim League (N)
+| [[Mehnaz Aziz]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE" 
+| [[NA-78 (Narowal-II)]]
+| Pakistan Muslim League (N)
+| [[Ahsan Iqbal]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE" 
+| [[NA-79 (Gujranwala-I)]]
+| Pakistan Muslim League (N)
+| [[Nisar Ahmed Cheema]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE" 
+| [[NA-80 (Gujranwala-II)]]
+|Pakistan Muslim League (N)
+|[[Chaudhry Mehmood Bashir]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE" 
+| [[NA-81 (Gujranwala-III)]]
+| Pakistan Muslim League (N)
+| [[Khurram Dastgir Khan]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE" 
+| [[NA-82 (Gujranwala-IV)]]
+| Pakistan Muslim League (N)
+| [[Usman Ibrahim]]
+| 15 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE" 
+| [[NA-83 (Gujranwala-V)]]
+| Pakistan Muslim League (N)
+| [[Chaudhary Zulfiqar Bhindar]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE" 
+| [[NA-84 (Gujranwala-VI)]]
+| Pakistan Muslim League (N)
+| [[Azhar Qayyum]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|-style="background:#D0F0C0"
+| [[NA-85 (Mandi Bahauddin-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Chaudhry Imtiaz Ahmed Ranjha]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|-style="background:#FFEBEE" 
+| [[NA-86 (Mandi Bahauddin-II)]]
+| Pakistan Muslim League (N)
+| [[Nasir Iqbal Bosal]] 
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+| [[NA-87 (Hafizabad)]]
+| Pakistan Tehreek-e-Insaf
+| [[Chaudhary Shoukat Ali]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018" />
+|- style="background:#FFEBEE"
+| [[NA-88 (Sargodha-I)]]
+|Pakistan Muslim League (N)
+| [[Mukhtar Ahmad Bharath]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE"
+| [[NA-89 (Sargodha-II)]]
+| Pakistan Muslim League (N)
+| [[Mohsin Shahnawaz Ranjha]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE"
+| [[NA-90 (Sargodha-III)]]
+|Pakistan Muslim League (N)
+| [[Chaudhry Hamid Hameed]]
+| 13 August 2018
+| 
+|<ref name="aljazeera/26july2018" />
+|-style="background:#D0F0C0"
+| [[NA-91 (Sargodha-IV)]]
+|Pakistan Tehreek-e-Insaf
+| [[Chaudhry Aamir Sultan Cheema]]
+| 2 February 2019
+| 
+|<ref>{{cite web|url=https://www.thenews.com.pk/latest/426876-ptis-amir-sultan-cheema-wins-na-91-sargodha-by-election|title=PTI's Amir Sultan Cheema wins NA-91, Sargodha after re-polling|author=|date=2 February 2019|website=TheNews International|accessdate=2 February 2019}}</ref>
+|- style="background:#FFEBEE"
+| [[NA-92 (Sargodha-V)]]
+| Pakistan Muslim League (N)
+| [[Syed Javed Hasnain Shah]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+| [[NA-93 (Khushab-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Umer Aslam Awan]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+| [[NA-94 (Khushab-II)]]
+|Pakistan Tehreek-e-Insaf
+| [[Malik Muhammad Ehsanullah Tiwana]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+| [[NA-95 (Mianwali-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Imran Khan]]
+| 13 August 2018
+| 21 October 2022
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+| [[NA-96 (Mianwali-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Amjad Ali Khan (politician)|Amjad Ali Khan]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+| [[NA-97 (Bhakkar-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sana Ullah Khan]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+| [[NA-98 (Bhakkar-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Mohammad Afzal Khan (politician)|Mohammad Afzal Khan]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+| [[NA-99 (Chiniot-I)]]
+|Pakistan Tehreek-e-Insaf
+|[[Ghulam Muhammad Lali]]
+| 13 August 2018
+| 
+|<ref name="pakistantoday/25july2018" />
+|- style="background:#FFEBEE"
+| [[NA-100 (Chiniot-II)]]
+| Pakistan Muslim League (N)
+| [[Qaiser Ahmed Sheikh]]
+| 13 August 2018
+| 
+| <ref name="pakistantoday/25july2018" />
+|- style="background:#D0F0C0"
+| [[NA-101 (Faisalabad-I)]]
+|Pakistan Tehreek-e-Insaf
+| [[Muhammad Asim Nazir]]
+| 13 August 2018
+| 
+| <ref name="arynews/list">{{cite web |title=Pakistan Elections 2018 |url=http://election2018.arynews.tv/final-result/2018 |website=ARYNEWS |publisher=ARY News |accessdate=14 November 2018}}</ref>
+|- style="background:#D0F0C0"
+| [[NA-102 (Faisalabad-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Malik Nawab Sher Waseer]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#FFEBEE"
+| [[NA-103 (Faisalabad-III)]]
+|Pakistan Muslim League (N)
+| [[Ali Gohar Khan]]
+| 29 October 2018 
+| 
+|<ref name="geo/14oct2018" />
+|- style="background:#FFEBEE"
+| [[NA-104 (Faisalabad-IV)]]
+| Pakistan Muslim League (N)
+| [[Chaudhry Shehbaz Babar]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-105 (Faisalabad-V)]]
+| Pakistan Tehreek-e-Insaf
+| [[Chaudhry Raza Nasrullah Ghumman]]
+| 13 August 2018
+| 
+|<ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-106 (Faisalabad-VI)]]
+| Pakistan Muslim League (N)
+| [[Rana Sanaullah]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-107 (Faisalabad-VII)]]
+| Pakistan Tehreek-e-Insaf
+| [[Khurram Shehzad (politician)|Khurram Shehzad]]
+| 13 August 2018
+| 
+|<ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-108 (Faisalabad-VIII)]]
+| Pakistan Tehreek-e-Insaf
+| [[Farrukh Habib]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="geo/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-109 (Faisalabad-IX)]]
+| Pakistan Tehreek-e-Insaf
+| [[Faiz Ullah Kamoka]]
+| 13 August 2018
+| 
+|<ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-110 (Faisalabad-X)]]
+| Pakistan Tehreek-e-Insaf
+| [[Raja Riaz Ahmad Khan]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#FFEBEE"
+| [[NA-111 (Toba Tek Singh-I)]]
+| Pakistan Muslim League (N)
+| [[Chaudhary Khalid Javed]] 
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-112 (Toba Tek Singh-II)]]
+| Pakistan Muslim League (N)
+| [[Muhammad Junaid Anwar Chaudhry]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-113 (Toba Tek Singh-III)]]
+|Pakistan Tehreek-e-Insaf
+| [[Riaz Fatyana]]
+| 13 August 2018
+| 
+|<ref name="aljazeera/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-114 (Jhang-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sahabzada Muhammad Mehboob Sultan]]
+| 15 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-115 (Jhang-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Ghulam Bibi Bharwana]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|-style="background:#D0F0C0"
+| [[NA-116 (Jhang-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Muhammad Ameer Sultan]]
+| 15 August 2018
+| 
+| <ref name="ECP" />
+|- style="background:#FFEBEE"
+| [[NA-117 (Nankana Sahib-I)]]
+|Pakistan Muslim League (N)
+| [[Barjees Tahir]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-118 (Nankana Sahib-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Ijaz Shah]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-119 (Sheikhupura-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Rahat Amanullah]]
+| 13 August 2018
+| 
+|<ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-120 (Sheikhupura-II)]]
+| Pakistan Muslim League (N)
+| [[Rana Tanveer Hussain]]
+| 13 August 2018
+| 
+|<ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-121 (Sheikhupura-III)]]
+| Pakistan Muslim League (N)
+| [[Mian Javed Latif]]
+| 13 August 2018
+| 
+|<ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-122 (Sheikhupura-IV)]]
+|Pakistan Muslim League (N)
+| [[Irfan Dogar]]
+| 13 August 2018
+| 
+|<ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-123 (Lahore-I)]]
+| Pakistan Muslim League (N)
+| [[Muhammad Riaz Malik]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-124 (Lahore-II)]]
+| Pakistan Muslim League (N)
+| [[Shahid Khaqan Abbasi]] 
+|1 November 2018
+| 
+| <ref name="geo/14oct2018" />
+|- style="background:#FFEBEE"
+| [[NA-125 (Lahore-III)]]
+| Pakistan Muslim League (N)
+| [[Waheed Alam Khan]]
+| 13 August 2018
+| 
+|<ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-126 (Lahore-IV)]]
+| Pakistan Tehreek-e-Insaf
+| [[Hammad Azhar]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-127 (Lahore-V)]]
+| Pakistan Muslim League (N)
+| [[Ali Pervaiz Malik]]
+| 13 August 2018
+| 
+| <ref name="ECP" />
+|-style="background:#FFEBEE"
+| [[NA-128 (Lahore-VI)]]
+| Pakistan Muslim League (N)
+| [[Shaikh Rohale Asghar]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-129 (Lahore-VII)]]
+| Pakistan Muslim League (N)
+| [[Ayaz Sadiq]] 
+|  13 August 2018
+| 
+|<ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-130 (Lahore-VIII)]]
+| Pakistan Tehreek-e-Insaf
+| [[Shafqat Mahmood]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE
+| [[NA-131 (Lahore-IX)]]
+| Pakistan Muslim League (N)
+|  [[Khawaja Saad Rafique]]
+| 29 October 2018 
+| 
+| <ref name="geo/14oct2018" />
+|- style="background:#FFEBEE
+| [[NA-132 (Lahore-X)]]
+| Pakistan Muslim League (N)
+| [[Shehbaz Sharif]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-133 (Lahore-XI)]]
+| Pakistan Muslim League (N)
+| [[Muhammad Pervaiz Malik]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-134 (Lahore-XII)]]
+|Pakistan Muslim League (N)
+| [[Rana Mubashir Iqbal]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-135 (Lahore-XIII)]]
+| Pakistan Tehreek-e-Insaf
+| [[Malik Karamat Khokhar]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-136 (Lahore-XIV)]]
+| Pakistan Muslim League (N)
+| [[Afzal Khokhar]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-137 (Kasur-I)]]
+| Pakistan Muslim League (N)
+| [[Saad Waseem Akhtar Sheikh]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-138 (Kasur-II)]]
+| Pakistan Muslim League (N)
+| [[Malik Rasheed Ahmed Khan]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|-style="background:#FFEBEE"
+| [[NA-139 (Kasur-III)]]
+| Pakistan Muslim League (N)
+| [[Rana Muhammad Ishaq]]
+| 13 August 2018
+| 
+| <ref name="ECP" />
+|- style="background:#D0F0C0"
+| [[NA-140 (Kasur-IV)]]
+|Pakistan Tehreek-e-Insaf
+| [[Sardar Talib Hassan Nakai]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#FFEBEE"
+| [[NA-141 (Okara-I)]]
+|Pakistan Muslim League (N)
+| [[Chaudhry Nadeem Abbas]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#FFEBEE"
+| [[NA-142 (Okara-II)]]
+| Pakistan Muslim League (N)
+| [[Chaudhry Riaz-ul-Haq]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-143 (Okara-III)]]
+| Pakistan Muslim League (N)
+| [[Rao Muhammad Ajmal Khan]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-144 (Okara-IV)]]
+| Pakistan Muslim League (N)
+| [[Muhammad Moeen Wattoo]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018">{{cite news |title=Live results: PTI claims victory as unofficial results continue to pour in {{!}} The Express Tribune |url=https://tribune.com.pk/story/1766340/1/ |accessdate=26 July 2018 |work=The Express Tribune |date=26 July 2018 |archive-url=https://web.archive.org/web/20180726233900/https://tribune.com.pk/story/1766340/1/ |archive-date=26 July 2018 |url-status=live |df=dmy-all }}</ref>
+|- style="background:#FFEBEE"
+| [[NA-145 (Pakpattan-I)]]
+| Pakistan Muslim League (N)
+| [[Ahmad Raza Maneka]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-146 (Pakpattan-II)]]
+|Pakistan Muslim League (N)
+| [[Rana Iradat Sharif Khan]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#FFEBEE"
+| [[NA-147 (Sahiwal-I)]]
+|Pakistan Muslim League (N)
+| [[Syed Imran Ahmed]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-148 (Sahiwal-II)]]
+| Pakistan Muslim League (N)
+| [[Muhammad Ashraf (politician, born 1935)|Chaudhry Muhammad Ashraf]] 
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-149 (Sahiwal-III)]]
+|Pakistan Tehreek-e-Insaf
+| [[Rai Muhammad Murtaza Iqbal]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-150 (Khanewal-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Fakhar Imam]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-151 (Khanewal-II)]]
+| Pakistan Muslim League (N)
+| [[Muhammad Khan Daha]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0" 
+| [[NA-152 (Khanewal-III)]]
+|Pakistan Tehreek-e-Insaf
+|[[Zahoor Hussain Qureshi]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#FFEBEE"
+| [[NA-153 (Khanewal-IV)]]
+| Pakistan Muslim League (N)
+| [[Chaudhry Iftikhar Nazir]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0"
+| [[NA-154 (Multan-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Malik Ahmed Hussain Dehar]]
+| 13 August 2018
+|
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0" |
+| [[NA-155 (Multan-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Malik Aamir Dogar]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0" |
+| [[NA-156 (Multan-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Shah Mehmood Qureshi]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="aljazeera/26july2018" /><ref>{{cite news |title=PTI Shah Mehmood Qureshi wins NA-156 constituency in Multan |url=https://www.thenews.com.pk/latest/346113-pti-shah-mehmood-qureshi-wins-na-156-constituency-in-multan |accessdate=25 July 2018 |work=The News |date=25 July 2018 |language=en |archive-url=https://web.archive.org/web/20180725214613/https://www.thenews.com.pk/latest/346113-pti-shah-mehmood-qureshi-wins-na-156-constituency-in-multan |archive-date=25 July 2018 |url-status=live |df=dmy-all }}</ref>
+|- style="background:#D0F0C0" |
+| [[NA-157 (Multan-IV)]]
+| Pakistan Tehreek-e-Insaf
+| [[Zain Qureshi]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0" | 
+| [[NA-158 (Multan-V)]]
+| Pakistan Tehreek-e-Insaf
+| [[Ibrahim Khan (politician)|Ibrahim Khan]]
+| 13 August 2018
+| 
+| <ref name="arynews/list" />
+|- style="background:#D0F0C0" | 
+| [[NA-159 (Multan-VI)]]
+| Pakistan Tehreek-e-Insaf
+| [[Rana Muhammad Qasim Noon]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#FFEBEE
+| [[NA-160 (Lodhran-I)]]
+| Pakistan Muslim League (N)
+| [[Abdul Rehman Khan Kanju]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0"
+| [[NA-161 (Lodhran-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Mian Muhammad Shafiq]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#FFEBEE"
+| [[NA-162 (Vehari-I)]]
+| Pakistan Muslim League (N)
+| [[Choudhry Faqir Ahmad]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1">{{cite news |title=Elections 2018: Unofficial National Assembly results {{!}} The Express Tribune |url=https://tribune.com.pk/story/1766817/1-elections-2018-national-assembly-results/ |accessdate=14 November 2018 |work=The Express Tribune |date=26 July 2018}}</ref>
+|-style="background:#FFEBEE"
+| [[NA-163 (Vehari-II)]]
+| Pakistan Muslim League (N)
+| [[Syed Sajid Mehdi]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0"
+| [[NA-164 (Vehari-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Tahir Iqbal (politician)|Tahir Iqbal]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0" 
+| [[NA-165 (Vehari-IV)]]
+|Pakistan Tehreek-e-Insaf
+|[[Aurangzeb Khan Khichi]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0" 
+| [[NA-166 (Bahawalnagar-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Abdul Ghaffar Wattoo]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#FFEBEE"
+| [[NA-167 (Bahawalnagar-II)]]
+| Pakistan Muslim League (N)
+| [[Alam Dad Lalika]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#FFEBEE"
+| [[NA-168 (Bahawalnagar-III)]]
+| Pakistan Muslim League (N)
+| [[Ihsan ul Haq Bajwa]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#FFEBEE"
+| [[NA-169 (Bahawalnagar-IV)]]
+| Pakistan Muslim League (N)
+| [[Noor Ul Hassan Tanvir]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0"
+| [[NA-170 (Bahawalpur-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Muhammad Farooq Azam Malik]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#FFEBEE"
+| [[NA-171 (Bahawalpur-II)]]
+| Pakistan Muslim League (N) 
+| [[Riaz Hussain Pirzada]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#EDE7F6"
+| [[NA-172 (Bahawalpur-III)]]
+| Pakistan Muslim League (Q)
+| [[Tariq Bashir Cheema]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#FFEBEE"
+| [[NA-173 (Bahawalpur-IV)]]
+| Pakistan Muslim League (N)
+| [[Najibuddin Awaisi]]
+| 13 August 2018
+| 
+| <ref name="dawn/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-174 (Bahawalpur-V)]]
+| Pakistan Tehreek-e-Insaf
+| [[Makhdoom Syed Sami Ul Hassan Gillani]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0"
+| [[NA-175 (Rahim Yar Khan-I)]]
+|Pakistan Tehreek-e-Insaf
+| [[Syed Mobeen Ahmed]]
+| 13 August 2018
+| 
+|<ref name="tribune/26july2018-1" />
+|- style="background:#FFEBEE"
+| [[NA-176 (Rahim Yar Khan-II)]]
+| Pakistan Muslim League (N)
+| [[Sheikh Fayyaz Ud Din]] 
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0" | 
+| [[NA-177 (Rahim Yar Khan-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Khusro Bakhtiar]]
+| 13 August 2018
+| Resigned (10 April 2022)
+|<ref name="tribune/26july2018-1" />
+|- style="background:#E3F2FD" |
+| [[NA-178 (Rahim Yar Khan-IV)]]
+| Pakistan Peoples Party
+| [[Mustafa Mehmood]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0"
+| [[NA-179 (Rahim Yar Khan-V)]]
+| Pakistan Tehreek-e-Insaf
+| [[Javed Iqbal Warraich]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#E3F2FD" |
+| [[NA-180 (Rahim Yar Khan-VI)]]
+| Pakistan Peoples Party
+| [[Makhdoom Syed Murtaza Mehmood]]
+| 13 August 2018
+| 
+|<ref name="geo/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-181 (Muzaffargarh-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Shabbir Ali Qureshi]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="tribune/26july2018-1" />
+|- style="background:#E3F2FD"
+| [[NA-182 (Muzaffargarh-II)]]
+| Pakistan Peoples Party
+| [[Mehr Irshad Ahmed Sial]]
+|  13 August 2018
+| 
+| <ref name="geo/26july2018" /> 
+|- style="background:#E3F2FD"
+| [[NA-183 (Muzaffargarh-III)]]
+| Pakistan Peoples Party
+| [[Malik Ghulam Raza Rabbani Khar]]
+| 13 August 2018
+| 
+| <ref name="ECP" />
+|- style="background:#E3F2FD"
+| [[NA-184 (Muzaffargarh-IV)]]
+| Pakistan Peoples Party
+| [[Iftikhar Ahmed Khan Babar]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0"
+| [[NA-185 (Muzaffargarh-V)]]
+|  Pakistan Tehreek-e-Insaf
+| [[Syed Basit Sultan Bukhari]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0"
+| [[NA-186 (Muzaffargarh-VI)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sardar Aamir Talal Khan Gopang]]
+| 13 August 2018
+| 
+|<ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0"
+| [[NA-187 (Layyah-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Abdul Majeed Khan Niazi]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0"
+| [[NA-188 (Layyah-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Niaz Ahmed Jhakkar]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0"
+| [[NA-189 (Dera Ghazi Khan-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Khawaja Sheraz Mehmood]]
+| 13 August 2018
+| 
+| <ref name="ECP" />
+|- style="background:#D0F0C0"
+| [[NA-190 (Dera Ghazi Khan-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Amjad Farooq Khan]]
+|  13 August 2018
+| 
+| <ref>{{cite web |title=Amjad Farooq Khan Khosa |url=http://www.na.gov.pk/en/profile.php?uid=1424 |publisher=National Assembly |accessdate=14 August 2018}}</ref>
+|- style="background:#D0F0C0"
+| [[NA-191 (Dera Ghazi Khan-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Zartaj Gul]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0" 
+| [[NA-192 (Dera Ghazi Khan-IV)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sardar Muhammad Khan Laghari]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0" | 
+| [[NA-193 (Rajanpur-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sardar Muhammad Jaffar Khan Leghari]]
+| 13 August 2018
+|
+|<ref>{{cite news |title=Pakistan Election Results 2018 Live Updates: Polls manipulated, we reject the results, says PML-N chief Shehbaz Sharif |url=https://indianexpress.com/article/pakistan/pakistan-election-results-2018-live-updates-5274103/ |accessdate=25 July 2018 |work=The Indian Express |date=26 July 2018 |archive-url=https://web.archive.org/web/20180725142804/https://indianexpress.com/article/pakistan/pakistan-election-results-2018-live-updates-5274103/ |archive-date=25 July 2018 |url-status=live |df=dmy-all }}</ref>
+|- style="background:#D0F0C0"
+| [[NA-194 (Rajanpur-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sardar Nasrullah Khan Dreshak]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-195 (Rajanpur-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Sardar Riaz Mehmood Khan Mazari]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#D0F0C0"
+! rowspan="61" | Sindh 
+| [[NA-196 (Jacobabad)]]
+|Pakistan Tehreek-e-Insaf
+| [[Muhammad Mian Soomro]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="tribune/26july2018-1" />
+|- style="background:#E3F2FD"
+| [[NA-197 (Kashmore)]]
+| Pakistan Peoples Party
+| [[Ehsan ur Rehman Mazari]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-198 (Shikarpur-I)]]
+| Pakistan Peoples Party
+| [[Abid Hussain Bhayo]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#FBE9E7"
+| [[NA-199 (Shikarpur-II)]]
+| Grand Democratic Alliance
+| [[Ghos Bakhsh Khan Mahar]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#E3F2FD"
+| [[NA-200 (Larkana-I)]]
+| Pakistan Peoples Party
+| [[Bilawal Bhutto Zardari]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-201 (Larkana-II)]]
+| Pakistan Peoples Party
+| [[Khursheed Ahmed Junejo]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-202 (Qambar Shahdadkot-I)]]
+| Pakistan Peoples Party
+| [[Aftab Shaban Mirani]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-203 (Qambar Shahdadkot-II)]]
+| Pakistan Peoples Party
+| [[Mir Aamir Ali Khan Magsi]]
+| 13 August 2018
+| 
+|<ref name="aljazeera/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-204 (Ghotki-I)]]
+| Pakistan Peoples Party
+| [[Sardar Khalid Ahmed Khan Lund]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-205 (Ghotki-II)]]
+| Pakistan Peoples Party
+| [[Sardar Muhammad Bakhsh Khan Mahar]]
+| 
+| 
+| <ref>{{Cite web|url=https://www.urdupoint.com/en/pakistan/pppps-sardar-muhammad-bakhsh-khan-mahar-wins-676870.html|title=PPPPs Sardar Muhammad Bakhsh Khan Mahar Wins Ghotki Bye Elections|website=UrduPoint}}</ref>
+|- style="background:#E3F2FD"
+| [[NA-206 (Sukkur-I)]]
+| Pakistan Peoples Party
+| [[Syed Khurshid Ahmed Shah]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-207 (Sukkur-II)]]
+| Pakistan Peoples Party
+| [[Nauman Islam Shaikh]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|-style="background:#E3F2FD" | 
+| [[NA-208 (Khairpur-I)]]
+| Pakistan Peoples Party
+| [[Nafisa Shah]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-209 (Khairpur-II)]]
+| Pakistan Peoples Party
+| [[Fazal Ali Shah]]
+| 13 August 2018
+| 
+|<ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-210 (Khairpur-III)]]
+| Pakistan Peoples Party
+| [[Syed Javed Ali Shah Jillani]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-211 (Naushahro Feroze-I)]]
+| Pakistan Peoples Party
+| [[Sayed Abrar Ali Shah]] 
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" /> 
+|- style="background:#E3F2FD" |
+| [[NA-212 (Naushahro Feroze-II)]]
+| Pakistan Peoples Party
+|  [[Zulfiqar Ali Behan]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD" |
+| [[NA-213 (Shaheed Benazirabad-I)]]
+| Pakistan Peoples Party
+| [[Asif Ali Zardari]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018">{{cite news |title=Imran Khan's PTI on top as election results come in |url=https://www.geo.tv/latest/204922-imran-khans-pti-on-top-as-election-results-come-in |accessdate=26 July 2018 |work=Geo |date=26 July 2018 |archive-url=https://web.archive.org/web/20180726104110/https://www.geo.tv/latest/204922-imran-khans-pti-on-top-as-election-results-come-in |archive-date=26 July 2018 |url-status=live |df=dmy-all }}</ref>
+|- style="background:#E3F2FD"
+| [[NA-214 (Shaheed Benazirabad-II)]]
+| Pakistan Peoples Party
+| [[Syed Gulam Mustafa Shah]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-215 (Sanghar-I)]]
+| Pakistan Peoples Party
+| [[Naveed Dero]]
+| 15 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD" |
+| [[NA-216 (Sanghar-II)]]
+| Pakistan Peoples Party
+| [[Shazia Marri]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-217 (Sanghar-III)]]
+| Pakistan Peoples Party
+| [[Roshan Din Junejo]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:White"
+| [[NA-218 (Mirpur Khas-I)]]
+|Independent
+| [[Syed Ali Nawaz Shah Rizvi]]
+| 13 August 2018
+|
+|<ref name="aljazeera/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-219 (Mirpur Khas-II)]]
+| Pakistan Peoples Party
+| [[Mir Munawar Ali Talpur]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-220 (Umerkot)]]
+| Pakistan Peoples Party
+| [[Nawab Muhammad Yousuf]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-221 (Tharparkar-I)]]
+| Pakistan Peoples Party
+| [[Pir Noor Muhammad Shah Jeelani]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-222 (Tharparkar-II)]]
+| Pakistan Peoples Party
+| [[Mahesh Kumar Malani]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-223 (Matiari)]]
+| Pakistan Peoples Party
+| [[Makhdoom Jameeluz Zaman]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD" 
+| [[NA-224 (Tando Allahyar)]]
+| Pakistan Peoples Party
+| [[Zulfiqar Sattar Bachani]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" /><ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-225 (Hyderabad-I)]]
+| Pakistan Peoples Party
+| [[Syed Hussain Tariq]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#FDE0FF"
+| [[NA-226 (Hyderabad-II)]]
+| Muttahida Qaumi Movement
+| [[Sabir Hussain Qaimkhani]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#FDE0FF"
+| [[NA-227 (Hyderabad-III)]]
+| Muttahida Qaumi Movement
+| [[Shaikh Salahuddin (Hyderabad politician)|Salahuddin]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-228 (Tando Muhammad Khan)]]
+| Pakistan Peoples Party
+| [[Naveed Qamar]]
+| 13 August 2018
+| 
+| <ref name="dawn/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-229 (Badin-I)]]
+| Pakistan Peoples Party
+| [[Mir Ghulam Ali Talpur]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#FBE9E7"
+| [[NA-230 (Badin-II)]]
+| Grand Democratic Alliance
+| [[Fehmida Mirza]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD" 
+| [[NA-231 (Sujawal)]]
+| Pakistan Peoples Party
+| [[Syed Ayaz Ali Shah Sheerazi]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#E3F2FD" 
+| [[NA-232 (Thatta)]]
+| Pakistan Peoples Party
+| [[Shams un Nisa]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-233 (Jamshoro)]]
+|Pakistan Peoples Party
+| [[Sikander Ali Rahupoto]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-234 (Dadu-I)]]
+| Pakistan Peoples Party
+| [[Irfan Zafar Leghari]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#E3F2FD"
+| [[NA-235 (Dadu-II)]]
+| Pakistan Peoples Party
+| [[Rafiq Ahmed Jamali]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD" |
+| [[NA-236 (Malir-I)]]
+| Pakistan Peoples Party
+| [[Jam Abdul Karim Bijar]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-237 (Malir-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Jamil Ahmed Khan (politician)|Jamil Ahmed Khan]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#E3F2FD" 
+| [[NA-238 (Malir-III)]]
+| Pakistan Peoples Party
+| [[Syed Rafiullah]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-239 (Korangi Karachi-I)]]
+|Pakistan Tehreek-e-Insaf
+| [[Muhammad Akram (Pakistani politician)|Muhammad Akram]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#FDE0FF"
+| [[NA-240 (Korangi Karachi-II)]]
+|Muttahida Qaumi Movement
+| [[Iqbal Muhammad Ali Khan]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-241 (Korangi Karachi-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Faheem Khan (politician)|Faheem Khan]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-242 (Karachi East-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Saifur Rehman Khan (politician, 2018–)|Saifur Rehman]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-243 (Karachi East-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Alamgir Khan (politician)|Alamgir Khan]]
+| 29 October 2018
+| 
+| <ref name="geo/14oct2018"/>
+|- style="background:#D0F0C0"
+| [[NA-244 (Karachi East-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Ali Haider Zaidi]]
+| 13 August 2018
+| Resigned (10 April 2022)
+| <ref name="geo/26july2018" />
+|-style="background:#D0F0C0"
+| [[NA-245 (Karachi East-IV)]]
+| Pakistan Tehreek-e-Insaf
+| [[Aamir Liaquat Hussain]]
+| 13 August 2018
+| 9 June 2022
+| <ref name="aljazeera/26july2018" />
+|-style="background:#D0F0C0"
+| [[NA-246 (Karachi South-I)]]
+| Pakistan Tehreek-e-Insaf
+| [[Abdul Shakoor Shad]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|-style="background:#D0F0C0"
+| [[NA-247 (Karachi South-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Aftab Siddiqui]]
+|  29 October 2018 
+| 
+|<ref>{{cite web|url=https://www.geo.tv/latest/215429-by-polls-pti-wins-both-na-247-ps-111-seats-loses-pk-71-to-anp|title=By-polls: PTI wins both NA-247, PS-111 seats, loses PK-71 to ANP|author=|date=|website=www.geo.tv|accessdate=21 October 2018}}</ref>
+|- style="background:#E3F2FD"
+| [[NA-248 (Karachi West-I)]]
+| Pakistan Peoples Party
+| [[Abdul Qadir Patel]]
+| 13 August 2018
+| 
+| <ref name="ECP" />
+|- style="background:#D0F0C0"
+| [[NA-249 (Karachi West-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Faisal Vawda]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-250 (Karachi West-III)]]
+| Pakistan Tehreek-e-Insaf
+| [[Attaullah (politician)|Attaullah]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#FDE0FF"
+| [[NA-251 (Karachi West-IV)]]
+|Muttahida Qaumi Movement
+| [[Syed Aminul Haque]]
+| 13 August 2018
+| 
+|<ref name="ECP" />
+|- style="background:#D0F0C0"
+| [[NA-252 (Karachi West-V)]]
+| Pakistan Tehreek-e-Insaf
+| [[Aftab Jehangir]]
+|  13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#FDE0FF"
+| [[NA-253 (Karachi Central-I)]]
+| Muttahida Qaumi Movement
+| [[Usama Qadri]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-254 (Karachi Central-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Mohammad Aslam Khan (Pakistan Tehreek-e-Insaf politician)|Mohammad Aslam Khan]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#FDE0FF"
+| [[NA-255 (Karachi Central-III)]]
+| Muttahida Qaumi Movement
+| [[Khalid Maqbool Siddiqui]] 
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|-style="background:#D0F0C0"
+| [[NA-256 (Karachi Central-IV)]]
+| Pakistan Tehreek-e-Insaf
+| [[Najeeb Haroon]]
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" /> 
+|- style="background:#F3E5F5" |
+! rowspan="16" | Balochistan 
+| [[NA-257 (Killa Saifullah-cum-Zhob-cum-Sherani)]]
+| Muttahida Majlis-e-Amal
+| [[Maulana Abdul Wasay]]
+| 13 August 2018
+| 
+|<ref name="geo/26july2018" /> 
+|- style="background:#F4FFDD"
+| [[NA-258 (Loralai-cum-Musakhel-cum-Ziarat-cum-Duki-cum-Harnai)]]
+| Balochistan Awami Party
+| [[Muhammad Israr Tareen]] 
+| 13 August 2018
+| 
+|<ref name="ECP" />
+|- style="background:#FFDDDD"
+| [[NA-259 (Dera Bugti-cum-Kohlu-cum-Barkhan-cum-Sibbi-cum-Lehri)]]
+| Jamhoori Wattan Party
+| [[Shahzain Bugti]]
+| 13 August 2018
+| 
+|<ref name="ECP" />
+|- style="background:#F4FFDD"
+| [[NA-260 (Nasirabad-cum-Kachhi-cum-Jhal Magsi)]]
+|Balochistan Awami Party
+| [[Khalid Hussain Magsi]]
+| 13 August 2018
+| 
+|<ref name="geo/26july2018" />  
+|- style="background:#D0F0C0"
+| [[NA-261 (Jafarabad-cum-Sohbatpur)]]
+|Pakistan Tehreek-e-Insaf
+| [[Mir Khan Muhammad Jamali]]
+| 13 August 2018
+| 
+|<ref name="aljazeera/26july2018" />
+|- style="background:#F3E5F5"
+| [[NA-262 (Pishin)]]
+|Muttahida Majlis-e-Amal
+|[[Kamaluddin (politician)|Kamaluddin]]
+| 13 August 2018
+| 
+|<ref name="aljazeera/26july2018" />
+|- style="background:#F3E5F5"
+| [[NA-263 (Killa Abdullah)]]
+|Muttahida Majlis-e-Amal
+| [[Salahuddin (Pakistani politician)|Salahuddin]]
+| 13 August 2018
+| 
+|<ref name="aljazeera/26july2018" />
+|-style="background:#F3E5F5"
+| [[NA-264 (Quetta-I)]]
+| Muttahida Majlis-e-Amal
+| [[Maulvi Asmatullah]] 
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|- style="background:#D0F0C0"
+| [[NA-265 (Quetta-II)]]
+| Pakistan Tehreek-e-Insaf
+| [[Qasim Khan Suri]]
+| 13 August 2018
+| Resigned (10 April 2022)
+|<ref name="tribune/26july2018-1" />
+|- style="background:#FFF8E1"
+| [[NA-266 (Quetta-III)]]
+| Balochistan National Party (Mengal)
+| [[Agha Hassan Baloch]]
+| 13 August 2018
+| 
+|<ref name="aljazeera/26july2018" />
+|- style="background:#F3E5F5"
+| [[NA-267 (Mastung-cum-Shaheed Sikandarabad-cum-Kalat)]]
+|Muttahida Majlis-e-Amal
+| [[Syed Mehmood Shah]]
+| 13 August 2018
+| 
+|<ref name="ECP" />
+|- style="background:#FFF8E1"
+| [[NA-268 (Chagai-cum-Nushki-cum-Kharan)]]
+| Balochistan National Party (Mengal)
+| [[Muhammad Hashim (politician)|Muhammad Hashim]]
+| 13 August 2018
+| 
+| <ref name="tribune/26july2018-1" />
+|- style="background:#FFF8E1"
+| [[NA-269 (Khuzdar)]]
+| Balochistan National Party (Mengal)
+|[[Akhtar Mengal]] 
+| 13 August 2018
+| 
+| <ref name="geo/26july2018" />
+|- style="background:#F4FFDD"
+| [[NA-270 (Panjgur-cum-Washuk-cum-Awaran)]]
+| Balochistan Awami Party
+| [[Ehsanullah Reki]]
+| 13 August 2018
+| 
+|<ref name="ECP" />
+|- style="background:#F4FFDD"
+| [[NA-271 (Kech)]]
+| Balochistan Awami Party
+| [[Zubaida Jalal Khan]]
+| 13 August 2018
+| 
+| <ref>{{cite news |title=Zubaida Jalal becomes the only woman to win the election from Balochistan |url=https://www.samaa.tv/news/2018/07/zubaida-jalal-becomes-only-woman-to-win-the-election-from-balochistan/ |accessdate=13 August 2018 |work=Samaa TV |date=28 July 2018}}</ref>
+|- style="background:White"
+| [[NA-272 (Lasbela-cum-Gwadar)]]
+| Independent
+| [[Mohammad Aslam Bhutani]]
+| 13 August 2018
+| 
+| <ref name="aljazeera/26july2018" />
+|}
+
+{| class="wikitable sortable" style="width: 100%;"
+|+ Indirectly elected on reserved seats
+! | Region 
+!  class="unsortable"  | Seat 
+! | Political party 
+!  class="unsortable" | Member  
+! | Assumed office 
+! | Term duration
+! class="unsortable"  | {{Tooltip|Ref.|References}} 
+|-style="background:#F3E5F5" |
+! rowspan="4" | Balochistan
+| Reserved seats for women
+| Muttahida Majlis-e-Amal
+| [[Aliya Kamran]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018">{{cite news |last1=Reporter |first1=The Newspaper's Staff |title=List of MNAs elected on reserved seats for women, minorities |url=https://www.dawn.com/news/1426560/list-of-mnas-elected-on-reserved-seats-for-women-minorities |accessdate=12 August 2018 |work=DAWN.COM |date=12 August 2018}}</ref>
+|-style="background:#F4FFDD"
+| Reserved seats for women
+| Balochistan Awami Party
+| [[Rubina Irfan]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018">{{cite news |title=A breakdown of reserved seats for women, minorities in NA {{!}} The Express Tribune |url=https://tribune.com.pk/story/1779374/1-breakdown-reserved-seats-women-minorities-na/ |accessdate=14 November 2018 |work=The Express Tribune |date=13 August 2018}}</ref>
+|-style="background:#FFF8E1"
+| Reserved seats for women
+| Balochistan National Party (Mengal)
+| [[Shahnaz Naseer Baloch]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Munawara Bibi Baloch]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+! rowspan="9" | Khyber Pakhtunkhwa
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Nafeesa Inayatullah Khan Khattak]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Sajida Zulfiqar]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Naureen Farouq Ibrahim]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Shandana Gulzar Khan]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Uzma Riaz Jadoon]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Zill-e-Huma (Khyber Pakhtunkhwa politician)|Zill-e-Huma]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Shaheen Naz Saifullah]]
+| 27 September 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#F3E5F5" |
+| Reserved seats for women
+| Muttahida Majlis-e-Amal
+| [[Shahida Begum]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+| Pakistan Muslim League (N)
+| [[Begum Tahira Bukhari]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+! rowspan="33" | Punjab
+| Reserved seats for women
+| Pakistan Muslim League (N)
+| [[Tahira Aurangzeb]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Shaista Pervaiz]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Ayesha Rajab Ali]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Maryam Aurangzeb]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Shaza Fatima Khawaja]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Aisha Ghaus Pasha]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Zahra Wadood Fatemi]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Kiran Imran Dar]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Romina Khurshid Alam]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Musarrat Asif Khawaja]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Zaib Jaffar]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Samina Matloob]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Shahnaz Saleem Malik]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Seema Mohiuddin Jameeli]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for women
+|  Pakistan Muslim League (N)
+| [[Maiza Hameed]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Shireen Mazari]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Munaza Hassan]]
+| 13 August 2018
+| 
+| <ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Andleeb Abbas]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Asma Qadeer]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Aliya Hamza Malik]]
+| 13 August 2018
+| 
+|<ref name="tribune/13aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Javeria Zafar]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Kanwal Shauzab]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Seemin Bokhari]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Sobia Kamal Khan]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Nausheen Hamid]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Rubina Jamil]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Maleeka Bokhari]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Fozia Behram]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Rukhsana Naveed]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Tashfeen Safdar]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Wajiha Akram]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#E3F2FD"
+| Reserved seats for women
+| Pakistan Peoples Party
+| [[Hina Rabbani Khar]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#EDE7F6"
+| Reserved seats for women
+| Pakistan Muslim League (Q)
+| [[Farrukh Khan]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#E3F2FD"
+! rowspan="14" | Sindh 
+| Reserved seats for women
+| Pakistan Peoples Party
+| [[Shagufta Jumani]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#E3F2FD"
+| Reserved seats for women
+| Pakistan Peoples Party
+| [[Nasiba Channa]]
+|15 August 2018
+| 
+| <ref>{{cite web |title=Nasiba Channa |url=http://www.na.gov.pk/en/profile.php?uid=1583 |publisher=National Assembly |accessdate=15 August 2018}}</ref>
+|-style="background:#E3F2FD"
+| Reserved seats for women
+| Pakistan Peoples Party
+| [[Musarat Rafique Mahesar]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#E3F2FD"
+| Reserved seats for women
+| Pakistan Peoples Party
+| [[Naz Baloch]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#E3F2FD"
+| Reserved seats for women
+| Pakistan Peoples Party
+| [[Shahida Rehmani]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#E3F2FD"
+| Reserved seats for women
+| Pakistan Peoples Party
+| [[Mahreen Razaque Bhutto]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#E3F2FD"
+| Reserved seats for women
+| Pakistan Peoples Party
+| [[Shazia Sobia]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#E3F2FD"
+| Reserved seats for women
+| Pakistan Peoples Party
+| [[Shamim Ara Panhwar]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+|  [[Saima Nadeem]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Ghazala Saifee]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Nuzhat Pathan]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for women
+| Pakistan Tehreek-e-Insaf
+| [[Nusrat Wahid]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#FDE0FF"
+| Reserved seats for women
+| Muttahida Qaumi Movement
+| [[Kishwer Zehra]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#FBE9E7"
+| Reserved seats for women
+| Grand Democratic Alliance
+| [[Saira Bano (politician)|Saira Bano]] 
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+! rowspan="10" | National 
+| Reserved seats for minorities
+| Pakistan Tehreek-e-Insaf
+| [[Lal Chand Malhi]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for minorities
+| Pakistan Tehreek-e-Insaf
+| [[Shunila Ruth]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for minorities
+| Pakistan Tehreek-e-Insaf
+| [[Ramesh Kumar Vankwani]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for minorities
+| Pakistan Tehreek-e-Insaf
+| [[Jai Parkash Ukrani]] 
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#D0F0C0" | 
+| Reserved seats for minorities
+| Pakistan Tehreek-e-Insaf
+| [[Jamshed Thomas]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for minorities
+| Pakistan Muslim League (N)
+| [[Darshan Punshi]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#FFEBEE"
+| Reserved seats for minorities
+| Pakistan Muslim League (N)
+| [[Kheal Das Kohistani]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#E3F2FD"
+| Reserved seats for minorities
+| Pakistan Peoples Party
+| [[Ramesh Lal]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#E3F2FD"
+| Reserved seats for minorities
+| Pakistan Peoples Party
+| [[Naveed Amir]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|-style="background:#F3E5F5" |
+| Reserved seats for minorities
+| Muttahida Majlis-e-Amal
+| [[James Iqbal]]
+| 13 August 2018
+| 
+| <ref name="dawn/12aug2018" />
+|}
+
+==Membership changes==
+
+{| class="wikitable sortable"
+! rowspan=2 class="unsortable"  | Region 
+!  rowspan=2 class="unsortable" | Constituency  
+!! colspan=3 class="unsortable" |  Incumbent elected in 2018 general elections for the 15th National Assembly
+! rowspan=2 class="unsortable" | {{Tooltip|Ref.|References}} 
+|-
+!  |  Political party
+! class="unsortable" | Member
+!  class="unsortable" | Notes
+|-
+|- style="background:#D0F0C0"
+! Sindh
+|  [[NA-247 (Karachi South-II)]]
+| [[Arif Alvi]]
+| Pakistan Tehreek-e-Insaf
+| Was elected in July 2018 general election. Relinquished the seat in September 2018 after becoming the [[President of Pakistan]].
+| <ref>{{cite news |title=Newly-elected President Arif Alvi resigns from NA seat |url=https://nation.com.pk/05-Sep-2018/newly-elected-president-arif-alvi-resigns-from-na-seat |accessdate=5 September 2018 |work=The Nation |date=5 September 2018}}</ref>
+|-
+|- style="background:#FFEBEE"
+! Punjab
+|  [[NA-91 (Sargodha-IV)]]
+| [[Zulfiqar Ali Bhatti (politician)|Zulfiqar Ali Bhatti]]
+| Pakistan Muslim League (N)
+| Was elected in July 2018 general elections. His membership was revoked after re-polling was conducted on 20 polling stations in February 2019.
+| <ref>{{Cite web|url=https://arynews.tv/en/ptis-aamir-sultan-bags-na-91-seat-in-re-polling/|title=PTI's Aamir Sultan bags NA-91 seat in re-polling|date=2019-02-02|website=ARY News|language=en-US|access-date=2019-02-12}}</ref>
+|- style="background:#D0F0C0"
+! Sindh
+|  [[NA-205 (Ghotki-II)]]
+| [[Ali Mohammad Mahar]]
+| Pakistan Tehreek-e-Insaf
+| He was elected in July 2018 general election. He died on 21 May 2019.
+| <ref>{{cite news |last1=Shaikh |first1=Ubaidullah |title=Minister for Narcotics Control Sardar Ali Muhammad Khan Meher passes away |url=https://www.dawn.com/news/1483659/minister-for-narcotics-control-sardar-ali-muhammad-khan-meher-passes-away |accessdate=27 January 2020 |work=DAWN.COM |date=21 May 2019 |language=en}}</ref>
+|}
+
+==See also==
+*[[List of members of the 14th National Assembly of Pakistan]]
+*[[List of members of the 16th National Assembly of Pakistan]]
+
+==References==
+{{Reflist|30em}}
+
+{{Members of the National Assembly of Pakistan}}
+{{Pakistani general election, 2018}}
+
+[[Category:Pakistani MNAs 2018–2023| ]]
+[[Category:2018 establishments in Pakistan]]
+[[Category:2023 disestablishments in Pakistan]]
+[[Category:Lists of members of the National Assembly of Pakistan by term]]
+[[Category:2018 Pakistani general election]]

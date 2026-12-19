@@ -1,0 +1,580 @@
+{{other uses}}
+{{more citations needed|date=April 2016}}
+{{EngvarB|date=September 2013}}
+{{Use dmy dates|date=November 2020}}
+{{Infobox settlement
+| name                   = Bannu
+| official_name          = 
+| native_name            = {{unq|{{hlist|باني|بنوں}}}}
+| other_name             = Bani Gul
+| type                   = City
+| image                  = Bannu, Pakistan.jpg
+| alt                    = 
+| image_map              = 
+| caption                = A street in Bannu
+| pushpin_map            = Khyber Pakhtunkhwa#Pakistan
+| pushpin_relief         = yes
+| pushpin_caption        = Location within Pakistan
+| coordinates            = {{Coord|32|59|11|N|70|36|16|E|type:city_region:PK|display=inline,title}}
+| subdivision_type       = Country
+| subdivision_name       = {{flag|Pakistan}}
+| subdivision_type1      = Province
+| subdivision_name1      = {{Flag|Khyber Pakhtunkhwa}}
+| subdivision_type2      = [[Subdivisions of Pakistan|Division]]
+| subdivision_name2      = [[Bannu Division|Bannu]]
+| subdivision_type3      = [[Subdivisions of Pakistan|District]]
+| subdivision_name3      = [[Bannu District|Bannu]]
+| seat_type              = [[Headquarters]]
+| seat                   = Bannu
+| government_footnotes   = <ref>{{cite web|url=https://www.lgkp.gov.pk/districts/district-bannu/|title=District Bannu|access-date=18 January 2022|website=Department of Local Government, [[Government of Khyber Pakhtunkhwa]]}}</ref>
+| government_type        = [[Mayor-council government|Mayor-council]]
+| governing_body         = [[Local government in Pakistan#District|District Government]]
+| leader_party           = [[JUI-F]]
+| unit_pref              = Metric<!-- or US or UK -->
+| area_total_km2         = 1,972
+| population_total       = 41,015
+| total_type             = Town
+| population_rural       = 
+| population_urban       = 
+| population_as_of       = [[2023 Census of Pakistan|2023]]
+| population_footnotes   = <ref name="BannuPopulation">{{cite web |title=POPULATION AND HOUSEHOLD DETAIL FROM BLOCK TO DISTRICT LEVEL KHYBER PAKHTUNKHWA (BANNU DISTRICT) |url=https://www.pbs.gov.pk/sites/default/files/population/2023/KP.pdf |website=Pakistan Bureau of Statistics |access-date=4 October 2023 |date=2023}}</ref>
+| population_density_km2 = auto
+| time_zone1             = [[Time in Pakistan|PST]]
+| utc_offset1            = +5
+| established_title      = Established
+| established_date       = 
+| leader_title           = Mayor
+| leader_name            = Irfan Khan Durrani<ref>{{cite news|url=https://www.geo.tv/election/kp-localbodies2021/council/2004/bannu-city|title=Bannu City Council - KPK Local Body Election Result 2021|access-date=18 January 2022|work=[[Geo News]]}}</ref>
+| leader_title1          = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name1           = Shah Saud [[Pakistan Administrative Service|BPS-18(PAS)]]<ref>{{cite web|url=https://m.facebook.com/story.php?story_fbid=pfbid02JxUMCx9X4x8VautCBe9ejHx98PZ8z3zyCrxQWv9N12w6efqStLngff6nPrns9i3tl&id=100064517237610&mibextid=UyTHkb|title=Deputy Commissioner Bannu|access-date=1 December 2023|website=Facebook }}</ref>
+| leader_title2          = District Police Officer
+| leader_name2           = Dr. Muhammad Iqbal ([[Police Service of Pakistan|BPS-18 PSP]])
+| custom_label_sec1      = Majority ethnicity
+| custom_data_sec1       = [[Pashtuns|Pashtun]]<ref name="T&F">{{cite book|last1=Claus|first1=Peter J.|last2=Diamond|first2=Sarah|last3=Ann Mills|first3=Margaret|title=South Asian Folklore: An Encyclopedia: Afghanistan, Bangladesh, India, Nepal, Pakistan, Sri Lanka|date=2003|publisher=Taylor & Francis|isbn=978-0-415-93919-5|page=447}}</ref>
+| demographics1_title1   = Main language(s)
+| demographics1_info1    = [[Pashto language|Pashto]], [[Urdu]], [[Pakistani English|English]], and [[Punjabi language|Punjabi]]
+| website                = {{URL|https://bannu.kp.gov.pk/}}
+| nickname               = بنی گل
+| elevation_m            = 375.514
+}}
+
+'''Bannu''' ({{langx|ur|{{nq|بنوں}}|translit=bannū̃}}, {{IPA|ur|bənːũː|pron|audio=Bannu Urdu.wav}}), also called '''Bani Gul''' or '''Bani''' ({{langx|ps|باني|translit=bānī}}, {{IPA|ps|ˈbɑni|pron|audio=Bannu Soft Pashto.wav}}){{citation needed|date=February 2023}} is a city located on the [[Kurram River]] in southern [[Khyber Pakhtunkhwa]], Pakistan. It is the capital of [[Bannu Division]]. Bannu's residents are primarily members of the [[Banuchi]] tribe<ref>''Bannu; or our Afghan Frontier''. S.S. Thorbourne, 1883. Trűbner & Co., London, pp. 3, 5.</ref> and speak Banuchi (Baniswola),<ref name="IGI" /> a dialect of [[Pashto language|Pashto]] which is similar to the distinct [[Waziristani dialect]]. The residents regardless of their tribes are commonly called Banusi, Banuchi or Banisi.
+[[File:Bannu Valley from Satellite, Note the Chashma Lake Lower Right Side.png|thumb|Bannu Valley From Space ]]
+The major industries of Bannu are cloth weaving, sugar mills<ref>{{Cite web |title=Bannu {{!}} Pakistan {{!}} Britannica |url=https://www.britannica.com/place/Bannu |access-date=2023-02-20 |website=www.britannica.com |language=en}}</ref> and the manufacturing of cotton fabrics, machinery and equipment.<ref>{{Cite web |title=Lawyers continue protest |url=https://www.thenews.com.pk/print/42816-lawyers-continue-protest |access-date=2023-02-20 |website=www.thenews.com.pk |language=en}}</ref> It is famous for its weekly ''Jumma'' fair. The district forms a basin drained by the Kurram and [[Gambila River|Gambila]] (or Tochi) rivers.<ref>{{Cite book |last=Yunas |first=S. Fida |title=Bannu: Its History and Culture |publisher=Oxford University Press |year=2015 |isbn= |edition=First |location=Karachi |pages= |language=En}}</ref>
+
+==Etymology==
+According to the philologist [[Michael Witzel]], the city was originally known in [[Avestan]] as ''Varəna'' ({{lang|ae|𐬬𐬀𐬭𐬆𐬥𐬀}}), from which its modern name derives. The ancient [[Sanskrit]] grammarian [[Pāṇini]] recorded its name as ''Varṇu'' ({{lang|sa|वर्णु}}).<ref name="Witzel"/>
+[[File:Darius_I_statue_Sattagydia.jpg|right|thumb|355x355px|Sattagydia (𓐠𓂧𓎼𓍯𓍒𓈉, S-d-g-wꜣ-ḏꜣ), on the Egyptian Statue of Darius I.]]
+During the 6th century BCE, the basin around Bannu was known as ''[[Sattagydia]]'' ([[Old Persian]]: 𐎰𐎫𐎦𐎢𐏁 ''Thataguš'', country of the "hundred cows").
+
+==History==
+[[File:Xerxes detail Sattagydian.jpg|thumb|250px|[[Tomb of Xerxes I]], Sattagydian soldier of the [[Achaemenid army]], c. 480 BCE]]
+
+The history of Bannu goes back to prehistoric time, due to its strategic location along the Kurram and Tochi routes which lead into the Indus Valley. [[Sheri Khan Tarakai]] is an ancient settlement site located in the Bannu District with ruins of the oldest known village settlement in the Bannu region, which was occupied from the late fifth until the early third millennium BCE.<ref>Petrie, C.A., Thomas, K.D. & Morris, J.C. 2010. Chronology of Sheri Khan Tarakai, in Petrie, C.A. (ed.). ''Sheri Khan Tarakai and early village life in the borderlands of north-west Pakistan'', Bannu Archaeological Project Monographs – Volume 1, Oxbow Books, Oxford: 343–352.</ref> Recent archaeological excavations at [[Akra, Bannu]] showed that it was a large urban site that existed throughout the [[Iron Age in South Asia|Iron Age]] and had trade relations with [[Central Asia]].<ref>{{cite journal |last1=Fleming |first1=David |title=Achaemenid Sattagydia and the geography of Vivana's campaigns (DB III, 54–75) |journal=Journal of the Royal Asiatic Society of Great Britain & Ireland |volume=114 |issue=2 |year=1982 |pages=102–112 |issn=0035-869X |doi=10.1017/S0035869X00159155 |s2cid=130771356 |ref={{sfnref|Fleming, Achaemenid Sattagydia|1982}}}}</ref>
+
+The sacred texts of [[Zend Avesta]] and [[Vendidad]] mentions Varəna, the Avestan predecessor of the name for Bannu, as the 14th in the list of the "16 perfect lands" created by [[Ahura Mazda]].<ref name="Witzel">[http://www.people.fas.harvard.edu/~witzel/AryanHome.pdf Michael Witzel, "The Home of the Aryans"] people.fas.harvard.edu.</ref> According to the Avesta, Varəna was the homeland and birthplace of the legendary King [[Fereydun]] (known in Avestan as ''Θraētaona'', and also known as ''Āθβiiāni'', "of the house of [[Abtin]]").<ref>Gherardo Gnoli. Zoroaster's Time and Homeland: a study on the origins of Mazdeism.Published by Istituto Universitario Orientale (1980), ASIN: B0018NEFO0.</ref>{{rp|47–50}}
+
+In the 6th century BCE, the region around Bannu was known as [[Sattagydia]] (lit. "country of 100 cows") and constituted the southern part of the greater region of [[Paropamisadae]]. Under the Persian [[Achaemenid Empire]], Sattagydia became part of the Empire's 7th [[taxation districts of the Achaemenid Empire|taxation district]], which also included the [[Gandāra]], [[Dadicae]], and [[Aparytae]] regions. Sattagydia was mentioned in the [[Behistun inscription]] of [[Darius the Great]] as one of the satrapies in revolt while the king was in [[Babylon]]. The revolt was presumably suppressed in 515 BCE.
+[[File:Akra_(A)_Mound,_Bannu.jpg|alt=Akra (A) Mound, Bannu|center|thumb|The [[Akra, Bannu|Akra mound]] in Bannu, which dates back to 6th century BC during [[Achaemenid Empire|Achaemenid rule]]]]
+
+After being conquered by [[Alexander III of Macedon|Alexander]] in the 4th century BCE, the region became part of the Greek [[Seleucid Empire]] for a short while until the [[Mauryan Empire]] took control over the region around 305 BCE, as the entire region of North-West India constituting [[Paropamisadae]], [[Arachosia]] and [[Gedrosia]] was transferred to [[Mauryan Empire]] by the [[Seleucid Empire|Seleucids]].
+
+After the decline of [[Mauryan Empire]], the region fell under the administrative and political control of [[Indo-Greeks]], [[Indo-Scythian]] and [[Indo-Parthians]] successively. Kushan emperor [[Kujula Kadphises]] defeated the [[Indo-Parthians]] and incorporated the region under the [[Kushan Empire]]. In the [[Tochi Valley]] of [[North Waziristan District|North Waziristan]] near Bannu, [[Bactrian language]] inscriptions originally written in the 9th century have been discovered. This shows that after the collapse of the Kushan Empire, its official language continued in use for at least six more centuries.<ref>{{cite book |title=History of Civilizations of Central Asia: The Development of Sedentary and Nomadic Civilizations, 700 B. C. to A, Part 250 |edition=illustrated |url=https://books.google.com/books?id=9U6RlVVjpakC&pg=PA433 |access-date=27 March 2013 |year=1994 |publisher=[[UNESCO]] |isbn=92-3-102846-4 |page=433 }}</ref>
+
+After the decline of the [[Kushan Empire]], the region subsequently came under the control of [[Gupta Empire]]. The [[Kidarites]] began invading the North-West regions of [[Gupta Empire]] during the reign of Emperor [[Kumaragupta]]. The [[Gupta Empire]] ended up losing its control over the region around the early 5th century CE.
+
+The [[Kidarites]] then too came under the attack from [[Hephthalites]] who defeated the Kidarites and appointed sub-rulers and kings to rule over the region. Hūṇa King [[Mihirakula]] was the most famous ruler from the [[Alchon Hun]] dynasty.
+
+[[Aulikara]] ruler, [[Yashodharman]] defeated the Hūṇa King [[Toramana]] and took control over most of North-West India. The remnants of the [[Hepthalites|Hepthalite Empire]] continued to rule over the region until the 9th century CE when the [[Hindu Shahis]] came to power and established their rule over the region for over 150 years.
+
+In the late 10th and early 11th century CE, the [[Ghaznavids]] conquered the area. [[Mahmud of Ghazni]] used the Bannu route for several of his raids deeper into Northern India.<ref>{{Cite EB1911 |wstitle= Tochi Valley |volume= 26 |page= 1043|short=1}}</ref>
+
+===British rule===
+The city was renamed in 1848 by [[Herbert Benjamin Edwardes]], a [[lieutenant]] in the [[101st Regiment of Foot (Royal Bengal Fusiliers)|1st Bengal European Fusiliers]] Regiment of the [[East India Company]]'s private army. He ordered the construction of the fort – named Dhulipgarh (Dalipgarh) in honour of the Maharajah of Lahore – at the same time.<ref name="JWS">{{cite web|url=http://dsal.uchicago.edu/reference/gazetteer/pager.html?objectid=DS405.1.I34_V06_408.gif |title=Bannu Town – Imperial Gazetteer of India, v. 6, p. 02 |publisher=Dsal.uchicago.edu |access-date=24 January 2016}}</ref> At the time of its founding, the town was named Dhulipnagar (Dalipnagar). Its name was later changed to Edwardesabad in 1869. In 1903, it received its current name, Bannu.<ref>{{cite web|title=Bannu {{!}} Pakistan|url=http://www.britannica.com/place/Bannu|website=Encyclopædia Britannica|access-date=20 May 2016}}</ref>
+
+Bannu was used as the base of operations for all punitive expeditions undertaken by detachments of the [[British Indian Army]] to the [[Tochi Valley]] and the [[Waziristan]] frontier. A military road led from the town of Bannu toward [[Dera Ismail Khan]].<ref name="EB1911">{{Cite EB1911|wstitle=Bannu|volume=3|page=355}}</ref> This road was built by military engineers under the supervision of a Bannu engineer, Ram N. Mullick. Mullick graduated from Banaras Engineering College<ref>{{Cite web |url=http://www.itbhuglobal.org/dev-chronicle/archives/2008/04/early_pioneers.php |title=Clone of ITBHUGlobal.org: The Chronicle: Early Pioneers of IT-BHU |access-date=1 January 2015 |archive-url=https://web.archive.org/web/20160919185219/http://www.itbhuglobal.org/dev-chronicle/archives/2008/04/early_pioneers.php |archive-date=19 September 2016 }}</ref> and had served in [[Iraq]] and [[Lahore]] as an expert in heavy earth-moving equipment before the [[Partition of India|independence]] of Pakistan in 1947.
+
+
+According to the ''Imperial British Gazetteer'', Bannu was described by the following: 
+<blockquote>[The population in 1901 was] 14,291, including cantonment and civil lines (4,349). It was founded in 1848 by Lieutenant (afterwards Sir Herbert) Edwardes, who selected the site for political reasons. The fort, erected at the same time, bore the name of Dhulipgarh (Dalipgarh), in honour of the Maharaja of Lahore; and the bazar was also known as Dhulipnagar (Dalipnagar). A town gradually grew up around the bazar, and many [[Hindko]] speaking Hindu traders moved there from Bazar Ahmad Khan, which had formed the commercial center of the Bannu valley prior to annexation. The [[Church Mission Society|Church Missionary Society]] supports a small church and a high school founded in 1865. The cantonment centers in the fort of Dhulipgarh. Its garrison consists of a mountain battery, a regiment of native cavalry, and two regiments of infantry. The municipality was constituted in 1867.
+<br />
+The municipal receipts and expenditure during the ten years ending 1903–1904 averaged Rs. 46,000. In 1903–1904 the income was Rs. 47,000 chiefly derived from [[octroi]]; and the expenditure was Rs. 55,000. The receipts and expenditure of cantonment funds during the ten years ending 1902–3 averaged Rs. 4,200 and Rs. 3,700. The profuse irrigation and insufficient drainage of the surrounding fields render Bannu an unhealthy station. The town has a considerable trade, including fish guts and butts. Also, embracing the whole traffic in local produce of the Bannu valley. The nearest railway station is at Kohat on the [[Khushalgarh]]-[[Thall, Hangu District, Khyber Pakhtunkhwa|Thal]] branch of the North-Western Railway, 79 miles distant by road. A weekly fair collects an average number of 8,000 buyers and sellers. The chief articles of trade are cloth, live-stock, wool, cotton, tobacco and grain. Bannu possesses a dispensary and two high schools, a public library and a town hall known as the Nicholson Memorial.<ref name="IGI">{{cite web|url=http://dsal.uchicago.edu/reference/gazetteer/pager.html?objectid=DS405.1.I34_V06_408.gif |title=Bannu Town – Imperial Gazetteer of India, v. 6, p. 02 |publisher=Dsal.uchicago.edu |access-date=17 June 2013}}</ref></blockquote>
+[[File:Hindus and Sikhs Migration to India.jpg|thumb|250px|right|Hindus and Sikhs of Bannu migrating to India during the [[Partition of India|partition of 1947]]]]
+
+===1947 Bannu Jirga===
+{{Main|Bannu Resolution}}
+On 21 June 1947 in Bannu, a [[jirga]] was held by Pashtun leaders including [[Bacha Khan]], his brother [[List of Chief Ministers of Khyber Pakhtunkhwa|Chief Minister]] [[Dr Khan Sahib]], the [[Khudai Khidmatgars]], members of the Provincial Assembly, [[Mirzali Khan]] (Faqir of Ipi), and other tribal chiefs, just seven weeks before the [[Partition of India]]. The jirga declared the [[Bannu Resolution]],  which demanded that the Pashtuns be given a choice to have an independent state of [[Pashtunistan]] composing all Pashtun territories of British India, instead of being made to join either India or Pakistan. However, the [[British Raj]] refused to comply with the demand of this resolution, in response to which the Khudai Khidmatgars boycotted the [[1947 North-West Frontier Province referendum]] for merging the province into Pakistan.<ref>{{cite book |last=Ali Shah |first=Sayyid Vaqar |date=1993 |title=Afghanistan and the Frontier |url=https://books.google.com/books?id=c05uAAAAMAAJ |location=[[University of Michigan]] |publisher=Emjay Books International |page=256 |editor1-first=Fazal-ur-Rahim Khan |editor1-last=Marwat |access-date=2019-08-18 |archive-date=2019-12-19 |archive-url=https://web.archive.org/web/20191219182034/https://books.google.com/books?id=c05uAAAAMAAJ |url-status=live }}</ref><ref>{{cite book |last1=H Johnson |first1=Thomas |author-link1=Thomas Howard Johnson |last2=Zellen |first2=Barry |date=2014 |title=Culture, Conflict, and Counterinsurgency |url=https://books.google.com/books?id=B9ZZAgAAQBAJ |publisher=[[Stanford University Press]] |page=154 |isbn=978-0-8047-8921-9 |access-date=2019-08-18 |archive-date=2019-12-19 |archive-url=https://web.archive.org/web/20191219182407/https://books.google.com/books?id=B9ZZAgAAQBAJ |url-status=live }}</ref>
+
+===2022 Pashtun National Jirga===
+{{Main|Pashtun National Jirga}}
+On 11–14 March 2022, the [[Pashtun National Jirga]] was held at [[Mirakhel]] in Bannu in order to defend the rights of the [[Pashtun people]] in the country. The critical issues which were faced by the Pashtuns were discussed during the jirga in a bid to suggest solutions to them.<ref>{{Cite web|url=https://www.thenews.com.pk/print/940729-nationalist-parties-convene-jirga-on-pakhtun-issues|title=Nationalist parties convene jirga on Pakhtun issues|date=March 12, 2022|website=The News International}}</ref><ref name="mashaal" >{{Cite web|url=https://www.mashaalradio.com/a/%D8%A8%D9%86%D9%88-%D9%BE%DA%9A%D8%AA%D9%88%D9%86-%D9%82%D8%A7%D9%85%D9%8A-%D8%AC%D8%B1%DA%AB%D9%87-%D9%BE%DB%8C%D9%84/31747725.html|title=په بنو کې درې ورځنۍ "پښتون قامي جرګه" روانه ده|website=Radio Mashaal|language=ps}}</ref>
+
+== Geography ==
+===Climate===
+Bannu has a [[hot semi-arid climate]] ([[Köppen climate classification|Köppen]] ''BSh'') featuring sweltering summers and mild winters. The average annual temperature is {{convert|22.3|°C|°F|1|disp=or}}, with the hottest month being June with an average high of {{convert|41.5|°C|°F|1|disp=or}} and the coolest January with an average low of {{convert|2.5|°C|°F|1|disp=or}}. The average annual rainfall is {{convert|435|mm|in|1|disp=or}}, with the majority falling in the monsoon season of July and August, followed by a secondary maximum due to western disturbances from December to March.
+
+{{Weather box
+| width = auto
+| location = Bannu
+| metric first = Yes
+| single line = Yes
+| Jan high C = 17.5
+| Feb high C = 20.0
+| Mar high C = 25.5
+| Apr high C = 32.5
+| May high C = 39.3
+| Jun high C = 41.5
+| Jul high C = 37.5
+| Aug high C = 36.0
+| Sep high C = 35.0
+| Oct high C = 31.0
+| Nov high C = 24.5
+| Dec high C = 18.5
+| Jan mean C = 10.0
+| Feb mean C = 12.2
+| Mar mean C = 17.0
+| Apr mean C = 23.8
+| May mean C = 30.6
+| Jun mean C = 34.8
+| Jul mean C = 32.6
+| Aug mean C = 31.2
+| Sep mean C = 28.6
+| Oct mean C = 22.3
+| Nov mean C = 14.9
+| Dec mean C = 9.8
+| Jan low C = 2.5
+| Feb low C = 4.5
+| Mar low C = 8.5
+| Apr low C = 15.0
+| May low C = 22.0
+| Jun low C = 27.5
+| Jul low C = 25.5
+| Aug low C = 24.5
+| Sep low C = 19.5
+| Oct low C = 12.0
+| Nov low C = 5.5
+| Dec low C = 2.0
+| rain colour = green
+| Jan rain mm = 45
+| Feb rain mm = 50
+| Mar rain mm = 60
+| Apr rain mm = 20
+| May rain mm = 10
+| Jun rain mm = 10
+| Jul rain mm = 95
+| Aug rain mm = 85
+| Sep rain mm = 15
+| Oct rain mm = 5
+| Nov rain mm = 10
+| Dec rain mm = 30
+| source 1 = Climate-Data.org<ref>{{cite web |url=https://en.climate-data.org/asia/pakistan/khyber-pakhtunkhwa/bannu-7142/ |title=Climate: Bannu - Climate-Data.org |access-date=20 February 2023}}</ref>
+| source 2 = World Weather Online<ref>{{cite web |url=https://www.worldweatheronline.com/bannu-weather/khyber-pakhtunkhwa/pk.aspx |title=Bannu Weather Forecast |access-date=20 February 2023}}</ref>
+}}
+
+== Demographics ==
+
+=== Population ===
+{{Historical populations
+| title = Historical Population
+| shading = off
+| align = right
+| width = 12em
+| percentages = on
+| cols = 2
+| graph-pos = bottom
+| 1881 |8960
+| 1891 |8817
+| 1901 |14291
+| 1911 |16865
+| 1921 |22261
+| 1931 |30539
+| 1941 |38504
+| 1951 |27199
+| 1961 |31623
+| 1972 |43757
+| 1981 |43210
+| 1998 |47676
+| 2017 |49965
+| source = <ref name="1998Data">{{cite web |title=TABLE-1: AREA & POPULATION OF ADMINISTRATIVE UNITS BY RURAL/URBAN: 1951–1998 CENSUSES |url=http://www.pbs.gov.pk/sites/default/files/population_census/Administrative%20Units.pdf |website=Administrative Units.pdf |publisher=Pakistan Bureau of Statistics |access-date=20 June 2020 |archive-url=https://web.archive.org/web/20200620191533/http://www.pbs.gov.pk/sites/default/files/population_census/Administrative%20Units.pdf |archive-date=20 June 2020 |url-status=live}}</ref><ref name="BannuBlockwise">{{cite web |title=POPULATION AND HOUSEHOLD DETAIL FROM BLOCK TO DISTRICT LEVEL KHYBER PAKHTUNKHWA (BANNU DISTRICT) |url=http://www.pbs.gov.pk/sites/default/files/bwpsr/kp/BANNU_BLOCKWISE.pdf |website=BANNU_BLOCKWISE.pdf |publisher=Pakistan Bureau of Statistics |access-date=20 June 2020 |archive-url=https://web.archive.org/web/20200620193329/http://www.pbs.gov.pk/sites/default/files/bwpsr/kp/BANNU_BLOCKWISE.pdf |archive-date=20 June 2020 |date=3 January 2018}}</ref>
+| 2023|41,015}}
+As of the [[2023 Pakistani census|2023 census]], Bannu had a population of 41,015.<ref>{{Cite web |title=URBAN LOCALITIES BY POPULATION SIZE AND THEIR POPULATION BY SEX, ANNUAL GROWTH RATE AND HOUSEHOLD SIZE : CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_2_kp_districts.pdf}}</ref>
+
+=== Religion ===
+{| class="wikitable sortable"
+|+ Religious groups in Bannu City (1881−2023){{efn|1881-1941: Data for the entirety of the town of Bannu, which included Bannu Municipality and Bannu Cantonment.<ref name="Census1941"/>{{rp|19}}<br /><br />2017-2023: Urban population of Bannu Tehsil.<ref name="Census2017B"/><ref name="Census2023B"/>|name="BannuCity1881to2023"}}
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br />group
+! colspan="2" |1881<ref name="Census1881">{{cite book |jstor=saoa.crl.25057656 |title=Census of India, 1881 Report on the Census of the Panjáb Taken on the 17th of February 1881 |volume=I |year=1881 }}</ref><ref name="Census1881B">{{cite book |jstor=saoa.crl.25057657 |title=Census of India, 1881 Report on the Census of the Panjáb Taken on the 17th of February 1881 |volume=II |year=1881 |page=520 }}</ref><ref name="Census1881C">{{cite book |jstor=saoa.crl.25057658 |title=Census of India, 1881 Report on the Census of the Panjáb Taken on the 17th of February 1881 |volume=III |year=1881 |page=250 }}</ref>
+! colspan="2" |1891<ref name="Census1891">{{cite book |jstor=saoa.crl.25318668 |title=Census of India, 1891 The Punjab and its feudatories, part I--The report on the census |year=1891 }}</ref><ref name="Census1891B">{{cite book |jstor=saoa.crl.25318669 |title=Census of India, 1891 The Punjab and its feudatories, part II--Imperial Tables and Supplementary Returns for the British Territory |year=1891 |page=8 }}</ref><ref name="Census1891C">{{cite book |jstor=saoa.crl.25318670 |title=Census of India, 1891 The Punjab and its feudatories, part III--Imperial Tables and Supplementary Returns for the Native States, Together with a Caste Index |year=1891}}</ref>
+! colspan="2" |1901<ref name="Census1901">{{cite book |jstor=saoa.crl.25352838 |title=Census of India 1901 |volume=1A, India. Pt. 2, Tables |year=1901 |page=44}}</ref><ref name="Census1901B">{{cite book |jstor=saoa.crl.25363739 |title=Census of India 1901 |volume=17A: Imperial tables, I-VIII, X-XV, XVII and XVIII for the Punjab, with the native states under the political control of the Punjab Government, and for the North-west Frontier Province |year=1901 |page=26}}</ref><ref>{{cite book |title=Census of India 1901 |volume=17A: Imperial tables, I-VIII, X-XV, XVII and XVIII for the Punjab, with the native states under the political control of the Punjab Government, and for the North-west Frontier Province |jstor=saoa.crl.25363739}}</ref>
+! colspan="2" |1911<ref name="Census1911">{{cite book |jstor=saoa.crl.25393779 |title=Census of India, 1911 |volume=1: Pt. 2, Tables |page=23 |author=Edward Albert Gait |location=Calcutta |publisher=Supt. Govt. Print. |date=1913}}</ref><ref name="Census1911B">{{cite book |jstor=saoa.crl.25394102 |title=Census of India 1911 |volume=13: North-west Frontier Province: part I, Report; part II, Tables |year=1911 |page=302}}</ref>
+! colspan="2" |1921<ref name="Census1921">{{cite book |jstor=saoa.crl.25394121 |title=Census of India 1921 |volume=1, India. Pt. 2, Tables |year=1921 |page=25}}</ref><ref name="Census1921B">{{cite book |jstor=saoa.crl.25430163 |title=Census of India 1921 |volume=14: North-west Frontier Province: part I, Report; part II, Tables |year=1921 |page=340}}</ref>
+! colspan="2" |1931<ref name="Census1931">{{cite book |jstor=saoa.crl.25793233 |title=Census of India, 1931 |volume=XV. North-west frontier province. Part I-Report. Part II-Tables |page=257 |last1=Mallam |first1=G. L. |last2=Dundas |first2=A. D. F. |publisher=Government stationery and printing |date=1933}}</ref>
+! colspan="2" |1941<ref name="Census1941">{{cite book |jstor=saoa.crl.28215543 |title=Census of India, 1941 |volume=10: North-West Frontier Province |year=1941 |page=19}}</ref>
+! colspan="2" |2017<ref name="Census2017B">{{cite web|url=https://www.pbs.gov.pk/content/final-results-census-2017|title=Final Results (Census-2017)|access-date=31 March 2024}}</ref>
+! colspan="2" |2023<ref name="Census2023B">{{cite web|url=https://www.pbs.gov.pk/digital-census/detailed-results|title=7th Population and Housing Census - Detailed Results Table-9 Population by sex, religion and rural/urban|website=Pakistan Bureau of Statistics|access-date=28 May 2025}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]{{efn|name=ad-dharmi|1931-1941: Including [[Ad-Dharmi]]s}}
+| 4,284
+| {{Percentage | 4284 | 8960 | 2 }}
+| 4,519
+| {{Percentage | 4519 | 8817 | 2 }}
+| 7,080
+| {{Percentage | 7080 | 14291 | 2 }}
+| 7,714
+| {{Percentage | 7714 | 16865 | 2 }}
+| 13,222
+| {{Percentage | 13222 | 22261 | 2 }}
+| 15,036
+| {{Percentage | 15036 | 30539 | 2 }}
+| 22,175
+| {{Percentage | 22175 | 38504 | 2 }}
+| 208
+| {{Percentage | 208 | 49948 | 2 }}
+| 116
+| {{Percentage | 116 | 48096 | 2 }}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+| 4,110
+| {{Percentage | 4110 | 8960 | 2 }}
+| 3,720
+| {{Percentage | 3720 | 8817 | 2 }}
+| 5,730
+| {{Percentage | 5730 | 14291 | 2 }}
+| 6,340
+| {{Percentage | 6340 | 16865 | 2 }}
+| 6,376
+| {{Percentage | 6376 | 22261 | 2 }}
+| 10,607
+| {{Percentage | 10607 | 30539 | 2 }}
+| 10,696
+| {{Percentage | 10696 | 38504 | 2 }}
+| 48,434
+| {{Percentage | 48434 | 49948 | 2 }}
+| 46,675
+| {{Percentage | 46675 | 48096 | 2 }}
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+| 503
+| {{Percentage | 503 | 8960 | 2 }}
+| 537
+| {{Percentage | 537 | 8817 | 2 }}
+| 1,354
+| {{Percentage | 1354 | 14291 | 2 }}
+| 2,585
+| {{Percentage | 2585 | 16865 | 2 }}
+| 2,421
+| {{Percentage | 2421 | 22261 | 2 }}
+| 3,947
+| {{Percentage | 3947 | 30539 | 2 }}
+| 4,894
+| {{Percentage | 4894 | 38504 | 2 }}
+| {{N/a}}
+| {{N/a}}
+| 0
+| {{Percentage | 0 | 48096 | 2 }}
+|-
+| [[Jainism]] [[File:Jain_Prateek_Chihna.svg|15px]]
+| 0
+| {{Percentage | 0 | 8960 | 2 }}
+| 8
+| {{Percentage | 8 | 8817 | 2 }}
+| 2
+| {{Percentage | 2 | 14291 | 2 }}
+| 0
+| {{Percentage | 0 | 16865 | 2 }}
+| 0
+| {{Percentage | 0 | 22261 | 2 }}
+| 0
+| {{Percentage | 0 | 30539 | 2 }}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+| {{N/a}}
+| {{N/a}}
+| 33
+| {{Percentage | 33 | 8817 | 2 }}
+| 125
+| {{Percentage | 125 | 14291 | 2 }}
+| 226
+| {{Percentage | 226 | 16865 | 2 }}
+| 242
+| {{Percentage | 242 | 22261 | 2 }}
+| 949
+| {{Percentage | 949 | 30539 | 2 }}
+| 467
+| {{Percentage | 467 | 38504 | 2 }}
+| 1,264
+| {{Percentage | 1264 | 49948 | 2 }}
+| 1,272
+| {{Percentage | 1272 | 48096 | 2 }}
+|-
+| [[Zoroastrianism]] [[File:Faravahar.svg|15px]]
+| {{N/a}}
+| {{N/a}}
+| 0
+| {{Percentage | 0 | 8817 | 2 }}
+| 0
+| {{Percentage | 0 | 14291 | 2 }}
+| 0
+| {{Percentage | 0 | 16865 | 2 }}
+| 0
+| {{Percentage | 0 | 22261 | 2 }}
+| 0
+| {{Percentage | 0 | 30539 | 2 }}
+| 0
+| {{Percentage | 0 | 38504 | 2 }}
+| {{N/a}}
+| {{N/a}}
+| 0
+| {{Percentage | 0 | 48096 | 2 }}
+|-
+| [[Judaism]] [[File:Star_of_David.svg|15px]]
+| {{N/a}}
+| {{N/a}}
+| 0
+| {{Percentage | 0 | 8817 | 2 }}
+| 0
+| {{Percentage | 0 | 14291 | 2 }}
+| 0
+| {{Percentage | 0 | 16865 | 2 }}
+| 0
+| {{Percentage | 0 | 22261 | 2 }}
+| 0
+| {{Percentage | 0 | 30539 | 2 }}
+| 0
+| {{Percentage | 0 | 38504 | 2 }}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+|-
+| [[Buddhism]] [[File:Dharma_Wheel_(2).svg|15px]]
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| 0
+| {{Percentage | 0 | 14291 | 2 }}
+| 0
+| {{Percentage | 0 | 16865 | 2 }}
+| 0
+| {{Percentage | 0 | 22261 | 2 }}
+| 0
+| {{Percentage | 0 | 30539 | 2 }}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+|-
+| [[Ahmadiyya]] [[File:Liwa-e-Ahmadiyya_1-2.svg|15px]]
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| {{N/a}}
+| 27
+| {{Percentage | 27 | 49948 | 2 }}
+| 0
+| {{Percentage | 0 | 48096 | 2 }}
+|-
+| Others
+| 63
+| {{Percentage | 63 | 8960 | 2 }}
+| 0
+| {{Percentage | 0 | 8817 | 2 }}
+| 0
+| {{Percentage | 0 | 14291 | 2 }}
+| 0
+| {{Percentage | 0 | 16865 | 2 }}
+| 0
+| {{Percentage | 0 | 22261 | 2 }}
+| 0
+| {{Percentage | 0 | 30539 | 2 }}
+| 232
+| {{Percentage | 232 | 38504 | 2 }}
+| 15
+| {{Percentage | 15 | 49948 | 2 }}
+| 33
+| {{Percentage | 33 | 48096 | 2 }}
+|-
+! Total population
+! 8,960
+! {{Percentage | 8960 | 8960 | 2 }}
+! 8,817
+! {{Percentage | 8817 | 8817 | 2 }}
+! 14,291
+! {{Percentage | 14291 | 14291 | 2 }}
+! 16,865
+! {{Percentage | 16865 | 16865 | 2 }}
+! 22,261
+! {{Percentage | 22261 | 22261 | 2 }}
+! 30,539
+! {{Percentage | 30539 | 30539 | 2 }}
+! 38,504
+! {{Percentage | 38504 | 38504 | 2 }}
+! 49,948
+! {{Percentage | 49948 | 49948 | 2 }}
+! 48,096
+! {{Percentage | 48096 | 48096 | 2 }}
+|}
+
+=== Language ===
+{{Pie chart
+| thumb = right
+| caption = Languages by number of speakers in the [[Bannu district]], 2023<ref>{{Cite web | title=Bannu (District, Pakistan) - Population Statistics, Charts, Map and Location | url=https://www.citypopulation.de/en/pakistan/admin/khyber_pakhtunkhwa/602__bannu/ | archive-url=https://web.archive.org/web/20210415043611/https://www.citypopulation.de/en/pakistan/admin/khyber_pakhtunkhwa/602__bannu/ | access-date=2026-08-03 | archive-date=2021-04-15}}</ref>
+| label1 = [[Pashto]]
+| value1 = 99.09
+| color1 = green
+| label2 = [[Urdu]]
+| value2 = 0.33
+| color2 = red
+| value3 = 0.32
+| color3 = orange
+| label3 = [[Punjabi language|Punjabi]]
+| label4 = Other
+| value4 = 0.25
+| color4 = yellow
+}}
+
+=== Tribes ===
+The following Pashtun and non-Pashtun tribes are settled in Bannu, with Banusi and Wazir being the major ones:
+
+* [[Banuchi|Banusi (Shitak)]]
+* [[Sulaimankhel ]]
+* [[Wazir (Pashtun tribe)|Wazir]]
+* [[Sayyid|Sayyed]]
+* [[Bangash]]
+* [[Mughal Khel]]
+* [[Khattak]]
+* [[Marwat]], and various other small tribes
+
+== Education ==
+The first public sector university, [[University of Science and Technology (Bannu)|University of Science and Technology, Bannu]], opened in 2005. Bannu also has a medical college, [[Bannu Medical College]],<ref>{{Cite news|url=https://www.dawn.com/news/1023057|title=HEC announces ranking of universities|last=Junaidi|first=Ikram|date=2013-07-06|work=DAWN.COM|access-date=2018-07-07|language=en-US}}</ref><ref>{{Cite web|url=http://www.pmdc.org.pk/AboutUs/RecognizedMedicalDentalColleges/tabid/109/Default.aspx|title=RECOGNIZED MEDICAL COLLEGES IN PAKISTAN|archive-url=https://web.archive.org/web/20100819060118/http://www.pmdc.org.pk/AboutUs/RecognizedMedicalDentalColleges/tabid/109/Default.aspx|archive-date=2010-08-19|access-date=2018-07-07}}</ref> and a campus of [[University of Engineering and Technology, Peshawar]].<ref>{{Cite news|url=https://www.dawn.com/news/35416|title=PESHAWAR: Engineering varsity campus opens|date=2002-05-19|work=DAWN.COM|access-date=2018-07-07|language=en-US}}</ref><ref>{{Cite news|url=https://www.thenews.com.pk/archive/print/342942|title=Another four-year term for UET VC|work=The News|access-date=2018-07-07|language=en}}</ref> The oldest and most renowned public sector institution is [[Government Post Graduate College Bannu|Government Post-Graduate College Bannu]], which started operating in 1951.<ref>{{Cite web|url=http://www.admission.hed.gkp.pk/college.php?college_id=45|title=Government Post Graduate College Bannu - Online College Admission System, Government of Khyber Pakhtunkhwa|website=www.admission.hed.gkp.pk|language=en|access-date=2018-07-07}}</ref>
+
+The following is a list of some of the public and private universities and colleges in Bannu:
+
+* [[University of Science & Technology Bannu|University of Science and Technology, Bannu]]
+* [[Sarhad University of Science & Information Technology|Sarhad University Bannu Campus]]
+* Kalam Bibi International Women Institute<ref>{{Cite web |date=2023-04-05 |title=NA approves bill to set up Kalam Bibi varisity in Bannu |url=https://dailytimes.com.pk/1081223/na-approves-bill-to-set-up-kalam-bibi-varisity-in-bannu/ |access-date=2023-10-06 |website=Daily Times |language=en-US}}</ref>
+* [[Bannu Medical College]]
+* Government College of Nursing Bannu<ref>{{Cite web |title=GCN Bannu – Provincial Health Services Academy |url=https://phsa.edu.pk/son-bannu/ |access-date=2023-10-06 |language=en-US}}</ref>
+* Akram Khan Durrani School and College
+* Bannu Law College<ref>{{Cite web |author=News Desk |date=2023-03-15 |title=NA Deputy Speaker inaugurates law college |url=https://pakobserver.net/na-deputy-speaker-inaugurates-law-college/ |access-date=2023-10-06 |website=Pakistan Observer |language=en-US}}</ref>
+* [http://www.admission.hed.gkp.pk/page.php?college_id=253&page_id=5712 Government College of Management Sciences, Bannu]
+* FG Degree College for Women, Bannu Cantt
+* Bannu Degree College No.1
+* [https://www.bpi.edu.pk/ Bannu Polytechnic Institute]
+* Army Public School and College, Bannu
+* Government Degree College No.2
+* [[Government Post Graduate College Bannu|Government Post-Graduate College Bannu]]
+* University of Engineering and Technology Peshawar, Bannu Campus
+
+==Notable people==
+*[[Murad Jehan]], International Volleyball Player, Current captain of Pakistan Volleyball Team
+*[[Fereydun]], Iranian mythical king and hero from the Pishdadian dynasty
+*[[Zahid Akram Durrani]], Deputy Speaker of the National Assembly of Pakistan
+*[[Peter Gracey]] (1921–2006), English cricketer
+*[[Abdul Hamid (field hockey)]], Former Olympian and Ex Secretary General Pakistan Hockey Federation 
+*[[Abdul Rashid (field hockey, born 1947)]], Former Olympian
+*[[Ghulam Ishaq Khan]], Former President of Islamic Republic of Pakistan
+*[[Baitullah Mehsud]], Founder and Prominent Leader of [[Pakistani Taliban|Tehreek-i-Taliban Pakistan]] 
+*[[Maria Toorpakai Wazir|Maria Toorpakai]], International Female Squash Player
+*[[Qazi Mohib]], Former Olympian and Ex Captain Pakistan Hockey Team
+*[[Akram Khan Durrani]], Former Chief Minister of Khyber Pakhtunkhwa
+*[[Qibla Ayaz|Dr. Qibla Ayaz]], chairman, [[Council of Islamic Ideology|Pakistan Council of Islamic Ideology]] 
+*[[Harbans Kapoor]], Former Member of the Uttarakhand Legislative Assembly
+*[[Shah Muhammad Khan|Shah Muhammad Wazir]], Member of Khyber Pakhtunkhwa Assembly
+*[[Subhan Qureshi]], Biologist, Founder and Chief Patron of [[Dairy Science Park]]
+*[[Ayesha Gulalai Wazir]], Former Member of the National Assembly of Pakistan
+*[[Dost Muhammad Khan (judge)|Dost Muhammad Khan]], Former Chief Justice of Supreme Court of Pakistan
+*[[Zakir Khan (cricketer)|Zakir Khan]], International Cricket Player 
+*[[Nasir Iqbal]], International Squash Player
+*[[Khushdil Shah]], International Cricket Player
+*[[Sadia Gul]], International Female Squash Player
+*[[Zartaj Gul|Zartaj Gul Wazir]], Former Minister of Climate Change of Pakistan
+*[[Ghazi Sial]], Renowned Poet and Pashto Folk Songs Writer
+*[[Jaman Lal Sharma]], Former Indian Field Hockey Player
+*[[Baz Muhammad Khan]], Ex Senator
+*[[Muhammad Ibrahim Khan (Pakistani senator)]], Ex Senator
+
+==See also==
+* [[Bannu District]]
+* [[Bannu Division]]
+* [[List of cities in Khyber Pakhtunkhwa by population]]
+* [[Mirzali Khan]]
+* [[Ghoriwala]]
+* [[Waziristan]]
+* [[Bannu Resolution]]
+* [[Pashtun National Jirga]]
+* [[Spin Tangi massacre|Spin Tangi(Hathi Khel) Massacre]]
+
+== Notes ==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category|Bannu}}
+* [https://www.pashtunhistory.com/2014/10/malik-dilasa-khan-of-bannu_31.html Ghazi Dilasa Khan of Bannu (born 1777 A.D.)]
+* [https://www.facebook.com/DCBannu?mibextid=ZbWKwL Facebook page of District Administration Bannu District]
+*[https://www.facebook.com/CommissionerBNU?mibextid=ZbWKwL Facebook page of Divisional Administration Bannu Division]
+*[https://pmru.kp.gov.pk/districts/bannu/ Bannu :: History, Culture, LifeStyle, People, Food etc]
+* [https://www.facebook.com/UADABannu?mibextid=ZbWKwL Facebook page of Bannu Development Authority]
+* [https://twitter.com/dc_bannu?t=iEBX3hpTqQQut6Llt8DwCg&s=09 Twitter account of District Administration Bannu District]
+* [https://www.facebook.com/profile.php?id=100069106603971&mibextid=ZbWKwL Facebook page of Tehsil Municipal Administration Bannu]
+* [https://www.facebook.com/BISEBannuKPGovt?mibextid=ZbWKwL Facebook page of Board of Intermediate and Secondary Education, Bannu]
+* [https://www.facebook.com/profile.php?id=100091461955797&mibextid=ZbWKwL Facebook page of PESCO Bannu Cicle]
+* [https://www.facebook.com/www.ustb.edu.pk?mibextid=ZbWKwL Facebook page of University of Science and Technology, Bannu]
+* [https://www.facebook.com/BannuMedicalCollegeofficial?mibextid=ZbWKwL Facebook page of Bannu Medical College]
+* [https://www.facebook.com/MTIBannuofficial?mibextid=ZbWKwL Facebook page of MTI Bannu]
+* [https://www.facebook.com/profile.php?id=100086483125173&mibextid=ZbWKwL Facebook page of Khalifa Gul Nawaz Teaching Hospital]
+* [https://www.facebook.com/akdcbannu?mibextid=ZbWKwL Facebook page of Akram Khan Durrani School and College]
+* [https://www.facebook.com/gdcghoriwala?mibextid=ZbWKwL Facebook page of Government Degree College Ghoriwala, Bannu]
+* [https://www.facebook.com/profile.php?id=100076502524458&mibextid=ZbWKwL Facebook page of Cantonment Board Bannu]
+* [https://www.facebook.com/bannuheritage/&ved=2ahUKEwjXpfGMtomAAxVCcPEDHVp5CZ8QFnoECBIQAQ&usg=AOvVaw37JqwjgVMfQ-Htf1nQIS0R Facebook page of Bannu Heritage Chronicles by AM]
+* [https://www.facebook.com/Amjad20584?mibextid=ZbWKwL Facebook page of Bannu Media]
+* [https://www.facebook.com/profile.php?id=100064075178899&mibextid=ZbWKwL Facebook page of National Press Club Bannu]
+
+{{Bannu-Union-Councils}}
+{{Authority control}}
+
+[[Category:Populated places in Bannu District]]
+[[Category:Populated places established in 1848]]
+[[Category:Cities in Khyber Pakhtunkhwa]]
+[[Category:Bannu| ]]

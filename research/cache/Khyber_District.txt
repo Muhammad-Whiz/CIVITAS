@@ -1,0 +1,256 @@
+{{Short description|Pakistani administrative area}}
+{{Use Pakistani English|date=March 2025}}
+{{Use dmy dates|date=March 2025}}
+{{Infobox settlement
+<!-- See Template:Infobox settlement for additional fields and descriptions -->
+| name                    = Khyber District
+| native_name             = {{lang|ur|{{nq|ضلع خیبر}}}}<br>{{lang|ps|{{script/Arabic|خېبر ولسوالۍ‎}}}}
+| other_name              = Khyber Agency<Br>{{lang|ur|{{nq|خیبر ایجنسی}}}}<br>{{lang|ps|{{script/Arabic|خېبر ایجنسئ}}}}
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+<!-- images --->
+| image                   = {{Photomontage
+  | size = 280
+  | photo1a = Khyber Pass, KPK.jpg
+  | photo2a = Ali Masjid 2.jpg
+}}
+| alt                     = 
+| caption                 = Top: [[Bab-e-Khyber]]<br>Bottom: [[Ali Masjid Fort]]
+<!-- maps and coordinates ------>
+| image_map               = {{wikidata|property|raw|P242}}
+| map_alt                 = 
+| map_caption             = Khyber District (red) in [[Khyber Pakhtunkhwa]]
+| coordinates             = <!-- location ------------------>
+| subdivision_type        = Country
+| subdivision_name        = {{Flag|Pakistan}}
+| subdivision_type1       = [[Subdivisions of Pakistan|Province]]
+| subdivision_name1       = {{Flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Peshawar Division|Peshawar]]
+| established_title       = Established
+| established_date        = 1873 (as an [[Agencies of Pakistan|agency]] of [[Federally Administered Tribal Areas]])
+| seat_type               = Headquarters
+| seat                    = [[Landi Kotal]]
+| parts_type              = [[Tehsil]]s
+| parts_style             = para
+| p1                      = 
+| p2                      = <!-- etc., up to p50: for separate parts to be listed-->
+| government_footnotes    = <!-- for references: use <ref> tags -->
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Bilal Shahid Rao [[Pakistan Administrative Service|(BPS-18 PAS)]]
+| leader_title1           = District Police Officer
+| leader_name1            = Rai Mazhar Iqbal  [[Police Service of Pakistan|(BPS-18 PSP)]]
+| leader_title2           = District Health Officer
+| leader_name2            = N/A
+<!-- area ---------------------->
+| area_footnotes          = <ref name="1998census">{{Cite book| title = 1998 Census report of Khyber Agency| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  138| date = 2000}}</ref>
+| area_total_km2          = 2576
+<!-- elevation ----------------->
+| elevation_footnotes     = <!-- for references: use <ref> tags -->
+| elevation_m             = 
+| elevation_max_footnotes = <!-- for references: use <ref> tags -->
+| elevation_max_m         = 
+| elevation_min_footnotes = <!-- for references: use <ref> tags -->
+| elevation_min_m         = <!-- population ---------------->
+| population_footnotes    = <ref name="2023 census"/>
+| population_total        = 1146267
+| population_as_of        = [[2023 Census of Pakistan|2023]]
+| population_density_km2  = 445
+<!-- time zone(s) -------------->
+| population_urban        = 94707
+| population_rural        = 1,051,560
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{ bulleted list| '''Total:'''<br />38.45% | '''Male:'''<br />58.08% | '''Female:'''<br />17.16% }}
+| time_zone1              = [[Pakistan Standard Time|PST]]
+| utc_offset1             = +5
+<!-- postal codes, area code --->
+| postal_code_type        = <!-- enter ZIP code, Postcode, Post code, Postal code... -->
+| postal_code             = 
+| iso_code                = <!-- twin cities --------------->
+| custom_label_sec1       = Main language(s)
+| custom_data_sec1        = [[Pashto language|Pashto]] (99.6%)<ref name="1998census"/>{{rp|24}}
+| custom_label1_sec1      = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1       = 4
+<!-- website, footnotes -------->
+| website                 = {{URL|http://khyber.kp.gov.pk/}}
+| footnotes               = 
+| official_name           = 
+}}
+'''Khyber District''' ({{langx|ps|خېبر ولسوالۍ}}, {{langx|ur|{{nq|ضلع خیبر}}}}) is a [[Districts of Pakistan|district]] in the [[Peshawar Division]] of the [[Khyber Pakhtunkhwa]] province of [[Pakistan]]. Until 2018, it was an [[Agency (country subdivision)|agency]] of the erstwhile [[Federally Administered Tribal Areas]]. With the merger of FATA with Khyber Pakhtunkhwa in 2018, it became a district.<ref>{{Cite web |title=KP Assembly approves landmark bill merging Fata with province |date=27 May 2018 |url=https://www.dawn.com/news/1410351}}</ref> It ranges from the [[Tirah|Tirah valley]] down to [[Peshawar]]. It borders [[Nangarhar Province]] of [[Afghanistan]] to the west, [[Orakzai District]] to the south, [[Kurram District]] to southwest, Peshawar to the east and [[Mohmand District]] to the north.
+
+The majority of the district's population are [[Afridi]], although other major clans in the District Khyber include the [[Shinwari]], [[Mulagori]] and [[Shilmani|Shalmani]]. 
+
+All Afridi clans have their own areas in the Tirah Valley, and most of them extend down into the [[Khyber Pass]] over which they have always exercised the right of toll. The Malikdin Khel live in the centre of the Tirah and hold Bagh, the traditional meeting place of Afridi ''[[jirga]]s'' or assemblies. The Aka Khel are scattered in the hills south of [[Jamrud]]. All of this area is included in the Khyber Agency. The Adam Khel live in the hills between [[Peshawar]] and [[Kohat]]. Their preserve is the [[Kohat Pass]] in which several of the most important Afridi gun factories are located.
+
+== Clans ==
+The Afridi Tribe is subclassified into eight sub-tribes listed below.
+
+* Kuki khel
+* Qambar Khel
+* [[Zakha Khel]]
+* Kamar Khel
+* Malikdin khel
+* [[Aka Khel]]
+* Sepah
+* Adam Khel
+* shlober 
+* aka khel
+
+== Administration ==
+Khyber District is currently subdivided into these [[List of tehsils of Khyber Pakhtunkhwa|tehsils]].<ref name="census">{{cite web|url=http://www.pbscensus.gov.pk/sites/default/files/bwpsr/fata/KHYBER_AGENCY_SUMMARY.pdf|title=DISTRICT AND TEHSIL LEVEL POPULATION SUMMARY WITH REGION BREAKUP [PDF]|publisher=www.pbscensus.gov.pk|date=2018-01-03|access-date=2018-03-25|archive-url=https://web.archive.org/web/20180326141647/http://www.pbscensus.gov.pk/sites/default/files/bwpsr/fata/KHYBER_AGENCY_SUMMARY.pdf|archive-date=2018-03-26|url-status=dead}}</ref>
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Bagh Maidan Tehsil]]
+|...
+|...
+|...
+|...
+|
+|-
+|[[Bara Tehsil]]
+|1,430
+|548,084
+|383.28
+|34.72%
+|
+|-
+|[[Bazar Zakha Khel Tehsil]]
+|...
+|...
+|...
+|...
+|
+|-
+|[[Fort Salop Tehsil]]
+|...
+|...
+|...
+|...
+|
+|-
+|[[Jamrud Tehsil]]
+|311
+|243,290
+|782.28
+|46.18%
+|
+|-
+|[[Landi Kotal Tehsil]]
+|679
+|312,313
+|459.96
+|38.92%
+|
+|-
+|[[Mula Gori Tehsil]]
+|156
+|42,580
+|272.95
+|38.36%
+|
+|-
+|[[Painda Cheena Tehsil]]
+|...
+|...
+|...
+|...
+|
+|}
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+|[[Shafiq Sher Afridi]]||[[Balochistan Awami Party]]||[[PK-66 (Khyber-I)]]||2019
+|-
+| [[Bilawal Afridi]]||[[Balochistan Awami Party]]||[[PK-67 (Khyber-II)]]|| 2019
+|-
+|  [[Muhammad Shafiq Afridi]]||[[Pakistan Tehreek-e-Insaf]]||[[PK-68 (Khyber-III)]]|| 2019
+|}
+
+==Khyber Pass==
+[[File:Khaledafridi-my-beautiful-village-tirah-valley-khyber-agency-fata1.jpg|thumb|Portions of Khyber Agency are verdant.]]
+[[Khyber Pass]] is a major feature of the Khyber District. Its narrowest point is at [[Ali Masjid]], where the [[Battle of Ali Masjid]] occurred. The [[Khyber Rifles]] paramilitary organization originated in the area and took their name from it.{{Citation needed|date=August 2023}}
+
+== Khyber Pass copy ==
+A [[Khyber Pass copy]] is a homemade firearm characteristic of the Khyber area.
+
+== Khyber Pass Railway ==
+Both the [[Khyber Mail (passenger train)|''Khyber Mail'' (passenger train)]] and the ''[[Khyber train safari]]'' routes passed through the Khyber District via the Khyber Pass. [[Khyber Pass Railway]] is a railway line in Pakistan.<ref>{{Cite web|last=APP|date=2015-04-02|title=Peshawar to Attock Safari train|url=https://www.dawn.com/news/1173428|access-date=2020-10-26|website=DAWN.COM|language=en}}</ref><ref>{{Cite web|last=Khan|first=Ismail|date=2012-11-11|title=Khyber Safari — out of steam|url=https://www.dawn.com/news/763225/khyber-safari-out-of-steam-2|access-date=2020-10-26|website=DAWN.COM|language=en}}</ref><ref>{{Cite web|date=2019-06-24|title=Pakistan Railways plans to lay track from Peshawar to Jalalabad: Sheikh Rasheed|url=https://www.thenews.com.pk/latest/489191-pakistan-railway-plans-to-lay-track-from-peshawar-to-jalalabad-sheikh-rasheed|access-date=2020-10-26|website=The News International|language=en}}</ref>
+
+==Education==
+Khyber Agency is the most literate of all the tribal areas, with a literacy rate of 34.2%, as of 2007 – quite far ahead of the next highest agency, [[Kurram Agency|Kurram]], at 26.5%. It is also the only agency where the majority of its men are literate, at 57.2%, which is almost 20% ahead of the next highest agency, Kurram. However, its female literacy rate of 10.1% is second after Kurram's 14.4%.<ref name="fata.gov.pk"/>
+
+{| class="wikitable"
+|-
+! rowspan="2" | Agency !! colspan="3" | Literacy rate 2007<ref name="fata.gov.pk">{{cite web |url=http://fata.gov.pk/files/MICS.pdf |title=Archived copy |access-date=2010-09-03 |url-status=dead |archive-url=https://web.archive.org/web/20110816015355/http://fata.gov.pk/files/MICS.pdf |archive-date=2011-08-16 }}</ref>
+|-
+! Male !! Female !! Total
+|-
+|  Khyber || 57.2% || 10.1% || 34.2%
+|}
+
+<gallery>
+Image:Literacy Rate Tribal Areas 2007 FATA excl FRs.jpg|Literacy Map, Khyber Highest, Source:<ref name="fata.gov.pk"/>
+Image:Literacy Rate Tribal Areas Male 2007.jpg|Literacy Map, Khyber Highest, Source:<ref name="fata.gov.pk"/>
+</gallery>
+
+==Demographics==
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |216,622
+|1961 |301,319
+|1972 |378,032
+|1981 |284,256
+|1998 |546,730
+|2017 |984,246
+|2023 |1,146,267
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref><ref name="2023 census"/>}}
+
+As of the [[2023 Pakistani census|2023 census]], Khyber district has 166,805 households and a population of 1,146,267. The district has a sex ratio of 109.18 males to 100 females and a literacy rate of 38.45%: 58.08% for males and 17.16% for females. 395,308 (34.5% of the surveyed population) are under 10 years of age. 94,707 (8.26%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref> 3,605 (0.39%) people in the district were religious minorities, mainly [[Christians]].<ref>{{Cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref> [[Pashto]] was the predominant language, spoken by 99.70% of the population.<ref>{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref>
+
+The majority of the tribes in the Khyber District are [[Afridi]]s. However, there are other tribes residing too. Those include [[Mullagori]], [[Shilmani]], [[Bangash]] and [[Shinwari]].<ref>{{usurped|1=[https://web.archive.org/web/20120320073844/http://www.khyber.org/places/2005/KhyberAgency.shtml Khyber Agency]}}</ref>
+
+==Insurgency==
+[[Tehrik-i-Taliban Pakistan]], [[Lashkar-e-Islam]] and [[Tehreek-e-Nafaz-e-Shariat-e-Mohammadi]] militants began entering Khyber Agency after the US-led [[NATO]] invasion of [[Afghanistan]] in 2001.{{Citation needed|date=August 2023}} Due to the absence of a strong government and security network in the area and its rough mountainous terrain, the area became a hotbed of insurgents and over 90 percent of the agency came under their control in 2007.{{Citation needed|date=August 2023}} After 2007, the militants began attacking the government and military establishments in the KPK province, killing many people and wounding many more. The [[Pakistan Army]] began an operation in 2008 to clear the agency of militants and restore normal life in the area. The operation continued for years and resulted in the killing of hundreds of TTP militants and Pakistan Army soldiers. The local Aman Lashkars or peace committees supported the army by fighting the foreign terrorists.{{Citation needed|date=August 2023}} By July 2012, a major part of the district was cleared but military operation continued in [[Bara Tehsil]] of the district. The operation also produced a large number of [[internally displaced people]].
+<ref>{{cite journal |author=Dawn |title=South Waziristan operation: Only Sararogha cleared in three years |date=6 August 2012 |url=https://www.dawn.com/news/740145/south-waziristan-operation-only-sararogha-cleared-in-3-years}}</ref> In October 2014, [[Pakistan Armed Forces]] launched a military offensive in Khyber Agency code-named [[Operation Khyber-1]].{{Citation needed|date=August 2023}}
+
+==Sports==
+[[File:Shahid Afridi at the County Ground, Taunton, during Pakistan's 2010 tour of England - 20100902.jpg|thumb|[[Shahid Afridi]] in the field during a cricket match.]]
+[[Cricket]] is popular in Khyber District. Famous Pakistani cricketer [[Shahid Afridi]] and his son-in-law [[Shaheen Afridi]] are from the Khyber District.<ref>{{cite web |title=Shahid Afridi {{!}} Pakistan Cricket {{!}} Cricket Players and Officials |website=ESPN Cricinfo |access-date=12 July 2013 |url=https://www.espncricinfo.com/cricketers/shahid-afridi-42639}}</ref>
+
+==See also==
+*[[Khyber Pass Economic Corridor]]
+
+==References==
+{{reflist}}
+
+==External links==
+{{Commons category}}
+* [https://web.archive.org/web/20081018171955/http://www.khyber.gov.pk/ Homepage for the Political Agent Khyber Agency]
+* {{usurped|1=[https://web.archive.org/web/20120320073844/http://www.khyber.org/places/2005/KhyberAgency.shtml Article title]}} – Khyber Agency information
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Authority control}}
+
+{{coord missing|Pakistan}}
+
+[[Category:Khyber District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

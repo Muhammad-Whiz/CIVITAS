@@ -1,0 +1,354 @@
+{{Short description|District in Khyber Pakhtunkhwa, Pakistan}}
+{{Use Pakistani English|date=October 2025}}
+{{Use dmy dates|date=October 2025}}
+{{Infobox settlement
+| name                    = Abbottabad District
+| official_name           = 
+| native_name             = {{lang|ur|{{nq|ضلع ایبٹ آباد}}}}<br>{{lang|ps|{{script/Arabic|ايبټ اباد ولسوالۍ}}}}
+| native_name_lang        = ur
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]]
+| image                   = {{Photomontage
+|size = 250
+|photo1a = View at mukshpuri top Nathiagali Hills,Abbottabad District,Khyber Pakhtunkhwa.jpg
+|photo2a = Abbottabad View from hilltop.jpg
+}}
+| image_size              = 
+| alt                     = 
+| caption                 = Top: [[Thandiani]] in winter <br> Bottom: View of [[Abbottabad]]
+| image_map               = {{wikidata|property|raw|P242}}
+| map_caption             = Abbottabad District (red) in [[Khyber Pakhtunkhwa]]
+| pushpin_map             = 
+| pushpin_map_size        = 
+| pushpin_caption         = Location within Pakistan
+| coordinates             = {{coord|34|00|N|73|00|E|region:PK|display=inline,title}}
+| subdivision_type        = Country
+| subdivision_name        = {{flagicon|PAK}} [[Pakistan]]
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flagicon|Khyber Pakhtunkhwa}}&nbsp;[[Khyber Pakhtunkhwa]]
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Hazara Division|Hazara]]
+| established_title       = Established
+| established_date        = {{start date and age|1976|10|1}} <ref>[https://fafen.org/wp-content/uploads/2010/08/Compendium-National-Assembly-Elections-1970-2008-Pakistan.pdf Page 114 - National Assembly Elections in Pakistan 1970-2008]</ref>
+| founder                 = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Abbottabad]]
+| parts_type              = Administrative Subdivisions
+| parts_style             = coll,para
+| parts                   = 04
+| p1                      = '''Abbottabad Tehsil'''<br />'''Havelian Tehsil'''<br />'''Lora Tehsil'''<br />'''Lower Tanawal Tehsil'''
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Khalid Iqbal
+| leader_title1           = Constituencies
+| leader_name1            = [[NA-16 Abbottabad-I]]<br />[[NA-17 Abbottabad-II]]
+| leader_title2           = 
+| leader_name2            = 
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = <ref name="glance">{{cite web|url=https://www.census.gov.pk/NWFP/ABBOTTABAD.htm |title=Abbottabad District at a Glance |publisher=Population Census Organization |access-date=3 March 2012 |location=Islamabad |url-status=dead |archive-url=https://web.archive.org/web/20120102110057/http://www.census.gov.pk/NWFP/ABBOTTABAD.htm |archive-date=January 2, 2012 }}</ref><ref>[https://kp.gov.pk/page/abbottabad_district_at_a_glance Abbottabad District Demographics]</ref>
+| area_total_km2          = 1967
+<!-- Elevation -------------------------->
+| elevation_footnotes     = 
+| elevation_max_m         = 2924
+| elevation_min_m         = 554
+| elevation_m             = 1363
+| elevation_ft            = 
+| population_total        = 1,419,072
+| population_footnotes    = <ref name="2023 census"/>
+| population_as_of        = 2023
+| population_density_km2  = auto
+| population_urban        = 332315 (23.42%)
+| population_rural        = 1,086,757 (76.58%)
+| population_demonym      = ''Hazarewal''
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{
+bulleted list
+|'''Total:'''<br />(77.34%)
+|'''Male:'''<br />(86.20%)
+|'''Female:'''<br />(68.42%)
+}}
+| time_zone1              = [[Pakistan Standard Time|PKT]]
+| utc_offset1             = +05:00
+| time_zone1_DST          = [[DST]] ''is not observed''
+| utc_offset1_DST         = 
+| postal_code_type        = ZIP Code
+| postal_code             = [[Postal codes in Pakistan|22020]]
+| area_code_type          = [[List of dialing codes in Pakistan|NWD]]  (area) code
+| area_code               = [[Telephone numbers in Pakistan|0992]]
+| iso_code                = [[ISO 3166-2:PK|PK-KP]]
+| custom_label_sec1       = 
+| custom_data_sec1        = 
+| website                 = {{URL|abbotabad.kp.gov.pk}}
+}}
+
+'''Abbottabad District''' ([[Hindko]], {{langx|ur|{{nq|ضِلع ایبٹ آباد}}}}) is a [[Districts of Pakistan|district]] in the [[Khyber Pakhtunkhwa]] province of [[Pakistan]]. It is part of the [[Hazara Division]] and covers an area of {{convert|1,969|km2|mi2}}, with the city of [[Abbottabad]] being the principal town.<ref>[http://www.abbottabad.sdnpk.org/geography.htm Geography of District Abbottabad] {{webarchive |url=https://web.archive.org/web/20071129214138/http://www.abbottabad.sdnpk.org/geography.htm |date=29 November 2007}}</ref> Neighbouring districts include [[Mansehra District|Mansehra]] to the north and [[Haripur District|Haripur]] to the west in Khyber Pakhtunkhwa, [[Muzaffarabad District|Muzaffarabad]] to the east in [[Azad Jammu and Kashmir]] and [[Rawalpindi District|Rawalpindi]] to the south in the [[Punjab, Pakistan|Punjab]] province.<ref name="IUCN"/> According to the [[2023 Pakistani census]], the population of Abbottabad District is 1,397,587.<ref name="2023 census"/>
+
+==History==
+
+===Origin of name===
+The district is named after [[James Abbott (Indian Army officer)|Major James Abbott]], the first deputy commissioner of [[Hazara region|Hazara]] (1849–1853).<ref name="IUCN">IUCN Pakistan (2004). Abbottabad – State of the environment and Development. IUCN Pakistan and Khyber Pukhtoonkhwa: Karachi, p. 2.</ref>
+
+===Hazara===
+During British rule, Abbottabad became the capital of the Hazara division, which was named after and contained the Hazara valley, a small valley in the outermost [[Himalayas]], between the [[Indus]] in the west and [[Kashmir region|Kashmir]] in the east.<ref>Hazara – [[Nordisk familjebok]]</ref>
+
+The current Abbottabad District was originally a [[tehsil]] of Hazara, the Imperial Gazetteer of India described it as follows:
+
+{{cquote|Tahsīl of Hazāra District, North-West Frontier Province, lying between 33°49' and 34° 22' N. and 72°55' and 73° 31' E., with an area of {{convert|715|sqmi|km2}}. It is bounded on the east by the Jhelum, which divides it from Pūnch and the Punjab District of Rawalpindi; and it comprises part of the mountain valleys drained by the Dor and Harroh rivers, together with the hill country eastward. The hill-sides to the north and north-east are covered with timber forest. The population in 1901 was 194,632, compared with 175,735 in 1891. It contains the towns of ABBOTTABAD (population, 7,764), the tahsil and District headquarters, and NAWASHAHR (4,114); and 359 villages. The land revenue and [[cess]]es amounted in 1903-4 to Rs. 97,000.<ref>{{Cite web |url=https://dsal.uchicago.edu/reference/gazetteer/pager.html?objectid=DS405.1.I34_V05_009.gif |title=Imperial Gazetteer of India, v. 5, p. 1 |access-date=20 February 2021 |archive-url=https://web.archive.org/web/20110607080015/http://dsal.uchicago.edu/reference/gazetteer/pager.html?objectid=DS405.1.I34_V05_009.gif |archive-date=7 June 2011 |url-status=dead}}</ref>}}
+
+The area covered by the modern district is described as lying between 33°50' and 34°23' North, 73°35' and 73°31'East.<ref>[https://repo.journalnx.com/index.php/nx/article/download/2930/2880/5752 NOVATEUR PUBLICATIONS JournalNX- A Multidisciplinary Peer Reviewed Journal ISSN No: 2581 - 4230 VOLUME 7, ISSUE 4, Apr. -2021]</ref>
+
+In 1976, the tehsils of [[Mansehra Tehsil|Mansehra]] and [[Battagram Tehsil|Battagram]] were separated into the new [[Mansehra District]], while the tehsil of [[Haripur District|Haripur]] became a separate district in 1991.<ref name="1998census">{{Cite book| title = 1998 District census report of Abbottabad| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  32| date = 1999}}</ref>{{rp|8}}
+
+== Administration ==
+[[File:Abbottabad Union Councils.svg|thumb|300px|right|Map showing the administrative subdivisions of Abbottabad District, the Union Councils of Havelian Tehsil are highlighted in green, whilst those of Abbottabad Tehsil are highlighted in red (the names neighbouring districts to Abbottabad are also shown).]]
+
+Abbottabad district is divided into four [[tehsil]]s:<ref>[https://opendata.kp.gov.pk/dataset/tehsils-in-district-abbottabad-year-2021 Open Data tehsils-in-district-abbottabad-year-2021]</ref>
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Area
+(km<sup>2</sup>)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km<sup>2</sup>)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Abbottabad Tehsil]]
+|1,285
+|1,003,339
+|101.76
+|78.39%
+|51
+|-
+|[[Havelian Tehsil]]
+|342
+|256,754
+|98.8
+|76.08%
+|13
+|-
+|[[Lora Tehsil]]
+|187
+|98,717
+|97.22
+|73.73%
+|
+|-
+|[[Lower Tanawal Tehsil]]
+|153
+|60,262
+|98.88
+|71.66%
+|
+|}
+Abbottabad district has one urban administration area – [[Nawan Shehr|Nawanshehr]].
+
+===Election 1977===
+During the 1977 elections [[Iqbal Khan Jadoon]], known as the Fakhr-e-Hazara or pride of Hazara, was elected to the district's [[NA-12 (Abbottabad)]] constituency.<ref>[https://fafen.org/wp-content/uploads/2010/08/Compendium-National-Assembly-Elections-1970-2008-Pakistan.pdf National Assembly Elections in Pakistan 1970-2008 - A compendium of elections related facts and statistics Page 130]</ref>
+ 
+===Election 2008===
+With the announcement by the Election commission of Pakistan that elections would be held on 8 January 2008,<ref>[http://www.ecp.gov.pk/content/notification/nov2007/20.htm 2008 Elections – ELECTION COMMISSION OF PAKISTAN] {{webarchive|url=https://web.archive.org/web/20080117032835/http://www.ecp.gov.pk/content/notification/nov2007/20.htm|date=2008-01-17}}</ref> more than a dozen candidates filed their nomination papers in Abbottabad.<ref>[http://www.app.com.pk/en/index.php?option=com_content&task=view&id=22190&Itemid=9 Election campaign starts in Abbottabad – Associated press of Pakistan]</ref>
+
+===Political campaigns===
+Abbottabad was the centre of the Sooba Hazara movement that started after the national assembly passed the 18th amendment to change the name of the province from North West Frontier Province (NWFP) to [[Khyber Pakhtunkhwa]]. The former governor of the province has been vocal in this opposition to the new name<ref>{{cite web
+ |title=Complete strike on riots anniversary: Hazara to get separate identity soon: Baba
+ |url=http://www.dawn.com/2011/04/13/complete-strike-on-riots-anniversary-hazara-to-get-separate-identity-soon-baba.html
+ |archive-url=https://web.archive.org/web/20121016224657/http://dawn.com/2011/04/13/complete-strike-on-riots-anniversary-hazara-to-get-separate-identity-soon-baba/
+ |archive-date=2012-10-16
+ |publisher=Dawn
+ |date=2011-04-13
+ |access-date=2025-10-20
+}}</ref>
+
+===Provincial assembly===
+The district is represented in the [[Provincial Assembly of Khyber Pakhtunkhwa|provincial assembly]] by four elected MPAs (PK-36 to PK-39):<ref>[http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-18 PF-48 (Abbottabad-V) Result: Announced] {{webarchive|url=https://web.archive.org/web/20121115231147/http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-18|date=2012-11-15}}</ref>
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Nazir Ahmed Abbasi  ||[[Pakistan Tehreek-e-Insaf]] ||PK-36 Abbottabad-I||2018
+|-
+| Sardar Aurangzeb ||[[Pakistan Muslim League (N)]]||PK-37 Abbottabad-II|| 2018
+|-
+| Qalandar Khan Lodhi||[[Pakistan Tehreek-e-Insaf]]||PK-38 Abbottabad-III|| 2018
+|-
+| Mushtaq Ahmed Ghani||[[Pakistan Tehreek-e-Insaf]] ||PK-39 Abbottabad-IV||2018
+|}
+
+==Demographics==
+As of the [[2023 Pakistani census|2023 census]], Abbottabad district has 236,789 households and a population of 1,419,072. The district has a sex ratio of 100.77 males to 100 females and a literacy rate of 77.34%: 86.20% for males and 68.42% for females. 334,274 (23.92% of the surveyed population) are under 10 years of age. 332,315 (23.42%) live in urban areas.<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+{{Historical populations
+|align=left
+|percentages=pagr
+|1951 |318,775
+|1961 |354,452
+|1972 |524,826
+|1981 |647,635
+|1998 |880,666
+|2017 |1,333,089
+|2023 |1,419,072
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>}}
+
+The population of the district increased from 880,666 in 1998 to 1,419,072 in 2023 which is an increase of 61% over the 25 year period.
+<div style="clear:both;"></div>
+===Major ethnic groups===
+The major ethnic groups in the district are:
+*[[Gurjar|Gujjar]]<ref name=":0">{{Cite book |last=Nazia |first=Dr. |title=GENETIC ANALYSES OF THE MAJOR TRIBES OF ABBOTTABAD AND MANSEHRA DISTRICTS THROUGH DENTAL MORPHOLOGY AND DNA ANALYSES |publisher=Department of Genetics [[Hazara University]], Mansehra |year=2014 |pages=8 |quote=The population of District Abbottabad was 1.05 million in 2008. The tribal affiliations heavily influenced the social structure of Abbottabad. Gujars, Awans, Dhunds (Abbassi), Karlals, Sarara and Kashmiris are the major ethnic groups of Abbottabad District (District Census Report of Mansehra, 1998).}}</ref><ref>{{Cite book |last1=Dikshit |first1=K. R. |url=https://books.google.com/books?id=RQo-EQAAQBAJ |title=Land, People and Economy of Pakistan: A Geographic Perspective |last2=Dikshit |first2=Jutta K. |date=18 February 2025 |publisher=Taylor & Francis |isbn=978-1-040-30677-2 |pages=152 |language=en |quote=The erstwhile Hazara division, incorporating Abbottabad, Haripur, extending further into Swat have a substantial population of Gujjars a pastoral tribe.}}</ref>
+*[[Awan (tribe)|Awan]]<ref name=":0" />
+*[[Dhund (tribe)|Dhund]]<ref name=":0" />
+*[[Karlal]]<ref name=":0" />
+*[[Salara tribe|Sarara]]<ref name=":0" />
+*[[Kashmiris]]<ref name=":0" />
+
+The Tanawal–Sherwan region is mainly inhabited by the Tanoli tribe, while the Galliyat hill areas are mostly home to the Karlal and Abbassi tribes and the lowland plains are largely settled by the Awan community.<ref>[https://web.archive.org/web/20100124085105/http://abbottabad.gov.pk/modules.php?name=Content&pa=showpage&pid=3 Society and Culture - Abbottabad Government website]</ref>
+
+=== Language ===
+{{Pie chart
+| thumb = right
+| caption = Languages of Abbottabad district ([[2023 Pakistani census]])<ref name="2023censuslanguage"/>
+| label1 = [[Hindko]]
+| value1 = 87.43
+| color1 = lightblue
+| label2 = [[Pashto]]
+| value2 = 5.84
+| color2 = olive
+| label3 = [[Urdu]]
+| value3 = 3.05
+| color3 = darkblue
+| label4 = [[Indus Kohistani|Kohistani]]
+| value4 = 0.84
+| color4 = wheat
+| label5 = [[Punjabi language|Punjabi]]
+| value5 = 0.74
+| color5 = red
+| label6 = Others
+| value6 = 2.07
+| color6 = grey
+}}
+
+At the time of the 2023 census, 87.43% (1,221,957) of the population spoke [[Hindko]], 5.85% (81,731) [[Pashto]], 3.06% (42,734) [[Urdu]], 11,744 Kohistani, 10,401 Punjabi, 1,971 Shina, 1,722 Saraiki, 1,080 Kashmiri as their first language. Other languages, namely the [[Kohistani languages|Kohistani]] (11,744), are also spoken in this district.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+
+=== Literacy ===
+According to the 2023 census Abbottabad was the only district in Khyber Pakhtunkhwa province that had a literacy of 75.1% and above.<ref>[https://www.pbs.gov.pk/sites/default/files/population/2023/reports/Provincial%20Census%20Report%202023-KP.pdf - Page 125]</ref>
+
+=== Religion ===
+
+{{bar box
+|title=Religions in Abbottabad district (2023)<ref name="2023censusreligion"/>
+|titlebar=#FCD116
+|left1=Religion
+|right1=Percent
+|float=left
+|bars=
+{{bar percent|[[Islam]]|green|99.56}}
+{{bar percent|[[Christianity in Pakistan|Christianity]]|dodgerblue|0.42}}
+{{bar percent|Other or not stated|black|0.02}}
+}}
+
+{| class="wikitable sortable"
+|+ Religion in contemporary Abbottabad District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web|author1=India Census Commissioner |url=https://www.jstor.org/stable/saoa.crl.28215543 |jstor=saoa.crl.28215543 |access-date=23 September 2021 |title=Census of India, 1941. Vol. 10, North-West Frontier Province |year=1941 |volume=10 |pages=22}}</ref>{{rp|22}}
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Haripur District |url=https://www.pbs.gov.pk/census-2017-district-wise/results/007 |archive-url= |archive-date= |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+|284,228
+|92.13%
+| 1,329,917
+|99.76%
+|1,391,394
+|99.56%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+|17,558
+|5.69%
+| 80
+|0.01%
+|114
+|0.01%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|6,035
+|1.96%
+|{{N/a}}
+|{{N/a}}
+|43
+|~0%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+|278
+|0.09%
+| 2,605
+|0.20%
+|5,818
+|0.42%
+|-
+|Other
+|419
+|0.13%
+|487
+|0.03%
+|218
+|0.01%
+|-
+! Total Population
+!308,518
+!100%
+! 1,333,089
+!100%
+!1,397,587{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Abbottabad tehsil of erstwhile Hazara district, which roughly corresponds to contemporary Abbottabad district. District and tehsil borders have changed since 1941.}}
+|}
+
+The major language of the area is [[Northern Hindko|Hindko]], which in the 1981 census, was the mother tongue of {{sigfig|94.58|2}}% of households.<ref name="1981census">{{Cite book| title = 1981 District Census report of Abbottabad| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| volume = 24| date = 1983| page = 76}} The data is specifically for Abbottabad ''Tehsil''; the only other tehsil of the district has since been promoted into the separate district of [[Haripur District|Haripur]].</ref> The variety spoken in the city of Abbottabad has formed the basis of a literary language.<ref>{{Cite book| last = Rahman| first = Tariq| author-link = Tariq Rahman| title = Language and politics in Pakistan| date = 1996| publisher = Oxford University Press| isbn = 978-0-19-577692-8| pages = 211–14}}</ref> It is very close to the Hindko varieties of [[Mansehra District|Mansehra]]: the two share 86% of their basic vocabulary.<ref>
+The figure is from:
+*{{Cite report| last1 = Lothers| first1 = Michael| last2 = Lothers| first2 = Laura| date = 2010| title = Pahari and Pothwari: a sociolinguistic survey| series = SIL Electronic Survey Reports| volume =  2010-012| url = https://www.sil.org/resources/publications/entry/9130| page = 24}}
+The relative homogeneity of the Hindko dialects of Abbottabad and Manshehra is mentioned in:
+*{{Cite book| last1 = Rensch| first1 = Calvin R.| editor1-last = O'Leary| editor1-first = Clare F.| editor2-last = Rensch| editor2-first = Calvin R.| editor3-last = Hallberg| editor3-first = Calinda E.| date = 1992| title = Hindko and Gujari| chapter = The Language Environment of Hindko-Speaking People| isbn = 969-8023-13-5| publisher = National Institute of Pakistan Studies, Quaid-i-Azam University and Summer Institute of Linguistics| location = Islamabad| series = Sociolinguistic Survey of Northern Pakistan| url = http://www.sil.org/resources/archives/38573| page = 56}}</ref> In the [[Galyat|Galliat region]] in the southeast of the district, the language is still known as ''Hindko'' but becomes more distinct and gradually transitions into the dialects of [[Pahari (Pothwari)|Pahari]].{{sfn|Lothers|Lothers|2010|pp=2, 5, 24ff}}
+
+Other languages, such as [[Pashto]], [[Urdu]] and [[Punjabi language|Punjabi]], are found more in urban than rural areas.
+
+==Parks and protected areas==
+Under the Khyber Pakhtunkhwa Wildlife (Protection, Preservation, Conservation and Management) Act of 1975, two areas have been designated with the district: [[Ayubia National Park]] and Qalandarabad game reserve.<ref name="IUCN2">IUCN Pakistan (2004). Abbottabad – State of the environment and Development. IUCN Pakistan and Khyber Pakhtunkhwa: Karachi, p. 50.</ref> Both areas cover only 6% of the landed area of the district.<ref name="IUCN2" />
+
+The Ayubia National Park was established in 1984, this park covers an area of over 3,312 ha.<ref name="IUCN2" />
+
+The Qalandarabad game reserve was established in 1980 with an area of 8,940ha.<ref name="IUCN2" />
+
+== Education ==
+According to the ''Alif Ailaan Pakistan District Education Rankings'' ''2015'', Abbottabad is ranked 31 out of 148 districts in terms of education. For facilities and infrastructure, the district is ranked 72 out of 148.The literacy rate of Abbottabad is 69%.<ref>{{cite web|url=http://www.data.com.pk/edurankings/district.php?distid=2055&proid=19&yearid=3|title=Individual district profile link, 2015|publisher=Alif Ailaan|access-date=2015-05-07|archive-url=https://web.archive.org/web/20160108221858/http://www.data.com.pk/edurankings/district.php?distid=2055&proid=19&yearid=3|archive-date=2016-01-08|url-status=dead}}</ref>
+
+==See also==
+* [[2005 Kashmir earthquake]]
+
+==References==
+{{Commons category}}
+{{Reflist|30em}}
+
+{{Notelist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Abbottabad-Union-Councils}}
+{{Authority control}}
+
+[[Category:Abbottabad District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

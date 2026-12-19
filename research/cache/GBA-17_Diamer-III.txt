@@ -1,0 +1,87 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-17 Diamer-III
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Muhammad Naseem (Pakistani politician)|Muhammad Naseem]]
+| image = File:GBA-17 Diamer-III Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Diamer District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 25,622
+| previous = 
+| next = 
+}}
+
+'''GBA-17 Diamer-III''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by [[Muhammad Naseem (Pakistani politician)|Muhammad Naseem]] of [[Pakistan People's Party]].
+
+==Members==
+{| class="wikitable"
+! colspan="2" |Election
+!Member
+!Party
+!Votes received
+|-
+| style="background-color:  {{party color|Jamiat Ulema-e-Islam (F)}}" |
+|| [[2009 Gilgit Baltistan Assembly election|2009]]|| [[Rehmat Khaliq]]|| [[Jamiat Ulema-e-Islam (F)]]
+|4,403 votes
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2015 Gilgit Baltistan Assembly election|2015]] || [[Haider Khan (Pakistani politician)|Haider Khan]]|| [[Pakistan Muslim League (N)]]
+|4,184 votes
+|-
+| style="background-color:  {{party color|Jamiat Ulema-e-Islam (F)}}" |
+|| [[2020 Gilgit-Baltistan Assembly election|2020]]|| [[Rehmat Khaliq]]|| [[Jamiat Ulema-e-Islam (F)]]
+|5,074 votes
+|-
+| style="background-color:  {{party color|Pakistan People's Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Muhammad Naseem (Pakistani politician)|Muhammad Naseem]]
+|[[Pakistan People's Party]]
+|10,716 votes
+|}
+
+==Election results==
+===2009===
+[[Rehmat Khaliq]] of [[JUI-F]] became a member of the assembly in [[2009 Gilgit Baltistan Assembly election|2009]] elections.<ref>{{Cite web|title = Former Members of Gilgit Baltistan Ex Assembly|url = http://pakinformation.com/gilgit-baltistan/first-assembly-2009-2014.html|website = pakinformation.com|access-date = 2016-02-19}}</ref>
+
+===2015===
+[[Haider Khan (Pakistani politician)|Haider Khan]] of [[Pakistan Muslim League (N)]] won this seat by getting 4,184 votes.<ref name="ElectionResults">{{cite web |date=2015|title=ELECTIONS 2015 - RESULT OF ELECTION, 2015|url=http://ecgb.gov.pk/election15.htm|url-status=live|archive-url=https://web.archive.org/web/20201106152300/http://ecgb.gov.pk/election15.htm|archive-date=6 November 2020|access-date=25 November 2020|website=ELECTION COMMISSION GB|publisher=ELECTION COMMISSION GILGIT-BALTISTAN}}</ref>
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. [[Rehmat Khaliq]], a candidate of [[Jamiat Ulema-e-Islam (F)]] (JUI(F)), won the election.<ref>{{Cite web |date=2020-11-17 |title=Gilgit Baltistan election 2020: PTI wins nine seats, independents seven |url=https://www.thenews.com.pk/latest/745056-gilgit-baltistan-election-2020-pti-wins-nine-seats-independents-seven |access-date=2026-06-18 |website=The News International |language=en}}</ref>
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+
+General elections were held on 7 June 2026. [[Muhammad Naseem (Pakistani politician)|Muhammad Naseem]], a candidate of [[Pakistan People's Party]] (PPP), won the election with 8,954 votes.<ref>{{Citation |title=GBA-17 Form 49 (Re-Poll 2026) |date=2026-07-12 |url=http://archive.org/details/gba-17-form-49-re-poll-2026 |access-date=2026-07-13}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-17 Diamer-III}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Muhammad Naseem (Pakistani politician)|Muhammad Naseem]]|votes=10,716|percentage=45.63|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=[[Rehmat Khaliq]]|votes=6,989|percentage=29.76|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Abdul Kareem|votes=4,000|percentage=17.03|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Zaman|votes=1,344|percentage=5.72|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Haji Kaman Khan{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}}|votes=187|percentage=0.80|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Raj Alam|votes=107|percentage=0.46|change=}}
+{{Election box candidate|party=Others|candidate=Others (eight candidates)|votes=140|percentage=0.60|change=}}
+{{Election box valid no change|votes=23,483|percentage=98.57}}
+{{Election box rejected|votes=288|percentage=1.43|change=}}
+{{Election box turnout|votes=23,771|percentage=57.91|change=}}
+{{Election box majority|votes=3,727|percentage=15.87|change=}}
+{{Election box registered electors|reg. electors=41,045}}
+{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Jamiat Ulema-e-Islam (F)}}
+{{Election box end}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

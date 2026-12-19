@@ -1,0 +1,247 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Infobox constituency
+|type=
+|name=NA-37 Kurram
+|year=
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|party=[[Majlis Wahdat-e-Muslimeen]]|member=[[Hameed Hussain]]
+|image=NA-37 Kurram (2024).svg
+|map1=
+|map2=
+|map3=
+|region=[[Kurram District]]
+|elects_howmany=
+|electorate=415,537<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous=NA-37 Tribal Area-II
+|next=
+}}
+
+'''NA-37 Kurram''' ({{Nastaliq|این اے-37، کرم}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]] mainly comprising [[Upper Kurram Subdivision]] of [[Kurram District]] in [[Khyber Pakhtunkhwa]].<ref>{{Cite book|url=https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|title=Final List of National Assembly Constituencies|publisher=Election Commission of Pakistan|year=2018|pages=10–11|access-date=2018-05-09|archive-url=https://web.archive.org/web/20180510050630/https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|archive-date=2018-05-10|url-status=live}}</ref><ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=2022-11-26 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Members of Parliament==
+
+===2002–2024: NA-37 Tribal Area-II===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2002 Pakistani general election|2002]] || Doctor Sayed Javaid Hussain Mian
+| [[Independent (politician)|Independent]]
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2008 Pakistani general election|2008]] || Sajid Hussain Turi
+| [[Independent (politician)|Independent]]
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2013 Pakistani general election|2013]] || Sajid Hussain Turi
+| [[Independent (politician)|Independent]]
+|}
+
+===2018: NA-46 Tribal Area-VII===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[2018 Pakistani general election|2018]] || [[Sajid Hussain]]
+| [[Pakistan Peoples Party Parliamentarians|PPP]]
+|}
+===2024: NA-37 Kurram===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Majlis Wahdat-e-Muslimeen}}" |
+|| [[2024 Pakistani general election|2024]] ||[[ Hameed Hussain]]<ref>{{Cite web|title=MWM enters mainstream politics with a crucial win from Kurram|url=https://www.brecorder.com/news/40288146|access-date=10 February 2024}}</ref>
+
+| [[Majlis Wahdat-e-Muslimeen|MWM]]
+|}
+
+== Election 2002 ==
+{{further|Pakistani general election, 2002}}
+General elections were held on 10 October 2002. Dr Sayed Javaid Hussain Mian an [[independent candidate]] won by 21,053 votes.<ref>{{cite web |url=http://election2013.geo.tv/constituency/results/37/NA-37.html |title=Election Result NA-37 Fata FATA &#124; Pakistan Election 2013 - geo.tv |access-date=2014-03-24 |url-status=dead |archive-url=https://web.archive.org/web/20140324094323/http://election2013.geo.tv/constituency/results/37/NA-37.html |archive-date=2014-03-24 }}</ref>
+
+== Election 2008 ==
+{{further|Pakistani general election, 2008}}
+The result of general election 2008 in this constituency is given below.
+
+=== Result ===
+Sajid Hussain Turi succeeded in the election 2008 and became the member of National Assembly.<ref name=Result>{{cite web|title=Election result 2008 for NA-37|url=http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-37|publisher=[[Election Commission of Pakistan|ECP]]|access-date=October 16, 2012|archive-url=https://web.archive.org/web/20121115225533/http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-37|archive-date=2012-11-15|url-status=dead}}</ref>
+
+{{Election box begin no change |title=[[2008 Pakistani general election|General Election 2008]]: Tribal Area-II}}
+{{Election box candidate no change|
+   |party      = Independent
+   |candidate  = Sajid Hussain Turi
+   |votes      = 26,287
+   |percentage = 30
+ }}
+{{Election box candidate no change|
+   |party      = Independent
+   |candidate  = Doctor Syed Riaz Hussain
+   |votes      = 20,793
+   |percentage = 24
+ }}
+{{Election box candidate no change|
+   |party      = Independent
+   |candidate  = Syed Sajjad Hussain
+   |votes      = 20,267
+   |percentage = 23
+ }}
+{{Election box candidate no change|
+   |party      = Others
+   |candidate  = Others
+   |votes      = 19,743
+   |percentage = 23
+ }}
+ {{Election box end}}
+
+== Election 2013 ==
+{{further|Pakistani general election, 2013}}
+General elections were held on 11 May 2013. Sajid Hussain an [[independent candidate]] won  by 30,524 votes and became the  member of [[National Assembly (Pakistan)|National Assembly]].<ref>{{cite web|url=http://www.na.gov.pk/en/profile.php?uid=1013|title=National Assembly of Pakistan|website=www.na.gov.pk|access-date=2014-03-24|archive-url=https://web.archive.org/web/20160918113658/http://www.na.gov.pk/en/profile.php?uid=1013|archive-date=2016-09-18|url-status=live}}</ref>
+
+== Election 2018 ==
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-46 Tribal Area-VII<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-46&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=4 September 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party = Pakistan Peoples Party
+|candidate = [[Sajid Hussain Turi]]
+|votes = 21,461
+|percentage = 29.26
+|change =
+}}
+{{Election box candidate with party link
+|party = Pakistan Tehreek-e-Insaf
+|candidate = Syed Iqbal Mian
+|votes = 16,934
+|percentage = 23.09
+|change =
+}}
+{{Election box candidate with party link
+|party = Independent (politician)
+|candidate = Syed Irshad Hussain
+|votes = 16,933
+|percentage = 23.09
+|change =
+}}
+{{Election box candidate with party link
+|party = Independent (politician)
+|candidate = Ibrar Hussain
+|votes = 12,227
+|percentage = 16.67
+|change =
+}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (twenty-one candidates)
+  |votes      = 5,782
+  |percentage = 7.89
+  |change     = 
+}}
+{{Election box turnout
+   |votes      = 74,472
+   |percentage = 43.17
+   |change     = 
+}}
+{{Election box total valid 
+  |votes = 73,337
+  |percentage = 98.48
+  |change = 
+}}
+{{Election box rejected 
+  |votes = 1,135
+  |percentage = 1.52
+  |change = 
+}}
+{{Election box majority
+  |votes      = 4,527
+  |percentage = 6.17
+  |change     = 
+}}
+{{Election box registered electors
+  |reg. electors = 172,497
+}}
+{{Election box gain with party link no swing
+  |winner     = Pakistan Peoples Party
+  |loser      = Independent (politician)
+}}
+{{Election box end}}
+
+== Election 2024 ==
+{{Further|Pakistani general election, 2024}}General elections were held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Hameed Hussain]] won the election with 58,661 votes.{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-37 Kurram}}
+{{Election box winning candidate with party link
+  |party      = Majlis Wahdat-e-Muslimeen
+  |candidate  = [[Hameed Hussain]]
+  |votes      = 58,661
+  |percentage = 38.18
+  |change     = {{Nobr|{{Increase}}38.14}}}}
+{{Election box candidate with party link
+  |party      = Pakistan People's Party|candidate=[[Sajid Hussain Turi]]
+  |votes      = 54,792
+  |percentage = 35.66
+  |change     = {{Increase}}6.40}}
+{{Election box candidate with party link
+  |party      = Jamiat Ulema-e-Islam (F)
+  |candidate  = Asmat Ullah
+  |votes      = 24,892
+  |percentage = 16.20
+  |change     = N/A}}
+{{Election box candidate with party link
+  |party      = Independent (politician)
+  |candidate  = Jamil Khan
+  |votes      = 10,868
+  |percentage = 7.07
+  |change     = }}
+{{Election box candidate
+  |party      = Others
+  |candidate  = {{Nobr|Others (thirty candidates)}}
+  |votes      = 4,426
+  |percentage = 7.89
+  |change     = 
+}}
+{{Election box turnout
+  |votes=156,941
+  |percentage=37.77
+  |change={{Decrease}}5.40}}
+{{Election box total valid
+  |votes = 153,639
+  |percentage = 97.90
+  |change = 
+}}
+{{Election box rejected
+  |votes = 3,302
+  |percentage = 2.10
+  |change = 
+}}
+{{Election box majority
+  |votes=3,869
+  |percentage=2.52
+  |change=}}
+{{Election box registered electors
+  |reg. electors = 415,537
+}}
+{{Election box gain with party link no swing
+  |winner     = Majlis Wahdat-e-Muslimeen
+  |loser      = Pakistan People's Party
+}}
+{{Election box end}}
+
+==See also==
+*[[NA-36 Hangu-cum-Orakzai]]
+*[[NA-38 Karak]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|46]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|46]]
+
+
+{{KhyberPakhtunkhwa-constituency-stub}}

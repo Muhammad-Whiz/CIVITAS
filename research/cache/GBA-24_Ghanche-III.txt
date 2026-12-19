@@ -1,0 +1,160 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-24 Ghanche-III
+| year = 2009
+| abolished = 
+| parl_name = [[Provincial Assembly of the Gilgit-Baltistan]]
+| party = [[Istehkam-e-Pakistan Party]]
+| member = [[Asad Shafiq (Pakistani politician)|Asad Shafiq]]
+| image = File:GBA-24 Ghanche-III Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region = [[Ghanche District]]
+| elects_howmany = 
+| electorate = 20,180
+| previous = 
+| next = 
+}}
+
+'''GBA-24 Ghanche-III''' is a constituency of [[Gilgit Baltistan Legislative Assembly]] which is currently represented by [[Asad Shafiq (Pakistani politician)|Asad Shafiq]] of [[Istehkam-e-Pakistan Party]].
+
+==Members==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[1994 Gilgit Baltistan Counsel election|1994]]|| rowspan="4" | [[Muhammad Ismail (Pakistani politician)|Muhammad Ismail]]|| rowspan="4" | [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[1999 Gilgit Baltistan Counsel election|1999]]
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[2004 Gilgit Baltistan Counsel election|2004]]
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[2009 Gilgit Baltistan Assembly election|2009]] 
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2015 Gilgit Baltistan Assembly election|2015]] || [[Mohammad Shafiq (politician)|Mohammad Shafiq]] || [[Pakistan Muslim League (N)|PML(N)]]
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|June 2020
+|''[[Muhammad Ismail (Pakistani politician)|Muhammad Ismail]]{{Efn|Ismail was notified on 4 June 2020 as the winner of the 2015 election. Since the Assembly was dissolved on 23 June 2020, he was never sworn in.}}''
+|[[Pakistan Peoples Party|PPP]]
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[2020 Gilgit Baltistan Assembly election|2020]] || [[Muhammad Ismail (Pakistani politician)|Muhammad Ismail]]|| [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|Istehkam-e-Pakistan Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Asad Shafiq (Pakistani politician)|Asad Shafiq]]{{Efn|Asad Shafiq was elected as an independent, but later joined IPP.<ref name=Asad-join-IPP>{{Cite web |last=Nagri|first=Jamil|date=2026-06-16|title=Four independents join Aleem Khan’s Istehkam-i-Pakistan Party in Gilgit-Baltistan|url=https://www.dawn.com/news/2008336|access-date=2026-06-16|website=Dawn|language=en}}</ref>}}
+|[[Istehkam-e-Pakistan Party|IPP]]
+|}
+
+==Election results==
+
+===1994===
+Muhammad Ismail [[Independent politician|Independent]] became a member of the Northern Areas Legislative Council by getting 3,770 votes.<ref>{{Cite web|title = Gilgit Baltistan Election Results 1994|url = https://sadani.wordpress.com/2009/11/13/gilgit-baltistan-election-results-1994/|website = Welcome To Adeel Danish's Weblog|access-date = 2016-02-18}}{{Dead link|date=July 2025 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+
+===1999===
+Muhammad Ismail of [[Pakistan Peoples Party]] became a member of the Northern Areas Legislative Council by getting 4,030 votes.<ref>{{Cite web|title = Gilgit Baltistan Election Results 1999|url = https://sadani.wordpress.com/2009/11/13/gilgit-baltistan-election-results-19999/|website = Welcome To Adeel Danish's Weblog|access-date = 2016-02-18}}{{Dead link|date=July 2025 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+
+===2004===
+Muhammad Ismail of [[Pakistan Peoples Party]] became a member of the Northern Areas Legislative Council by getting 4,340 votes.<ref>{{Cite web|title = Gilgit Baltistan Election Results 2004|url = https://sadani.wordpress.com/2004/11/13/gilgit-baltistan-election-results-2004/|website = Welcome To Adeel Danish's Weblog|access-date = 2016-02-18}}{{Dead link|date=July 2025 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+
+===2009===
+Muhammad Ismail of [[Pakistan Peoples Party]] became a member of the Gilgit-Baltistan Assembly by getting 4,770 votes.<ref>{{Cite web|title = Gilgit Baltistan Election Results 2009|url = https://sadani.wordpress.com/2009/11/13/gilgit-baltistan-election-results-2009/|website = Welcome To Adeel Danish's Weblog|access-date = 2016-02-18}}</ref>
+
+===2015===
+[[Mohammad Shafiq (politician)|Mohammad Shafiq]] of [[Pakistan Muslim League (N)]] won this seat by getting 5,226 votes.<ref>{{Cite web|title = ELECTION COMMISSION GB|url = http://ecgb.gov.pk/GBLA-24.htm|website = ecgb.gov.pk|access-date = 2016-02-20|archive-url = https://web.archive.org/web/20160302193137/http://ecgb.gov.pk/GBLA-24.htm|archive-date = 2016-03-02|url-status = dead}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Ghanche-III}}
+{{Election box candidate no change| 
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Mohammad Shafiq (politician)|Mohammad Shafiq]]
+   |votes      = 5,226
+   |percentage = 45.98
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPP]]
+   |candidate  = [[Muhammad Ismail (Pakistani politician)|Mohammad Ismail]]
+   |votes      = 5,193
+   |percentage = 45.69
+ }}
+{{Election box candidate no change|
+   |party      = [[Majlis-e-Wahdat-e-Muslimeen|MWM]]
+   |candidate  = Muhammad Ishaq Saqib
+   |votes      = 948
+   |percentage = 8.33
+ }}
+{{Election box turnout||votes=11,367|percentage=67.45|change=}}
+{{Election box gain with party link|
+   |winner     = Pakistan Muslim League (N)
+   |loser      = Pakistan Peoples Party
+   |swing      = 
+ }} 
+ {{Election box end}}Shafiq died on 5 February 2020. On 4 June 2020, the [[Election Commission Gilgit-Baltistan]] notified Ismail as the returned candidate and posthumously de-notified Shafiq.<ref>{{Cite book |last=Election Commission Giglit-Baltistan|url=http://archive.org/details/muhammad-ismail-victory-notification-4-june-2020|title=Muhammad Ismail Victory Notification 4 June 2020|date=2020-06-04}}</ref> As the assembly was dissolved nineteen days later, Ismail was never sworn in as a member.
+
+===2020===
+
+[[Muhammad Ismail (Pakistani politician)|Mohammad Ismail]] of [[Pakistan Peoples Party]] won this seat by getting 6,239 votes.<ref>{{Cite web|title = ELECTION COMMISSION GB|url = http://ecgb.gov.pk/GBLA-24.htm|website = ecgb.gov.pk|access-date = 2021-02-20|archive-url = https://web.archive.org/web/20160302193137/http://ecgb.gov.pk/GBLA-24.htm|archive-date = 2016-03-02|url-status = dead}}</ref>
+
+{{Election box begin no change |title=[[2020 Gilgit Baltistan Assembly election|2020]]: Ghanche-III}}
+{{Election box candidate no change| 
+   |party      = [[Pakistan Peoples Party|PPP]]
+   |candidate  = [[Muhammad Ismail (Pakistani politician)|Mohammad Ismail]]
+   |votes      = 6,239
+   |percentage = 49.45
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = Syed Shams ud Din
+   |votes      = 5,666
+   |percentage = 44.91
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League|PML]]
+   |candidate  = Muhammad Ibrahim
+   |votes      = 403
+   |percentage = 1.3
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League Nawaz|PML(N)]]
+   |candidate  = Manzoor Hussain
+   |votes      = 305
+   |percentage = 1.0
+ }}
+
+{{Election box turnout||votes=12,732|percentage=70.45|change=}}
+{{Election box gain with party link|
+   |winner     = Pakistan Peoples Party
+   |loser      = Pakistan Muslim League (N)
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+=== 2026 ===
+General elections were held on 7 June 2026. [[Asad Shafiq (Pakistani politician)|Asad Shafiq]], an independent candidate, won the election with 7,763 votes.<ref>{{Citation |title=GBA-24 Form 49 (2026) |date=2026-06-07 |url=http://archive.org/details/gba-24-form-49-2026 |access-date=2026-06-20}}</ref> He later joined [[Istehkam-e-Pakistan Party]] (IPP).<ref name=Asad-join-IPP />
+{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-24 Ghanche-III}}
+{{Election box winning candidate with party link|party=Independent politician|candidate=[[Asad Shafiq (Pakistani politician)|Asad Shafiq]]|votes=7,763|percentage=50.51|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=[[Muhammad Ismail (Pakistani politician)|Muhammad Ismail]]|votes=5,311|percentage=34.56|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Sadaqat Hussain{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}}|votes=1,960|percentage=12.75|change=}}
+{{Election box candidate|party=Others|candidate=Others (three candidates)|votes=335|percentage=2.18|change=}}
+{{Election box valid no change|votes=15,369|percentage=98.52}}
+{{Election box rejected|votes=231|percentage=1.48|change=}}
+{{Election box turnout|votes=15,600|percentage=62.03|change=}}
+{{Election box majority|votes=2,452|percentage=15.95|change=}}
+{{Election box registered electors|reg. electors=25,148}}
+{{Election box gain with party link no swing|winner=Independent politician|loser=Pakistan People's Party}}
+{{Election box end}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

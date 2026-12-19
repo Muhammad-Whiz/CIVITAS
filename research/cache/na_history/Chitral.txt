@@ -1,0 +1,274 @@
+{{Short description|City in Khyber Pakhtunkhwa, Pakistan}}
+{{About|the town of Chitral|the former princely state|Chitral (princely state)|the district|Chitral District}}
+{{pp-sock|small=yes}}
+{{Use Pakistani English|date=September 2023}}
+{{Use dmy dates|date=September 2023}}
+{{Infobox settlement
+| name = Chitral
+| native_name = {{hlist||{{nq|چترال}}}}
+| native_name_lang = ur
+| other_name = 
+| nickname = Qāshqār
+| type = [[City]]
+| image = Chitral montage.jpg
+| alt = 
+| caption = <div style="background:#fee8ab;"> '''Clockwise from top:'''<br />{{hlist|View of Chitral Valley and [[Tirich Mir]]|Shahi Qilla|[[Shahi Mosque, Chitral|Shahi Mosque]]|[[Chitral Fort]]}}</div>
+| pushpin_map = Khyber Pakhtunkhwa#Pakistan
+| pushpin_label_position = bottom
+| coordinates = {{coord|35|50|46|N|71|47|09|E|display=inline,title}}
+| subdivision_type = Country
+| subdivision_name = {{flag|Pakistan}}
+| subdivision_type1 = [[Administrative units of Pakistan|Province]]
+| subdivision_name1 = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2 = [[Districts of Pakistan|District]]
+| subdivision_name2 = [[Lower Chitral District|Lower Chitral]]
+| leader_title = [[Mayor]] {{nobr|([[Lower Chitral District|Lower Chitral]])}}
+| leader_name = Shahzada Aman Ur Rehman<ref>{{cite news|url=https://www.thenews.com.pk/print/946691-lg-polls-pti-sweeps-elections-in-upper-lower-chitral|title=LG polls: PTI sweeps elections in upper & lower Chitral|date=2 April 2022|access-date=10 January 2023|work=The News International newspaper)}}</ref>
+| leader_party = [[Pakistan Tehreek-e-Insaf|PTI]]
+| leader_title1 = 
+| leader_name1 = 
+| leader_title2 = 
+| leader_name2 = 
+| leader_title3 = 
+| leader_name3 = 
+| leader_title4 = 
+| leader_name4 = 
+| established_title = Established
+| established_date = {{start date and age|1885}}
+| founder = British government
+| government_footnotes = <ref>{{cite web|url=https://www.lgkp.gov.pk/districts/district-chitral-upper-lower/|title=District Chitral (Upper & Lower)|access-date=18 January 2022|website=Department of Local Government, [[Government of Khyber Pakhtunkhwa]]|archive-url=https://web.archive.org/web/20220118183238/https://www.lgkp.gov.pk/districts/district-chitral-upper-lower/|archive-date=18 January 2022|url-status=dead}}</ref>
+| named_for = [[Field (agriculture)|Field]]
+| government_type = [[Municipal Corporation]]
+| governing_body = [[Local government in Pakistan#District|District Government]]
+| total_type = City
+| unit_pref = Metric
+| area_footnotes = 
+| area_rank = 
+| area_total_km2 = 
+| elevation_footnotes = <ref>{{cite journal|url=https://dergipark.org.tr/download/article-file/546617|title=Spatial variability pattern and mapping of selected soil properties in hilly areas of Hindukush range northern, Pakistan|first1=Munir|last1=Ahmada|first2=Dost|last2=Muhammadb|first3=Maria|last3=Mussaratb|first4=Muhammad|last4=Naseerc|first5=Muhammad A.|last5=Khand|first6=Abid A.|last6=Khanb|first7=Muhammad Izhar|last7=Shafi|via=dergipark.org.tr|page=355|doi=10.18393/ejss.466424|journal=Eurasian Journal of Soil Science|year=2018|volume=7|issue=4|access-date=29 August 2019|doi-access=free}}</ref>
+| elevation_m = 1494
+| population_total = 57,157
+| population_as_of = 2023
+| population_rank = 
+| population_density_km2 = auto
+| population_demonym = [[Chitrali people|Chitralis]]
+| population_footnotes = 
+| demographics_type1 = Languages
+| demographics1_title1 = Official
+| demographics1_info1 = {{hlist|[[Urdu]]|[[English language|English]]}}
+| demographics1_title2 = Regional
+| demographics1_info2 = [[Khowar]] (Chitrali)<ref name="iranicaonline">{{cite web|url=https://iranicaonline.org/articles/indo-iranian-frontier-languages-and-the-influence-of-persian|title=Indo-Iranian Frontier Languages|publisher=Encyclopaedia Iranica|date=15 November 2006|access-date=6 November 2015}}</ref>
+| time_zone1 = [[Pakistan Standard Time]]
+| utc_offset1 = +5:00
+| postal_code_type = [[Zip Code]]
+| postal_code = 17200<ref>[https://www.postalcodezone.com/chitral-postal-code-17200-nwfp-peshawar-pakistan Postal code]</ref><ref>{{cite web | url=https://www.loresult.com/postal-code/chitral-gpo/ | title=List of Postal Codes of GPOs of Chitral Pakistan Post 2023 | work=Lo Result | access-date=5 November 2024 | archive-url=https://web.archive.org/web/20230319102256/https://www.loresult.com/postal-code/chitral-gpo/ | archive-date=19 March 2023 | url-status=dead }}</ref>
+| area_code = 0943
+| registration_plate = CL
+| website = {{URL|https://lowerchitral.kp.gov.pk/}}
+| footnotes = 
+}}
+'''Chitral''' ([[Urdu]]: چترال, {{langx|khw|{{Nastaliq|ݯھیترار}}|lit=field|translit=ćhitrār}}) is a city situated on the [[Kunar River|Chitral River]] in the northern part of [[Khyber Pakhtunkhwa]] province, [[Pakistan]]. It serves as the capital of the [[Lower Chitral District]], and was previously the capital of [[Chitral District]], and before that, the capital of [[Chitral (princely state)|Chitral state]], which was dissolved and made an administrative unit of [[West Pakistan]] between 1969 and 1972.
+
+== History ==
+{{see also|Chitral (princely state)}}
+
+=== Ancient period ===
+A definitive record of the earliest settlers of the region does not exist. The existence of the [[Gandhara grave culture|Gandharan Grave Culture]] in Chitral,<ref>{{Cite journal|url=https://go.gale.com/ps/i.do?p=AONE&sw=w&issn=0003598X&v=2.1&it=r&id=GALE%7CA92286550&sid=googleScholar&linkaccess=abs|title=New exploration in the Chitral Valley, Pakistan: an extension of the Gandharan Grave culture|first1=Ihsan|last1=Ali|first2=Cathy|last2=Batt|first3=Robin|last3=Coningham|first4=Ruth|last4=Young|date=1 September 2002|journal=Antiquity|volume=76|issue=293|pages=647–654|doi=10.1017/S0003598X00091055 |s2cid=53462554 |accessdate=11 March 2023|via=go.gale.com}}</ref> attested in various grave sites scattered over its valleys provides an insight into its early inhabitants following the [[Indo-Aryan migrations]], after the decline of [[Indus Valley Civilisation]].<ref>{{Cite book|url=https://books.google.com/books?id=7xv-CwAAQBAJ&q=Gandhara+Grave+Culture+chitral&pg=PA291|title=A Companion to South Asia in the Past|last1=Schug|first1=Gwen Robbins|last2=Walimbe|first2=Subhash R.|date=13 April 2016|publisher=John Wiley & Sons|isbn=978-1-119-05547-1|language=en}}</ref> The Gankorineotek cemetery in [[Singoor]] is home to several ancient burial sites, dating back to the [[Vedic period]].<ref>{{cite web |last1=Hemphill |first1=Brian E. |last2=Zahir |first2=Muhammad |last3=Ali |first3=Ihsan |date=29 December 2017 |title=Skeletal Analysis of Gandharan Graves at Shah Mirandeh, Singoor, Chitral |url=https://www.prdb.pk/article/skeletal-analysis-of-gandharan-graves-at-shah-mirandeh-sing-7912}}</ref><ref>{{Cite web |date=15 October 2021 |title=Scientists say discovery of 3,000-year-old burial site key to tracing origins of Pakistan's Chitral |url=https://arab.news/5w9g3 |accessdate=3 December 2022 |website=Arab News PK}}</ref> In the 2nd century CE, the Chitral Valley was a part of the [[Kushan Empire]] under [[Kanishka]]. Under the Kushans, many Buddhist monuments were built around the area, mainly Buddhist stupas and monasteries. The Kushans also patronised Buddhist art; some of the finest examples of the image of Buddha were produced in the region under the Kushan rule.<ref>{{Cite book|title=Gurdon's Report on Chitral|publisher=Gurdon|year=1903}}</ref>[[file:Singoor.png|thumb|right|Gankoreneotek Grave in [[Singoor]].]]
+
+=== Dynastic period ===
+[[File:Shahi Mosque, Chitral.jpg|thumb|right|[[Shahi Mosque, Chitral|Shahi Mosque]], Chitral ]]
+Raís dynasty began to rule over Chitral in 1320, which came to an end in the 15th century. From 1571 onwards Chitral was the capital of the kingdom of Chitral under the rule of the [[Katoor dynasty|Katūr dynasty]].<ref>{{cite web|title=Chitral, a Study in Statecraft|url=http://www.iucn.pk/publications/Chitral-A%20Study%20in%20Statecraft.pdf|publisher=IUCN|access-date=5 October 2016|archive-url=https://web.archive.org/web/20210207220324/http://www.iucn.pk/publications/Chitral-A%20Study%20in%20Statecraft.pdf|archive-date=7 February 2021|url-status=dead}}</ref> The British garrison faced a month-long siege at [[Chitral Fort]] by the Chitralis in 1895 during the [[Chitral Expedition]]. The garrison was relieved after six weeks, and the British installed the young [[Shuja ul-Mulk]] as ''mehtar'' (ruler). He ruled for the next 41 years.<ref>{{Cite EB1911|wstitle=Chitral|volume=6|pages=251–252|first=Thomas Hungerford|last=Holdich|author-link=Thomas Holdich}}</ref>
+
+=== Post-independence period ===
+In 1947, following the partition of the British India, the princely states were given the choice to either remain independent or accede to one of the two new dominions. Initially, Chitral chose to remain an independent monarchy. Later, the ''mehtar'' of Chitral, acceded to Pakistan and thus Chitral became one of the [[princely states of Pakistan]]. Between 1969 to 1972, it was fully integrated into Pakistan as the administrative district of Chitral.<ref name="OsellaSoares2010">{{cite book|last1=Osella|first1=Filippo|last2=Soares|first2=Benjamin|title=Islam, Politics, Anthropology|url=https://books.google.com/books?id=k0_QuKXhOuQC&pg=PA58|year=2010|publisher=John Wiley & Sons|isbn=978-1-4443-2441-9|page=58}}</ref>
+
+==== Role in the First Kashmir War ====
+Chitral played an instrumental role in the 1947–1948 [[Indo-Pakistani War of 1947–1948|first Kashmir war]]. Immediately after acceding to Pakistan, the ''mehtar'' [[Muzaffar ul-Mulk]] proclaimed [[Jihad|''jihad'']] to liberate [[Kashmir]] from the [[Dogras]]. At this point, the [[Gilgit Scouts]] were forced to retreat and the Dogra forces had made gains in the [[Burzil Pass]]. Under these circumstances, the [[Chitral Scouts]] relieved the Gilgit Scouts in Domel and Kamri sectors whilst the [[Chitral Bodyguard]] force went towards [[Skardu]]. The Chitral Bodyguard under the leadership of Chitrali prince [[Mata ul-Mulk]] led a prolonged [[siege of Skardu]], which saw the surrender of the Dogras and [[Baltistan]] becoming part of [[Northern Areas]].<ref>{{Cite web|url=https://archive.org/stream/ChitralBookMarch2014/Chitral%20Book%20march%202014_djvu.txt |title=Full text of "An Illustrated History of Chitral Scouts 1900-2015"|website=archive.org|access-date=2 February 2020}}</ref>
+
+== Geography and climate ==
+[[File:City of Chitral.jpg|thumb|right|Chitral city]]
+The city has an average elevation of {{convert|1500|m|ft|0|abbr=on}}.
+
+In contrast to more southerly valleys of Khyber Pakhtunkhwa, Chitral has a dry [[Mediterranean climate]] ([[Köppen climate classification|Köppen]] ''Csa'') with almost no rainfall during the very hot summers. Precipitation occurs mainly from spring thunderstorms brought about by western frontal systems. In the winter the nighttime temperature occasionally drops to −10&nbsp;°C.  Winter snowfall in the town can be quite heavy with an accumulation of up to 60&nbsp;cm being quite common, at higher elevations snowfall can reach as high as {{convert|20|m|ft|-1}}.{{Citation needed|date=January 2013}}
+
+{{Weather box
+|location = Chitral, Khyber Pakhtunkhwa
+|width = auto
+|single line = Y
+|metric first = Y
+|Jan record high C = 16.9
+|Feb record high C = 21.0
+|Mar record high C = 28.0
+|Apr record high C = 34.3
+|May record high C = 38.3
+|Jun record high C = 42.5
+|Jul record high C = 44.4
+|Aug record high C = 42.2
+|Sep record high C = 39.8
+|Oct record high C = 34.4
+|Nov record high C = 27.0
+|Dec record high C = 20.7
+|Jan high C = 8.8
+|Feb high C = 9.9
+|Mar high C = 15.1
+|Apr high C = 22.5
+|May high C = 28.2
+|Jun high C = 34.4
+|Jul high C = 35.9
+|Aug high C = 34.4
+|Sep high C = 31.1
+|Oct high C = 25.1
+|Nov high C = 18.7
+|Dec high C = 11.6
+|year high C = 23.0
+|Jan mean C = 4.1
+|Feb mean C = 5.3
+|Mar mean C = 9.6
+|Apr mean C = 15.5
+|May mean C = 20.3
+|Jun mean C = 26.1
+|Jul mean C = 28.0
+|Aug mean C = 26.5
+|Sep mean C = 22.1
+|Oct mean C = 16.2
+|Nov mean C = 10.8
+|Dec mean C = 5.9
+|year mean C = 15.9
+|Jan low C = −0.6
+|Feb low C = 0.6
+|Mar low C = 4.2
+|Apr low C = 8.5
+|May low C = 12.5
+|Jun low C = 17.8
+|Jul low C = 20.2
+|Aug low C = 18.7
+|Sep low C = 13.1
+|Oct low C = 7.2
+|Nov low C = 2.9
+|Dec low C = 0.2
+|year low C = 8.8
+|Jan record low C = -11.0
+|Feb record low C = -11.0
+|Mar record low C = -3.7
+|Apr record low C = 0.0
+|May record low C = 4.4
+|Jun record low C = 8.9
+|Jul record low C = 11.1
+|Aug record low C = 10.6
+|Sep record low C = 5.6
+|Oct record low C = 1.1
+|Nov record low C = -3.0
+|Dec record low C = -12.2
+|precipitation colour=green
+|Jan precipitation mm = 38.4
+|Feb precipitation mm = 63.8
+|Mar precipitation mm = 97.3
+|Apr precipitation mm = 71.7
+|May precipitation mm = 43.9
+|Jun precipitation mm = 5.1
+|Jul precipitation mm = 4.9
+|Aug precipitation mm = 8.0
+|Sep precipitation mm = 7.3
+|Oct precipitation mm = 15.6
+|Nov precipitation mm = 20.4
+|Dec precipitation mm = 38.5
+|Jan sun = 134.0
+|Feb sun = 133.7
+|Mar sun = 150.4
+|Apr sun = 188.6
+|May sun = 247.0
+|Jun sun = 286.3
+|Jul sun = 285.4
+|Aug sun = 258.6
+|Sep sun = 231.0
+|Oct sun = 214.0
+|Nov sun = 182.5
+|Dec sun = 130.7
+|source 1 =NOAA (1971-1990)<ref name= NOAA>{{Cite FTP |url = ftp://dossier.ogp.noaa.gov/GCOS/WMO-Normals/RA-II/PK/41506.TXT
+  |server = [[National Oceanic and Atmospheric Administration]]
+  |url-status = dead
+  |title = Chitral Climate Normals 1971-1990
+  |accessdate = 16 January 2013}}</ref>
+|date=November 2011
+}}
+
+== Demographics ==
+
+{{Historical populations
+|align = right
+|percentages = pagr
+|graph-pos = bottom
+|1972|13,376
+|1998|30,622
+|2017|49,794
+|2023|57,157
+|footnote = Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}
+</ref><ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://repository.lahoreschool.edu.pk/xmlui/bitstream/handle/123456789/13673/Administrative%20Units.pdf |publisher = Lahore School}}</ref>}}
+As of the [[2023 Pakistani census|2023 census]], Chitral has a population of 57,157.<ref>{{Cite web |title=URBAN LOCALITIES BY POPULATION SIZE AND THEIR POPULATION BY SEX, ANNUAL GROWTH RATE AND HOUSEHOLD SIZE : CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_2_kp_districts.pdf}}</ref>
+
+According to the 1981 census, [[Khowar language|Khowar]] is the main language and is spoken by 98% of the population. [[Kalasha-mun|Kalasha]] is also spoken by a small population.<ref>{{cite web|url=http://www.kpktribune.com/index.php/en/population-demography/405-khyber-pakhtunkhwa/kp-divisions|title=Population Demography|website=Kpktribune.com|access-date=18 November 2017|archive-url=https://web.archive.org/web/20171228024229/http://kpktribune.com/index.php/en/population-demography/405-khyber-pakhtunkhwa/kp-divisions|archive-date=28 December 2017|url-status=usurped}}</ref> [[Urdu]] is the official language of the city.<ref name="iranicaonline"/>
+
+{| class="wikitable sortable"
+|+''Religion in the town of Chitral''
+!Religion
+!Population (1901)<ref>{{cite web |date=24 October 2023 |title=Census of India 1901. [Vol. 17A]. Imperial tables, I-VIII, X-XV, XVII and XVIII for the Punjab, with the native states under the political control of the Punjab Government, and for the North-west Frontier Province. |url=https://www.jstor.org/stable/pdf/saoa.crl.25363739.pdf |jstor=saoa.crl.25363739}}</ref>
+!Percentage (1901)
+|-
+|[[Islam]] [[File:Star_and_Crescent.svg|15x15px]]
+|3,452
+|{{Percentage|3452|8128|2}}
+|-
+|[[Hinduism]] [[File:Om.svg|16x16px]]
+|2,709
+|{{Percentage|2709|8128|2}}
+|-
+|[[Sikhism]] [[File:Khanda.svg|19x19px]]
+|1,826
+|{{Percentage|1,826|8128|2}}
+|-
+!Total
+|'''8,128'''
+|'''{{Percentage|8128|8128|2}}'''
+|}
+
+==Educational institutions==
+* [[University of Chitral]]
+
+== Notable people ==
+{{Main|List of Chitrali people}}
+
+== See also ==
+* [[Chitral Tehsil]]
+
+== References ==
+{{notelist}}
+{{Reflist}}
+
+== Bibliography ==
+* {{cite book|url=http://www.ethnologue.com/show_work.asp?id=32850|last=Decker|first=D. Kendall|year=1992|title=Languages of Chitral|publisher=Ishi Press International |isbn=4871875202}}
+* {{cite book|author-link=Algernon Durand |first=Algernon |last=Durand |year=1899|url=http://www.tertullian.org/rpearse/scanned/durand.htm|title=The Making of a frontier}}
+* {{cite book|author=Leitner, G. W.|year=1893|title=Dardistan in 1866, 1886 and 1893: Being An Account of the History, Religions, Customs, Legends, Fables and Songs of Gilgit, Chilas, Kandia (Gabrial) Yasin, Chitral, Hunza, Nagyr and other parts of the Hindukush, as also a supplement to the second edition of The Hunza and Nagyr Handbook. And An Epitome of Part III of the author's The Languages and Races of Dardistan|edition=First reprint|publisher= Manjusri Publishing House|location= New Delhi|isbn=4871877787}}
+
+== Further reading ==
+* {{cite encyclopedia | title = CHITRAL | last1 = Allan | first1 = Nigel J. R. | last2 = Buddruss | first2 = Georg | url = https://www.iranicaonline.org/articles/chitral-citral-river-valley-in-the-upper-indus-system | encyclopedia = Encyclopaedia Iranica, Vol. V, Fasc. 5 | pages = 487–494 | year = 1991 }}
+
+== External links ==
+{{Wikivoyage|Chitral}}
+{{Commons category|Chitral (city)}}
+* {{Official website|http://www.chitral.gov.pk/}}
+* [https://web.archive.org/web/20110225010611/http://khyberpakhtunkhwa.gov.pk/ Government of Khyber-Pakhtunkhwa]
+* [https://web.archive.org/web/20131113155012/http://www.pakp.gov.pk/index.php/members/bydistrict/en/19/90 Khyber-Pakhtunkhwa Government website section on Lower Dir]
+* [https://web.archive.org/web/20120702153921/http://complex.pakresponse.info/LinkClick.aspx?fileticket=IYXTHUT6_Cs%3D&tabid=65&mid=436 United Nations]
+
+{{Lower-Chitral-Union-Councils}}
+{{Authority control}}
+
+[[Category:Chitral| ]]
+[[Category:Lower Chitral District]]
+[[Category:Tehsils of Lower Chitral District]]
+[[Category:Union councils of Khyber Pakhtunkhwa]]
+[[Category:Populated places in Lower Chitral District]]
+[[Category:Union councils of Lower Chitral District]]
+[[Category:Hill stations in Pakistan]]
+[[Category:Populated places along the Silk Road]]
+[[Category:Hindu Kush]]

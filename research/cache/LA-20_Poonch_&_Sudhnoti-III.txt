@@ -1,0 +1,49 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| name = LA-20 Poonch & Sudhnoti-III
+| type = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| map1 = 
+| map2 = 
+| map3 = 
+| image = LA-20 Poonch & Sudhnoti-III.svg
+| district = [[Poonch District, Pakistan|Poonch District]]
+| region_label = Province
+| electorate = 64,099
+| year = 
+| abolished = 
+| elects_howmany = 
+| party = [[Pakistan People's Party]]
+| member = [[Muhammad Yaqoob Khan (politician)|Sardar Muhammad Yaqoob Khan]]
+| previous = LA-19 Poonch & Sudhnoti-III
+| next = 
+}}
+
+'''LA-20 Poonch & Sudhnoti-III''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Muhammad Yaqoob Khan (politician)|Sardar Muhammad Yaqoob Khan]] of the [[Pakistan People's Party]] (PPP).<ref>{{Cite web |title=Sardar Muhammad Yaqoob Khan |url=https://ajkassembly.gok.pk/members-page/?id=76 |access-date=2023-04-27 |website=AJK Legislative Assembly |language=en-US}}</ref> It covers half of the area of [[Rawalakot|Rawalakot Tehsil]] in [[Poonch District, Pakistan|Poonch District]].<ref>{{Cite web |title=DELIMITATION COMMISSION AZAD JAMMU AND KASHMIR |url=https://ec.ajk.gov.pk/wp-content/uploads/2022/09/Delimitation-of-Constituencies-Final-Notification-2020.pdf |access-date=27 April 2023 |website=Election Commission of Azad Jammu and Kashmir}}</ref>
+
+== Election 2021 ==
+General election were held on 25 July 2021 <ref>{{Cite web |title=LA-20 Results - AJK 2021 Results - Candidates, Party Position - geo.tv |url=https://www.geo.tv/election/ajk/LA-20 |access-date=2023-04-27 |website=www.geo.tv |language=en}}</ref>{{Election box begin|title=[[Azad Kashmir Election 2021|General election 2021]]: LA-20 Poonch & Sudhnoti-III}}
+{{Election box winning candidate with party link|party=Pakistan Peoples Party|candidate=[[Muhammad Yaqoob Khan (politician)|Sardar Muhammad Yaqoob Khan]]|votes=11,925|percentage=32.98|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Abdul Rasheed Khan|votes=4,883|percentage=13.50|change=}}
+{{Election box candidate|party=Tehreek e Jawanan e Pakistan|candidate=Irfan Ashraf|votes=4,860|percentage=13.44|change=|colour=#023020}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Khattab Azam Khan|votes=4,191|percentage=11.59|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Zahid Rafiq Khan|votes=3,214|percentage=8.89|change=}}
+{{Election box candidate with party link|party=Jammu Kashmir Peoples Party|candidate=Sardar Javid Hussain|votes=2,999|percentage=8.29|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Liaqat Hayat|votes=1,161|percentage=3.21|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Shafat Hussain|votes=1,036|percentage=2.86|change=}}
+{{Election box candidate|party=Others|candidate=Others (nine candidates)|votes=1,893|percentage=5.23|change=}}
+{{Election box turnout|votes=36,162|percentage=56.42|change=}}{{Election box majority|votes=7,042|percentage=19.47|change=}}{{Election box registered electors|reg. electors=64,099}}{{Election box new seat win|winner=Pakistan People's Party}}
+{{Election box end}}
+
+== References ==
+<references />
+
+{{Constituencies of AJK Legislative Assembly}}
+
+[[Category:Poonch District, Pakistan]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+
+{{Pakistan-gov-stub}}

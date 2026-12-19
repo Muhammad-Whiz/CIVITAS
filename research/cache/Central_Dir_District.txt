@@ -1,0 +1,127 @@
+{{Infobox settlement
+| name                    = Central Dir District
+| native_name             = {{lang|ur|{{nq|ضلع دیر وسطی}}}}<br>{{lang|ps|{{script/Arabic|منځني دير ولسوالۍ}}}}
+| native_name_lang        = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = 
+| image_size              = 
+| caption                 = Central Dir District 1st Map
+| image_flag              = 
+| flag_size               = 
+| image_seal              = 
+| seal_size               = 
+| image_shield            = 
+| shield_size             = 
+| nickname                = 
+| motto                   = 
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = Province
+| subdivision_name1       = [[Khyber Pakhtunkhwa]]
+| established_title       = Established
+| established_date        = January, 23 2023
+| founder                 = [[Government of Khyber Pakhtunkhwa|K.P.K Government]]
+| seat_type               = Headquarters
+| seat                    = [[Wari, Central Dir|Wari City]] (Permanent)
+| government_footnotes    = 
+| leader_party            = 
+| leader_title            = Deputy Commissioner
+| leader_name             = 
+| leader_title1           = District Police Officer
+| leader_name1            = 
+| unit_pref               = Metric
+| area_total_km2          = 1,483
+| population_total        = 595,227
+| population_as_of        = 2017
+| population_density_km2  = auto
+| demographics_type1      = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1    = Literacy rate
+| time_zone1              = [[Pakistan Standard Time|PKT]]
+| utc_offset1             = +5
+| area_code_type          = Calling code
+| area_code               = 0945
+| iso_code                = 
+| website                 = 
+| demographics1_info1     = {{ bulleted list| '''Total:'''<br />48.26% | '''Male:'''<br />63.50% | '''Female:'''<br />33.58% }}
+| subdivision_type2       = Division
+| subdivision_name2       = [[Malakand Division]]
+}}
+'''Central Dir District''' is a [[Districts of Pakistan|district]] in the [[Malakand Division]] of [[Khyber Pakhtunkhwa]] province, [[Pakistan]]. It was created as a separate district on 23 January 2022 by the [[Government of Khyber Pakhtunkhwa]] from the [[Upper Dir District|Upper Dir district]].
+
+Larjum and Wari are old tehsils, while Akhagram Karo, Nehag Dara and Sahib Abad were created along with the new district.
+
+== Administrative divisions ==
+The district consists of five [[tehsil]]s:<ref>{{cite web |title=وسطی دیرکو الگ ضلع بنانےکا اعلامیہ جاری |url=https://www.dailyaaj.com.pk/news/70145}}</ref><ref>{{cite web |date=19 January 2023 |title=خیبرپختونخوا میں ایک اور ضلع تشکیل |url=https://www.city42.tv/19-Jan-2023/99703}}</ref>
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Lar Jam Tehsil]]
+|1,039
+|119,396
+|114.91
+|52.59%
+|...
+|-
+|[[Wari Tehsil]]
+|508
+|369,147
+|726.67
+|48.56%
+|...
+|-
+|[[Akhagram|Akhagram Karo]]
+|...
+|...
+|...
+|...
+|...
+|-
+|[[Nehag|Nehag Dara]]
+|...
+|...
+|...
+|...
+|...
+|-
+|[[Sahib Abad Tehsil|Sahib Abad]]
+|...
+|...
+|...
+|...
+|...
+|}
+
+== See also ==
+
+* [[List of tehsils of Khyber Pakhtunkhwa by literacy rate]]
+* [[List of tehsils in Pakistan|Tehsils in Pakistan]]
+** [[List of tehsils of Khyber Pakhtunkhwa|Tehsils of Khyber Pakhtunkhwa]]
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+
+== References ==
+{{reflist}}
+{{Districts of Khyber Pakhtunkhwa}}
+
+{{coord missing|Pakistan}}
+
+[[Category:Central Dir District]]
+[[Category:Districts of Khyber Pakhtunkhwa]]
+
+
+{{Malakand-geo-stub}}

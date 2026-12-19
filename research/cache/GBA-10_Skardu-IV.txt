@@ -1,0 +1,157 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-10 Skardu-IV
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Raja Nasir Ali Khan Maqpoon]]
+| image = File:GBA-10 Skardu-IV Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Skardu District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 21,806
+| previous = 
+| next = 
+}}
+
+'''GBA-10 Skardu-IV''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by [[Raja Nasir Ali Khan Maqpoon|Raja Nasir Ali Khan]] of [[Pakistan People's Party]].
+
+==Members==
+{| class="wikitable"
+! colspan="2" |Election
+!Member
+!Party
+!Votes received
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2009 Gilgit-Baltistan Assembly election|2009]]
+|Wazir Hussain
+|[[Pakistan Peoples Party]]
+|3,578 votes
+|-
+! style="background:#880000;" |
+|[[2015 Gilgit-Baltistan Assembly election|2015]]
+|Capt. (r) Sikandar
+|[[Islami Tehreek Pakistan]]
+|5,039 votes
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Raja Nasir Ali Khan Maqpoon|Raja Nasir Ali Khan]]
+|[[Pakistan Tehreek-e-Insaf]]{{Efn|Maqpoon was elected as an independent, but later joined PTI.<ref name=Nasir-join-PTI>{{Cite web |last=Nagri |first=Jamil |date=2020-11-20 |title=Bilawal hits out at govt as five GB independents join PTI |url=https://www.dawn.com/news/1591360 |access-date=2026-06-17 |website=Dawn |language=en}}</ref>}}
+|5,124 votes
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Raja Nasir Ali Khan Maqpoon|Raja Nasir Ali Khan]]
+|[[Pakistan Peoples Party]]
+|6,773 votes
+|}
+
+==Election results==
+===2009===
+Wazir Hussain of [[Pakistan Peoples Party|PPP]] became member of assembly by getting 3,578 votes.<ref>{{Cite web|title = Gilgit Baltistan Election Results 2009|url = https://sadani.wordpress.com/2009/11/13/gilgit-baltistan-election-results-2009/|website = Welcome To Adeel Danish's Weblog|access-date = 2016-02-17}}</ref>
+
+===2015===
+Captain Sikandar of [[Islami Tehreek Pakistan]] won this seat by getting 4,949 votes.<ref>{{Cite web|title = Result GBLA 10 – SKARDU 4|url = http://www.gbvotes.pk/english/result-gbla-10-skardu-4/#|website = GBVotes|access-date = 2016-02-17|language = en-US}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Skardu-IV}}
+{{Election box candidate no change|
+   |party      = [[Tehreek-Jaafria Pakistan|ITP]]
+   |candidate  = Capt. (r)  Sikander
+   |votes      = 4,949
+   |percentage = 32.44
+ }}
+{{Election box candidate no change|
+   |party      = [[Majlis-e-Wahdat-e-Muslimeen|MWM]]
+   |candidate  = [[Raja Nasir Ali Khan Maqpoon]]
+   |votes      = 4,933
+   |percentage = 32.34
+}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPP]]
+   |candidate  = Wazir Hassan
+   |votes      = 3,057
+   |percentage = 20.04
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Ghulam Abbas
+   |votes      = 1,522
+   |percentage = 9.98
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Manzoor Hussain
+   |votes      = 383
+   |percentage = 2.51
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Jalil Haider
+   |votes      = 148
+   |percentage = 0.97
+ }}
+{{Election box candidate no change|
+   |party      = [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Ali Hassan
+   |votes      = 134
+   |percentage = 0.88
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Najaf Ali
+   |votes      = 118
+   |percentage = 0.77
+ }}
+{{Election box candidate no change|
+   |party      = [[All Pakistan Muslim League|APML]]
+   |candidate  = Syed Abbas Almosvi
+   |votes      = 10
+   |percentage = 0.07
+ }}
+{{Election box turnout||votes=15254|percentage=69.95|change=}}
+{{Election box gain with party link|
+   |winner     = Tehreek-Jaafria Pakistan
+   |loser      = [[Pakistan Peoples Party|PPP]]
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. [[Raja Nasir Ali Khan Maqpoon]], and independent candidate, won the election with 4,811 votes.<ref>{{Cite web |title=Gilgit-Baltistan Legislative Assembly Election 2020 Results- dunyanews.tv |url=https://dunyanews.tv/gbla2020/ |access-date=2026-06-17 |website=Dunya News |language=en}}</ref> He later joined [[Pakistan Tehreek-e-Insaf]] (PTI).<ref name=Nasir-join-PTI />
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. Raja Nasir Ali Khan Maqpoon, a candidate of [[Pakistan People's Party]] (PPP), won the election with votes.<ref>{{Citation |title=GBA-10 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-10-form-49-2026 |access-date=2026-06-17}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-2 Giglit-II}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Raja Nasir Ali Khan Maqpoon]]|votes=6,773|percentage=29.87|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Muhammad Khan Wazir|votes=5,098|percentage=22.48|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Wazir Hassan|votes=4,529|percentage=19.97|change=}}
+{{Election box candidate with party link|party=Majlis Wahdat-e-Muslimeen|candidate=Mushtaq Hussain|votes=3,260|percentage=14.38|change=}}
+{{Election box candidate with party link|party=Islami Tehreek Pakistan|candidate=Wazir Ijaz Hussain|votes=1,149|percentage=5.07|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Sharif|votes=815|percentage=3.59|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Wajahat Ali|votes=514|percentage=2.27|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Wazir Muhammad Kazim|votes=320|percentage=1.41|change=}}
+{{Election box candidate|party=Others|candidate=Others (five candidates)|votes=209|percentage=0.92|change=}}
+{{Election box valid no change|votes=22,676|percentage=96.57}}
+{{Election box rejected|votes=806|percentage=3.43|change=}}
+{{Election box turnout|votes=23,482|percentage=67.23|change=}}
+{{Election box majority|votes=1,675|percentage=7.39|change=}}
+{{Election box registered electors|reg. electors=34,927}}
+{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Independent politician}}
+{{Election box end}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

@@ -1,0 +1,131 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-18 Diamer-IV
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Malik Kifayatur Rehman]]
+| image = File:GBA-18 Diamer-IV Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Diamer District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 25,622
+| previous = 
+| next = 
+}}
+
+'''GBLA-18 Diamer-IV''' is a constituency of [[Gilgit Baltistan Assembly]] of the [[Darel District]] which is currently represented by [[Malik Kifayatur Rehman]] of [[Pakistan Muslim League (N)]].
+
+==Members==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+!Votes received
+|-
+|style="background-color:  {{party color|Jamiat Ulema-e-Islam (F)}}" |
+|| [[2009 Gilgit Baltistan Assembly election|2009]] || [[Gulbar Khan]]|| [[Jamiat Ulema-e-Islam (F)]]
+|2,741 votes
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2015 Gilgit Baltistan Assembly election|2015]] || Muhammad Wakeel || [[Pakistan Muslim League (N)]]
+|3,527 votes
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| 2016 || Imran Wakeel || [[Pakistan Muslim League (N)]]
+|3,914 votes
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Gulbar Khan]]
+|[[Pakistan Tehreek-e-Insaf]]
+|4,401 votes
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Malik Kifayatur Rehman]]
+|[[Pakistan Muslim League (N)]]
+|6,081 votes
+|}
+
+==Election results==
+===2009===
+[[Gulbar Khan]] of [[JUI-F]] became member of assembly in [[2009 Gilgit Baltistan Assembly election|2009]] elections.<ref>{{Cite web|title = Former Members of Gilgit Baltistan Ex Assembly|url = https://pakinformation.com/gilgit-baltistan/first-assembly-2009-2014.html|website = pakinformation.com|access-date = 2016-02-19}}</ref>
+
+===2015===
+Muhammad Wakeel of [[Pakistan Muslim League (N)]] (PML(N)) won this seat by getting 3,622 votes.<ref>{{Cite web|title = ELECTION COMMISSION GB|url = http://ecgb.gov.pk/GBLA-18.htm|website = ecgb.gov.pk|access-date = 2016-02-19|archive-url = https://web.archive.org/web/20160302025226/http://ecgb.gov.pk/GBLA-18.htm|archive-date = 2016-03-02|url-status = dead}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Diamir-IV}}
+{{Election box candidate no change| 
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Muhammad Wakeel
+   |votes      = 3,761
+   |percentage = 52.04
+ }}
+{{Election box candidate no change|
+   |party      = [[Jamiat Ulema-e-Islam (F)|JUI F]]
+   |candidate  = [[Gulbar Khan]]
+   |votes      = 2,438
+   |percentage = 33.74
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPP]]
+   |candidate  = Shakrat Khan
+   |votes      = 828
+   |percentage = 11.46
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Dilbar Khan
+   |votes      = 88
+   |percentage = 1.22
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independents & Others]]
+   |candidate  = 
+   |votes      = 112
+   |percentage = 1.55
+ }}
+{{Election box turnout||votes=7,227|percentage=46.03|change=}}
+{{Election box gain with party link|
+   |winner     = Pakistan Muslim League (N)
+   |loser      = Jamiat Ulema-e-Islam (F)
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+===2016===
+In May 2016 Muhammad Wakeel died of cardiac arrest.<ref>{{Cite web|url=https://www.dawn.com/news/1255885|title=Gilgit-Baltistan minister dies of cardiac arrest|date=2016-05-03|website=DAWN.COM|language=en|access-date=2019-07-21}}</ref> Imran Wakeel, a candidate of PML(N), was elected on 12 July 2016 By-polls by securing 3,917 votes.<ref>{{Cite web|url=https://dunyanews.tv/en/Pakistan/344849-GilgitBaltistan-PMLN-wins-GBLA18-byelection|title=Gilgit-Baltistan: PML-N wins GBLA-18 by-election - Pakistan - Dunya News|website=dunyanews.tv|access-date=2019-07-21}}</ref>
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. [[Gulbar Khan]], a candidate of [[Pakistan Tehreek-e-Insaf]] (PTI), won the election with 4,059 votes.<ref>{{Cite web |title=Gilgit-Baltistan Legislative Assembly Election 2020 Results- dunyanews.tv |url=https://dunyanews.tv/gbla2020/ |access-date=2026-06-18 |website=Dunya News |language=en}}</ref>
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Malik Kifayatur Rehman]], a candidate of PML(N), was elected with 6,081 votes.<ref>{{Citation |title=GBA-18 Form 49 (2026) |date=2026-06-17 |url=http://archive.org/details/gba-18-form-49-2026 |access-date=2026-06-18}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-18 Diamer-IV}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Malik Kifayatur Rehman]]|votes=6,081|percentage=48.25|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=[[Gulbar Khan]]|votes=5,447|percentage=43.22|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Abdur Rasheed|votes=581|percentage=4.61|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Muhammad Ayub{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}}|votes=424|percentage=3.36|change=}}
+{{Election box candidate|party=Others|candidate=Others (six candidates)|votes=70|percentage=0.56|change=}}
+{{Election box valid no change|votes=12,603|percentage=99.41}}
+{{Election box rejected|votes=75|percentage=0.59|change=}}
+{{Election box turnout|votes=12,678|percentage=46.32|change=}}
+{{Election box majority|votes=634|percentage=5.03|change=}}
+{{Election box registered electors|reg. electors=27,368}}
+{{Election box gain with party link no swing|winner=Pakistan Muslim League (N)|loser=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

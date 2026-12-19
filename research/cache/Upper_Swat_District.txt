@@ -1,0 +1,155 @@
+{{Short description|Pakistani administrative area}}
+{{Use Pakistani English|date = October 2025}}
+{{Use dmy dates|date=October 2025}}{{Infobox settlement
+| name = Upper Swat District
+| official_name = 
+| native_name = {{lang|ur|{{nq|ضلع بالائی سوات}}}}<br>{{lang|ps|{{script/Arabic|بر سوات اولسوالۍ}}}}
+| native_name_lang = 
+| type = [[List of districts in Khyber Pakhtunkhwa|District]]
+| image = {{Photomontage
+|size = 280
+|photo1a = River Swat Pakistan 3.jpg
+|photo2a = Clouds floating upwards.jpg
+}}
+| caption = '''Top''': [[Swat River]]<br/>'''Bottom''': [[Gabin Jabba]]
+| nickname = 
+| image_map = 
+| map_caption = 
+| coordinates = {{coord|35|12|N|72|29|E|type:adm2nd_region:PK_dim:200000|display=inline,title}}
+| subdivision_type = Country
+| subdivision_name = {{flag|Pakistan}}
+| subdivision_type1 = [[Administrative units of Pakistan|Province]]
+| subdivision_name1 = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2 = [[Divisions of Pakistan|Division]]
+| subdivision_name2 = [[Malakand Division|Malakand]]
+| established_title = Established
+| established_date = 20 December 2025
+| seat_type = [[Capital city|Capital]]
+| seat = [[Matta, Swat]]
+| parts_type = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| parts_style = para
+| parts = 3
+| government_type = District Administration
+| leader_party = 
+| leader_title = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name = 
+| leader_title1 = 
+| leader_name1 = 
+| total_type = Total
+| unit_pref = Metric
+| area_total_km2 = 3975
+| population_total = 1130354
+| population_as_of = 
+| population_footnotes = 
+| population_density_km2 = auto
+| population_urban = 
+| population_rural = 
+| demographics_type1 = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1 = Literacy rate
+| time_zone1 = [[Pakistan Standard Time|PKT]]
+| utc_offset1 = +5
+| area_code = 
+| custom_label_sec1 = 
+| custom_data_sec1 = 
+| website = {{URL|swat.kp.gov.pk}}
+| demographics1_info1 = 
+| seat1_type = Largest city
+| seat1 = [[Matta, Swat]]
+| leader_name2 = 
+| leader_title2 =
+}}
+'''Upper Swat District''' ({{langx|ur|{{nq|ضلع بالائی سوات}}}}), also known as '''Bar Swat District''' ({{langx|ps|بر سوات اولسوالۍ}}) is a [[Districts of Pakistan|district]] in [[Khyber Pakhtunkhwa]], Pakistan. It was carved out of the [[Swat District]] in October 2025.<ref>{{cite web |date=3 October 2025 |title=KP Cabinet approves measures to cement governance, improve service delivery, ensure public welfare |url=https://www.pakistantoday.com.pk/2025/10/03/39th-meeting-of-provincial-cabinet-takes-place/ |website=Pakistan Today}}</ref> It consists of the [[Behrain Tehsil|Behrain]], [[Matta Tehsil|Matta]] and [[Khwazakhela Tehsil|Khwazakhela]] tehsils of former Swat District, with [[Matta, Swat|Matta]] as headquarter.<ref name=":0">{{Cite web |date=19 December 2025 |title=KP cabinet approves Ehsaas Rehribaan law, new Upper Swat district |url=https://www.app.com.pk/domestic/kp-cabinet-approves-ehsaas-rehribaan-law-new-upper-swat-district/ |access-date=19 December 2025 |website=[[Associated Press of Pakistan]] |language=en-US}}</ref><ref name=":1">{{Cite web |last=Torwali |first=Zubair |date=5 September 2025 |title=Let there be more districts? |url=https://www.thenews.com.pk/latest/1341366-let-there-be-more-districts |access-date=10 October 2025 |website=The News International |language=en}}</ref>
+
+With forests, [[Alpine tundra|alpine meadows]], and snow-capped mountains, Upper Swat is one of the country's most popular tourist destinations.<ref>{{Cite news |last=Khaliq |first=Fazal |date=17 January 2018 |title=Tourists throng Swat to explore its natural beauty |url=https://www.dawn.com/news/1383480 |url-status=live |archive-url=https://web.archive.org/web/20180211185935/https://www.dawn.com/news/1383480 |archive-date=11 February 2018 |access-date=10 February 2018 |work=Dawn |language=en-US}}</ref><ref>{{Cite news |date=2018-02-09 |title=The revival of tourism in Pakistan |url=https://dailytimes.com.pk/197987/revival-tourism-pakistan/ |url-status=live |archive-url=https://web.archive.org/web/20180213023111/https://dailytimes.com.pk/197987/revival-tourism-pakistan/ |archive-date=13 February 2018 |access-date=2018-02-12 |work=Daily Times |language=en-US}}</ref>
+
+== Geography ==
+[[File:Mountains_in_Swat_Vally_Pakistan.jpg|left|thumb|Upper Swat is enclosed by tall mountains.]]
+Upper Swat District largely consists of [[Swat Kohistan]], with two smaller plain [[tehsils]]. Swat Kohistan forms the larger, northern part of the district. Administratively, it is surrounded by [[Lower Chitral District|Lower Chitral]] and [[Upper Dir District|Upper Dir]] to the west, [[Gilgit-Baltistan]] to the north, and [[Kohistan District, Pakistan|Kohistan]] and [[Shangla District|Shangla]] to the east and southeast, respectively. 
+
+The Swat Valley is enclosed by mountains that forms a natural geographic boundary for it. The [[Swat River]] whose headwaters arise in the {{convert|18,000|to(-)|19,000|ft|adj=mid|order=flip|m|-tall}} [[Hindu Kush]] mountain range runs through the length of the region. The main area consists of many sub valleys such as [[Kalam Valley|Kalam]], [[Bahrain, Pakistan|Bahrain]], [[Matiltan]], [[Utror]], and [[Gabral Valley|Gabral]].
+
+==History==
+In August 2025, the Khyber Pakhtunkhwa government announced the plan to divide the Swat District. A notification was issued by the Revenue Department directing the Commissioners of [[Malakand Division]] and the Deputy Commissioner of Swat to submit a report on the division plan within three days.<ref>{{cite web |date=29 August 2025 |title=KP govt to split Swat into two districts |url=https://gnnhd.tv/news/50235/kp-govt-to-split-swat-into-two-districts |website=[[GNN (Pakistani TV channel)|GNN HD]]}}</ref><ref>{{cite web |date=29 August 2025 |title=Khyber Pakhtunkhwa govt to split Swat into two districts |url=https://dailytimes.com.pk/1361220/khyber-pakhtunkhwa-govt-to-split-swat-into-two-districts/ |website=Daily Times}}</ref> 
+
+On 19 December the provincial cabinet approved the bifurcation of the district and the creation of Upper Swat District, with [[Matta, Swat|Matta]] as the headquarter.<ref name=":0" /> It is known for tourism and is also known as [[Switzerland]] of the East.<ref>{{cite book |author=Malala Yousafzai |author-link=Malala Yousafzai |url=https://archive.org/details/iammalalastoryof0000yous |title=I Am Malala: The Girl Who Stood Up for Education and Was Shot by the Taliban |date=8 October 2013 |publisher=Little, Brown |isbn=978-0-316-32241-6 |page=16 |quote=The Taliban destroyed the Buddhist statues and stupas where we played Kushan kings haram Jehanabad Buddha. |url-access=registration}}</ref>
+
+== Demographics ==
+=== Languages ===
+{{Pie chart
+| thumb = left
+| caption = Languages of Upper Swat district (2023)<ref name="2023censuslanguage2"/>
+| value1 = 83.27
+| label1 = [[Pashto]]
+| color1 = red
+| value2 = 13.48
+| label2 = (mainly [[Gujari]], [[Torwali language|Torwali]], [[Gawri language|Gawri]])
+| color2 = blue
+| value3 = 3.10
+| label3 = [[Kohistani languages|Kohistani]]
+| color3 = gray
+}}Upper Swat District is mostly inhabited by [[Pashto]] speaking communities who make up 83.27% of the population.<ref name="2023censuslanguage2">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |url-status=live |archive-url=https://web.archive.org/web/20240819163312/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |archive-date=19 August 2024 |access-date=2 August 2024 |website=[[Pakistan Bureau of Statistics]]}}</ref> Languages classified as 'Others', mainly [[Gawri language|Gawri]], [[Torwali language|Torwali]] and [[Gujari]] are spoken by 13.48% of the population, and form the majority in the [[Swat Kohistan]] region of Upper Swat.<ref name="2023censuslanguage2" /><ref name=":Gj">{{Cite book |last=Baart |first=Joan L. G. |url=https://www.google.com/books/edition/Kalam_Kohistani_Texts/f6ZpAAAAMAAJ?hl=en |title=Kalam Kohistani Texts |last2=Sagar |first2=Muhammad Zaman |date=2004 |publisher=National Institute of Pakistan Studies |isbn=978-969-8023-18-8 |pages=3 |language=en |quote=The Kalam Kohistani people occupy most of the upper-most parts of the Swat valley. However, some of the highest per-manent settlements are not inhabited by Kalam Kohistanis but by Gujars, who speak their own language, Gujari.}}</ref>
+
+== Administrative divisions ==
+[[File:Swat Tehsils.jpeg|thumb|Tehsil map of the former Swat District; the northernmost three (Behrain, Matta and Khwazakhela) are in Upper Swat.|left]]Upper Swat is subdivided into three administrative units, known as [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]: 
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Area
+(km<sup>2</sup>)
+!Pop.
+(2023)
+!Density
+(ppl/km<sup>2</sup>)
+
+(2023)
+!Literacy rate
+(2023)
+!Union Councils
+|-
+|[[Behrain Tehsil]]
+|2,899
+|270,623
+|93.35
+|45.26%
+|
+|-
+|[[Matta Tehsil]]
+|684
+|552,431
+|807.65
+|65.54%
+|
+|-
+|[[Khwaza Khela Tehsil]]
+|392
+|307,300
+|783.93
+|70%
+|
+|}
+Each tehsil comprises certain numbers of [[Union councils of Pakistan|union councils]]. 
+
+== Gallery ==
+<gallery>
+File:Mount_Falak_Sher_view_from_Kalam.JPG|alt=Falak Sar, Swat's tallest mountain at 5,957 metres (19,544&nbsp;ft)|[[Falak Sar (Swat)|Falak Sar]], Upper Swat's highest mountain at {{Convert|5957|m|ft}}
+File:Sunset_over_the_Peak.jpg|alt=Mankial Sar, which rises to 5,700 m (18,600 ft)|[[Mankial Sar]], which rises to {{cvt|18600|ft|m|order=flip}}
+File:Ushu_Forest,_Kalam,_Swat,_Pakistan.jpg|alt=Pine forests occur in Swat at elevations over 1,500 m (5,000 ft)|Pine forests occur in Upper Swat at elevations over {{cvt|5000|ft|m|order=flip|sigfig=2}}
+File:Kalam_in_Swat_Pakistan_G.jpg|The northernmost region of Swat – a region known as ''Kohistan'' – has high alpine valley at the base of tall mountains
+File:Jarogo_Waterfalls,_Swat.jpg|[[Jarogo Waterfall]] in Upper Swat
+File:Mahodand_Lake-Summer_2015.jpg|Alpine lakes, such as [[Mahodand Lake]] are found in the mountains of Swat Kohistan.
+File:Atror,_Swat_KPK_(Pakistan).jpg|Alpine meadows in Utror
+</gallery>
+
+==References==
+{{reflist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Upper-Swat-Union-Councils}}
+{{Authority control}}
+
+[[Category:Provincially Administered Tribal Areas of North-West Frontier Province]]
+[[Category:Hill stations in Pakistan]]
+[[Category:Valleys of Khyber Pakhtunkhwa]]
+[[Category:Indus basin]]
+[[Category:Buddhism in Pakistan]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

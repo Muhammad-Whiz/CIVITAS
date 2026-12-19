@@ -1,0 +1,259 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-2 Gilgit-II
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Hafiz Hafeezur Rehman]]
+| image = File:GBA-2 Gilgit-II Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region = [[Gilgit District]]
+| elects_howmany = 
+| seats = 
+| electorate = 33,733
+| previous = 
+| next = 
+}}
+
+'''GBA-2 Gilgit-II''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by [[Hafiz Hafeezur Rehman]] of [[Pakistan Muslim League (N)]].
+
+==Members==
+{| class="wikitable"
+! colspan="2" |Election
+!Member
+!Party
+!Votes received
+|-
+| style="background-color: {{party color|Islami Tehreek Pakistan}}" |
+|[[2009 Gilgit Baltistan Assembly election|2009]]
+|Deedar Ali
+|Independent then joined [[Islami Tehreek Pakistan]]{{Efn|Elected as an independent, but later joined ITP.<ref name=Deedar-join-ITP>{{Cite web |date=2015-02-21 |title=Gilgit-Baltistan in a constitutional quagmire |url=https://pamirtimes.net/2015/02/21/gilgit-baltistan-in-a-constitutional-quagmire/ |access-date=2026-06-19 |website=PAMIR TIMES |language=en-US}}</ref>}}
+|5,241 votes
+|-
+| style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|[[2015 Gilgit Baltistan Assembly election|2015]]
+|[[Hafiz Hafeezur Rehman]]
+|[[Pakistan Muslim League (N)]]
+|10,739 votes
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Fatehullah Khan]]
+|[[Pakistan Tehreek-e-Insaf]]
+|6860 votes
+|-
+| style="background-color: {{party color|Pakistan People's Party}}" |
+|2023
+|[[Jamil Ahmad (Gilgit-Baltistan politician)|Jamil Ahmad]]
+|[[Pakistan People's Party]]
+|N/A
+|-
+| style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Hafiz Hafeezur Rehman]]
+|[[Pakistan Muslim League (N)]]
+|14,788 votes
+|}
+
+==2009 election==
+Deedar Ali an independent politician became member of assembly by getting 5241 votes.<ref>{{Cite web|title=GBLA-2 Gilgit Election 2009 Full Result Vote Candidate|url=http://electionpakistani.com/gilgit-baltistan-2009/GBLA-2.html|access-date=2020-12-25|website=electionpakistani.com}}</ref> He later joined [[Islami Tehreek Pakistan]] (ITP).<ref name=Deedar-join-ITP />
+
+{{Election box begin no change |title=[[Gilgit Baltistan Assembly election, 2009|2009]]: Gilgit-II}}
+{{Election box candidate no change|
+|party = [[Independent politician|Independent]]
+|candidate = Deedar Ali
+|votes = 5486
+|percentage = 25.34
+}}
+{{Election box candidate no change|
+|party = [[Pakistan Peoples Party Parliamentarians|PPPP]]
+|candidate = [[Jamil Ahmad (Gilgit-Baltistan politician)|Jamil Ahmad]]
+|votes = 4782
+|percentage = 22.09
+}}
+{{Election box candidate no change|
+|party = [[Pakistan Muslim League (N)|PML-N]] 
+|candidate = [[Hafiz Hafeezur Rehman]]
+|votes = 4563
+|percentage = 21.08
+}}
+{{Election box candidate no change|
+|party = [[Muttahida Qaumi Movement – Pakistan|MQM]]
+|candidate = Altaf Hussain
+|votes = 281
+|percentage = 1.27
+}}
+{{Election box candidate no change|
+|party = [[Pakistan Muslim League (Q)|PML (Q)]]
+|candidate = Muhammad Aslam
+|votes = 2180
+|percentage = 10.07
+}}
+{{Election box turnout||votes=21,646|percentage=35.05|change=}}
+{{Election box gain with party link|
+|winner = Independent (politician)
+|loser = Pakistan Peoples Party
+|swing =
+}}
+{{Election box end}}
+
+==2015 election==
+[[Hafiz Hafeezur Rehman|Hafiz Hafeez Ur Rehman]] of [[Pakistan Muslim League (N)]] won this seat by getting 10,739 votes and became [[Chief Minister of Gilgit-Baltistan|Chief Minister]] of [[Gilgit Baltistan]].<ref>{{Cite web|title = GBLA-2 Gilgit II Detail Election Result 2015|url = http://electionpakistani.com/gilgit-baltistan-2015/GBLA-2.html|website = electionpakistani.com|access-date = 2016-02-14}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Gilgit-II}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Hafiz Hafeezur Rehman|Hafiz Hafeez Ur Rehman]]
+   |votes      = 10,739
+   |percentage = 48.29
+}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party Parliamentarians|PPPP]]
+   |candidate  = [[Jamil Ahmad (Gilgit-Baltistan politician)|Jamil Ahmad]]
+   |votes      = 7,176
+   |percentage = 32.27
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = [[Fatehullah Khan]]
+   |votes      = 2,561
+   |percentage = 11.51
+ }}
+{{Election box candidate no change|
+   |party      = [[Jamaat-e-Islami Pakistan|JI]]
+   |candidate  = Habib Ur Rehman
+   |votes      = 844
+   |percentage = 3.79
+ }}
+{{Election box candidate no change|
+   |party      = [[All Pakistan Muslim League|APML]]
+   |candidate  = Karim Khan
+   |votes      = 583
+   |percentage = 2.62
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Faqeer Shah
+   |votes      = 683
+   |percentage = 3.62
+ }}
+{{Election box candidate no change|
+   |party      = [[Mutehida Qaumi Movement (Altaf Group)|MQM]]
+   |candidate  = Tariq Hussain
+   |votes      = 278
+   |percentage = 1.25
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Parveen Ghazi
+   |votes      = 16
+   |percentage = 0.07
+ }}
+{{Election box candidate no change|
+   |party      = [[Majlis-e-Wahdat-e-Muslimeen|MWM]]
+   |candidate  = Muhammad Mazhar Abbas
+   |votes      = 08
+   |percentage = 0.03
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Awami Tehrik|PAT]]
+   |candidate  = Shukat Alam
+   |votes      = 03
+   |percentage = 0.01
+ }}
+{{Election box candidate no change|
+   |party      = [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = Moulana Mujahid
+   |votes      = 01
+   |percentage = 0.00
+ }}
+{{Election box turnout||votes=22,237|percentage=65.92|change=}}
+{{Election box gain with party link|
+   |winner     = Pakistan Muslim League (N)
+   |loser      = [[Independent (politician)|Independent]]
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+== 2020 election ==
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. [[Fatehullah Khan]], a candidate of Pakistan Tehreek-e-Insaf, won the election with 6,860 votes.<ref>{{Cite web |date=17 November 2020|title=Amid reports of rigging, Imran Khan's PTI emerges as single-largest party in Gilgit-Baltistan elections|url=https://www.dnaindia.com/world/report-amid-reports-of-rigging-imran-khan-s-pti-emerges-as-single-largest-party-in-gilgit-baltistan-elections-2857031|accessdate=18 November 2020|website=DNA India}}</ref><ref>{{Cite web |date=2020-11-20 |title=Gilgit Baltistan Election 2020: PTI wins over PPP in recount |url=https://www.geo.tv/latest/319556-pti-candidate-clinches-victory-in-another-constituency-returning-officer |access-date=2026-06-27 |website=Geo News |language=en}}</ref>
+{| class="wikitable"
+!
+!Party
+!Candidate
+!Votes
+|-
+!
+|[[Pakistan Tehreek-e-Insaf]]
+|[[Fatehullah Khan]]
+|6860
+|-
+!
+|[[Pakistan Peoples Party]]
+|[[Jamil Ahmad (Gilgit-Baltistan politician)|Jamil Ahmad]]
+|6764
+|-
+!
+|[[Pakistan Muslim League (N)]]
+|[[Hafiz Hafeezur Rehman]]
+|5820
+|-
+!
+|[[Pakistan Muslim League (Q)]]
+|Nasir Mir
+|1540
+|-
+!
+|[[Independent politician|Independent]]
+|Ghulab Shah 
+|1455
+|-
+!
+|[[Jamaat-e-Islami Pakistan]]
+|Habib ur Rehman
+|825
+|-
+!
+|[[Independent politician|Independent]]
+|Ashfaq Hussain
+|704
+|-
+!
+|[[Islami Tehreek Pakistan]]
+|Faqeer Shah
+|494
+|}
+Ahmad challenged these results and on 18 August 2023, an election tribunal ruled in his favour.<ref name=":0">{{Cite web |last=Nagri|first=Jamil|date=2023-08-19|title=PPP candidate declared winner from Gilgit|url=https://www.dawn.com/news/1770936|access-date=2026-06-27|website=Dawn|language=en}}</ref> He was sworn in as a member of the Assembly on 21 August 2023. Khan challenged this decision in the [[Supreme Appellate Court Gilgit-Baltistan]] and on 28 October 2023, the court restored his membership and directed the election tribunal to make a fresh decision.<ref>{{Cite web |last=Nagri|first=Jamil|date=2023-10-29|title=Court restores GB Assembly membership of PTI leader|url=https://www.dawn.com/news/1784642|access-date=2026-06-27|website=Dawn|language=en}}</ref> On 23 October 2024, the tribunal once again declared Ahmad's victory over Khan, with [[National Database and Registration Authority]] declaring over 1,700 postal ballots in favour of Khan as "fake".<ref>{{Cite web |last=Nagri|first=Jamil|date=2024-10-24|title=GB election tribunal declares victory of PPP candidate on Gilgit seat|url=https://www.dawn.com/news/1867259|access-date=2026-06-27|website=Dawn|language=en}}</ref>
+
+== 2026 election ==
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Hafiz Hafeezur Rehman]], a candidate of [[Pakistan Muslim League (N)]], was elected with 14,788 votes.<ref>{{Citation |title=GBA 2 Form 49 ( 2026) |date=2026-06-09 |url=http://archive.org/details/gba-2-form-49-2026 |access-date=2026-06-15}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-2 Giglit-II}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Hafiz Hafeezur Rehman]]|votes=14,788|percentage=44.31|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=[[Jamil Ahmad (Gilgit-Baltistan politician)|Jamil Ahmad]]|votes=9,319|percentage=27.92|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=[[Fatehullah Khan]]|votes=4,061|percentage=12.17|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Ateeq Pirzada{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}}|votes=2,020|percentage=6.05|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mir Muhammad Jalal-ud-Din|votes=776|percentage=2.33|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Jibran Rasheed Khan|votes=653|percentage=1.96|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ajmal Hussain|votes=626|percentage=1.88|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Asif Khan|votes=536|percentage=1.61|change=}}
+{{Election box candidate|party=Others|candidate=Others (thirty-three candidates)|votes=596|percentage=1.79|change=}}
+{{Election box valid no change|votes=33,375|percentage=100.00}}
+{{Election box rejected|votes=0|percentage=0.00|change=}}
+{{Election box turnout|votes=33,375|percentage=59.58|change=}}
+{{Election box majority|votes=5,469|percentage=15.67|change=}}
+{{Election box registered electors|reg. electors=56,019}}
+{{Election box gain with party link no swing|winner=Pakistan Muslim League (N)|loser=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

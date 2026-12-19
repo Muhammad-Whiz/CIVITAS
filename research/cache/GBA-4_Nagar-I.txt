@@ -1,0 +1,276 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-4 Nagar-I
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| image = File:GBA-4 Nagar-I Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Nagar District]]
+| elects_howmany = 
+| seats = 
+| electorate = 18,805
+| member = [[Muhammad Ali Akhtar]]
+| party = [[Pakistan People's Party]]
+| previous = GBA-4 Hunza-Nagar I
+| next = 
+}}
+'''GBA-4 Nagar-I''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by the [[Muhammad Ali Akhtar]] of [[Pakistan People's Party]].
+
+== History ==
+Before 2015, the constituency was in the [[Hunza-Nagar District]]. In 2015, when Nagar was made a separate district, GBA-4 was made its constituency.
+
+== Members ==
+{| class="wikitable"
+! colspan="2" |Election
+!Member
+!Party
+!Votes received
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2009 Gilgit Baltistan Assembly election|2009]]
+|[[Muhammad Ali Akhtar]]
+|[[Pakistan People's Party]]
+|3,890
+|-
+| style="background-color: {{party color|Islami Tehreek Pakistan}}" |
+|[[2015 Gilgit Baltistan Assembly election|2015]]
+|Muhammad Ali Haidar
+|[[Islami Tehreek Pakistan]]
+|5,039
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|2017
+|Javed Hussain
+|[[Pakistan People's Party]]
+|6,888
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|''Amjad Hussain Azar''{{Efn|Azar never took the oath as a member of this constituency, as he vacated it in favour of [[GBA-1 Gilgit-I]], which he also won in the 2020 election.}}
+|[[Pakistan People's Party]]
+|6,104
+|-
+| style="background-color: {{party color|Islami Tehreek Pakistan}}" |
+|2021
+|[[Muhammad Ayub Waziri]]
+|[[Islami Tehreek Pakistan]]
+|5,422
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Muhammad Ali Akhtar]]
+|[[Pakistan People's Party]]
+|7,973
+|}
+
+==Election results==
+===2009===
+Muhammad Ali Akhtar of [[Pakistan Peoples Party]] became member of assembly by getting 3,885 votes.<ref>{{Cite web|title = [Infograph]GBLA Election 2009- Result GBLA 4, Hunza-Nagar 1|url = http://www.gbvotes.pk/english/infographgbla-election-2009-result-gbla-4-hunza-nagar/|website = GBVotes|access-date = 2016-02-14}}</ref>
+{{Election box begin |title=[[2009 Gilgit Baltistan Assembly election|2009 election]]}}
+{{Election box candidate no change|
+  |candidate  = [[Muhammad Ali Akhtar]]
+  |party      = [[Pakistan Peoples Party|PPP]]
+  |votes      = 3,890
+  |percentage = 34.26
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Muhammad Ali
+  |party      = [[Independent (politician)|Independent]] 	
+  |votes      = 3,717
+  |percentage = 32.74
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Fida Hussain
+  |party      = [[Independent (politician)|Independent]]
+  |votes      = 2,126
+  |percentage = 18.72
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Muhammad Hassan
+  |party      = [[Mutehida Qaumi Movement (Altaf Group)|MQM]]
+  |votes      = 821
+  |percentage = 7.23
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Independent (politician)|Independent]]
+  |candidate  = Fida Ali
+  |votes      = 746	
+  |percentage = 6.57
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = Others
+  |candidate  = 
+  |votes      = 53	
+  |percentage = 0.46
+  |change     = 
+}}
+{{Election box majority||votes=173|percentage=1.52|change=}}
+{{Election box turnout||votes=11,353|percentage=53.54|change=}}
+{{Election box new seat win|
+   |winner     = Pakistan Peoples Party
+   |loser      = 
+   |swing      = 
+ }}
+{{Election box end}}
+
+===2015===
+Doctor Muhammad Ali Haidar of [[Islami Tehreek Pakistan]] won by getting 5,039 votes.<ref>{{Cite web|title = GBLA-4 Hunza Nagar I Detail Election Result 2015|url = http://electionpakistani.com/gilgit-baltistan-2015/GBLA-4.html|website = electionpakistani.com|access-date = 2016-02-14}}</ref>
+{{Election box begin |title=[[2015 Gilgit Baltistan Assembly election|2015 election]]}}
+{{Election box candidate no change|
+  |candidate  = Doctor Muhammad Ali Haidar
+  |party      = [[Islami Tehreek Pakistan|ITP]] 	
+  |votes      = 5,039
+  |percentage = 37.16
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Kashif Ali
+  |party      = [[Pakistan Peoples Party|PPP]]
+  |votes      = 4,091
+  |percentage = 30.17
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Ali Muhammad
+  |party      = [[Majlis-e-Wahdat-e-Muslimeen|MWM]]
+  |votes      = 3,014
+  |percentage = 22.22
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Pakistan Muslim League N|PML-N]]
+  |candidate  = Haji Fida Hussain
+  |votes      = 1,361	
+  |percentage = 10.04
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Pakistan Tehreek-e-Insaf|PTI]]
+  |candidate  = Muhammad Javid
+  |votes      = 46	
+  |percentage = 0.34
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Independent (politician)|Independent]]
+  |candidate  = [[Muhammad Ali Akhtar]]
+  |votes      = 11	
+  |percentage = 0.08
+  |change     = 
+}}
+{{Election box majority||votes=948|percentage=6.99|change=}}
+{{Election box turnout||votes=13,562|percentage=72.11|change=}}
+{{Election box gain with party link|
+   |winner     = Islami Tehreek Pakistan
+   |loser      = Pakistan Peoples Party
+   |swing      = 
+ }}
+{{Election box end}}
+
+===2017 by-election ===
+
+Doctor Muhammad Ali Haidar died of cardiac arrest in February 2017. Javed Hussain of [[Pakistan Peoples Party|PPP]] won by securing 6,888 votes.<ref>{{Cite web|url=https://www.geo.tv/latest/148643-voters-select-representative-in-gbla-4-today|title=PPP's Javed Hussain wins GBLA-4 by-election|date=2017-07-09|website=Geo.tv|access-date=2019-07-21}}</ref>
+
+=== 2020 ===
+In the 2020 elections, [[Amjad Hussain Azar]] of [[Pakistan Peoples Party|PPP]] won 6,104 seats and won his seat. He later vacated it in favour of [[GBA-1 Gilgit-I]].<ref name=":0" />
+
+===2021 by-election ===
+[[Islami Tehreek Pakistan|ITP]]'s [[Muhammad Ayub Waziri]] had won by securing 5,422 votes, defeating [[Pakistan Tehreek-e-Insaf|PTI]]'s Agha Zulfiqar Ali who got 5,085 votes.<ref name=":0">{{Cite web|last=Nagri|first=Jamil|date=2021-08-09|title=PTI candidate loses GB by-poll|url=https://www.dawn.com/news/1639511|access-date=2021-08-09|website=DAWN.COM|language=en}}</ref>
+{{Election box begin |title=By-election 2021: GBA-4 Nagar-I|}}
+{{Election box candidate no change|
+  |party      = [[Islami Tehreek Pakistan|ITP]]
+  |candidate  = [[Muhammad Ayub Waziri]]
+  |votes      = 5,422
+  |percentage = 36.12
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Agha Zulfiqar Ali
+  |party      = [[Pakistan Tehreek-e-Insaf|PTI]] 	
+  |votes      = 5,085
+  |percentage = 33.88
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Javid Hussain
+  |party      = [[Pakistan Peoples Party|PPP]]
+  |votes      = 4,348
+  |percentage = 28.97
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Rizwan Ali
+  |party      = [[Majlis-e-Wahdat-e-Muslimeen|MWN]]
+  |votes      = 117
+  |percentage = 0.78
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Pakistan Muslim League N|PML-N]]
+  |candidate  = Arif Hussain
+  |votes      = 8	
+  |percentage = 0.06
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Independent (politician)|Independent]]
+  |candidate  = Abbas Ali
+  |votes      = 22
+  |percentage = 0.15
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Independent (politician)|Independent]]
+  |candidate  = Ali Muhammad
+  |votes      = 5
+  |percentage = 0.03
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Independent (politician)|Independent]]
+  |candidate  = Fida Ali
+  |votes      = 4
+  |percentage = 0.02
+  |change     = 
+}}
+{{Election box majority||votes=337|percentage=1.43|change=}}
+{{Election box turnout||votes=15,011|percentage=63.88|change=}}
+{{Election box gain with party link|
+   |winner     = Islami Tehreek Pakistan
+   |loser      = Pakistan Peoples Party
+   |swing      = 
+ }}
+{{Election box end}}
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Muhammad Ali Akhtar]], a candidate of PPP, won the election with 7,973 votes.<ref>{{Citation |title=GBA-4 Form 49 (2026) |date=2026-06-09 |url=http://archive.org/details/gba-4-form-49-2026 |access-date=2026-06-17}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-4 Nagar-I}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Muhammad Ali Akhtar]]|votes=7,973|percentage=42.22|change=}}
+{{Election box candidate with party link|party=Islami Tehreek Pakistan|candidate=[[Muhammad Ayub Waziri]]|votes=6,805|percentage=36.03|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ali Muhammad|votes=3,336|percentage=17.66|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Imtiaz Hussain|votes=694|percentage=3.67|change=}}
+{{Election box candidate|party=Others|candidate=Others (seventeen candidates)|votes=78|percentage=0.41|change=}}
+{{Election box valid no change|votes=18,886|percentage=98.17}}
+{{Election box rejected|votes=353|percentage=1.83|change=}}
+{{Election box turnout|votes=19,239|percentage=64.19|change=}}
+{{Election box majority|votes=1,168|percentage=6.18|change=}}
+{{Election box registered electors|reg. electors=29,970}}
+{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Islami Tehreek Pakistan}}
+{{Election box end}}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

@@ -1,0 +1,128 @@
+{{Infobox settlement
+| name = Paharpur District
+| native_name = 
+| native_name_lang = 
+| official_name = 
+| type = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image = 
+| image_size = 
+| alt = 
+| caption = 
+| image_map = 
+| map_size = 
+| map_caption = 
+| map_size1 = 
+| map_caption1 = 
+| coordinates = 
+| subdivision_type = Country
+| subdivision_name = {{flag|Pakistan}}
+| subdivision_type1 = [[Provinces of Pakistan|Province]]
+| subdivision_name1 = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2 = [[Divisions of Pakistan|Division]]
+| subdivision_name2 = [[Dera Ismail Khan Division|Dera Ismail Khan]]
+| established_title = Established
+| established_date = 2 October 2025
+| founder = 
+| seat_type = [[Headquarters]]
+| seat = [[Paharpur, Khyber Pakhtunkhwa|Paharpur]]
+| leader_party = 
+| unit_pref = Metric<!-- or US or UK -->
+| area_footnotes = 
+| area_total_km2 = 
+| population_total = 
+| population_footnotes = 
+| elevation_footnotes = 
+| elevation_max_m = 
+| elevation_min_m = 
+| elevation_m = 
+| elevation_ft = 
+| population_as_of = 
+| population_density_km2 = auto
+| population_urban = 
+| population_rural = 
+| postal_code_type = ZIP Code
+| postal_code = 
+| area_code_type = 
+| area_code = [[Telephone numbers in Pakistan|966]]
+| iso_code = 
+| demographics_type1 = 
+| demographics1_footnotes = 
+| demographics1_title1 = 
+| time_zone = [[Pakistan Standard Time|PKT]]
+| utc_offset = +05:00
+| time_zone_DST = [[DST]] ''is not observed''
+| utc_offset_DST = 
+| latd = 
+| latm = 
+| lats = 
+| latNS = 
+| longd = 
+| longm = 
+| longs = 
+| longEW = 
+| website = 
+| demographics1_info1 = 
+| parts_type = Tehsils of Paharpur District
+| parts_style = coll,para
+| parts = 02
+| p1 = 
+| government_footnotes = 
+| government_type = [[Government of Khyber Pakhtunkhwa]]
+| leader_title2 = 
+| leader_name2 =
+}}
+
+'''Paharpur District''' is a [[Districts of Pakistan|district]] in [[Khyber Pakhtunkhwa]], Pakistan. It was carved out of [[Dera Ismail Khan District]] in October 2025.
+
+==History==
+
+In August 2025, the [[KP government]] announced its intention to divide Dera Ismail Khan District into two parts, with a new district to be created called Paharpur, while the remaining area would retain the name Dera Ismail Khan.<ref>{{cite web | title=MM News | date=29 August 2025 | url=https://mmnews.tv/kp-govt-to-create-new-districts-in-swat-and-dera-ismail-khan/ }}</ref><ref>https://menafn.com/1109987725/CMs-Ancestral-Town-Paharpur-Set-To-Become-New-District-In-KP</ref>
+
+On 2 October 2025, the KP cabinet formally approved the creation of Paharpur District. The decision fulfilled a long-standing demand of local residents who had been requesting district status to reduce administrative burden and gain better access to government services.<ref>{{cite web | title=KP cabinet approves Paharpur district, citizens term it a 'historic step' | url=https://www.app.com.pk/domestic/kp-cabinet-approves-paharpur-district-citizens-term-it-a-historic-step/ }}</ref> The district comprised [[Paharpur Tehsil]] and [[Paniala Tehsil]].<ref>{{Cite web |date=2025-11-30 |title=A new chapter begins: citizens call Paharpur’s district status a historic milestone |url=https://www.app.com.pk/domestic/a-new-chapter-begins-citizens-call-paharpurs-district-status-a-historic-milestone/ |access-date=2025-12-23 |language=en-US}}</ref><ref>{{Cite web |date=2025-12-01 |title=People hail new district status to Paharpur as ‘historic milestone’ |url=https://www.nation.com.pk/01-Dec-2025/people-hail-new-district-status-paharpur-historic-milestone |access-date=2025-12-23 |website=The Nation |language=en-US}}</ref>
+[[File:سرائیکستان.jpg|thumb|Saraikistan showing Paharpur]]
+
+== Administration ==
+The district is subdivided into two [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]:
+
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Paharpur Tehsil]]
+|1,657
+|406,467
+|245.3
+|48.86%
+|
+|-
+|[[Paniala Tehsil]]
+|...
+|...
+|...
+|...
+|}
+
+==References==
+{{reflist}}
+
+{{Paharpur-Union-Councils}}
+{{Districts of Khyber Pakhtunkhwa}}
+{{Authority control}}
+
+{{coord missing|Pakistan}}
+
+[[Category:Paharpur District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]
+
+{{KhyberPakhtunkhwa-geo-stub}}

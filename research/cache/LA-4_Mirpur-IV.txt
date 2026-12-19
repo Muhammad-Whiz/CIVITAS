@@ -1,0 +1,79 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-4 Mirpur-IV
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Tehreek-e-Insaf]]
+| member = [[Chaudhry Arshad Hussain]]
+| image = LA-4 Mirpur-IV.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Mirpur District]]
+| elects_howmany = 
+| electorate = 87,040
+| previous = 
+| next = 
+}}
+'''LA-4 Mirpur-IV''' is a constituency of [[Azad Kashmir Legislative Assembly]] which is currently represented by the Chaudary Arshad Hussain of the [[Pakistan Tehreek-e-Insaf]] (PTI). It covers the area of [[Khari Sharif]] in [[Mirpur District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-4.html|title=LA 4 Mirpur AJK Election Result 2016 Information|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+== Election 2016 ==
+{{Further|2016 Azad Kashmiri general election}}General elections were held on 21 July 2016.
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-4 Mirpur-IV<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Chaudhry Rukhsar Ahmed]]
+|votes      = 21,937
+|percentage =50.46 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Chaudry Arshad Hussain|votes=17,066|percentage=39.26|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Zafar Maroof|votes=3,723|percentage=8.56|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Sheraz Akram|votes=667|percentage=1.53|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Junaid Akhtar|votes=29|percentage=0.07|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Zahid Mehmmod|votes=19|percentage=0.04|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Naveed Akhtar|votes=10|percentage=0.02|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Arif Chaudry|votes=8|percentage=0.02|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ibrahim Shahrayar Azam|votes=8|percentage=0.02|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sultan Mazhar Sabtain|votes=5|percentage=0.01|change=}}
+{{Election box turnout|votes=43,472|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.
+{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-4 Mirpur-IV}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Chaudhry Arshad Hussain]]
+|votes      = 22,768
+|percentage =44.66 
+|change     ={{increase}}5.40 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Chaudhry Rukhsar Ahmed]]|votes=20,984|percentage=41.16|change={{decrease}}9.30}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Abdul Aziz Chaudhry|votes=3,750|percentage=7.36|change={{increase}}7.36}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Raja Masood Rauf|votes=1,313|percentage=2.58|change={{decrease}}5.98}}{{Election box candidate|party=Others|candidate=Others (twelve candidates)|votes=2,169|percentage=4.25|change=}}{{Election box turnout|votes=50,984|percentage=58.58|change=}}{{Election box majority|votes=1,784|percentage=3.50|change=}}{{Election box registered electors|reg. electors=87,040}}
+{{Election box gain with party link no swing|loser=Pakistan Muslim League (N)|winner=Pakistan Tehreek-e-Insaf}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 27 July 2026. [[Chaudhry Rukhsar Ahmed]] of [[Pakistan Muslim League (N)]] (PML(N)) won the election with 22,376 votes.<ref>{{Citation |title=LA-4 Mirpur-IV Form 27 (2026) |date=2026-07-27 |url=http://archive.org/details/la-4-form-27-2026 |access-date=2026-07-29}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-4 Mirpur-IV}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Chaudhry Rukhsar Ahmed]]|votes=22,376|percentage=52.08|change={{increase}}10.92}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Sohaib Arshad|votes=15,851|percentage=36.89|change={{increase}}35.53}}{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Taimoor Hassan Farooq|votes=2,734|percentage=6.36|change=}}{{Election box candidate|party=Others|candidate=Others|votes=2,007|percentage=4.67|change=}}
+{{Election box turnout|votes=45,192|percentage=45.36|change={{decrease}}13.22}}
+{{Election box total valid|votes=42,968|percentage=95.08|change=}}
+{{Election box rejected|votes=2,224|percentage=4.92|change=}}
+{{Election box majority|votes=6,525|percentage=15.19|change=}}
+{{Election box registered electors|reg. electors=99,624}}
+{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+<references />
+{{Pakistan-gov-stub}}
+{{Constituencies of AJK Legislative Assembly}}
+[[Category:Mirpur District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

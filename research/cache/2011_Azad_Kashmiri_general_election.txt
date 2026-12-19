@@ -1,0 +1,69 @@
+{{Short description|Election in self-governing state of Pakistan}}
+{{Infobox election
+| previous_election = 2006 Azad Kashmiri general election
+| previous_year = 2006
+| election_date = 26 June 2011
+| next_election = 2016 Azad Kashmiri general election
+| next_year = 2016
+| election_name = 2011 Azad Kashmir general election
+| type = Parliamentary
+| ongoing = No
+| party1 = Pakistan Peoples Party
+| seats1 = 27
+| party2 = Pakistan Muslim League (N)
+| seats2 = 11
+| party3 = All Jammu and Kashmir Muslim Conference
+| seats3 = 5
+| party4 = Muttahida Qaumi Movement – London
+| seats4 = 2
+| after_election = [[Chaudhry Abdul Majid]]
+| before_election = [[Attique Ahmed Khan]]
+| before_party = [[All Jammu and Kashmir Muslim Conference|AJKMC]]
+| after_party = [[Pakistan People's Party|PPP]]
+| title = [[Prime Minister of Azad Kashmir|Prime Minister]]
+| map_image = File:2011 Azad Kashmiri general election results map.svg
+| map_caption = Map of Azad Kashmir showing Assembly Constituencies and winning parties
+| image1 = [[File:Chaudhry Abdul Majid (cropped).JPG|100x100px]]
+| image2 = [[File:Raja Farooq Haider Khan.jpg|100x100px]]
+| image3 = [[File:Attique Ahmed Khan (cropped).jpg|100x100px]]
+| image4 = [[File:Flag of the Muttahida Qaumi Movement.svg|105x105px]]
+| seats_for_election = 41 of the 49 seats in the [[Azad Kashmir Legislative Assembly]]
+| majority_seats = 25
+| leader1 = [[Chaudhry Abdul Majid]]
+| leader2 = [[Raja Farooq Haider Khan]]
+| leader3 = [[Attique Ahmed Khan]]
+| leader4 = Tahir Khokhar
+| country = Azad Kashmir
+| last_election1 = 8 seats
+| last_election2 = ''Did not contest''
+| last_election3 = 27 seats
+| last_election4 = 2 seats
+| seat_change1 = {{increase}}19
+| seat_change3 = {{decrease}}22
+| seat_change2 = {{increase}}11
+| seat_change4 = {{nochange}}
+| leaders_seat1 = [[LA-2 Mirpur-II|Mirpur-II]]
+| leaders_seat2 = [[Constituency LA-26|Muzaffarabad-III]]<br/>[[Constituency LA-28|Muzaffarabad-V]]
+| leaders_seat3 = [[LA-14 Bagh-I|Bagh-I]]
+| leaders_seat4 = [[LA-34 Jammu and Others-I|Jammu and Others-I]]
+}}
+
+{{Use dmy dates|date=August 2019}}
+General elections were held in [[Azad Kashmir]] on 26 June 2011 to elect the [[Azad Kashmir Legislative Assembly|members of ninth assembly of Azad Kashmir]].<ref>{{Cite web |url=http://ajkassembly.gok.pk/parliamentary_history.htm |title = Azad Jammu & Kashmir Legislative Assembly  |access-date=23 December 2017 |archive-date=30 December 2017 |archive-url=https://web.archive.org/web/20171230151831/http://www.ajkassembly.gok.pk/parliamentary_history.htm |url-status=dead }}</ref>
+
+== Results ==
+The [[Pakistan People's Party]] (PPP) won 21 seats, [[Pakistan Muslim League (N)]] (PML(N)) 10, the [[All Jammu and Kashmir Muslim Conference]] (AJKMC) 4, and the [[Muttahida Qaumi Movement – London|Muttahida Qaumi Movement]] (MQM) 2. Independent candidates won three seats. All of the three independents later joined the PPP. Elections were postponed in [[LA-41 Kashmir Valley-II|LA-37 Kashmir Valley-II]].<ref>{{Cite web |title=Azad Kashmir Elections 2011 |url=http://www.azadkashmirnews.com/ajk-elections-2011/ |access-date=2023-08-21 |website=Azad Kashmir News |language=en-US}}</ref>
+
+After the election, the PPP won three reserved seats for women and one reserved seat each for [[Ulama|ulema]], [[Technocracy|technocrats]], and [[Overseas constituency|overseas]]. On the other hand, the PML(N) and AJKMC each won a reserved seat for women.<ref>{{Cite web |last=Mughal |first=Roshan |date=2011-07-24 |title=Azad Kashmir assembly: PPP secures six reserved seats |url=https://tribune.com.pk/story/216438/ajk-elections-polling-for-8-reserved-seats-begin-in-muzaffarabad |access-date=2023-08-21 |website=The Express Tribune |language=en}}</ref>
+
+== Aftermath ==
+The PPP was able to comfortably elect [[Chaudhry Abdul Majid]] as the next Prime Minister of Azad Kashmir. He received 35 votes in the prime ministerial election while his opponent, the PML(N)'s [[Farooq Haider Khan]], received only 11 votes. The new government consisted of the PPP, the AJKMC, and the MQM.<ref>{{Cite web |last=Mughal |first=Roshan |date=2011-07-26 |title=Change of guard: AJK elects Chaudhry Abdul Majeed as PM |url=https://tribune.com.pk/story/218020/change-of-guard-ajk-elects-chaudhry-abdul-majeed-as-pm |access-date=2023-08-21 |website=The Express Tribune |language=en}}</ref>
+
+==References==
+{{reflist}}
+
+{{Azad Kashmiri elections}}
+[[Category:Elections in Azad Kashmir]]
+[[Category:2011 elections in Pakistan|Azad]]
+[[Category:2011 in Pakistani politics]]
+[[Category:June 2011 in Pakistan]]

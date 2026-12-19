@@ -1,0 +1,277 @@
+{{pp|small=yes}}
+{{Short description|District in Khyber Pakhtunkhwa, Pakistan}}
+{{Use dmy dates|date=September 2017}}
+{{EngvarB|date=January 2021}}
+{{Infobox Former Subdivision
+| conventional_long_name = Swat District
+| native_name            = {{lang|ps|{{nq|سوات اولسوالۍ}}}}<br>{{lang|ur|{{nq|ضلع سوات}}}}
+| common_name            = 
+| nation                 = [[Pakistan]]
+| status_text            = [[List of districts in Khyber Pakhtunkhwa|District]]
+| era                    = 
+| year_start             = 1969
+| year_end               = 2025
+| date_end               = 
+| event_end              = Establishment of [[Upper Swat District|Upper]] and Lower Swat District
+| capital                = [[Mingora]]
+| p1                     = Swat (princely state){{!}}Swat State
+| s1                     = 
+| s2                     = Upper Swat
+| flag                   = 
+| flag_p1                = Flag of Swat.svg
+| border_p1              = no
+| image_flag             = 
+| flag_type              = 
+| image_coat             = 
+| motto                  = 
+| stat_year1             = 1969–2025
+| stat_pop1              = 2,687,384
+| stat_area1             = 5,337
+| image_map              = File:Pakistan - Khyber Pakhtunkhwa - Swat.svg
+| image_map_caption      = Map of the former district in [[Khyber Pakhtunkhwa]]
+| government_type        = [[List of districts in Khyber Pakhtunkhwa|District]]
+| political_subdiv       = 7 [[Tehsils of Pakistan|Tehsils]]
+| today                  = [[Pakistan]]<br/>{{·}} Lower Swat & Upper Swat Districts of [[Khyber Pakhtunkhwa]]
+| footnotes              = 
+| demonym                = 
+| date_pre               = 
+}}
+'''Swat District''' ({{langx|ps|سوات اولسوالۍ}}, {{Langx|ur|{{nq|ضلع سوات}}}}) was an administrative [[Districts of Pakistan|district]] in the [[Malakand Division]] of [[Khyber Pakhtunkhwa]], [[Pakistan]] from 1969 to 2025. The district was known for its natural sites and was a popular tourist destination. It had a population of 2,687,384 per the [[2023 Pakistani census|2023 national census]], and was the 15th-largest district of Khyber Pakhtunkhwa at the time.
+
+Swat District was centred on the [[Swat Valley]], usually referred to simply as Swat, which is a natural geographic region surrounding the [[Swat River]]. 
+
+== History ==
+In 1947, following the [[Partition of British India]] and subsequent [[Independence Day (Pakistan)|independence of Pakistan]], [[Swat (princely state)|Swat princely state]] acceded to the [[Dominion of Pakistan]] continuing as a self-governing [[Princely states of Pakistan|princely state]] until it was officially annexed and merged into [[West Pakistan]] and later became a part of [[North-West Frontier Province]] (later Khyber Pakhtunkhwa) in 1969, forming the Swat district. The former [[tehsil]] of [[Buner District|Buner]] was granted the status of a separate [[Districts of Pakistan|district]] in 1991.<ref>{{Cite book|title=1998 District Census report of Buner|date=2000|publisher=Population Census Organization, Statistics Division, Government of Pakistan|series=Census publication|volume=98|location=Islamabad|page=1}}</ref> [[Shangla District|Shangla]] was separated into a district in 1995.<ref>{{Cite web |last=Babakhel |first=Mohammad Ali |date=2018-04-19 |title=Before merger |url=https://www.dawn.com/news/1402508 |access-date=2026-04-15 |website=Dawn |language=en}}</ref>
+
+In October 2025, the government divided the Swat District into two, the [[Upper Swat District]] and (lower) Swat District.<ref name=":03">{{Cite web |date=19 December 2025 |title=KP cabinet approves Ehsaas Rehribaan law, new Upper Swat district |url=https://www.app.com.pk/domestic/kp-cabinet-approves-ehsaas-rehribaan-law-new-upper-swat-district/ |access-date=19 December 2025 |website=[[Associated Press of Pakistan]] |language=en-US}}</ref> 
+
+== Geography ==
+Swat's total area was {{Convert|5337|km2|mi2}}. Swat District consisted of two well-defined geographic regions, [[Swat Kohistan]] and Swat Proper. Swat Kohistan formed the larger, northern part of the district, while Swat Proper formed the lower portion of the district.<ref>{{cite book |last=Rum|first= Sultan-i|title=Swat State, 1915–1969, From Genesis to Merger: An Analysis of Political, Administrative, Socio-Political, and Economic Development|location= Karachi|publisher =Oxford University Press|date= 2008|isbn=978-0-19-547113-7|pages=15–20}}</ref> In terms of administrative divisions, Swat was surrounded by [[Chitral]], [[Upper Dir District|Upper Dir]] and [[Lower Dir District|Lower Dir]] to the west, [[Gilgit-Baltistan]] to the north, and [[Kohistan District, Pakistan|Kohistan]], [[Buner District|Buner]] and [[Shangla District|Shangla]] to the east and southeast, respectively. 
+
+== Demographics ==
+
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |283,720
+|1961 |344,859
+|1972 |520,614
+|1981 |715,938
+|1998 |1,257,602
+|2017 |2,308,624
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher=[[Pakistan Bureau of Statistics]] |access-date=26 August 2023 |archive-date=5 June 2023 |archive-url=https://web.archive.org/web/20230605161446/https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |url-status=live }}</ref>|2023|2,687,384}}
+
+As of the [[2023 Pakistani census|2023 census]], Swat district had 381,212 households and a population of 2,687,384. The district had a sex ratio of 104.83 males to 100 females and a literacy rate of 48.13%: 61.83% for males and 33.95% for females. 808,888 (30.11% of the surveyed population) were under 10 years of age. 794,368 (29.56%) lived in urban areas.<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]] |access-date=2 August 2024 |archive-date=26 July 2024 |archive-url=https://web.archive.org/web/20240726060615/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |url-status=live }}</ref>
+===Languages===
+{{Pie chart
+| thumb = left
+| caption = Languages of Swat district (2023)<ref name="2023censuslanguage"/>
+| label1 = [[Pashto]]
+| value1 = 92.18
+| color1 = olive
+| label2 = [[Kohistani language|Kohistani]]
+| value2 = 1.47
+| color2 = salmon
+| label3 = Others (mainly [[Gujari]], [[Torwali language|Torwali]], [[Gawri language|Gawri]])
+| value3 = 6.35
+| color3 = grey
+}}
+
+As of the [[2023 Pakistani census|2023 census]], [[Pashto]] speaking communities made up 92.18% of the population.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] |access-date=2 August 2024 |archive-date=19 August 2024 |archive-url=https://web.archive.org/web/20240819163312/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |url-status=live }}</ref> [[Kohistani languages]] were spoken by 1.47% of the population and languages classified as 'Others', mainly [[Gawri language|Gawri]], [[Torwali language|Torwali]] and [[Gujari]] were spoken by 6.10% of the population, and formed the majority in the [[Swat Kohistan]] region of Upper Swat.<ref name="2023censuslanguage"/>
+===Religions===
+{| class="wikitable sortable"
+|+ ''Religion in Swat District''
+! rowspan="2" |Religion
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Swat |url=https://www.pbs.gov.pk/census-2017-district-wise/results/022 |access-date= |website=[[Pakistan Bureau of Statistics]] |url-status=live |archive-date=24 August 2024 |archive-url=https://web.archive.org/web/20240824044535/https://www.pbs.gov.pk/census-2017-district-wise/results/022 }}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]] |access-date=2024-08-01 |archive-date=2024-08-19 |archive-url=https://web.archive.org/web/20240819163309/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |url-status=live }}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+| 2,306,813
+|99.92%
+|2,677,745
+|99.69%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+| 502
+|0.02%
+|7,219
+|0.27%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+| 200
+|0.01%
+|117
+|~0%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|{{N/a}}
+|{{N/a}}
+|540
+|0.02%
+|-
+|Others
+|1,109
+|0.05%
+|455
+|0.02%
+|-
+! Total Population
+! 2,308,624
+! 100%
+!2,686,076{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|}
+== Economy ==
+Approximately 38% of economy of Swat depended on [[tourism]]<ref>{{cite web | url=https://korbah.com/hotels/?location_name=Swat&location_id=9694&start=&end=&date=19%2F01%2F2020+12%3A00+am-20%2F01%2F2020+11%3A59+pm&room_num_search=1&adult_number=1&child_number=0&price_range=0%3B23250&taxonomy%5Bhotel_facilities%5D= | title=Browse & Book Your Favorite Hotels Anywhere in Pakistan | access-date=19 January 2020 | archive-date=25 August 2024 | archive-url=https://web.archive.org/web/20240825153450/https://korbah.com/hotels-2/?location_name=Swat&location_id=9694&start&end&date=19%2F01%2F2020%2012%3A00%20am-20%2F01%2F2020%2011%3A59%20pm&room_num_search=1&adult_number=1&child_number=0&price_range=0%3B23250&taxonomy%5Bhotel_facilities%5D | url-status=live }}</ref> and 31% on [[agriculture]].<ref>{{cite web|url=http://kpktribune.com/index.php/en/swat/swat-economy|title=Swat Economy|author=<!--Not stated-->|work=kpktribune.com|access-date=17 February 2016|archive-date=1 March 2016|archive-url=https://web.archive.org/web/20160301042727/http://kpktribune.com/index.php/en/swat/swat-economy|url-status=usurped}}</ref>
+
+=== Agriculture ===
+Gwalerai, a village located near [[Mingora]], is one of those few villages which produces 18 varieties of apples due to its agriculturally favourable temperate climate in summer. The apple produced here is consumed in Pakistan as well as exported to other countries. It is known as 'the apple of Swat'.<ref>{{cite web|url=https://www.dawn.com/news/1201016/gwalerai-the-little-village-behind-swats-famous-apples|title=Gwalerai — The little village behind Swat's famous apples|author=Amjad Ali Sahaab|work=dawn.com|date=17 August 2015|access-date=17 February 2016}}</ref> 
+
+== Education ==
+According to the ''Alif Ailaan Pakistan Education Rankings for 2017'', Swat with a score of 53.1, was ranked 86 out of 155 districts in terms of education. Furthermore, the Swat schools infrastructure scored 90.26 which ranked it on number 31 out of 155.<ref>{{cite web |title=Pakistan District Education Rankings 2017 |url=https://elections.alifailaan.pk/wp-includes/file/DER17.pdf |website=elections.alifailaan.pk |publisher=[[Alif Ailaan]] |access-date=19 November 2019 |archive-date=30 July 2018 |archive-url=https://web.archive.org/web/20180730105939/https://elections.alifailaan.pk/wp-includes/file/DER17.pdf |url-status=live }}</ref>
+
+== Administrative divisions ==
+[[File:Swat Tehsils.jpeg|thumb|right|The seven tehsils of the Swat District in 2020.<ref>{{Cite journal |last1=Shah |first1=Qasim Ali |last2=Nawab |first2=Bahadar |last3=Nyborg |first3=Ingrid |last4=Elahi |first4=Noor |date=2020-08-12 |title=The Narrative of Militancy: A Case Study of Swat, Pakistan |url= |journal=Journal of Human Security |volume=16 |issue=2 |pages=55–65 |doi=10.12924/johs2020.16020055 |issn=1835-3800|hdl=11250/2827781 |hdl-access=free }}</ref>]]
+Before its bifurcation in 2025, Swat was subdivided into seven administrative units, known as [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]:<ref>[http://lgkp.gov.pk/wp-content/uploads/2015/04/Village-Neighbourhood-Councils-Detatails-Annex-D.pdf Village Neighbourhood Councils] {{Webarchive|url=https://web.archive.org/web/20160205011237/http://lgkp.gov.pk/wp-content/uploads/2015/04/Village-Neighbourhood-Councils-Detatails-Annex-D.pdf |date=5 February 2016 }} lgkp.gov.pk</ref>
+
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Area
+(km<sup>2</sup>)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km<sup>2</sup>)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Behrain Tehsil]]
+|2,899
+|270,623
+|93.35
+|39.26%
+|
+|-
+|[[Matta Tehsil]]
+|684
+|552,431
+|807.65
+|42.54%
+|
+|-
+|[[Kabal Tehsil]]
+|485
+|480,827
+|991.4
+|49.26%
+|
+|-
+|[[Barikot Tehsil]]
+|419
+|220,148
+|525.41
+|50.87%
+|
+|-
+|[[Khwaza Khela Tehsil]]
+|392
+|307,300
+|783.93
+|42.63%
+|
+|-
+|[[Babuzai Tehsil]]
+|297
+|696,697
+|2,345.78
+|56.06%
+|
+|-
+|[[Charbagh Tehsil]]
+|161
+|159,358
+|989.8
+|50.01%
+|
+|}
+Each tehsil comprises certain numbers of [[Union councils of Pakistan|union councils]]. Swat had 65 union councils: 56 rural and 9 urban.
+
+According to the [[Khyber Pakhtunkhwa Local Government Act, 2013]], a new ''local governments'' system was introduced, in which Swat was included. This system has 67 [[Ward (Khyber Pakhtunkhwa)|wards]], in which the total number of [[Village Council (Khyber Pakhtunkhwa)|village councils]] is around 170, while neighbourhood councils number around 44.<ref>{{cite web|url=http://lgkp.gov.pk/neighbourhood-council|title=Village/Neighbourhood Council|access-date=27 January 2016|archive-date=20 February 2016|archive-url=https://web.archive.org/web/20160220014530/http://lgkp.gov.pk/neighbourhood-council/|url-status=dead}}</ref><ref>[http://lgkp.gov.pk/wp-content/uploads/2013/12/Local-Government-Elections-Rules-2013.pdf Local government election rules 2013] {{Webarchive|url=https://web.archive.org/web/20140913063053/http://lgkp.gov.pk/wp-content/uploads/2013/12/Local-Government-Elections-Rules-2013.pdf |date=13 September 2014 }} lgkp.gov.pk</ref>
+
+=== Politics ===
+The region elects three male members of the [[National Assembly of Pakistan]] (MNAs), one female MNA, seven male members of the [[Provincial Assembly of Khyber Pakhtunkhwa]] (MPAs)<ref>{{cite web|url=http://www.panwfp.gov.pk/index.php/members/bydistrict/en/9/57|title=Constituencies and MPAs – Website of the Provincial Assembly of the N-W.F.P|url-status=dead|archive-url=https://web.archive.org/web/20071228010000/http://www.panwfp.gov.pk/index.php/members/bydistrict/en/9/57|archive-date=28 December 2007|df=dmy-all}}</ref> and two female MPAs. In the 2002 National and Provincial elections, the [[Muttahida Majlis-e-Amal]] (MMA), an alliance of religious political parties, won all the seats.
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Sharafat Ali  ||[[Pakistan Tehreek-e-Insaf]] ||PK-3 Swat-I||2024
+|-
+| Ali Shah ||[[Pakistan Muslim League (N)|Pakistan Tehreek-e-Insaf]]||PK-4 Swat-II|| 2024
+|-
+|  Akhtar khan||[[Pakistan Tehreek-e-Insaf]]||PK-5 Swat-III|| 2024
+|-
+| Fazal Hakeem Khan||[[Pakistan Tehreek-e-Insaf]] ||PK-6 Swat-IV||2024
+|-
+| Amjad Ali ||[[Pakistan Tehreek-e-Insaf]] ||PK-7 Swat-V||2024
+|-
+| Hameed ur rahman ||[[Pakistan Tehreek-e-Insaf]]||PK-8 Swat-VI|| 2024
+|-
+|  Sultan e room||[[Pakistan Tehreek-e-Insaf]]||PK-9 Swat-VII|| 2024
+|-
+| Muhammad Naeem ||[[Pakistan Tehreek-e-Insaf]] ||PK-10 Swat-VIII||2024
+|}
+
+== Notable people ==
+
+* [[Wadud of Swat]] (Miangul Abdul Wadud) 
+* [[Jahan Zeb of Swat]] (Miangul Jahan Zeb)
+* [[Miangul Aurangzeb]]
+* [[Miangul Adnan Aurangzeb]]
+* [[Mubarika Yusufzai]]
+* [[Wāli of Swat]]
+* [[Zebunisa Jilani]]
+* [[Mahmood Khan]]
+* [[Malala Yousafzai]]
+* [[Ziauddin Yousafzai]]
+* [[Muhib Ullah Khan]]
+* [[Anwar Ali (cricketer born 1987)|Anwar Ali]]
+* [[Nazia Iqbal]]
+* [[Ghazala Javed]]
+* [[Afzal Khan Lala]]
+* [[Haider Ali Khan]]
+* [[Jamila Ahmad]]
+* [[Rahim Khan (field hockey)|Rahim Khan]]
+* [[Nasirul Mulk]]
+* [[Badar Munir]]
+* [[Murad Saeed]]
+* [[Shaheen Sardar Ali]]
+* [[Rahim Shah]]
+* [[Sherin Zada]]
+
+==See also==
+* [[Upper Swat District]]
+
+== References ==
+{{Reflist|30em}}
+
+== Notes ==
+{{notelist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Swat-Union-Councils}}
+{{Authority control}}
+
+[[Category:Swat District| ]]
+[[Category:Hill stations in Pakistan]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

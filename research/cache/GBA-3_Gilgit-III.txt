@@ -1,0 +1,235 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-3 Gilgit-III
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = 
+| member = 
+| image = File:GBA-3 Gilgit-III Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Gilgit District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 34,103
+| previous = 
+| next = 
+}}
+'''GBA-3 Gilgit-III''' is a constituency of [[Gilgit Baltistan Assembly]] currently represented by the [[Syed Sohail Abbas Shah]] of [[Pakistan Tehreek-e-Insaf]].
+
+==Members==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+!Votes received
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[2009 Gilgit Baltistan Assembly election|2009]] || Aftab Haider|| [[Pakistan Peoples Party]]
+|6,214
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2015 Gilgit Baltistan Assembly election|2015]] || Doctor Muhammad Iqbal || [[Pakistan Muslim League (N)]]
+|7,852
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2020 Gilgit-Baltistan Assembly election|2020]]|| [[Syed Sohail Abbas Shah]] || [[Pakistan Tehreek-e-Insaf]]
+|6,807
+|-
+| style="background-color: {{party color|Independent politician}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Syed Sohail Abbas Shah]]
+|[[Independent politician|Independent]]{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}}
+|8,060
+|}
+
+==Election results==
+Aftab Haider of Pakistan Peoples Party won by 6,214 votes.<ref>{{Cite web|title=GBLA-3 Gilgit Election 2009 Full Result Vote Candidate|url=http://electionpakistani.com/gilgit-baltistan-2009/GBLA-3.html|access-date=2020-12-25|website=electionpakistani.com}}</ref>
+{{Election box begin no change |title=[[2009 Gilgit Baltistan Assembly election|2009 election]]}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party Parliamentarians|PPPP]]
+   |candidate  = Aftab Haider
+   |votes      = 6,214
+   |percentage = 30.05
+ }}
+{{Election box candidate no change|
+   |party      = [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Capt(Rtd.) Hadi Hussain
+   |votes      = 4,064
+   |percentage = 19.65
+ }}
+{{Election box candidate no change|
+   |party      = 
+Independent
+   |candidate  = Capt(Rtd.) Muhammad Shafi
+   |votes      = 3,826
+   |percentage = 18.51
+ }}
+{{Election box candidate no change|
+   |party      = 
+   |candidate  = Others
+   |votes      = 7,112
+   |percentage = 34.39
+ }}
+{{Election box turnout|
+   |votes      = 20,676
+   |percentage = 60.68
+   |change     = 
+ }}
+{{Election box new seat win
+|
+   |winner     = Pakistan Peoples Party 
+   |loser      = MQM
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+===2015===
+Doctor Muhammad Iqbal of Pakistan Muslim League (N) won by getting 7,852 votes.<ref>{{Cite web|title = GBLA-3 Gilgit III Detail Election Result 2015|url = http://electionpakistani.com/gilgit-baltistan-2015/GBLA-3.html|website = electionpakistani.com|access-date = 2016-02-14}}</ref>
+{{Election box begin |title=[[2015 Gilgit Baltistan Assembly election|2015 election]]}}
+{{Election box candidate no change|
+  |candidate  = Doctor Muhammad Iqbal
+  |party      = [[Pakistan Muslim League (N)|PML (N)]] 	
+  |votes      = 7,852
+  |percentage = 36.14
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Muhammad Shafi Khan
+  |party      = [[Tehrik-e-Jafaria|ITP]]
+  |votes      = 4,555
+  |percentage = 20.96
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Aftab Haider
+  |party      = [[Pakistan Peoples Party|PPP]]
+  |votes      = 4,207
+  |percentage = 19.36
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Majlis-e-Wahdat-e-Muslimeen|MWM]]
+  |candidate  = Allama Nayyar Abbas Mustfavi
+  |votes      = 3,612	
+  |percentage = 16.62
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+  |candidate  = Saeed Ur Rehman
+  |votes      = 839	
+  |percentage = 3.86
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Pakistan tehreek insaf|PTI]]
+  |candidate  = Sher Ghazi
+  |votes      = 619	
+  |percentage = 2.85
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Muttahida Qaumi Movement – Pakistan|MQM]]
+  |candidate  = Capt(Rtd.) Hadi Hussain
+  |votes      = 44	
+  |percentage = 0.2
+  |change     = 
+}}
+{{Election box majority|
+   |votes      = 3297
+   |percentage = 
+   |change     = 
+}}
+{{Election box turnout|
+   |votes      = 21,728
+   |percentage = 63.71
+   |change     =
+ }}
+{{Election box gain with party link|
+   |winner     = Pakistan Muslim League (N)
+   |loser      = Pakistan Peoples Party
+   |swing      = 
+ }}
+{{Election box end}}
+
+=== 2020 ===
+[[Syed Sohail Abbas Shah]], a candidate of [[Pakistan Tehreek-e-Insaf]] (PTI), received 6807 votes and won his seat in the [[List of members of the 3rd Assembly of Gilgit-Baltistan|3rd Gilgit Baltistan Assembly.]]
+{| class="wikitable"
+!
+!Party
+!Candidate
+!Votes
+|-
+!
+|[[Pakistan Tehreek-e-Insaf]]
+|[[Syed Sohail Abbas Shah]]
+|6807
+|-
+!
+|[[Independent politician|Independent]]
+|Muhammad Iqbal
+|4855
+|-
+!
+|[[Pakistan Muslim League (Q)]]
+|Muhammad Shafi
+|4754
+|-
+!
+|[[Pakistan Peoples Party]]
+|Aftab Haider
+|3799
+|-
+!
+|[[Pakistan Muslim League (N)]]
+|Zulfiqar Ali Tatu
+|2726
+|-
+!
+|[[Independent politician|Independent]]
+|Sanan Ahmad
+|1821
+|-
+!
+|[[Independent politician|Independent]]
+|Sher Ghazi
+|1136
+|-
+!
+|[[Independent politician|Independent]]
+|Muhammad Nafees
+|256
+|-
+!
+|[[Pak Sarzameen Party]]
+|Maulana Akbar Hussain
+|180
+|}
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Syed Sohail Abbas Shah]], an independent candidate supported by PTI, won the election with 8,060 votes.<ref>{{Citation |title=GBA 3 Form 49 ( 2026) |date=2026-06-09 |url=http://archive.org/details/gba-3-form-49-2026 |access-date=2026-06-16}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-3 Giglit-III}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Syed Sohail Abbas Shah]]{{Efn|name=PTI-independent}}|votes=8,060|percentage=26.97|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Aftab Haider|votes=7,665|percentage=25.65|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Iqbal|votes=7,356|percentage=24.62|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Muhammad Shafi|votes=6,007|percentage=20.10|change=}}
+{{Election box candidate|party=Others|candidate=Others (eighteen candidates)|votes=783|percentage=2.62|change=}}
+{{Election box valid no change|votes=29,881|percentage=97.88}}
+{{Election box rejected|votes=648|percentage=2.12|change=}}
+{{Election box turnout|votes=30,529|percentage=58.13|change=}}
+{{Election box majority|votes=395|percentage=1.32|change=}}
+{{Election box registered electors|reg. electors=52,522}}
+{{Election box hold with party link no swing|winner=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

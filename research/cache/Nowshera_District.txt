@@ -1,0 +1,516 @@
+{{more citations needed |date=November 2019}}
+{{Use dmy dates|date=July 2021}}
+{{Infobox settlement
+| name               = Nowshera District
+| native_name        = {{lang|ur|{{nq|ضلع نوشہرہ}}}}<br>{{lang|ps|{{script/Arabic|نوښار ولسوالۍ}}}}
+| native_name_lang   = 
+| type    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image      = {{Photomontage
+|size = 320
+|photo1a = British era building in Nowshera1.jpg
+|photo2a = Beautiful view, Dak Ismail khel 2014-01-14 12-26.jpg
+}}
+| image_size          = 
+| alt          = 
+| caption      = Top: British era building in [[Nowshera, Khyber Pakhtunkhwa|Nowshera]]<br>Bottom: View of [[Dak Ismail Khel]]
+| image_map          = {{wikidata|property|raw|P242}}
+| map_size            = 
+| map_alt            = 
+| map_caption        = Nowshera District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type   = [[Country]]
+| subdivision_name   = {{flagu|Pakistan}}
+| subdivision_type1  = [[Provinces of Pakistan|Province]]
+| subdivision_name1  = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2  = [[Divisions of Pakistan|Division]]
+| subdivision_name2  = [[Peshawar Division|Peshawar]]
+| established_title  = Established
+| established_date   = <!-- Smaller parts (e.g., boroughs of a city) and seat of government -->
+| parts_type         = [[Union Councils of Pakistan|Union Councils]]
+| parts              = 47 <!-- parts text, or header for parts list -->
+| seat_type          = [[Headquarters]]
+| seat               = [[Nowshera, Khyber Pakhtunkhwa|Nowshera]]
+| government_footnotes = 
+| government_type    = District Administration
+| leader_party       = 
+| leader_title       = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name        = N/A
+| leader_title1      = District Police Officer
+| leader_name1       = N/A
+| leader_title2      = District Health Officer
+| leader_name2       = N/A
+| unit_pref          = Metric<!-- or US or UK -->
+| area_footnotes     = 
+| area_total_km2     = 1748
+| population_footnotes = <ref name="2023 census"/>
+| population_as_of   = [[2023 Census of Pakistan|2023]]
+| population_total   = 1740705
+| population_density_km2 = auto
+| population_urban   = 341959 (19.64%)
+| population_rural   = 1,398,746 (80.36%)
+| time_zone1          = [[Time in Pakistan|PST]]
+| utc_offset1        = +5
+| custom_label_sec1    = 
+| custom_data_sec1    = seats
+| custom_label1_sec1   = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1   = 3
+| demographics1_title1 = Language(s)
+| demographics1_info1 = [[Pashto language|Pashto]], [[Punjabi language|Punjabi]], [[Hindko]]
+| website            = {{URL|nowshera.kp.gov.pk}}
+}}
+
+'''Nowshera District''' ({{langx|ps|{{script/Arabic|نوښار ولسوالۍ}}}}, {{langx|ur|{{nq|ضلع نوشہرہ}}}}) is a [[Districts of Pakistan|district]] in the [[Peshawar Division]] of the [[Khyber Pakhtunkhwa]] province of [[Pakistan]].<ref>{{Cite news|url=https://nation.com.pk/06-May-2017/pdwp-approves-32-projects|title=PDWP approves 32 projects|work=The Nation|access-date=2017-12-20|language=en-US}}</ref> The capital and district headquarter is [[Nowshera, Khyber Pakhtunkhwa|Nowshera]] city.
+
+==Overview and history==
+Nowshera was previously a [[tehsil]] (subdivision) of [[Peshawar]]. In 1988, it received the elevated status of district. It is bordered by [[Peshawar District]] to the west, [[Mardan District]] to the north, [[Charsadda District, Pakistan|Charsadda District]] to the northwest, [[Swabi District]] to the northeast, [[Kohat District]] to the south, [[Orakzai Agency]] to the southwest and [[Attock District]] to the east.
+
+Prior to its establishment as a separate district between 1988 and 1990, Nowshera was part of [[Peshawar District]].{{sfn|PCO|1998|p=1}} The district was also part of the [[Peshawar Division]] until the reforms of The [[Government of Pakistan]].
+
+Total area of Nowshera is 1,748&nbsp;km<sup>2</sup>. The population density is 608 persons per square kilometre. The total agricultural area is 52,540 hectares. The main source of income of the region is agriculture.
+
+== Demographics ==
+
+=== Population ===
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |222,527
+|1961 |276,937
+|1972 |410,718
+|1981 |537,638
+|1998 |874,373
+|2017 |1,520,995
+|2023 |1,740,705
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>}}
+
+As of the [[2023 Pakistani census|2023 census]], Nowshera district has 259,774 households and a population of 1,740,705. The district has a sex ratio of 103.78 males to 100 females and a literacy rate of 56.78%: 68.53% for males and 44.49% for females. 478,985 (27.6% of the surveyed population) are under 10 years of age. 341,959 (19.64%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+=== Religion ===
+{| class="wikitable sortable"
+|+ Religion in contemporary Nowshera District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web |title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE |url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/ |access-date=14 October 2021}}</ref>
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Charsadda |url=https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/016 |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=Pakistan Census 2023 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+|194,084
+|88.92%
+| 1,513,899
+|99.53%
+|1,725,710
+|99.43%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+|15,128
+|6.93%
+| 896
+|0.06%
+|862
+|0.05%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|6,636
+|3.04%
+|{{N/a}}
+|{{N/a}}
+|31
+|~0%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+|652
+|0.30%
+| 5,663
+|0.37%
+|8,886
+|0.51%
+|-
+|Others
+|1,758
+|0.81%
+|537
+|0.04%
+|43
+|0.01%
+|-
+! Total Population
+!218,258
+!100%
+! 1,520,995
+!100%
+!1,735,689{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Nowshera tehsil of erstwhile Peshawar district, which roughly corresponds to contemporary Nowshera district. District and tehsil borders have changed since 1941.}}
+|}
+
+=== Languages ===
+
+{{Pie chart
+| thumb = right
+| caption = Languages of Nowshera district (2023)<ref name="2023censuslanguage"/>
+| label1 = [[Pashto]]
+| value1 = 95.04
+| color1 = olive
+| label2 = [[Hindko]]
+| value2 = 2.25
+| color2 = lightblue
+| label3 = [[Punjabi language|Punjabi]]
+| value3 = 1.08
+| color3 = cornflowerblue
+| label4 = [[Urdu]]
+| value4 = 0.99
+| color4 = darkblue
+| label5 = [[Saraiki language|Saraiki]]
+| value5 = 0.11
+| color5 = white
+| label6 = Others (mainly [[Gujari]], [[Kohistani languages|Kohistani]])
+| value6 = 0.53
+| color6 = pink
+}}
+
+At the time of the 2023 census, 95.04% of the population spoke [[Pashto]], 2.25% [[Hindko]], 1.08% [[Punjabi language|Punjabi]] and 0.99% [[Urdu]] as their first language.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref> Other minority spoken languages are Gujari and Kohistani. As per 2023 estimates by [[Tablue Public]] in Nowshera District [[Gujari]] along with [[Kohistani languages|Kohistani]] is spoken by 0.22% of the population. [[Saraiki language|Saraiki]] is spoken by 0.11%.<ref>{{Cite web |title=Language map of Pakistan: Nowshera District |url=https://public.tableau.com/shared/8JF6KHCF4?:display_count=n&:origin=viz_share_link |access-date=2026-09-01 |website=Tablue Public|quote=0.20% of people in  speak Kohistani\Gujari. That's about 3,492 people. A total of 6 languages are spoken in this area. The most common language here spoken is Pashto and it is spoken by 96.18% of the population.}}</ref>
+
+== Education ==
+Nowshera district is home to many educational institutions. This includes the [[University of Technology, Nowshera]],<ref>{{Cite web|url=https://uotnowshera.edu.pk/|title=University of Technology, Nowshera – First Ever Technology University of Pakistan|website=uotnowshera.edu.pk|language=en-US|access-date=2017-12-20}}</ref><ref>{{Cite news|url=https://tribune.com.pk/story/802802/new-horizons-khattak-okays-air-and-technical-varsities-in-nowshera/|title=New horizons: Khattak okays air and technical varsities in Nowshera - The Express Tribune|date=2014-12-07|work=The Express Tribune|access-date=2017-12-20|language=en-US}}</ref> [[Northern University, Nowshera]],<ref>{{Cite web|url=https://www.northern.edu.pk/|title=Home Page|website=www.northern.edu.pk|language=en|access-date=2017-12-20}}</ref> a campus of the [[Abdul Wali Khan University Mardan]]<ref>{{Cite web|url=https://www.awkum.edu.pk/Campuses/Pabbi/Pabbi_Campus.html|title=AWKU Mardan Pabbi Campus :: Welcome to AWKUM|website=www.awkum.edu.pk|access-date=2017-11-20}}</ref> in [[Pabbi|Pabbi town]], and also a campus of the [[University of Engineering and Technology, Peshawar|University of Engineering and Technology Peshawar]] in [[Jalozai]] town.<ref>{{Cite web|url=http://www.uetpeshawar.edu.pk/jalozai.php|title=University of Engineering & Technology, Peshawar, Pakistan|website=www.uetpeshawar.edu.pk|access-date=2017-11-20}}</ref> The district also has a public sector medical college: [[Nowshera Medical College]].<ref>{{Cite web|url=http://www.pmdc.org.pk/AboutUs/RecognizedMedicalDentalColleges/tabid/109/Default.aspx|title=Recognised Medical and Dental Colleges - Pakistan Medical and Dental Association|website=www.pmdc.org.pk|archive-url=https://web.archive.org/web/20120116114959/http://www.pmdc.org.pk/AboutUs/RecognizedMedicalDentalColleges/tabid/109/Default.aspx|archive-date=2012-01-16|url-status=dead|access-date=2017-12-04}}</ref><ref>{{Cite web|url=https://nmcn.edu.pk/|title=Home - Nowshera Medical College (MTI), Nowshera|website=Nowshera Medical College (MTI), Nowshera|language=en-US|access-date=2017-12-03}}</ref>
+
+It is also home to many degree colleges which include [[Government Post Graduate College Nowshera]], [[Government Home Economics College Nowshera]], Government College Akbarpura,<ref>{{Cite web|url=http://www.admission.hed.gkp.pk/college.php?college_id=67|title=Government College AkbarPura|website=www.admission.hed.gkp.pk|language=en|access-date=2017-11-20}}</ref> Government Degree College Pabbi<ref>{{Cite web|url=http://www.admission.hed.gkp.pk/college.php?college_id=61|title=Govt Degree College Pabbi|website=www.admission.hed.gkp.pk|language=en|access-date=2017-11-20}}</ref> and Government Girls Degree College Pabbi.<ref>{{Cite web|url=http://www.admission.hed.gkp.pk/college.php?college_id=66|title=Government Girls Degree College Pabbi, Nowshera|website=www.admission.hed.gkp.pk|language=en|access-date=2017-11-20}}</ref>
+
+According to the Alif Ailaan Pakistan District Education Rankings of 2017, Nowshera district was ranked 71 out of 155 districts in Pakistan in the quality of education while for facilities and infrastructure, the district was ranked 14 out of 155. A vast improvement from the rankings of 2016: the quality of education was ranked 71 out of 151, while facilities and infrastructure were ranked 42 out of 151.<ref>{{Cite web|url=http://rankings.alifailaan.pk/rankings/|title=Rankings – Pakistan District Education Rankings 2017|website=rankings.alifailaan.pk|language=en-US|access-date=2017-12-18}}</ref>
+
+== Administration and politics==
+The district is administratively divided into 3 [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]].<ref>{{cite web|title=Pakistan Tehsil Wise Census 2017 [PDF]|url=http://www.pbscensus.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf|website=www.pbscensus.gov.pk|access-date=8 November 2017|url-status=dead|archive-url=https://web.archive.org/web/20171107021641/http://www.pbscensus.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf|archive-date=7 November 2017}}</ref><ref>{{cite web|title=Division, District and Tehsil/Census District Khyber Pakhtoonkhwa Province (PDF)|url=http://www.pbscensus.gov.pk/sites/default/files/admin_districts/Admn_census_Unit/kpk.pdf|website=www.pbscensus.gov.pk|access-date=24 November 2017|archive-url=https://web.archive.org/web/20171201031007/http://www.pbscensus.gov.pk/sites/default/files/admin_districts/Admn_census_Unit/kpk.pdf|archive-date=1 December 2017|url-status=dead}}</ref>
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu) (Pashto)
+!Area
+(km<sup>2</sup>)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km<sup>2</sup>)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Jehangira Tehsil]]
+|({{langx|ur|{{nq|تحصیل جہانگیرا}}}})({{langx|ps|{{script/Arabic|جهانګیره تحصیل}}}})
+|718
+|434,984
+|100.72
+|56.92%
+|
+|-
+|[[Nowshera Tehsil]]
+|({{langx|ur|{{nq|تحصیل نوشہرہ}}}})({{langx|ps|{{script/Arabic|نوښار تحصیل}}}})
+|679
+|796,226
+|106.39
+|56.76%
+|
+|-
+|[[Pabbi Tehsil]]
+|({{langx|ur|{{nq|تحصیل پبی}}}})({{langx|ps|{{script/Arabic|پبى تحصیل}}}})<ref>{{Cite news |date=2008-01-17 |title=Nowshera: Pabbi declared as tehsil |url=https://www.dawn.com/news/285149 |access-date=2017-12-20 |work=DAWN.COM |language=en-US}}</ref>
+|351
+|509,495
+|102.42
+|56.70%
+|
+|}
+
+=== Union councils ===
+The district is divided into 47 [[Union Councils of District Peshawar|Union Councils]]. The largest by area is [[Nizampur, Khyber Pakhtunkhwa|Nizampur]] & the smallest by area is [[Pabbi]].
+{{div col|colwidth=22em}}
+* [[Nowshera, Khyber-Pakhtunkhwa|Nowshera]]
+* [[Chowki Town]]
+* [[Tarkha]]
+* [[Pabbi]]
+* Dagi Banda
+* [[Akbarpura]]
+* Chowkai
+* [[Taru Jabba]]
+* Mohib Banda
+* Aman Kot
+* [[Kurvi, Khyber Pakhtunkhwa|Kurvi]]
+* Dag Behsud
+* [[Dag Ismail Khel]]
+* [[Saleh Khana]]
+* Shah Kot
+* [[Nizampur, Khyber Pakhtunkhwa|Nizampur]]
+* Kheshgi Bala
+* Kheshgi Payan
+* [[Aza Khel Bala|Aza Khel]]
+* [[Pir Piai]]
+* Ganderhi
+* [[Rashakai]]
+* [[Risalpur]]
+* Gandaree
+* Amangarh
+* [[Manki, Khyber Pakhtunkhwa|Manki Sharif]]
+* Pahari Kati Khel
+* Kahi
+* Ziarat Kaka Sahib
+* Badrashi
+* [[Pir Sabaq]]
+* Zaramiana
+* Misri banda
+* Mughalki (Nandrak)
+* [[Jehangira]]
+* [[Akora Khattak]]
+* Mera Akora Khattak
+* [[Shaidu]]
+* Adamzai
+* Chasmai
+* [[Inzari]]
+* Mandoori
+* [[Khairabad, Pakistan|Khairabad]]
+* Nawan Killi
+{{div col end}}
+
+===Towns and villages===
+The main towns in Nowshera District are [[Nowshera, Khyber Pakhtunkhwa|Nowshera city (Capital)]], [[Badrashi]], [[Pabbi]], [[Jalozai]], [[Akora Khattak]], [[Jehangira]], [[Risalpur]], [[Khairabad, Pakistan|Khairabad]] and [[Nizampur, Khyber Pakhtunkhwa|Nizampur]]. The main villages are below.
+
+{{div col|colwidth=22em}}
+* [[Ziarat Kaka sahib]]
+* [[Durran]]
+* [[Khawrai]]
+* Kheshgi Bala
+* Kheshgi Payan   
+* Dag Behsud
+* [[Chowki Drab]]
+* Dagi Jadeed
+* Dagi Qadeem
+* Banda Nabi
+* [[Shaidu]]
+* [[Azakhel Bala]]
+* [[Azakhel Payan]]
+* [[Rashakai]]
+* [[Pirpiai]]
+* Misri banda
+* [[Pir Sabaq]]
+* [[Taru Jabba]]
+* Kurvi
+* [[Dak Ismail Khel]]
+* [[Chapri, Nowshera|Chapri]]
+* [[Saleh Khana]]
+* Jabba Khattak
+* [[Kotli Kalan]]
+* [[Shah Kot]]
+* [[spin kana kalan]]
+* [[Jalozai]]
+* [[Speen Khak]]
+* [[Jaroba]]
+* [[Zakhi|Mughalki]] 
+* [[pushtoon ghari]]
+* [[Dheri Kati Khel]]
+* Palosi Payan
+* Palosi Bala
+* Meraji
+{{div col end}}
+
+===Cantonments===
+These cantonments were created by the [[British Raj]]. There are three cantonments in Nowshera District:
+
+*[[Nowshera Cantonment]]
+*[[Cherat|Cherat Cantonment]]
+*[[Risalpur Cantonment]]
+
+===Provincial and National Assembly seats===
+
+=== Provincial Assembly ===
+
+The district has 5 Provincial Seats in The [[Khyber Pakhtunkhwa Assembly|Khyber-Pakhtunkhwa Assembly]].
+
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Zar Alam Khan || [[Pakistan Tehreek-e-Insaf]] || PK-85 Nowshera-I || 2024
+|-
+| Muhammad Idrees || [[Pakistan Tehreek-e-Insaf]] || PK-86 Nowshera-II || 2024
+|-
+| Khaleeq ur Rehman || [[Pakistan Tehreek-e-Insaf]] || PK-87 Nowshera-III || 2024
+|-
+| Mian Muhammad Umar || [[Pakistan Tehreek-e-Insaf]] || PK-88 Nowshera-IV || 2024
+|-
+| Ishfaq Ahmed || [[Pakistan Tehreek-e-Insaf]] || PK-89 Nowshera-V || 2024
+|}
+
+=== National Assembly ===
+The district has 2 National Assembly Seats in The [[National Assembly (Pakistan)|National Assembly of Pakistan]].
+
+==== Since 2002: [[Constituency NA-5|NA-5 (Nowshera-I)]] ====
+{| class="wikitable"
+|-
+! colspan="2" |Election!!Member!!Party
+|-
+| style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] 
+2002
+| [[Qazi Hussain Ahmed]], Molana Sami Ul Haq Saab 
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[2008 Pakistani general election|2008]] || Muhammad Tariq Khattak || [[Pakistan Peoples Party Parliamentarians|PPPP]]
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2013 Pakistani general election|2013]] || Pervez Khattak || [[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| 2013 By-election || Imran Khattak || [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+==== Since 2002: [[Constituency NA-6|NA-6 (Nowshera-II)]] ====
+{| class="wikitable"
+|-
+! colspan="2" |Election!!Member!!Party
+|-
+| style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || Maulana Hamid-ul-Haq Haqani 
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+| style="background-color: {{party color|ANP}}" |
+|| [[2008 Pakistani general election|2008]] || Masood Abbas Khattak || [[Awami National Party|ANP]]
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2013 Pakistani general election|2013]] || Siraj Muhammad Khan || [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+The District is currently represented by [[Pakistan Tehreek-e-Insaaf]] who won all 7 Seats in the recent elections.
+
+==Geography==
+The following are the rivers which flow through the Nowshera District.
+
+*[[Bara River]]
+*[[Kabul River]]
+* Kal Pani River
+*[[Swat River]]
+
+Some of the most famous parks are as follows:
+*[[Kund Park]]
+*Mangloot Wildlife Park
+*Aza Khel Park
+*Jinnah Park
+*Cherat Chapri Wildlife Park
+* [[Water Disney Park]]
+
+After the launch of CPEC project, Rashakai village of Nowshera is now an [[Rashakai Special Economic Zone|Economic Zone]] of KPK.<ref>{{Cite web|url=http://rashakai.com/|archive-url=https://web.archive.org/web/20170809213006/http://rashakai.com/|url-status=usurped|archive-date=9 August 2017|title=Rashakai Economic Zone}}</ref>
+
+==Highways and motorways==
+*[[N-5 National Highway]]
+*[[N-45 National Highway]] (Nowshera-Chitral)
+*[[M1 motorway (Pakistan)|M1 Motorway]]
+*[[Swat Motorway]]
+
+==Military history==
+{{see also|Battle of Nowshera}}
+
+=== Military installations ===
+*[[Pakistan Air Force Academy Risalpur Cantt]]
+*[[Armoured Corps Centre Nowshera Cantt]]
+*[[ASC School Nowshera Cantt]]
+*[[School of Artillery Nowshera Cantt]]
+*[[School of Armour and Mechanized Warfare]]
+*[[Special Service Group|Special Operations School Chirat Cantt]]
+*[[Military College of Engineering (NUST) Risalpur Cantt]]
+*ASC Center Nowshera Cantt
+*[[College of Aeronautical Engineering PAF Academy Asghar Khan]]
+
+==Buildings and institutions==
+;Notable buildings
+*[[Darul Uloom Haqqania]]
+*
+*[[Khushal Khan Khattak Library, Akora Khattak]]
+
+;Hospitals/medical facilities
+*Qazi Hussain Ahmed Medical Complex – [[Nowshera, Khyber Pakhtunkhwa|Nowshera City]]
+*District Headquarters Hospital – [[Nowshera, Khyber Pakhtunkhwa|Nowshera City]]
+*LRBT Eye Hospital Akora Khattak – [[Nowshera, Khyber Pakhtunkhwa|Nowshera City]]
+*Combined Military Hospital – [[Nowshera Cantonment]]
+*Combined Military Hospital – [[Risalpur Cantonment]]
+*Cantt General Hospital Nowshera Cantt.
+* A number of Rural Health Centers RHCs and Basi Health Units BHUs all over the district
+
+===Shrines===
+Nowshera District is the home of many Sufi shrines.
+
+==== Shrine of Kastir Gul (Kaka Sahib)====
+The shrine of 16th century's most popular Sufi saint [[Sayyid Kastir Gul]] alias [[Sayyid Kastir Gul|Hazrat Kaka Sahib]] is located in a rugged mountainous area around 12&nbsp;km south of Nowshera district. It is considered one of the most frequently visited religious heritage sites in Khyber Pakhtunkhwa. Born on the first of Ramazan in 1576, [[Sayyid Kastir Gul|Kaka Sahib]] had received religious education from his Sufi father, Hazrat Sheikh Syed Bahadur Baba, and few Islamic scholars of his time. He used to practice all four Sufi orders – Naqshbandia, Suharwardia, Chistia and Qadria. [[Sayyid Kastir Gul|Kaka Sahib]] also fondly called as Ziaree Kaka used to deliver lessons to his devotees.
+
+==== Shrine of Sheikh Syed Nadir Shah (Mast Baba)====
+The shrine of Syed Nadir Shah (Mast Baba)
+He was the father of Syed Sheikh Bahadur Baba (Abbak Sahib) and grand father of [[Sayyid Kastir Gul|Syed Kasteer Gul (Kaka Sahib)]]. He died on (02 Safar 969 Hijri) 1561-62 AD. The Shrine is located at Khawara village Khatak Territory Nowshera.
+
+==== Shrine of Sheikh Bahadur Baba (Abbak Sahib)====
+The shrine of Sheikh Bahadur Baba is named after '''Sheikh Bahadur Baba'''. He was born at Khawara Village Khatak territory, on (15 Ramadan 941 Hijri) 1524 AD. After a life of full struggle for the prosperity of Islam and spreading of spiritual light in the region, he died on (14 Shaban 1027 Hijri) 1627 AD.
+He married once and had four Sons one died as an infant, and the remaining three are Syed Sheikh Afan Sahib and Syed Sheikh Hayat Sahib(Alias Sheikh Attaan Sahib) [[Sayyid Kastir Gul|Syed Sheikh Kasteer Gul (Sheikh Rahamkar, Kaka Sahib)]]. His descendants are known as Abbak Kheil and [[Kakakhel (tribe)|Kakakheil]] scattered all over Kpk province.{{citation needed |date=November 2019}} The Shrine is located near(1.5&nbsp;km) the village of Kana Khel.
+
+====Maslak Bahadur Baba ====
+Bahadur Baba was follower of his father Mast Baba's maslak in Chishtiyyah and Suharwardiyah orders.
+
+;Bahadur Baba's famous followers:
+Main Wali Sahib, Main Shadi Sahib, sheikh Afan sahib, [[Sayyid Kastir Gul|Sheikh Syed Kasteer Gul Sahib(Kaka Sahib)]], Akhund Mian Dad, Akhund Shareef Bali, Sheikh Allah Dad Khatak, Sheikh Nask, Faqeer Malik Meer.
+
+==== Shrine of Akhund Panju Baba ====
+The shrine of Akhund Pangu Baba is named after '''Syed Abdul Wahab''' commonly known as Akhund Panju Baba and Baba Sahib. It is located in [[Akbarpura|Akbarpura town]] in [[Pabbi Tehsil]] of Nowshera. The shrine was attacked by Taliban militants in 2011 killing 11 people.<ref name=":1">{{Cite news|url=https://www.dawn.com/news/1315263|title=Timeline of attacks on shrines in Pakistan|date=2017-02-17|work=DAWN.COM|access-date=2017-11-21|language=en-US}}</ref><ref name=":2">{{Cite news|url=https://nation.com.pk/01-Nov-2012/iftikhar-terms-terrorists-beasts|title=Iftikhar terms terrorists beasts|work=The Nation|access-date=2017-11-21|language=en-US}}</ref>
+
+==== Shrine of Sheikh Baba ====
+The shrine of Sheikh Shahbaz Baba is named after Sheikh Shahbaz Baba commonly known as Sheikh Baba. The shrine is located in [[Pabbi|Pabbi town]] near [[Grand Trunk Road|Grand Trunk]] (GT), Nowshera.<ref>{{Cite web|url=http://auqaf.kp.gov.pk/page/shrines|title=Shrines|website=auqaf.kp.gov.pk|access-date=2017-11-21}}</ref>
+
+====Shrine of Pir Sabaq Baba jee====
+The shrine of Pir sabaq baba jee named Sheikh Abdus Salam sahib commonly known as Sahib Mubarak is located in (Pir Sabaq Sharif) 5&nbsp;km from Nowshera Cantt on left side of Peshawar-Pindi GT road (after crossing Kabul river at Pirsabaq bridge 1.5&nbsp;km).
+
+== Notable people ==
+A list of some of the most prominent people from Nowshera District: <!--This list should include only those with Wikipedia articles.  Reminder: local notability is not Wikipedia notability.-->
+* [[Abdul Haq Akorwi|Abdul Haq]] - Islamic scholar and founder of [[Darul Uloom Haqqania|Daarul Uloom Haqqania]]
+* [[Ajmal Khattak]] - President [[Awami National Party]]
+* [[Rajwali Shah|Raj Wali Shah Khattak]] - Poet, researcher, scholar and prominent figure in the region
+* [[Joe Vandeleur|John Ormsby Evelyn Vandeleur]] - brigadier general, WWII British Army Commander [[XXX Corps (United Kingdom)|XXX Corps]] during [[Operation Market Garden]]
+* [[Alam Khattak]], lieutenant general
+* [[Gul Hassan Khan]] - Commander in Chief
+* [[Sardar Ali Haqqani]] - Islamic scholar
+* [[Qazi Hussain Ahmad]] - Former Ameer [[Jamaat-e-Islami|Jamat-i-Islami Pakistan]]
+* [[Naseerullah Babar|Naseerullah Khan Babar]] - Former Interior Minister
+* [[Pervez Khattak]] - former Chief Minister of [[Khyber Pakhtunkhwa]] and former [[Minister of Defence (Pakistan)|Minister of Defence]]
+* [[Sami-ul-Haq|Sami ul Haq]] - senator
+* [[Sher Zaman Taizi]] - poet and writer
+* [[Sartaj Aziz]]- Former federal minister
+* [[Nasrullah Khan Khattak]] Ex- CM
+* [[Zarsanga]] - Pashto folk singer
+* [[Mian Jamshed Uddin Kakakhel|Mian jamshed Uddin Kakakhail]] - Former minister of excise and taxation.
+
+==See also==
+
+*[[Khushal Khattak|Khushal Khan Khattak]]
+*[[Khattak]]
+*[[Akora Khattak]]
+
+==References==
+{{Reflist}}
+
+{{Notelist}}
+
+== Bibliography ==
+{{Commons category}}
+*{{Cite book| title = 1981 District census report of Peshawar| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| volume = 26| date = 1983| page = 86|ref = {{harvid|PCO|1981}} }}
+*{{Cite book| title = 1998 District census report of Nowshera| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  55| date = 1999| ref = {{harvid|PCO|1998}} }}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Nowshera-Union-Councils}}
+
+{{Authority control}}
+
+{{coord|33|56|N|71|59|E|display=title|region:PK_type:adm2nd_source:GNS-enwiki}}
+
+[[Category:Nowshera District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

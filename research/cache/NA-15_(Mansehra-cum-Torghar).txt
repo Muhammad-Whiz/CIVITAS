@@ -1,0 +1,403 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+|type=
+|name=NA-15 Mansehra-cum-Torghar
+|year=
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|party=[[Sunni Ittehad Council]]|member=[[Shahzada Muhammad Gushtasap Khan]]
+|image=NA-15 Mansehra-cum-Torghar (2024).svg
+|map1=
+|map2=
+|map3=
+|region=[[Oghi Tehsil]], [[Darband, Khyber Pakhtunkhwa|Darband Tehsil]], Tanawal Tehsil, [[Baffa Pakhal|Baffa Pakhal Tehsil]] (partly) and [[Mansehra Tehsil]] (partly) of [[Mansehra District]]<br />[[Torghar District]]
+|elects_howmany=
+|electorate=645,049 <ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous=NA-14 Mansehra-II
+|next=
+}}
+'''NA-15 Mansehra-cum-Torghar''' ({{Nastaliq|این اے-15، مانسہرہ-کم-تورغر}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. It covers part of the district of [[Mansehra District|Mansehra]] and the entire district of [[Torghar District|Torghar]]. The constituency was formerly known as NA-21 (Mansehra-II) from 1977 to 2018 which covered the same area, Torghar being part of Mansehra district until 2011. The name changed to NA-14 (Mansehra-cum-Torghar) after the delimitation in 2018.<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=26 November 2022 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Members of Parliament==
+===1970–2002: Mansehra-II===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}"|
+|[[1970 Pakistani general election|1970]]
+| [[Ghulam Ghaus Hazarvi|Ghulam Ghaus Hazarvi Swati]]
+| [[Jamiat Ulema-e-Islam|JUI]]
+|}
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan National Alliance}}" |
+|| [[1977 Pakistani general election|1977]]|| Fakhar Uz Zaman Khan Swati (Chief of [[Agror]])
+| [[Pakistan National Alliance|PNA]]
+|-
+|style="background-color: {{party color|Independent politician}}" |
+|| [[1985 Pakistani general election|1985]]|| [[Nawabzada Salahuddin Saeed]]
+| [[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|Independent politician}}" |
+|| [[1988 Pakistani general election|1988]]|| [[Nawabzada Salahuddin Saeed]]
+| [[Independent politician|Independent]]
+|}
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Islami Jamhoori Ittehad}}" |
+|| [[1990 Pakistani general election|1990]]|| [[Nawabzada Salahuddin Saeed]]
+| [[Islami Jamhoori Ittehad|IJI]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1993 Pakistani general election|1993]]|| [[Nawabzada Salahuddin Saeed]]
+| [[Pakistan Muslim League (N)|PML-N]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1997 Pakistani general election|1997]]|| [[Nawabzada Salahuddin Saeed]]
+| [[Pakistan Muslim League (N)|PML-N]]
+|}
+
+===2002–2018: NA-21 Mansehra-II===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || Maulana Abdul Malik
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2008 Pakistani general election|2008]] || [[Laiq Muhammad Khan|Laiq Muhammad Khan Swati]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2013 Pakistani general election|2013]] || [[Muhammad Safdar Awan]]
+| [[Pakistan Muslim League (N)|PML (N)]]
+|}
+
+===2018–2022: NA-14 Mansehra-cum-Torghar===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}"|
+|[[2018 Pakistani general election|2018]]
+| [[Muhammad Sajjad Awan]]
+| [[Pakistan Muslim League (N)|PML (N)]]
+|}
+
+===2024–present: NA-15 Mansehra-cum-Torghar===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Sunni Ittehad Council}}"|
+|[[2024 Pakistani general election|2024]]
+| [[Shahzada Muhammad Gushtasap Khan]]
+| [[Sunni Ittehad Council|SIC]]
+|}
+
+==Detailed results==
+===2002 general election===
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-21 (Mansehra-II)<ref>{{cite web|title=Pakistan GE Results 2002|url=http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf|website=ECP.gov.pk|publisher=Election Commission of Pakistan |access-date=2015-12-13 |archive-url=https://web.archive.org/web/20151222124528/http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf |archive-date=2015-12-22 |url-status=dead }}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''Maulana Abdul Malik'''
+   |votes      = '''46,311'''
+   |percentage = '''44.62'''
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Faiz Muhammad Khan
+   |votes      = 25,771
+   |percentage = 24.83
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (Q)|PML-Q]]
+   |candidate  = [[Nawabzada Salahuddin Saeed]]
+   |votes      = 24,557
+   |percentage = 23.66
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Tahir Ali
+   |votes      = 7,158
+   |percentage = 6.89
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 20,540
+  |percentage = 19.79
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 103,797
+  |percentage = 34.04
+  |change     = 
+}}
+{{Election box gain|
+  |winner     = MMA
+  |loser      = PML (N)
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''1,836''' votes were rejected.''
+
+===2008 general election===
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-21 (Mansehra-II)<ref>http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-21&type=NA
+ {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''[[Laiq Muhammad Khan]]'''
+   |votes      = '''36,629'''
+   |percentage = '''26.56'''
+   |change     = '''-18.06'''
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (Q)|PML-Q]]
+   |candidate  = [[Zar Gul Khan]]
+   |votes      = 31,774
+   |percentage = 23.03
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Tahir Ali
+   |votes      = 29,911
+   |percentage = 21.68
+   |change     = +14.79
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = [[Nawabzada Salahuddin Saeed|Nawabzada Sala-ud-din Saeed]]
+   |votes      = 28,234
+   |percentage = 20.47
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Professor Dr Ali Asghar Shah
+   |votes      = 4,500
+   |percentage = 3.26
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Niaz Muhammad Khan
+   |votes      = 3,482
+   |percentage = 2.53
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Maulana Rabnawaz Tahir
+   |votes      = 1,977
+   |percentage = 1.43
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Baram Khan
+   |votes      = 635
+   |percentage = 0.46
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Amjad Salar Khan
+   |votes      = 555
+   |percentage = 0.40
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Muhammad Miskeen
+   |votes      = 251
+   |percentage = 0.18
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 4,855
+  |percentage = 3.53
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 137,948
+  |percentage = 
+  |change     = 
+}}
+{{Election box hold|
+  |winner     = MMA
+  |loser      = 
+  |swing      = 
+}}
+{{Election box end}}
+
+===2013 general election===
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-21 (Mansehra-II)<ref>{{cite web|url=http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-21&type=NA|title=ECP – Election Commission of Pakistan|website=test1947.ecp.gov.pk|access-date=19 April 2018}}{{Dead link|date=July 2025 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = '''[[Muhammad Safdar Awan|Captain R Muhammad Safdar]]'''
+   |votes      = '''91,013'''
+   |percentage = '''52.75'''
+   |change     = '''+31.07'''
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = [[Laiq Muhammad Khan]]
+   |votes      = 43,342
+   |percentage = 25.12
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = [[Nawabzada Salahuddin Saeed]]
+   |votes      = 25,615
+   |percentage = 14.85
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Maulana Rabnawaz Tahir
+   |votes      = 4,832
+   |percentage = 2.80
+   |change     = +1.37
+ }}
+{{Election box candidate|
+   |party      = [[Image:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Jamaat-e-Islami Pakistan|JI]]
+   |candidate  = Maulana Abdul Malik
+   |votes      = 3,219
+   |percentage = 1.87
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Shoukat Ali Khan
+   |votes      = 2,152
+   |percentage = 1.25
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Dr Muhammad Azam
+   |votes      = 1,040
+   |percentage = 0.60
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Lady Doctor Shaheen Zameer
+   |votes      = 814
+   |percentage = 0.47
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Muttahida Qaumi Movement.svg|20px]] [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Muhammad Yaqoob
+   |votes      = 510
+   |percentage = 0.29
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 47,671
+  |percentage = 27.63
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 172,537
+  |percentage = 45.13
+  |change     = 
+}}
+{{Election box gain|
+  |winner     = PML (N)
+  |loser      = MMA
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''5,660''' votes were rejected.''
+
+=== 2018 general election ===
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-14 (Mansehra-cum-Torghar)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-14&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=3 August 2018|archive-url=https://web.archive.org/web/20180803032516/https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-14&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|archive-date=3 August 2018|url-status=live|df=dmy-all}}</ref>}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate='''[[Muhammad Sajjad Awan]]'''|votes='''74,889'''|percentage='''35.32'''|change={{decrease}}'''17.43'''}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Zar Gul Khan]]|votes=59,638|percentage=28.13|change={{increase}}13.28}}
+{{Election box candidate with party link|party=Muttahida Majlis-e-Amal|candidate=[[Kifayatullah]]|votes=45,449|percentage=21.44|change={{decrease}}5.55<sup>†</sup>}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (seven candidates)
+  |votes      = 24,000
+  |percentage = 11.32
+  |change     = 
+}}
+{{Election box turnout|votes=212,009|percentage=41.49|change={{decrease}}3.64}}
+{{Election box rejected
+|votes = 8,033
+|percentage = 3.79
+|change     =
+}}
+{{Election box majority|votes=15,251|percentage=7.19|change=}}
+{{Election box registered electors
+   |reg. electors      = 510,931
+}}
+{{Election box hold with party link
+   |winner = Pakistan Muslim League (N)
+   |swing  = N/A
+ }}
+{{Election box end}}
+<sup>†</sup><small>''JI and JUI-F contested as part of MMA''</small>
+
+=== 2024 general election ===
+{{further|Pakistani general election, 2024}}
+General elections were held on 8 February 2024. [[Shahzada Muhammad Gushtasap Khan]] won the election with 105,259 votes.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref><ref>{{Cite web |title=NA-15 Election Result 2024 Mansehra-cum-Torghar, Candidates List |url=https://www.geo.tv/election/NA-15 |access-date=2024-10-16 |website=www.geo.tv |language=en}}</ref>{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-15 Mansehra-cum-Torghar}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Shahzada Muhammad Gushtasap Khan]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}|votes=105,259|percentage=44.12|change={{increase}}15.99}}{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Nawaz Sharif]]|votes=80,413|percentage=33.71|change={{decrease}}1.61}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=[[Mufti Kifayatullah]]|votes=29,938|percentage=12.55|change=N/A}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=[[Zar Gul Khan]]|votes=5,443|percentage=2.28|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Tahir Riaz|votes=4,423|percentage=1.85|change={{decrease}}1.22}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Muhammad Khalid|votes=4,125|percentage=1.73|change=}}{{Election box candidate
+  |party      = Others
+  |candidate  = Others (nine candidates)
+  |votes      = 6,955
+  |percentage = 2.92
+  |change     = 
+}}
+{{Election box turnout|votes=246,760|percentage=38.41|change={{decrease}}3.08}}
+{{Election box total valid|votes=238,656|percentage=96.72}}{{Election box rejected
+|votes = 9,104
+|percentage = 3.28
+|change     =
+}}
+{{Election box majority|votes=24,846|percentage=10.41|change=}}
+{{Election box registered electors
+   |reg. electors      = 645,049
+}}
+{{Election box end}}
+
+==See also==
+*[[NA-14 Mansehra]]
+*[[NA-16 Abbottabad-I]]
+
+== References ==
+{{Reflist}}
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== External links ==
+*[https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|14]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|14]]

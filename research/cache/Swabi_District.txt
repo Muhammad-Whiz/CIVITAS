@@ -1,0 +1,317 @@
+{{Use Pakistani English|date=September 2016}}
+{{about|the Swabi district|the tehsil|Swabi Tehsil|the city|Swabi}}
+{{Use dmy dates|date=September 2016}}
+{{Infobox settlement
+| name                    = Swabi District
+| official_name           = 
+| native_name             = {{lang|ur|{{nq|ضلع صوابی}}}}<br>{{lang|ps|{{script/Arabic|صوابۍ ولسوالۍ}}}}
+| native_name_lang        = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = {{Photomontage
+|size = 250
+|photo1a = Sunset Jalbai.jpg
+|photo2a = River Kundal at Maini.JPG
+}}
+| image_size              = 
+| alt                     = 
+| caption                 = Top: Sunset at [[Jalbai]] at [[Maini]]<br>Bottom: Kunal River
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Swabi District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = [[Country]]
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Mardan Division|Mardan]]
+| established_title       = Established
+| established_date        = 
+| founder                 = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Swabi]]
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Nasr Ullah Khan
+| leader_title1           = District Police Officer
+| leader_name1            = Azhar Khan
+| leader_title2           = District Health Officer
+| leader_name2            = Dr Abdul Latif
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 1543
+| population_footnotes    = <ref name="2023 census"/>
+| population_total        = 1,894,600
+| population_as_of        = [[2023 Census of Pakistan|2023]]
+| population_density_km2  = auto
+| population_urban        = 339,670 (17.93%)
+| population_rural        = 1,554,930 (82.07%)
+| demographics1_title1    = Main language(s)
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{ bulleted list| '''Total:'''<br />58.48% | '''Male:'''<br />72.34% | '''Female:'''<br />44.50% }}
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| custom_label_sec1       = District Council
+| custom_data_sec1        = 
+| custom_label1_sec1      = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1       = 4
+| website                 = {{URL|swabi.kp.gov.pk}}
+| demographics1_info1     = [[Pashto]], [[Hindko]], [[Gujari]], [[Kohistani languages|Kohistani]]
+| total_type              = Total
+}}
+
+'''Swabi District''' ({{langx|ps|سوابۍ ولسوالۍ}}) is a [[Districts of Pakistan|district]] in the [[Mardan Division]] of the [[Khyber Pakhtunkhwa]] province in [[Pakistan]]. It lies between the [[Indus River|Indus]] and [[Kabul River|Kabul]] Rivers. Before becoming a district in 1988, it was a tehsil within the [[Mardan District]].{{sfn|PCO|1998|p=1}} {{sigfig|96.4|2}}% of the population speaks [[Pashto]] as their [[first language]].{{sfn|PCO|1998|p=29}}
+
+==Demographics==
+
+=== Population ===
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |272,279
+|1961 |332,543
+|1972 |507,631
+|1981 |625,035
+|1998 |1,026,804
+|2017 |1,625,477
+|2023 |1,894,600
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>}}
+
+As of the [[2023 Pakistani census|2023 census]], Swabi district has 278,976 households and a population of 1,894,600. The district has a sex ratio of 102.51 males to 100 females and a literacy rate of 58.48%: 72.34% for males and 44.50% for females. 519,863 (27.50% of the surveyed population) are under 10 years of age. 339,670 (17.93%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+===Ethnic groups===
+[[Yusufzai]] (Pashtun),<ref name=":0">{{Cite book |last=India |first=Great Britain Royal Commission on Agriculture in |url=https://www.google.com/books/edition/Minutes_of_Evidence_Taken_Before_the_Roy/-4FKqUwaws8C?hl=en |title=Minutes of Evidence Taken Before the Royal Commission on Agriculture: Appendix to the report |date=1928 |publisher=H.M. Stationery Office |pages=279 |language=en}}</ref>{{better|date=September 2026}}<ref>''[https://kp.gov.pk/page/swabi_5/page_type/town_place#:~:text=The%20people%20of%20Swabi%20are,and%20hindkyan(hindko%20speakers). KP Government - District Swabi] {{Webarchive|url=https://web.archive.org/web/20230905125124/https://kp.gov.pk/page/swabi_5/page_type/town_place#:~:text=The%20people%20of%20Swabi%20are,and%20hindkyan(hindko%20speakers). |date=5 September 2023 }}''</ref> [[Awan (tribe)|Awan]] and [[Muslim Gurjars|Gujjars]]<ref name=":0" /> are main ethnic groups in the district.<ref name=":0" />
+=== Languages ===
+{{Pie chart
+| thumb = right
+| caption = Languages of Swabi district (2023)<ref name="2023censuslanguage"/>
+| label1 = [[Pashto]]
+| value1 = 97.23
+| color1 = olive
+| label2 = [[Hindko]]
+| value2 = 2.05
+| color2 = lightblue
+| label3 = Others (mainly [[Gujari]], [[Kohistani languages|Kohistani]])
+| value3 = 0.72
+| color3 = white
+}}
+
+At the time of the 2023 census, 97.23% of the population spoke [[Pashto]] and 2.05% [[Hindko]] as their first language.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref> Other minority spoken languages are Gujari and Kohistani. As per 2023 estimates by [[Tablue Public]] in Swabi district [[Gujari]] along with [[Kohistani languages|Kohistani]] is spoken by 2.13% of the population.<ref>{{Cite web |title=Language map of Pakistan: Swabi district |url=https://public.tableau.com/shared/K5DP5ZDSP?:display_count=n&:origin=viz_share_link |access-date=2026-09-01 |website=Tablue Public|quote=2.13% of people in speak Kohistani\Gujari. That's about 36,690 people. A total of 3 languages are spoken in this area. The most common language here spoken is Pashto and it is spoken by 96.11% of the population.}}</ref>
+
+=== Religion ===
+{| class="wikitable sortable"
+|+ Religion in contemporary Swabi District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web |title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE |url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/ |access-date=14 October 2021}}</ref>
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Swabi |url=https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/015 |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=Pakistan Census 2023 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+|202,414
+|97.71%
+| 1,624,391
+|99.93%
+|1,885,379
+|99.74%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|2,747
+|1.33%
+|{{N/a}}
+|{{N/a}}
+|57
+|~0%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+|1,968
+|0.95%
+| 88
+|0.01%
+|80
+|0.01%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+|16
+|0.01%
+| 542
+|0.03%
+|4,608
+|0.24%
+|-
+|Others
+|10
+|~0%
+|456
+|0.03%
+|106
+|0.01%
+|-
+! Total Population
+!207,155
+!100%
+! 1,625,477
+!100%
+!1,890,230{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Swabi tehsil of erstwhile Mardan district, which roughly corresponds to contemporary Swabi district. District and tehsil borders have changed since 1941.}}
+|}
+
+== Education ==
+Swabi District is now home to many excellent educational institutes. But there was no public sector university until 2012. The only degree awarding institution then was private sector [[Ghulam Ishaq Khan Institute of Engineering Sciences and Technology]], which was inaugurated in 1993.<ref>{{Cite web|url=https://www.giki.edu.pk/|title=Ghulam Ishaq Khan Institute|website=GIK Institute|access-date=2017-12-02}}</ref> In 2012, the [[Government of Khyber Pakhtunkhwa|Government of Khyber Pakhtunkhawa]] established the first public sector university in Swabi, when it upgraded [[Abdul Wali Khan University Mardan]] Swabi campus into full-flege [[University of Swabi]]<ref>{{Cite web|url=http://uoswabi.edu.pk/|title=University of Swabi {{!}} Khyber Pakhtunkhwa|website=uoswabi.edu.pk|access-date=2017-12-02}}</ref><ref>{{Cite news|url=https://www.dawn.com/news/741326|title=University to be set up in Swabi|last=Ashfaq|first=Mohammad|date=2012-08-10|work=DAWN.COM|access-date=2017-12-03|language=en-US}}</ref> while [[Women University Swabi]]<ref>{{Cite web|url=http://www.wus.edu.pk/|title=Women University Swabi {{!}} Khyber Pakhtunkhwa|website=www.wus.edu.pk|access-date=2017-12-02}}</ref> was established in 2016. Swabi district also has a public sector medical college [[Gajju Khan Medical College Swabi]],<ref>{{Cite web|url=http://www.pmdc.org.pk/AboutUs/RecognizedMedicalDentalColleges/tabid/109/Default.aspx|title=Recognised Medical and Dental Colleges - Pakistan Medical and Dental Association|website=www.pmdc.org.pk|access-date=2017-12-04|archive-date=26 December 2018|archive-url=https://web.archive.org/web/20181226020005/http://www.pmdc.org.pk/AboutUs/RecognizedMedicalDentalColleges/tabid/109/Default.aspx%20|url-status=dead}}</ref> which was established in 2014.<ref>{{Cite web|url=http://gkmcs.edu.pk/|title=Gajju Khan Medical College {{!}} Home|website=gkmcs.edu.pk|access-date=2017-12-02}}</ref>
+
+The district also has 2 public sector [[Postgraduate education|Postgraduate degree]] colleges: [[Government Post Graduate College (Swabi)|Government Postgraduate College Swabi]]<ref>{{Cite web|url=http://www.admission.hed.gkp.pk/college.php?college_id=37|title=Government Postgraduate College Swabi|website=www.admission.hed.gkp.pk|language=en|access-date=2017-12-02}}</ref> and Govt Girls Post Graduate College Maneri Swabi.<ref>{{Cite web|url=http://www.admission.hed.gkp.pk/college.php?college_id=94|title=Govt Girls Post Graduate College Maneri Swabi|website=www.admission.hed.gkp.pk|language=en|access-date=2017-12-02}}</ref>
+
+== Administration ==
+Swabi District is currently subdivided into four [[List of tehsils of Khyber Pakhtunkhwa|ehsils]].<ref name=":3">{{Cite web|url=http://www.pbscensus.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf|title=Pakistan Tehsil Wise Census 2017 [PDF]|website=www.pbscensus.gov.pk|access-date=2017-11-29|archive-date=7 November 2017|archive-url=https://web.archive.org/web/20171107021641/http://www.pbscensus.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf|url-status=dead}}</ref>
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu, Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Lahor Tehsil]]
+|({{langx|ur|{{nq|تحصیل لاہور}}}}; {{langx|ps|{{script/Arabic|لاهور تحصیل}}}})
+|318
+|354,383
+|1,114.41
+|54.16%
+|
+|-
+|[[Razar Tehsil]]
+|({{langx|ur|{{nq|تحصیل رزار}}}}; {{langx|ps|{{script/Arabic|رزار تحصیل}}}})
+|418
+|682,303
+|1,632.30
+|56.61%
+|
+|-
+|[[Swabi Tehsil]]
+|({{langx|ur|{{nq|تحصیل صوابی}}}}; {{langx|ps|{{script/Arabic|سوابۍ تحصیل}}}})
+|389
+|475,352
+|1,221.98
+|63.23%
+|
+|-
+|[[Topi Tehsil]]
+|({{langx|ur|{{nq|تحصیل ٹوپی}}}}; {{langx|ps|{{script/Arabic|ټوپۍ تحصیل}}}})
+|418
+|382,562
+|915.22
+|59.83%
+|
+|}
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| [[Rangez Ahmad]] || [[Pakistan Tehreek-e-Insaf]] || [[PK-49 Swabi-I]] || 2024
+|-
+| [[Aqibullah Khan]] || [[Pakistan Tehreek-e-Insaf]] || [[PK-50 Swabi-II]] || 2024
+|-
+| [[Abdul Karim (Khyber Pakhtunkhwa politician)|Abdul Karim Khan]] || [[Pakistan Tehreek-e-Insaf]] || [[PK-51 Swabi-III]] || 2024
+|-
+| [[Faisal Khan Tarakai]] || [[Pakistan Tehreek-e-Insaf]] || [[PK-52 Swabi-IV]] || 2024
+|-
+| [[Murtaza Khan Tarakai]] || [[Pakistan Tehreek-e-Insaf]] || [[PK-53 Swabi-V]] || 2024
+|}
+
+== Newspaper in Swabi ==
+Currently there are couple of newspaper publishing in Swabi under the supervision of the Swabi Group of Newspapers.
+* Swabi Times,<ref>{{Cite web|url=https://swabitimes.pk/about-us|title=Swabi Times {{!}} Home|website=swabitimes.pk|access-date=2019-12-02|archive-date=20 December 2019|archive-url=https://web.archive.org/web/20191220164212/https://swabitimes.pk/about-us|url-status=dead}}</ref> a weekly publishing newspaper in Urdu.
+* Swabi News, a daily publishing newspaper in Urdu.
+
+==Notable people==
+<!---♦♦♦ Only add a person to this list if they already have their own article on the English Wikipedia ♦♦♦---> 
+<!---♦♦♦ Please keep the list in alphabetical order by LAST NAME ♦♦♦---> 
+* [[Najib ad-Dawlah|Najib-ud-Daula]], a combatant  of [[Third Battle of Panipat]]
+* [[Mir Azam]], first-class cricketer of the [[Abbottabad cricket team|Abbottabad team]], also known as the ''falcons'' 
+* [[Haroon Bacha]], [[Pashtuns|Pashtun]] singer, musician, and composer
+* [[Muhammad Fareed]], Islamic scholar
+* [[Ali Gohar]], scholar and restorative justice expert and founder of Just Peace Initiatives
+* [[Bushra Gohar]], politician and Pashtun human rights activist
+* [[Fazal Ali Haqqani]], Minister of Education and member of the NWFP Assembly (then) now Khyber Pakhtunkhwa Assembly from 2002 to 2007
+* [[Sardar Ali Haqqani]], Islamic scholar
+* [[Gulalai Ismail]], Pashtun human rights activist
+* [[Nigar Johar]], the only female general in the history of the [[Pakistan Army]] 
+* [[Abdul Aziz Khan Kaka]], [[Khudai Khidmatgar]] politician who defeated the [[British Empire|Imperial Crown's]] political agent [[Sahibzada Abdul Qayyum|Sir Sahibzada Abdul Qayyum Khan]] in the [[1937 Indian provincial elections|elections of 1936]] 
+* [[Gaju Khan]], an historic Pashtun rebel chief and general who fought in the rebellions of [[Sher Shah Suri]]
+* [[Junaid Khan (cricketer)|Junaid Khan]],<ref>{{Cite web|url=https://www.espncricinfo.com/cricketers/junaid-khan-259551|title=Junaid Khan - espncricinfo.com|website=www.espncricinfo.com|access-date=2017-12-02}}</ref> cricketer
+* [[Karnal Sher Khan]],<ref>{{Cite news|url=http://nation.com.pk/05-Jul-2017/lion-of-kargil-colonel-sher-khan-18th-martyrdom-anniversary-today|title=Lion of Kargil- Captain Karnal Sher Khan 18th martyrdom anniversary today|work=The Nation|access-date=2017-12-02|language=en-US}}</ref><ref>{{Cite web|url=https://www.pakistanarmy.gov.pk/AWPReview/TextContent.aspx?pId=180|title=Captain Karnal Sher Khan|website=www.pakistanarmy.gov.pk|access-date=2017-12-02}}</ref> military officer
+* [[Khan Roshan Khan]], historian
+* [[Meraj Hamayun Khan]], Pashtun social worker and educationist 
+* [[Muhammad Arshad Khan]], artist
+* [[Muhammad Farooq Khan]], Vice-Chancellor of [[University of Swat|Swat University]] 
+* [[Muhammad Ghufran Khan]], politician and former Member of the [[Senate of Pakistan]] and Minister of Minerals and Mines of Khyber Pakhtunkhwa
+* [[Mushtaq Ahmad Khan]], member of the Senate of Pakistan
+* [[Taskeen Manerwal]], Pashto poet
+* [[Abdul Qadir (academician)|Abdul Qadir]], founder of Pashto Academy at [[Peshawar University]] and [[Embassy of Pakistan, Kabul|ambassador in Kabul]]. 
+* [[Asad Qaiser]],<ref>{{Cite web|url=http://www.pakp.gov.pk/2013/member/pk-35-2/|title=Asad Qaiser {{!}} KP Assembly|website=www.pakp.gov.pk|language=en-US|access-date=2017-12-02|archive-date=10 August 2018|archive-url=https://web.archive.org/web/20180810112336/http://www.pakp.gov.pk/2013/member/pk-35-2/|url-status=dead}}</ref> Speaker of National Assembly 
+* [[Sahibzada Abdul Qayyum]],<ref>{{Cite web|url=http://kp.gov.pk/page/khan_bahadur_sahibzada_sir_abdul_qayyum_khan/page_type/This%20Page%20officers%20Basic%20Information%20about%20all%20Government%20Departments%20of%20Khyber%20Pakhtunkhwa|title=Khan Bahadur Sahibzada Sir Abdul Qayyum Khan|website=kp.gov.pk|access-date=2017-12-02}}</ref> First Chief Minister of the North-West Frontier Province (in 1937) and founder of [[Islamia College University]]
+* [[Mohammed Sadiq (diplomat)|Mohammed Sadiq]], political scientist, diplomat and [[Embassy of Pakistan, Kabul|Ambassador of Pakistan to Afghanistan]]
+* [[Yasir Shah]],<ref>{{Cite web|url=https://www.espncricinfo.com/cricketers/yasir-shah-43685|title=Yasir Shah - espncricinfo|website=www.espncricinfo.com|access-date=2017-12-02}}</ref> cricketer
+* [[Abdul Hadi Shahmansoori]]
+* [[Shahram Khan Tarakai]], former Provincial Minister of [[Khyber Pakhtunkhwa]]<ref>{{Cite web|url=http://www.pakp.gov.pk/2013/member/pk-32/|title=Shahram khan {{!}} KP Assembly|website=www.pakp.gov.pk|language=en-US|access-date=2017-12-02}}{{Dead link|date=September 2026 |bot=InternetArchiveBot }}</ref> 
+* [[Usman Khan Tarakai]], former [[National Assembly of Pakistan|Member of National Assembly]] who contested the [[2008 Pakistani general election]]
+* [[Kalu Khan Yousafzai]], Afghan Warrior Chief who crushed the army of [[Akbar|Akbar the Great]] of the [[Mughal Empire]] at the [[Battle of the Malandari Pass (1586)|Karakar Pass]]
+* [[Nisar Muhammad Yousafzai]], Afghan Revolutionary War Hero of the [[Third Anglo-Afghan War|Anglo-Afghan War of 1919]] and a founding father of [[Tajikistan]]
+<!---♦♦♦ Only add a person to this list if they already have their own article on the English Wikipedia ♦♦♦---> 
+<!---♦♦♦ Please keep the list in alphabetical order by LAST NAME ♦♦♦--->
+
+== See also ==
+
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+** [[List of districts in Gilgit-Baltistan|Districts of Gilgit-Baltistan]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Balochistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+** [[Divisions of Punjab, Pakistan]]
+** [[Divisions of Sindh]]
+** [[Divisions of Azad Kashmir]]
+** [[Divisions of Gilgit-Baltistan]]
+
+== References == 
+{{Reflist}}
+
+{{Notelist}}
+
+== Bibliography ==
+*{{Cite book| title = 1998 District Census report of Swabi| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  83| date = 2000| ref = {{harvid|PCO|1998}} }}
+
+{{Commons category|Swabi District}}
+{{Districts of Khyber Pakhtunkhwa}}
+{{Swabi-Union-Councils}}
+{{Authority control}}
+{{Coord|34|07|N|72|28|E|region:PK_type:city_source:enwiki-GNS|display=title}}
+
+[[Category:Swabi District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

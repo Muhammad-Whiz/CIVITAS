@@ -1,0 +1,166 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-8 Skardu-II
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Majlis Wahdat-e-Muslimeen]]
+| member = [[Muhammad Kazim Maisam]]
+| image = File:GBA-8 Skardu-II Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Skardu District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 34,222
+| previous = 
+| next = 
+}}
+
+'''GBA-8 Skardu-II''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by [[Muhammad Kazim Maisam|Muhammad Maisam Kazim]] of [[Majlis-e-Wahdat-e-Muslimeen|MWM]].
+
+==Members==
+{| class="wikitable"
+! colspan="2" |Election
+!Member
+!Party
+!Votes received
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2009 Gilgit Baltistan Assembly election|2009]]
+|Sheikh Nisar
+|[[Pakistan Peoples Party]]
+|8,077 votes
+|-
+| style="background-color: {{party color|Majlis Wahdat-e-Muslimeen}}" |
+|[[2015 Gilgit Baltistan Assembly election|2015]]
+|Imtiaz Haider Khan
+|[[Majlis Wahdat-e-Muslimeen]]
+|10,411 votes
+|-
+| style="background-color: {{party color|Majlis Wahdat-e-Muslimeen}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Muhammad Kazim Maisam]]
+|[[Majlis Wahdat-e-Muslimeen]]
+|7,998 votes
+|-
+| style="background-color: {{party color|Majlis Wahdat-e-Muslimeen}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Muhammad Kazim Maisam]]
+|[[Majlis Wahdat-e-Muslimeen]]
+|10,816 votes
+|}
+
+==Election results==
+===2009===
+Sheikh Nisar of [[Pakistan Peoples Party|PPP]] became member of assembly by getting 8,077 votes.<ref>{{Cite web|title=GBLA-8 Skardu 2 Election 2009 Full Result Vote Candidate|url=https://electionpakistani.com/gilgit-baltistan-2009/GBLA-8.html|access-date=2020-12-25|website=electionpakistani.com}}</ref>
+
+{{Election box begin no change |title=[[2009 Gilgit Baltistan Assembly election|2009]]: Skardu-II}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party Parliamentarians|PPPP]]
+   |candidate  = Sheikh Nisar 
+   |votes      = 8,077
+   |percentage = 44.61
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Syed Muhammad Ali Shah
+   |votes      = 5,036
+   |percentage = 27.45
+}}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Ghulam Nabi
+   |votes      = 4,608
+   |percentage = 25.12
+}}
+{{Election box candidate no change|
+   |party      = [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Nisar Khan
+   |votes      = 205
+   |percentage = 1.18
+ }}
+{{Election box turnout||votes=18,344|percentage=47.57|change=}}
+{{Election box new seat win|
+   |winner     = Pakistan Peoples Party
+   |loser      = [[Independent (politician)|Independent]]
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+===2015===
+Kacho Imtiaz Haider Khan of [[Majlis-e-Wahdat-e-Muslimeen|MWM]] won this seat by getting 10,411 votes.<ref>{{Cite web|title = Result GBLA 8 – SKARDU 2|url = http://www.gbvotes.pk/english/result-gbla-8-skardu-2/|website = GBVotes|access-date = 2016-02-16|language = en-US|archive-date = 2016-02-25|archive-url = https://web.archive.org/web/20160225190739/http://www.gbvotes.pk/english/result-gbla-8-skardu-2/|url-status = dead}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Skardu-II}}
+{{Election box candidate no change|
+   |party      = [[Majlis-e-Wahdat-e-Muslimeen|MWM]]
+   |candidate  = Kacho Imtiaz Haider Khan
+   |votes      = 10,411
+   |percentage = 42.58
+}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Syed Mohammad Ali Shah
+   |votes      = 4,841
+   |percentage = 19.83
+ }}
+{{Election box candidate no change|
+   |party      = [[Tehreek-Jaafria Pakistan|ITP]]
+   |candidate  = Syed Mohammad Abbas Rizvi
+   |votes      = 2,945
+   |percentage = 12.04
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Nisar Hussain Sarbaz
+   |votes      = 2,485
+   |percentage = 10.16
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Muhammad Zakir
+   |votes      = 445
+   |percentage = 1.82
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Farman Ali
+   |votes      = 381
+   |percentage = 1.56
+ }}
+{{Election box turnout||votes=24,453|percentage=71.45|change=}}
+{{Election box gain with party link|
+   |winner     = Majlis Wahdat-e-Muslimeen
+   |loser      = Pakistan Peoples Party
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. [[Muhammad Kazim Maisam]], a candidate of [[Majlis Wahdat-e-Muslimeen]] (MWM), won the election with 7,988 votes.<ref>{{cite web|url=https://dunyanews.tv/gbla2020/|title=Gilgit-Baltistan Legislative Assembly Election 2020|website=dunyanews.tv|accessdate=2020-11-17}}</ref>
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Muhammad Kazim Maisam]], a candidate of MWM, won re-election with 10,816 votes.{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-8 Skardu-II}}
+{{Election box winning candidate with party link|party=Majlis Wahdat-e-Muslimeen|candidate=[[Muhammad Kazim Maisam]]|votes=10,816|percentage=37.19|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Syed Muhammad Ali Shah|votes=10,251|percentage=35.25|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Imtiaz Haider Khan|votes=4,581|percentage=15.75|change=}}
+{{Election box candidate with party link|party=Islami Tehreek Pakistan|candidate=Nisar Hussain|votes=2,110|percentage=7.26|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mumtaz Ali Haideri|votes=1,067|percentage=3.67|change=}}
+{{Election box candidate|party=Others|candidate=Others (nine candidates)|votes=256|percentage=0.88|change=}}
+{{Election box valid no change|votes=29,081|percentage=97.58}}
+{{Election box rejected|votes=722|percentage=2.42|change=}}
+{{Election box turnout|votes=29,803|percentage=56.21|change=}}
+{{Election box majority|votes=565|percentage=1.94|change=}}
+{{Election box registered electors|reg. electors=53,022}}
+{{Election box hold with party link no swing|winner=Majlis Wahdat-e-Muslimeen}}
+{{Election box end}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

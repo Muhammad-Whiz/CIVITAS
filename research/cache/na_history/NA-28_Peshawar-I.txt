@@ -1,0 +1,388 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Infobox constituency
+|type=
+|name=NA-28 Peshawar-I
+|year=
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|party=[[Jamiat Ulema-e-Islam (F)]]|member= [[Noor Alam Khan]]
+|image=NA-28 Peshawar-I (2024).svg
+|map1=
+|map2=
+|map3=
+|region=[[Mathra, Khyber Pakhtunkhwa|Mathra Tehsil]], Shah Alam Tehsil (partly) and [[Peshawar|Peshawar City Tehsil]] of [[Peshawar District]]
+|elects_howmany=
+|electorate= 396,045 <ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous=NA-2 (Peshawar-II)<br />NA-3 (Peshawar-III)
+|next=
+}}
+
+'''NA-28 Peshawar-I''' ({{Nastaliq|این اے-28، پشاور-١}}) is a constituency that elects one member to the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]].<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=2022-11-26 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Area==
+During the delimitation of 2018, NA-27 (Peshawar-I) acquired areas from NA-2 (Peshawar-II) and NA-3 (Peshawar-III), the areas of Peshawar which are part of this constituency are listed below alongside the former constituency name from which they were acquired:
+
+;Areas acquired from NA-2 (Peshawar-II)
+*Palusi Attuzai
+*Palusi Maqdarzai
+*Palusi Talarzai
+
+;Areas acquired from NA-3 (Peshawar-III)
+*Eid Gah Colony
+*Hassan Garhi
+*Tableeghi Markaz
+*Darmagi
+*Irrigation Colony Warsak Road
+*Mathra (excluding Reggi Lalma and Reggi Ufatazai)
+*Mahal Salu
+*Bunyadi
+*Isa Khel Hamid
+*Laram
+*Babu Zai
+*Khazana
+*Haryana Payan<ref>{{Cite book|url=https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|title=Final List of National Assembly Constituencies|publisher=Election Commission of Pakistan|year=2018|access-date=2018-05-18|archive-url=https://web.archive.org/web/20180510050630/https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|archive-date=2018-05-10|url-status=live}}</ref><ref>{{Cite book|url=https://www.ecp.gov.pk/Documents/Delimitation2013/National%20Assembly.PDF|title=The Gazette of Pakistan|publisher=Election Commission of Pakistan|year=2013|access-date=2018-06-14|archive-url=https://web.archive.org/web/20180615004528/https://www.ecp.gov.pk/Documents/Delimitation2013/National%20Assembly.PDF|archive-date=2018-06-15|url-status=live}}</ref>
+
+==Members of Parliament==
+
+===1970–1977: NW-3 Peshawar-III===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Awami National Party}}" |
+|| [[1970 Pakistani general election|1970]] || [[Khan Abdul Wali Khan|Abdul Wali Khan]]
+| [[National Awami Party|NAP]]
+|}
+
+===1977–2002: NA-3 Peshawar-III===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[1977 Pakistani general election|1977]] || [[Aftab Ahmad Sherpao|Aftab Ahmad Khan Sherpao]]
+| [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] || Hameed Khan || [[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[1988 Pakistani general election|1988]] || Sardar Ali Khan || [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|Awami National Party}}" |
+|| [[1990 Pakistani general election|1990]] || Arbab Muhammad Zahir || [[Awami National Party|ANP]]
+|-
+|style="background-color: {{party color|Awami National Party}}" |
+|| [[1993 Pakistani general election|1993]] || Arbab Muhammad Zahir || [[Awami National Party|ANP]]
+|-
+|style="background-color: {{party color|Awami National Party}}" |
+|| [[1997 Pakistani general election|1997]] || Arbab Saadullah Khan || [[Awami National Party|ANP]]
+|}
+
+===2002–2018: NA-3 Peshawar-III===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Muttahida Majlis-e-Amal}}" |
+|| [[2002 Pakistani general election|2002]] || [[Qari Fayyaz-ur-Rehman Alvi]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[2008 Pakistani general election|2008]] || [[Noor Alam Khan]] || [[Pakistan Peoples Party Parliamentarians|PPPP]]
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2013 Pakistani general election|2013]] || [[Sajid Nawaz]] || [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+===2018–2022: NA-27 Peshawar-I===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2018 Pakistani general election|2018]] || [[Noor Alam Khan]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+=== 2023–present: NA-28 Peshawar-I ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Jamiat Ulema-e-Islam (F)}}" |
+|| [[2024 Pakistani general election|2024]] || [[Noor Alam Khan]]
+| [[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|}
+
+==Elections since 2002==
+===2002 general election===
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-3 (Peshawar-III)<ref>{{cite web|url=https://www.electionpakistani.com/ge2002/index.html|title=General Elections 2002 Pakistan|first=created by|last=MASK|website=www.electionpakistani.com|access-date=14 August 2018}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''[[Qari Fayyaz-ur-Rehman Alvi]]'''
+   |votes      = '''33,567'''
+   |percentage = '''49.84'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = [[Kiramat Ullah Khan]]
+   |votes      = 14,662
+   |percentage = 21.77
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[National Alliance (Pakistan)|National Alliance]]
+   |candidate  = Arbab Muhammad Ayub Jan
+   |votes      = 8,838
+   |percentage = 13.12
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Iqbal Zafar Jhagra]]
+   |votes      = 5,956
+   |percentage = 8.84
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Qaumi Watan Party|PPP (S)]]
+   |candidate  = Hidayatullah Khan
+   |votes      = 3,403
+   |percentage = 5.05
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Bandera-pat-pakistan.png|20px]] [[Pakistan Awami Tehrik|PAT]]
+   |candidate  = Saleem Akbar Khan
+   |votes      = 748
+   |percentage = 1.11
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Akhtar Ali Khan Nahaqi|votes=183|percentage=0.27|change=}}
+{{Election box majority||votes=18,905|percentage=28.07|change=}}
+{{Election box turnout||votes=67,357|percentage=30.63|change=}}
+{{Election box gain|
+  |winner     = MMA
+  |loser      = ANP
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''1,955''' votes were rejected.''
+
+===2008 general election===
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-3 (Peshawar-III)<ref>[http://ecp.gov.pk/electionresult2008/Search2008.aspx?constituency=NA&constituencyid=NA-3 ]{{dead link|date=August 2018}}</ref>}}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = '''[[Noor Alam Khan]]'''
+   |votes      = '''27,038'''
+   |percentage = '''29.75'''
+   |change     = '''+7.98'''
+ }}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Muhammad Hasham Babar
+   |votes      = 26,201
+   |percentage = 28.82
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = Aziz ud Din
+   |votes      = 17,383
+   |percentage = 19.12
+   |change     = -30.72
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Iqbal Zafar Jhagra]]
+   |votes      = 12,096
+   |percentage = 13.31
+   |change     = +4.47
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League|PML]]
+   |candidate  = Muhammad Intikhab Khan
+   |votes      = 5,679
+   |percentage = 6.25
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Taimoor Khan|votes=2,071|percentage=2.28|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Arbab Roohullah Khan|votes=342|percentage=0.38|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Ajmal Khan Afridi|votes=85|percentage=0.09|change=}}
+{{Election box majority||votes=837|percentage=0.93|change=}}
+{{Election box turnout||votes=90,895|percentage=36.25|change=+5.62}}
+{{Election box gain|
+  |winner     = PPPP
+  |loser      = MMA
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''2,566''' votes were rejected.''
+
+===2013 general election===
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-3 (Peshawar-III)<ref name=Result>{{cite web|title=Election result 2013 for NA-3|url=http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-3&type=NA|publisher=[[Election Commission of Pakistan|ECP]]|access-date=December 6, 2015}}</ref>
+}}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = '''[[Sajid Nawaz]]'''
+   |votes      = '''66,528'''
+   |percentage = '''38.31'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = [[Haji Ghulam Ali]]
+   |votes      = 27,987
+   |percentage = 16.12
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Iqbal Zafar Jhagra]]
+   |votes      = 22,370
+   |percentage = 12.88
+   |change     = -0.43
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = [[Noor Alam Khan]]
+   |votes      = 22,045
+   |percentage = 12.70
+   |change     = -17.05
+ }}
+{{Election box candidate|
+   |party      =  [[Image:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Jamaat-e-Islami Pakistan|JI]]
+   |candidate  = Israr Ullah
+   |votes      = 11,954
+   |percentage = 6.88
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Hasham Babar|votes=6,449|percentage=3.71|change=}}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Arbab Inam Ullah Khan
+   |votes      = 5,902
+   |percentage = 3.40
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      =  [[Tehreek-e-Tahaffuz-e-Pakistan|TTP]]
+   |candidate  = Aman Ullah Khan
+   |votes      = 2,202
+   |percentage = 1.27
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of Afghanistan (1929).svg|20px]] [[Qaumi Watan Party|QWP (S)]]
+   |candidate  = Muhammad Zaman
+   |votes      = 2,157
+   |percentage = 1.24
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League|PML]]
+   |candidate  = Shoukat Ali Khan
+   |votes      = 1,337
+   |percentage = 0.77
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Malik Firdos Khan|votes=1,228|percentage=0.71|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Sardar Ali|votes=743|percentage=0.43|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Fiza Tariq|votes=679|percentage=0.39|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Fayyaz Khan|votes=585|percentage=0.34|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Mst. Tabana|votes=535|percentage=0.31|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Muttahida Qaumi Movement.svg|20px]] [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Malik Javed Khan
+   |votes      = 475
+   |percentage = 0.27
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Umer Said Khan|votes=471|percentage=0.27|change=}}
+{{Election box majority||votes=38,541|percentage=22.19|change=}}
+{{Election box turnout||votes=173,647|percentage=46.30|change=+10.05}}
+{{Election box gain|
+  |winner     = PTI
+  |loser      = PPPP
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''5,276''' votes were rejected.''
+
+=== 2018 general election ===
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-27 (Peshawar-I)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-27&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=14 August 2018}}</ref>}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate='''[[Noor Alam Khan]]'''|votes='''71,158'''|percentage='''46.03'''|change={{increase}}'''7.72'''}}
+{{Election box candidate with party link|party=Muttahida Majlis-e-Amal|candidate=[[Haji Ghulam Ali]]|votes=39,310|percentage=25.43|change={{increase}}9.31}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=[[Asma Arbab Alamgir]]|votes=24,002|percentage=15.53|change={{increase}}2.83}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (seven candidates)
+  |votes      = 14,691
+  |percentage = 9.50
+  |change     = 
+}}
+{{Election box turnout|votes=154,598|percentage=45.83|change={{decrease}}0.47}}
+{{Election box rejected
+  |votes = 5,437
+  |percentage = 3.51
+  |change =
+}}
+{{Election box majority|votes=31,848|percentage=20.60|change=}}
+{{Election box registered electors
+  |reg. electors = 337,329
+}}
+{{Election box hold with party link
+  |winner = Pakistan Tehreek-e-Insaf
+  |swing = N/A
+ }}
+{{Election box end}}
+
+=== 2024 general election ===
+{{further|Pakistani general election, 2024}}
+General elections were held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Noor Alam Khan]] won the election with 138,389 votes.{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-28 Peshawar-I}}
+{{Election box winning candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=[[Noor Alam Khan]]|votes=138,389|percentage=57.39|change=N/A}}{{Election box candidate with party link|party=Independent politician|candidate=[[Sajid Nawaz]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}|votes=65,119|percentage=27.00|change={{decrease}}19.03}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=[[Kiramat Ullah Khan]]|votes=14,830|percentage=6.15|change={{decrease}}9.38}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (ten candidates)
+  |votes      = 22,785
+  |percentage = 9.45
+  |change     = 
+}}
+{{Election box turnout|votes=245,802|percentage=62.06|change={{increase}}16.23}}
+{{Election box rejected
+  |votes = 4,679
+  |percentage = 1.90
+  |change =
+}}
+{{Election box majority|votes=73,270|percentage=30.39|change=}}
+{{Election box registered electors
+  |reg. electors = 396,045
+}}
+{{Election box gain with party link no swing|winner=Jamiat Ulema-e-Islam (F)|loser=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+==See also==
+*[[NA-27 Khyber]]
+*[[NA-29 Peshawar-II]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|27]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|27]]

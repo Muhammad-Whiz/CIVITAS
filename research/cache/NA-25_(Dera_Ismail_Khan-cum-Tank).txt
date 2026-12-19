@@ -1,0 +1,314 @@
+{{Short description|Former constituency of the National Assembly of Pakistan}}
+{{Infobox constituency
+|type=
+|name=NA-25 (Dera Ismail Khan-cum-Tank)
+|year=1977 (as NA-25 (Dera Ismail Khan)
+|abolished=2018
+|parl_name=[[National Assembly of Pakistan]]
+|member=
+|image=
+|map1=
+|map2=
+|map3=
+|region=[[Dera Ismail Khan District]]<br />[[Tank District]]
+|elects_howmany=
+|electorate=
+|previous=NA-25 (Dera Ismail Khan)
+|next=[[NA-37 (Tank)]]<br />[[NA-39 (Dera Ismail Khan-II)]]
+}}
+
+'''NA-25 (Dera Ismail Khan-cum-Tank)''' ({{langx|ur|این اے-۳۴، لور دیر}}) was a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. It was split into [[NA-37 (Tank)]] and [[NA-39 (Dera Ismail Khan-II)]] in 2018.<ref>{{Cite book|url=https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|title=Final List of National Assembly Constituencies|publisher=Election Commission of Pakistan|year=2018|pages=2|archive-date=2018-05-10|access-date=2018-05-24|archive-url=https://web.archive.org/web/20180510050630/https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|url-status=dead}}</ref> The constituency was established as NA-25 (Dera Ismail Khan) in 1977 when [[Tank District|Tank]] was part of [[Dera Ismail Khan District]] as one of its tehsils. In 1992, with Tank becoming [[NA-37 (Tank)|a district itself]], the constituency name was changed to NA-25 (Dera Ismail Khan-cum-Tank).
+
+==Members of Parliament==
+
+===1977–2002: NA-25 (D.I.Khan)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PNA}}" |
+|| [[1977 Pakistani general election|1977]] || Gohar Rehman
+| [[Pakistan National Alliance|PNA]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] || Maulanan M. Inayat-ur-Rehman
+|[[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|IJI}}" |
+|| [[1988 Pakistani general election|1988]] || Sahibzada Fateh-ullah
+|| [[Islami Jamhoori Ittehad|IJI]]
+|-
+|style="background-color: {{party color|IJI}}" |
+|| [[1990 Pakistani general election|1990]] || Najm-ud-Din || [[Islami Jamhoori Ittehad|IJI]]
+|}
+
+===1993–2002: NA-25 (D.I.Khan-cum-Tank)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1993 Pakistani general election|1993]] || Sahibzada Fatehullah || PIF
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1997 Pakistani general election|1997]] || Sardar Umar Farooq Khan Miankhel || [[Pakistan Muslim League (N)|PML-N]]
+|}
+
+===2002–2018: NA-25 (D.I.Khan-cum-Tank)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || Maulana Fazal-ur-Rehman
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2008 Pakistani general election|2008]] || Atta ur Rehman
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|JUI-F}}" |
+|| [[2013 Pakistani general election|2013]] || Molana Fazal Rehman
+| [[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+|-
+|style="background-color: {{party color|PTI}}" |
+|| 2013 By-election || Engineer Dawar Khan Kundi
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+==Elections since 2002==
+
+===2002 general election===
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-25 (D.I. Khan-cum-Tank)<ref>http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''[[Fazal-ur-Rehman (politician, born 1953)|Fazal-ur-Rehman]]'''
+   |votes      = '''59,102'''
+   |percentage = '''50.23'''
+   |change     =
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = [[Dawar Khan Kundi]]
+   |votes      = 31,976
+   |percentage = 27.18
+   |change     =
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League (Q).svg|20px]] [[Pakistan Muslim League (Q)|PML-Q]]
+   |candidate  = Al-haj Sardar Umar Farooq Khan Miankhel
+   |votes      = 18,882
+   |percentage = 16.05
+   |change     =
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Al-haj Sanaullah Khan Miankhel|votes=3,529|percentage=3.00|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Maulana Atta-ur-Rehman|votes=1,501|percentage=1.28|change=}}
+{{Election box candidate|
+   |party      = [[National Alliance (Pakistan)|National Alliance]]
+   |candidate  = Farooq Khan
+   |votes      = 1,415
+   |percentage = 1.20
+   |change     =
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Abdul Waheed|votes=1,246|percentage=1.06|change=}}
+{{Election box majority||votes=27,126|percentage=23.05|change=}}
+{{Election box turnout||votes=117,651|percentage=44.69|change=}}
+{{Election box gain|
+  |winner     = MMA
+  |loser      = PML (N)
+  |swing      =
+}}
+{{Election box end}}
+''A total of '''3,622''' votes were rejected.''
+
+===2008 general election===
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-25 (D.I. Khan-cum-Tank)<ref>http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-25&type=NA {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''[[Atta-ur-Rehman (politician)|Atta-ur-Rehman]]'''
+   |votes      = '''44,673'''
+   |percentage = '''33.63'''
+   |change     = '''-16.60'''
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League (Q).svg|20px]] [[Pakistan Muslim League|PML]]
+   |candidate  = Habibullah Khan Kundi
+   |votes      = 42,831
+   |percentage = 32.24
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = [[Dawar Khan Kundi]]
+   |votes      = 39,450
+   |percentage = 29.70
+   |change     = +13.65
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Abdur Rahim Khan Kundi|votes=1,607|percentage=1.21|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Umar Amin Khan|votes=1,289|percentage=0.97|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Al-Haj Sardar Umar Farooq Miankhel|votes=1,069|percentage=0.80|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Nawabzada Mohammad Saifullah Khan|votes=556|percentage=0.42|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League (Q).svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Huzbullah Gandapur
+   |votes      = 497
+   |percentage = 0.38
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Fahimullah Gandapur|votes=400|percentage=0.30|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Irfanullah Khan Kundi|votes=324|percentage=0.25|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Tariq Rahim Kundi|votes=134|percentage=0.10|change=}}
+{{Election box majority||votes=1,842|percentage=1.39|change=}}
+{{Election box turnout||votes=132,830|percentage=43.00|change=-1.69}}
+{{Election box hold|
+  |winner     = MMA
+  |loser      = 
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''4,613''' votes were rejected.''
+
+===2013 general election===
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-25 (D.I. Khan-cum-Tank)<ref>http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-25&type=NA {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = '''[[Fazal-ur-Rehman (politician, born 1953)|Fazal-ur-Rehman]]'''
+   |votes      = '''77,595'''
+   |percentage = '''41.38'''
+   |change     =
+ }}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = [[Dawar Khan Kundi]]
+   |votes      = 47,543
+   |percentage = 25.35
+   |change     =
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = [[Faisal Karim Kundi]]
+   |votes      = 46,262
+   |percentage = 24.67
+   |change     = -5.03
+}}
+{{Election box candidate|
+   |party      = Pakistan Sariaki Party
+   |candidate  = Faqir Jamshed Ahmed
+   |votes      = 2,956
+   |percentage = 1.58
+   |change     =
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League (Q).svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Mohammad Yousaf Shah
+   |votes      = 2,871
+   |percentage = 1.53
+   |change     = +1.15
+}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Zaraf Baig Bitani|votes=2,283|percentage=1.22|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Mustafa Kundi|votes=2,105|percentage=1.12|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Alhaj Sardar Umar Farooq Khan|votes=2,002|percentage=1.07|change=}}
+{{Election box candidate|
+   |party      = [[Jamiat Ulema-e-Pakistan|JUP-N]]
+   |candidate  = Molana Muhammad Zubair Rohani Bazi
+   |votes      = 1,044
+   |percentage = 0.56
+   |change     =
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Naseer Khan|votes=915|percentage=0.49|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Ghulam Habib|votes=582|percentage=0.31|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Ajmal|votes=325|percentage=0.17|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Pir Muhammad Farooq|votes=301|percentage=0.16|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Ahmed Karim Kundi|votes=154|percentage=0.08|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Mohammad Younas Khan Gandapur|votes=141|percentage=0.08|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Ghalib Kamal Advocate|votes=128|percentage=0.07|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Ahmed Abdullah Zafar|votes=119|percentage=0.06|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Khan Gul|votes=116|percentage=0.06|change=}}
+{{Election box candidate|
+   |party      = [[Pakistan Peoples Party (Shaheed Bhutto)|PPP (SB)]]
+   |candidate  = Muhammad Aslam Khan
+   |votes      = 71
+   |percentage = 0.04
+   |change     =
+ }}
+{{Election box majority||votes=30,052|percentage=16.03|change=}}
+{{Election box turnout||votes=187,513|percentage=53.26|change=+10.26}}
+{{Election box gain|
+  |winner     = JUI (F)
+  |loser      = MMA
+  |swing      =
+}}
+{{Election box end}}
+''A total of '''9,165''' votes were rejected.''
+
+===2013 By-election===
+
+A by-election took place on 22 August 2013.
+
+{{Election box begin |title=2013 By-election: NA-25 (D.I. Khan-cum-Tank)<ref>http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-25&type=NA {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = '''[[Dawar Khan Kundi]]'''
+   |votes      = '''73,754'''
+   |percentage = '''51.29'''
+   |change     = '''+25.94'''
+}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = [[Asad Mehmood]]
+   |votes      = 66,069
+   |percentage = 45.94
+   |change     = +4.56
+}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Pir Zada Muhammad Sabir Shah|votes=1,270|percentage=0.89|change=}}
+{{Election box candidate|
+   |party      = Pakistan Bacho Party
+   |candidate  = Ghulam Habib Marwat
+   |votes      = 1,037
+   |percentage = 0.72
+   |change     =
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = [[Faisal Karim Kundi]]
+   |votes      = 358
+   |percentage = 0.25
+   |change     = -24.42
+}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Umar Daraz|votes=327|percentage=0.23|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Sardar Sher Zaman|votes=251|percentage=0.18|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Anas Mehmood|votes=140|percentage=0.10|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Al-Haj Sardar Umar Farooq Khan|votes=89|percentage=0.06|change=-1.01}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Ghulam Qadir Khan Bhittani|votes=86|percentage=0.06|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Mustafa Kundi|votes=79|percentage=0.06|change=-1.06}}
+{{Election box candidate|
+   |party      = Awami Muslim League
+   |candidate  = Gulana Bibi
+   |votes      = 78
+   |percentage = 0.06
+   |change     =
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Ahmad Abdullah Zafar|votes=62|percentage=0.05|change=-0.01}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Jahanzeb Babar|votes=51|percentage=0.04|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Yousaf|votes=45|percentage=0.03|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Madoo Jan Gohar Wazir|votes=28|percentage=0.02|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Ahmad Karim Kundi|votes=26|percentage=0.02|change=-0.06}}
+{{Election box majority||votes=7,685|percentage=5.35|change=}}
+{{Election box turnout||votes=143,801|percentage=39.19|change=-14.07}}
+{{Election box gain|
+  |winner     = PTI
+  |loser      = JUI (F)
+  |swing      =
+}}
+{{Election box end}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|Dera Ismail Khan|Tank]]

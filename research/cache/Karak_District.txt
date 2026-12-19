@@ -1,0 +1,241 @@
+{{protection padlock|small=yes}}
+{{Infobox settlement
+| name                    = Karak District
+| native_name             = {{lang|ur|{{nq|ضلع کرک}}}}<br>{{lang|ps|{{script/Arabic|کرک ولسوالۍ}}}}
+| native_name_lang        = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = File:Karak KPK.jpg
+| image_size              = 350px
+| alt                     = 
+| caption                 = Speena village in Karak district
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Karak District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Kohat Division|Kohat]]
+| subdivision_type3       = 
+| subdivision_name3       = 
+| established_title       = Established
+| established_date        = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Karak, Pakistan|Karak]]
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Sharukh Ali Khan<ref>{{cite web |url=http://karak.kp.gov.pk/ |title = Karak}}</ref>
+| leader_title1           = District Police Officer
+| leader_name1            = N/A
+| leader_title2           = District Health Officer
+| leader_name2            = N/A
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 3371
+| population_footnotes    = <ref name="2023census"/>
+| population_as_of        = [[2023 Pakistani census|2023]]
+| population_total        = 815878
+| population_density_km2  = auto
+| population_urban        = 58,065 (7.12%)
+| population_rural        = 757,813 (92.88%)
+| demographics_type1      = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1    = Literacy rate
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| custom_label_sec1       = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data_sec1        = 3
+| custom_label_sec2       = languagea
+| custom_data_sec2        = [[Pashto]] & [[Urdu]]
+| website                 = {{URL|karak.kp.gov.pk}}
+| demographics1_info1     = {{
+bulleted list
+|'''Total:'''<br />(65.36%)
+|'''Male:'''<br />(84.12%)
+|'''Female:'''<br />(45.60%)
+}}
+}}
+
+'''Karak District''' ({{langx|ps|کرک ولسوالۍ}}, {{langx|ur|{{nq|ضلع کرک}}}}{{audio|Karak.ogg|pronounce}}) is a [[Districts of Pakistan|district]] of [[Kohat Division]] in the [[Khyber Pakhtunkhwa]] province in [[Pakistan]]. It is situated to the south of [[Kohat District]] and on the north side of [[Bannu District|Bannu]] and [[Lakki Marwat District|Lakki Marwat]] districts on the main [[Indus Highway]] between [[Peshawar]] and [[Karachi]] – it is 131&nbsp;km from the provincial capital Peshawar. It gained a district status in 1982, prior to which it was part of Kohat District.<ref name="1998census">{{Cite book|title=1998 District Census report of Karak|date=2000|publisher=Population Census Organization, Statistics Division, Government of Pakistan|series=Census publication|volume=97|location=Islamabad}}</ref>{{rp|1}}
+
+It is natively inhabited by the [[Khattak]] [[Pashtuns|Pashtun]] tribe who make the majority of the population.
+
+==Demographics==
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |99,908
+|1961 |121,199
+|1972 |191,204
+|1981 |249,681
+|1998 |430,796
+|2017 |705,362
+|2023 |815,878
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>}}
+
+As of the [[2023 Pakistani census|2023 census]], Karak district has 95,997 households and a population of 815,878. The district has a sex ratio of 106.77 males to 100 females and a literacy rate of 65.36%: 84.12% for males and 45.60% for females. 241,923 (29.68% of the surveyed population) are under 10 years of age. 58,065 (7.12%) live in urban areas. 2,424 (0.30% of the surveyed population) are from religious minorities, almost entirely Christians. [[Pashto]] is the predominant language, spoken by 99.78% of the surveyed population.<ref name="2023census">{{cite web |title=District Wise Results / Tables (Census - 2023) |url=https://www.pbs.gov.pk/digital-census/detailed-results |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+=== Religion ===
+{| class="wikitable sortable"
+|+ Religion in contemporary Karak District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web |title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE |url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/ |access-date=14 October 2021}}</ref>
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Karak |url=https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/012 |archive-url= |archive-date= |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023census" />
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+|[[Islam]] [[File:Star and Crescent.svg|15px]]
+|110,146
+|97.73%
+|705,077
+|99.96%
+|812,726
+|99.70%
+|-
+|[[Hinduism]] [[File:Om.svg|15px]]
+|2,462
+|2.18%
+|7
+|~0%
+|23
+|~0%
+|-
+|[[Christianity]] [[File:Christian cross.svg|15px]]
+|0
+|0%
+|145
+|0.02%
+|2,335
+|0.29%
+|-
+|Others
+|101
+|0.09%
+|133
+|0.02%
+|66
+|0.01%
+|-
+!Total Population
+!112,709
+!100%
+!705,362
+!{{Percentage | 1693594 | 1693594 | 2 }}
+!815,150{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Teri tehsil of erstwhile Kohat district, which roughly corresponds to contemporary Karak district. District and tehsil borders have changed since 1941.}}
+|}
+
+== Resources ==
+There are several natural resources that have been discovered in Karak.  The salt mines were well known in antiquity and a major source of salt for the Indian subcontinent into British imperial times.  More recently oil, gas, and uranium have all been discovered. Oil and gas reservoirs have been found in the towns of Makori, Noshpa Banda, Gurguri and Lachi circle.
+
+Oil and gas reservoirs explored in Karak district are producing 7000 barrels of oil and 2500 cubic feet gas on a daily basis which is a record production from one oil well in the country.<ref>{{cite web|title=Vast reserves of oil, gas in Karak|url=https://www.dawn.com/news/959648|website=DAWN.COM|access-date=27 September 2017|date=20 December 2009}}</ref> The oil and gas reservoirs at Noshapa Banda in district Karak are generating millions of rupees revenue daily. District Karak has mineral resources and many national and international companies and OGDCL are busy in oil and gas exploration in different areas of the district. Vast reservoirs of oil and gas have been explored in Gurguri and Noshpa Banda areas of the district so far whereas exploration is under way in other areas.
+
+According to a serve conducted by International Nuclear Information System
+<ref>{{cite web|title=Estimation of uranium concentration in drinking water sources of tehsil takht-e-nasrati, district karak, khyber pakhtunkhwa, pakistan using fission track technique|url=https://inis.iaea.org/search/searchsinglerecord.aspx?recordsFor=SingleRecord&RN=44127845|website=iaea|access-date=27 September 2017|date=20 December 2009}}</ref> where Fission Track Technique has been applied for the estimation of uranium in 30 drinking water sources of Tehsil Takht-e-Nasrati, Shnawa Gudi khill and District Karak, Kpk, Pakistan. These samples have mean, minimum and maximum concentration of uranium of 13.45 +- 3.207, 1.07 +- 0.6, 84.23 +- 15.63 micro g l/sup -1/, respectively. The significant finding was the observation of very high level of uranium in drinking water sources obtained from uranium rich bedrocks than the safe limit of WHO (15 micro g l/sup -1/) for human consumption. On the basis of this study, it was concluded that the origin of uranium is potentially due to one of the Asia richest mineral deposit of uranium in Karak, Pakistan. The results could be of vital concern in diagnosis and prognosis of uranium induced disease in the local population under investigation.
+
+=== Representation in Assemblies ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Mian Nisar Gul Kakakhel ||[[Muttahida Majlis-e-Amal]] ||PK-85 Karak-I||2018
+|-
+| Zafar Azam||[[Muttahida Majlis-e-Amal]]||PK-86 Karak-II|| 2018
+|-
+| Shahid Khattak||[[Pakistan Tehreek-e-Insaf|PTI]]||NA-34 Karak|| 2018
+|}
+
+==Administrative divisions==
+The district of Karak is administratively subdivided into three [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]].<ref name=":0">{{cite web|title=Pakistan Bureau of Statistics Census 2017|url=http://www.pbscensus.gov.pk/sites/default/files/DISTRICT_WISE_CENSUS_RESULTS_CENSUS_2017.pdf|website=www.pbscensus.gov.pk|access-date=26 September 2017|archive-url=https://web.archive.org/web/20170829164748/http://www.pbscensus.gov.pk/sites/default/files/DISTRICT_WISE_CENSUS_RESULTS_CENSUS_2017.pdf|archive-date=29 August 2017|url-status=dead}}</ref>
+Shortly after Annexation by British in 1849 Kohat was District with Three Tehsils, Kohat, Hangu and Teri tehsil. Hangu and Teri tehsils was granted to khan on lease. Teri tesil was subdivided into tappas (equal to today Union council) under tapedars and Villages under following khans:
+Teri, Chakhtu, Jandri, Dam kalla, kabir kalla, ghundi shabaz khan, ghundi mir khan khel, methakhel, and one village in thal.<ref>{{cite web | url=https://books.google.com/books?id=bKEIAAAAQAAJ&q=tappa | title=Report on the Settlement of the Kohat District in the Panjab | year=1884 }}</ref>
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+(Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Banda Daud Shah Tehsil]]
+|({{langx|ur|{{nq|تحصیل بانڈہ داؤد شاہ}}}})({{langx|ps|{{script/Arabic|بانډه داود شاه تحصیل}}}})
+|...
+|...
+|...
+|53.95%
+|
+|-
+|[[Karak Tehsil]]
+|({{langx|ur|{{nq|تحصیل کرک}}}})({{langx|ps|{{script/Arabic|کرک تحصیل}}}})
+|1,299
+|339,983
+|261.73
+|67.76%
+|
+|-
+|[[Takht-e-Nasrati Tehsil]]
+|({{langx|ur|{{nq|تحصیل تخت نصرتی}}}})({{langx|ps|{{script/Arabic|تخت نصرتي تحصیل}}}})
+|607
+|298,151
+|491.19
+|69.55%
+|
+|}
+
+==Geography==
+* [[Kohat District]]
+* [[Bannu District]]
+* [[Orakzai District]]
+* [[Hangu District, Pakistan|Hangu District]]
+* [[Lakki Marwat]]
+
+==See also==
+* [[Khushal Khan Khattak University]]
+* [[2020 Karak temple attack]]
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa, Pakistan]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+** [[List of districts in Gilgit-Baltistan|Districts of Gilgit-Baltistan]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Balochistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+** [[Divisions of Punjab, Pakistan|Divisions of Punjab]]
+** [[Divisions of Sindh]]
+** [[Divisions of Azad Kashmir]]
+** [[Divisions of Gilgit-Baltistan]]
+
+==References==
+{{Reflist}}
+
+{{Notelist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Karak-Union-Councils}}
+{{Authority control}}
+
+[[Category:Karak District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

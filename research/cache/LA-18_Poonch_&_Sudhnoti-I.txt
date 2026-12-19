@@ -1,0 +1,90 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=December 2024}}
+{{Infobox constituency
+| name = LA-18 Poonch & Sudhnoti-I
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Tehreek-e-Insaf]]
+| member = [[Abdul Qayyum Khan Niazi]]
+| image = LA-18 Poonch & Sudhnoti-I.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Poonch District, Pakistan|Poonch District]]
+| elects_howmany = 
+| electorate = 94,508
+| previous = LA-17 Poonch & Sudhnoti-I
+| next = 
+}}
+'''LA-18 Poonch & Sudhnoti-I''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by the [[Abdul Qayyum Khan Niazi]] of the [[Pakistan Tehreek-e-Insaf]] (PTI). It covers the area of [[Abbaspur Tehsil]] in [[Poonch District, Pakistan|Poonch District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-17.html|title=LA 17 Abbaspur Poonch AJK Election Result 2016|website=electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP – Election Commission of Pakistan|website=ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-17 Poonch & Sudhnoti-I<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly – Google Drive|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Chaudhary Muhammad Yasin Gulshan
+|votes      = 19,413
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=[[Abdul Qayyum Khan Niazi]]|votes=18,735|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Sardar Amjad Yousif Khan|votes=6,812|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Safeer Alam Khan|votes=1,623|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Sardar Muhammad Asghar Afandi|votes=765|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ahmad Rasheed Sagar|votes=236|percentage=|change=}}
+{{Election box candidate 
+|party      = Muttahida Kashmir Peoples National Party
+|candidate  = Asad Nawaz
+|votes      = 169
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Saleem Chugtai|votes=167|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Altaf Maqbool Chaudhary|votes=71|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Ikhlaq Ayub|votes=54|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sehrab Akbar|votes=35|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Malik Abdul Hafeef|votes=28|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Ajmal Khan|votes=20|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Abdur Raheem Khan|votes=10|percentage=|change=}}
+{{Election box turnout|votes=48,038|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-18 Poonch & Sudhnoti-I}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Abdul Qayyum Khan Niazi]]
+|votes      = 24,232
+|percentage =40.44 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Chaudhry Muhammad Yasin Gulshan|votes=15,769|percentage=26.32|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Sardar Amjad Yousif Khan|votes=11,635|percentage=19.42|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Naseer Khan|votes=2,336|percentage=3.90|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Tariq Aziz|votes=2,210|percentage=3.69|change=}}
+{{Election box candidate 
+|party      = Others
+|candidate  = Others (seventeen candidates)
+|votes      = 3,739
+|percentage =6.24 
+|change     = 
+}}
+{{Election box turnout|votes=59,921|percentage=63.40|change=}}{{Election box majority|votes=8,463|percentage=14.12|change=}}
+{{Election box registered electors|reg. electors=94,508}}{{Election box gain with party link no swing|loser=Pakistan Muslim League (N)|winner=Pakistan Tehreek-e-Insaf}}{{Election box end}}
+
+== References ==
+<references />
+{{Constituencies of AJK Legislative Assembly}}
+
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+[[Category:Poonch District, Pakistan]]
+
+
+{{Pakistan-gov-stub}}

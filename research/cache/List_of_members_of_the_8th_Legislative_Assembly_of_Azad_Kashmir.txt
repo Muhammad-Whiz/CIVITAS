@@ -1,0 +1,268 @@
+{{Short description|8th assembly of Azad Kashmir}}
+{{Infobox Legislature
+| name            = 8th Azad Kashmir Legislative Assembly
+| native_name     = {{Nastaliq|آزاد کشمیراسمبلی}}
+| legislature     = 
+| picture_width   =
+| picture_caption = 
+| formed          =
+| preceding1      =
+| preceding2      =
+<!-- (etc.) -->
+| dissolved       =
+| superseding     =
+| jurisdiction    = [[Azad Kashmir]], [[Pakistan]]
+| coordinates     =
+| employees       =
+| budget          =
+| minister1_name  =
+| minister1_pfo   =
+| minister2_name  =
+| minister2_pfo   =
+<!-- (etc.) -->
+| leader1_type    = Speaker
+| leader1         = [http://www.ajkassembly.gok.pk/speaker_legislative_assembly.htm Shah Ghulam Qadir] <br /> [[Pakistan Muslim League (N)|PML (N)]]
+| election1       = 30 July 2016
+| leader2_type    = Prime Minister
+| leader2         = [[Farooq Haider Khan]]<br /> [[Pakistan Muslim League (N)|PML (N)]]
+| election2       = 31 July 2016
+<!-- (etc.) -->
+| seats           = 49
+| house1          =
+| house2          =
+| structure1_image = AJK Assembly Composition.svg
+| structure1_size = 250px
+| political_groups1  = '''[[Government of Azad Kashmir|Government]] (34)'''
+* {{Color box|{{party color|Pakistan Muslim League (N)}}|border=darkgray}} [[Pakistan Muslim League (N)|PML (N)]] (34)
+'''Opposition (14)'''
+* {{Color box|{{party color|Pakistan Peoples Party}}|border=darkgray}} [[Pakistan Peoples Party|PPP]] (5)
+* {{Color box|#F4A460|border=darkgray}} [[All Jammu and Kashmir Muslim Conference|MC]] (3)
+* {{Color box|{{party color|Pakistan Tehreek-e-Insaf}}|border=darkgray}} [[Pakistan Tehreek-e-Insaf|PTI]] (3)
+* {{Color box|{{party color|Jamaat-e-Islami}}|border=darkgray}} [[Jamaat-e-Islami Pakistan|JI]] (2)
+* {{Color box|{{party color|Independent (politician)}}|border=darkgray}} [[Independent (politician)|Independent]] (1)
+* {{Color box|{{party color|Jammu Kashmir Peoples Party}}|border=darkgray}} [[Jammu Kashmir Peoples Party|JKPP]] (1)
+| voting_system1 = [[First past the post]]
+| last_election1 = [[2016 Azad Kashmir general election|21 July 2016]]
+|meeting_place   = [[Muzaffarabad]], [[Azad Kashmir]]
+| website        = {{url|http://www.ajkassembly.gok.pk}}
+}}
+
+'''General elections''' were held in [[Azad Kashmir]] on 21 July 2016 to elect 41 members of the [[Azad Kashmir Legislative Assembly]]. Polling started at 8:00am and continued till 5:00pm without any break.
+
+== Members ==
+{| class="wikitable"
+|+
+!Constituency
+!Political Party
+!Member
+|-
+|[[Constituency LA-1|LA-1]] [[Dadyal]]
+|PMLN
+|Masood Khalid Advocate<ref>{{Cite web|url=http://www.meramirpur.com/ajk-elections-2016/|title=Azad Kashmir Elections Results 2016 {{!}} Mera Mirpur|website=www.meramirpur.com|language=en-GB|access-date=2018-06-06}}</ref>
+|-
+|[[Constituency LA-2|LA-2]] [[Chakswari]]/[[Islamgarh]]
+|PPP
+|[[Chaudhry Abdul Majid]]
+|-
+|[[Constituency LA-3|LA-3]] Mirpur City
+|PTI
+|[[Sultan Mehmood Chaudhry]]
+|-
+|[[Constituency LA-4|LA-4]] [[Khari Sharif]]
+|PMLN
+|[[Chaudhry Rukhsar Ahmed]]
+|-
+|[[Constituency LA-5|LA-5]] [[Barnala]]
+|PMLN
+|[[Waqar Ahmed Noor]]
+|-
+|[[Constituency LA-6|LA-6]] [[Samahni]]
+|Independent
+|Ch. Ali Shan Soni
+|-
+|LA-7 Bhimber City
+|PMLN
+|[[Chaudhry Tariq Farooq]]
+|-
+|LA-8 Kotli City
+|MC
+|Malik Muhammad Nawaz Khan
+|-
+|LA-9 Nakyal Dist Kotli
+|PMLN
+|Sardar Farooq Sikander
+|-
+|LA-10 [[Sehnsa]]
+|PMLN
+|Raja Naseer Ahmed Khan
+|-
+|LA-11 [[Charhoi]]
+|PPP
+|[[Chaudhry Muhammad Yasin]]<ref>{{Cite web|url=http://www.meramirpur.com/ajk-elections-2016/|title=Azad Kashmir Elections Results 2016 {{!}} Mera Mirpur|website=www.meramirpur.com|language=en-GB|access-date=2018-06-06}}</ref>
+|-
+|LA-12 [[Khoiratta]]
+|PMLN
+|Raja Nisar Ahmed Khan
+|-
+|LA-13 Dheerkot
+|MC
+|[[Attique Ahmed Khan]]
+|-
+|LA-14 Wasti Bagh
+|PMLN
+|[[Mushtaq Minhas]]
+|-
+|LA-15 Sharqi Bagh
+|PMLN
+|[[Mir Akbar Khan]]
+|-
+|LA-16 Forward Kahuta Haveli
+|PMLN
+|Ch Muhammad Aziz
+|-
+|LA-17 Abbas Pur
+|PMLN
+|Ch Yasin Gulshan
+|-
+|LA-18 Hajeera
+|PMLN
+|Sardar Aamir Iltaf
+|-
+|LA-19 [[Rawlakot]]
+|JK Peoples Party
+|Sardar Hassan Ibrahim Khan
+|-
+|LA-20 [[Thorar]]
+|MC
+|Muhammad Sagheer Khan
+|-
+|LA-21 Palandri Sudhnoti
+|PMLN
+|Dr. Muhammad Najeeb Naqi Khan
+|-
+|LA-22 Baloch Sadhnoti
+|PMLN
+|Sardar Farooq Ahmed Tahir
+|-
+|LA-23 Athmuqam Neelum
+|PMLN
+|[[Shah Ghulam Qadir]]
+|-
+|LA-24 Pateeka
+|PMLN
+|[[Noreen Arif]]
+|-
+|LA-25 Lachrat
+|PMLN
+|Ch Shehzad Mehmood
+|-
+|LA-26 Muzaffarabad City
+|PMLN
+|[[Iftikhar Gilani]]
+|-
+|LA-27 Khawra
+|PMLN
+|Raja Abdul Qayyum Khan
+|-
+|LA-28 Chukar Hattian Bala
+|PMLN
+|[[Raja Farooq Haider Khan]]
+|-
+|LA-29 [[Leepa]]
+|PMLN
+|[[Mustafa Bashir Abbasi]]
+|-
+|LA-30 Jammu-1 [[Karachi]]/[[Punjab]]
+|PMLN
+|[[Nasir Hussain Dar]]
+|-
+|LA-31 Jammu-2 [[Gujranwala]]/[[Hafizabad]]
+|PMLN
+|[[Chaudhry Muhammad Ismail Gujjar]]
+|-
+|LA-32 Jammu-3 [[Sialkot]]
+|PMLN
+|Muhammad Ishaq
+|-
+|LA-33 Jammu-4 [[Narowal]]
+|PMLN
+|Mian Muhammad Yasir Rashid
+|-
+|LA-34 Jammu-5 [[Gujrat City|Gujrat]]/M.B.Din/[[Wazirabad]]
+|PMLN
+|Ch. Javed Akhtar
+|-
+|LA-35 Jammu-6 [[Rawalpindi]]
+|PMLN
+|[[Raja Muhammad Siddique Khan]]
+|-
+|LA-36 Valley-1 [[Karachi]]
+|PPP
+|[[Amir Abdul Ghaffar Lone]]
+|-
+|LA-37 Valley-2 [[Lahore]]
+|PTI
+|Ghulam Mohy-ud-din Deewan
+|-
+|LA-38 Valley-3 [[Jhelum]]/[[Multan]]
+|PMLN
+|[[Syed Shaukat Ali Shah]]
+|-
+|LA-39 Valley-4 [[Rawalpindi]]
+|PMLN
+|Asad Aleem Shah
+|-
+|LA-40 Valley-5 [[Rawalpindi]]/[[Islamabad]]/[[Murree]]
+|PMLN
+|[[Muhammad Ahmed Raza Qadri]]
+|-
+|LA-41 Valley-6 [[Peshawar]]/[[Mansehra]] ([[Khyber Pakhtunkhwa|KPK]])
+|PTI
+|[[Abdul Majid Khan (Pakistani politician)|Abdul Majid Khan]]
+|-
+|Reserved seat
+|Reserved seat
+|Mrs.[[Riffat Aziz]]
+|-
+|Reserved seat
+|Reserved seat
+|Mrs. [[Sehrish Qamar Malik|Sehrish Qamar]]
+|-
+|Reserved seat
+|Reserved seat
+|Mrs.Shazia Akbar Ch.
+|-
+|Reserved seat
+|Reserved seat
+|Mrs. Faiza Imtiaz
+|-
+|Reserved seat
+|Reserved seat
+|Mrs.Naseema Khatoon
+|-
+|Reserved seat
+|Reserved seat
+|Syed Muhammad Ali Raza Bukhari
+|-
+|Reserved seat
+|Reserved seat
+|Javed Iqbal
+|-
+|Reserved seat
+|Reserved seat
+|Abdul Rashid Turabi
+|}
+
+== References ==
+<references />
+
+{{Azad Kashmiri elections}}
+
+{{DEFAULTSORT:Members of the 8th Legislative Assembly of Azad Kashmir}}
+[[Category:2016 in Pakistan]]
+[[Category:2016 in Pakistani politics]]
+[[Category:Elections in Azad Kashmir|2016]]
+[[Category:Lists of Pakistani politicians|8th Legislative Assembly of Azad Kashmir]]
+
+
+{{AzadKashmir-stub}}

@@ -1,0 +1,93 @@
+{{Short description|none}}
+{{Use Pakistani English|date=September 2020}}
+{{Use dmy dates|date=July 2026}}
+{{Infobox election
+| election_name = 2016 Azad Kashmir general election
+| country = Azad Kashmir
+| type = parliamentary
+| ongoing = no
+| turnout = 62.2%
+| previous_election = 2011 Azad Kashmiri general election
+| previous_year = 2011
+| election_date = 21 July 2016
+| next_election = 2021 Azad Kashmiri general election
+| next_year = 2021
+| seats_for_election = 41 of the 49 seats in the [[Azad Kashmir Legislative Assembly]]
+| majority_seats = 25
+
+<!-- Pakistan Muslim League (N) -->| leader1 = [[Raja Farooq Haider]]
+| leaders_seat1 = [[LA-32 Muzaffarabad-VI|Muzaffarabad-V]]
+| image1 = [[File:Raja Farooq Haider Khan.jpg|100x100px]]
+| party1 = Pakistan Muslim League (N)
+| popular_vote1 = 739,195
+| percentage1 = 44.4%
+| last_election1 = 11 seats
+| seats1 = 36
+| seat_change1 = {{increase}} 25
+
+<!-- Pakistan Peoples Party -->| leader2 = [[Chaudhry Abdul Majid]]
+| leaders_seat2 = [[LA-2 Mirpur-II|Mirpur-II]]
+| image2 = [[File:Chaudhry Abdul Majid (cropped).JPG|100x100px]]
+| party2 = Pakistan Peoples Party
+| popular_vote2 = 352,742
+| percentage2 = 21.2%
+| last_election2 = 27 seats
+| seats2 = 4
+| seat_change2 = {{decrease}} 23
+
+<!--Muslim Conference-->| leader3 = [[Attique Ahmed Khan]]
+| leaders_seat3 = [[LA-14 Bagh-I|Bagh-I]]
+| image3 = [[File:Attique Ahmed Khan (cropped).jpg|100x100px]]
+| party3 = All Jammu and Kashmir Muslim Conference
+| popular_vote3 = 171,458
+| percentage3 = 10.3%
+| last_election3 = 5 seats
+| seats3 = 3
+| seat_change3 = {{decrease}} 2
+
+<!-- Pakistan Tehreek-e-Insaf -->| leader4 = [[Sultan Mehmood Chaudhry]]
+| leaders_seat4 = [[LA-3 Mirpur-III|Mirpur-III]] (''lost'')
+| image4 = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|100x100px]]
+| party4 = Pakistan Tehreek-e-Insaf
+| popular_vote4 = 211,827
+| percentage4 = 12.7%
+| last_election4 = '' Did not contest ''
+| seats4 = 2
+| seat_change4 = {{increase}} 2
+
+<!-- bottom -->| title = [[Prime Minister of Azad Kashmir|Prime Minister]]
+| posttitle = 
+| before_election = [[Chaudhry Abdul Majid]] <!-------his part is for the previously elected Prime Minister not for the Caretaker office holder----->
+| before_party = Pakistan Peoples Party
+| after_election = [[Raja Farooq Haider]]
+| after_party = Pakistan Muslim League (N)
+| map = 
+| map_alt = 
+| map_caption = Map of Azad Kashmir showing Assembly Constituencies and winning parties
+| map_image = File:2016 Azad Kashmiri general election results map.svg
+| map_size = 
+}}
+
+General elections were held in [[Azad Kashmir]] on 21 July 2016 to elect 41 members of the Azad Kashmir Legislative Assembly. Polling started at 8:00am and continued until 5:00pm.
+
+==Campaign==
+At least 423 candidates ran for the 41 seats, the main competition being between the [[Pakistan Muslim League-Nawaz]] (PML-N), [[Pakistan Tehreek-e-Insaf]] (PTI), [[All Jammu and Kashmir Muslim Conference]] (AJKMC) and the [[Pakistan People’s Party]] (PPP). 5,427 polling stations were set up for the election<ref name=DN>{{Cite news|url=http://dunyanews.tv/en/Pakistan/345805-Polling-for-Azad-Kashmir-elections-underway|title=Polling for Azad Kashmir elections underway|date=2016-07-21|newspaper=Dunya News|access-date=2016-11-02}}</ref>
+
+==Results==
+2,674,586 people were registered to vote in the elections, of whom 1,190,839 were female and 1,483,747 male.<ref name=DN/>
+
+The PML-N won 31, the PPP three, and PTI two. In addition, the AJKMC won three seats, the [[Jammu Kashmir Peoples Party]] (JKPP) won one seat and one seat was won by an independent. After the election, the PML(N) was able to elect its members to three seats reserved for women, one for [[Ulama|ulema]], and one for [[Overseas constituency|overseas]]. On the other hand, the PPP was able to win one reserved seat for women. Due to a pre-election agreement with the PML(N), the [[Jamaat-e-Islami (Pakistan)|Jamaat-e-Islami]] (JI) was also able to get one of its members elected to a reserved seat for women and another to a reserved seat for [[Technocracy|technocrats]].<ref>{{Cite news|url=http://www.pakimag.com/politics/azad-kashmir-election-results-2016-with-complete-list-of-candidates.html|title=Azad Kashmir Election Results 2016  with Complete List of Candidates|date=2016-07-21|newspaper=Paki Mag|access-date=2016-11-02}}</ref>
+
+== Aftermath ==
+Following these results, the PML(N) was able to form a comfortable majority government, electing [[Raja Farooq Haider]] as [[Prime Minister of Azad Kashmir|prime minister of Azad Kashmir]], controlling 36 out of the 49 seats in the assembly, while also enjoying support from the two JI MLAs. His opponents, [[Chaudhry Muhammad Yasin]] of the PPP and Ghulam Mohiuddin Dewan of the PTI, each garnered five votes each.<ref>{{Cite web |date=2016-07-31 |title=PML-N's Raja Farooq Haider elected as new AJK PM |url=https://www.geo.tv/latest/110470-AJK-Assembly-to-elect-PM-today |access-date=2023-08-22 |website=Geo.tv |language=en}}</ref><ref>{{Cite web |last=Mir |first=M A |date=2016-07-31 |title=Raja Farooq Haider takes mantle of AJK PM |url=https://tribune.com.pk/story/1153261/raja-farooq-haider-takes-mantle-ajk-pm?amp=1 |access-date=2023-08-22 |website=The Express Tribune}}</ref>
+
+==See also==
+*[[List of members of the 8th Legislative Assembly of Azad Kashmir]]
+
+==References==
+{{Reflist}}
+
+{{Azad Kashmiri elections}}
+
+[[Category:2016 elections in Pakistan|Azad]]
+[[Category:Elections in Azad Kashmir|Azad]]

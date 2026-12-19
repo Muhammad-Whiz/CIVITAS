@@ -1,0 +1,569 @@
+{{Short description|District sub-division in Pakistan}}
+{{Use Pakistani English|date=October 2023}}
+{{Use dmy dates|date=October 2023}}
+{{Infobox settlement
+| name = Dera Ismail Khan District
+| native_name = {{lang|ur|{{nq|ضلع ڈیره اسماعیل خان}}}}
+| native_name_lang = 
+| official_name = 
+| type = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image = {{Photomontage
+|photo1a = Bilot_Fort_Temple_-_Panorama_2.jpg
+|photo2a = Mahra 1.png
+|size = 300
+}}
+| image_size = 
+| alt = 
+| caption = Top: [[Hindu temple]] ruins at [[Kafir Kot]]<br />Bottom: Lal Marah Tombs
+| image_map = {{wikidata|property|raw|P242}}
+| map_size = 
+| map_caption = Dera Ismail Khan District (red) in [[Khyber Pakhtunkhwa]]
+| map_size1 = 
+| map_caption1 = Khyber Pakhtunkhwa's location in the [[Pakistan]]
+| coordinates = 
+| subdivision_type = Country
+| subdivision_name = {{flag|Pakistan}}
+| subdivision_type1 = [[Provinces of Pakistan|Province]]
+| subdivision_name1 = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2 = [[Divisions of Pakistan|Division]]
+| subdivision_name2 = [[Dera Ismail Khan Division|Dera Ismail Khan]]
+| established_title = Established
+| established_date = {{Start date and age|1849}}
+| founder = [[British Raj]]
+| seat_type = [[Headquarters]]
+| seat = [[Dera Ismail Khan]]
+| leader_party = 
+| leader_title = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name = Abdul Nasir Khan
+| unit_pref = Metric<!-- or US or UK -->
+| area_footnotes = 
+| area_total_km2 = 9334
+| population_total = 41,93456
+| population_footnotes = <ref name="2023 census"/>
+<!-- Elevation -------------------------->
+| elevation_footnotes = 
+| elevation_max_m = 
+| elevation_min_m = 
+| elevation_m = 165
+| elevation_ft = 
+| population_as_of = [[2023 Pakistani census]]
+| population_density_km2 = auto
+| population_urban = 
+| population_rural = 
+| postal_code_type = ZIP Code
+| postal_code = 29111
+| area_code_type = [[List of dialing codes in Pakistan|NWD]]  (area) code
+| area_code = [[Telephone numbers in Pakistan|966]]
+| iso_code = [[ISO 3166-2:PK|PK-KP]]
+<!-- General information  --------------->
+| demographics_type1 = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1 = Literacy rate
+| time_zone = [[Pakistan Standard Time|PKT]]
+| utc_offset = +05:00
+| time_zone_DST = [[DST]] ''is not observed''
+| utc_offset_DST = 
+| latd = 
+| latm = 
+| lats = 
+| latNS = 
+| longd = 
+| longm = 
+| longs = 
+| longEW = 
+| website = 
+| demographics1_info1 = {{ bulleted list| '''Total:'''<br />46.58% | '''Male:'''<br />58.14% | '''Female:'''<br />33.71% }}
+| parts_type = Tehsils of Dera Ismail Khan District
+| parts_style = coll,para
+| parts = 05
+| p1 = 
+| government_footnotes = 
+| government_type = [[Government of Khyber Pakhtunkhwa]]
+| leader_title1 = Constituency
+| leader_name1 = [[NA-44 Dera Ismail Khan-I]]
+| leader_title2 = National Assembly Member
+| leader_name2 = [[Faisal Amin Khan Gandapur]] ([[Pakistan Tehreek-e-Insaf]])
+}}
+
+'''Dera Ismail Khan District''' ([[Urdu]] and {{langx|Pnb|{{nq|ضلع ڈیره اسماعیل خان}}}}, {{langx|ps|دېره اسماعيل خان ولسوالۍ}}), often abbreviated as '''D.I. Khan''' is a [[Districts of Pakistan|district]] in the [[Dera Ismail Khan Division]] of the [[Khyber Pakhtunkhwa]] province of [[Pakistan]]. The capital of the district is the town of [[Dera Ismail Khan]]. The district has an area of {{convert|9334|km2|sqmi|abbr=on|0}} and a population of 1,822,916 as of the 2023 Census.<ref name="2017census">{{Cite web |title=Pakistan Census 2023 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |url-status=dead |archive-url= |archive-date= |access-date= |website=Pakistan Bureau of Statistics, Government of Pakistan website}}</ref>
+After the [[Second Anglo-Sikh War]] in 1849 the district (which was then part of the Punjab) was annexed by
+the [[East India Company]] and then became part of British India. In 1901 the district became part of the [[North-West Frontier Province]] when the province was created from the North-western territories of the Punjab. This province was later renamed to Khyber Pakhtunkhwa and Dera Ismail Khan is now one of its 38 districts.
+
+== Geography ==
+The district of Dera Ismail Khan is bounded on the North east by the [[Bhakkar District|Bhakkar]] and [[Dera Ghazi Khan District|Dera Ghazi Khan]] districts of [[Punjab, Pakistan|Punjab]]. Eastern portions of the district along the Indus river are characterized by fertile [[alluvial]] plains, while lands farther from the river consist of clay soil cut by ravines from rainfall. The district is bounded on the southwest by a thin strip of the [[South Waziristan]] district, which separates D.I Khan from the [[Sulaiman Mountains|Koh-e-Sulaiman]] mountain in the neighboring [[Baluchistan, Pakistan|Baluchistan]] province. In the northwest is the [[Tank District]].<ref name="tolbort">{{cite book|last1=Tolbort|first1=T|title=The District of Dera Ismail Khan, Trans-Indus|date=1871|url=https://books.google.com/books?id=RVQOAAAAQAAJ&q=dera+ismail+khan|access-date=12 December 2017}}</ref>
+
+D.I Khan is separated from the ''Marwat'' plains of the [[Lakki Marwat District|Lakki Marwat district]] by a spur of clay and [[sandstone]] hills that stretch east from the Sulaiman mountains to the [[Indus River|Indus river]] known as the ''Sheikh Badin'' Hills.{{citation needed|date= October 2022}}
+
+The highest peak in the range is the limestone Sheik Badin mountain, which is protected by the [[Sheikh Badin National Park]]. Near the Indus River is a spur of [[limestone]] hills known as the ''Kafir Kot'' hills, where the ancient Hindu complex of [[Kafir Kot]] is located.<ref name="tolbort" /> DI Khan is also considered the center of Pakistan because of its location between [[Bhakkar]], [[Mianwali]] of [[North Punjab]], [[Zhob]] of [[Balochistan]] and [[South Waziristan]] of [[Pakistan tribal belt|Pakistan's tribal belt]].{{citation needed|date= October 2022}}
+
+== History ==
+
+=== Etymology ===
+It is named after [[Dodai tribe|Dodai]] mercenary Ismail Khan, son of [[Malik Sohrab Dodai]] of the [[Langah Sultanate]] of Multan, who laid the foundation of the area.<ref name=waseb>{{Cite web|url=https://waseb.org/2010/04/20/baloch-tribes-of-the-saraiki-waseb-by-farooq-miana/|title=Baloch tribes of the Saraiki Waseb|author=Farooq Miana|website=Waseb.org website|date=20 April 2010 |access-date=27 October 2023}}</ref>
+
+=== Ancient history ===
+The Dera Ismail Khan District is littered with ruins from [[ancient civilizations]]. Dera Ismail Khan is home to the collection of Hindu ruins from two separate sites 20 miles apart,<ref name="tolbort"/> jointly known as [[Kafir Kot]].
+
+The region came under the influence of the [[Nanda Empire|Nanda empire]] of the ancient India from 300 BCE. With the rise of [[Chandragupta Maurya]], the region came under the complete control of the [[Mauryan Empire|Mauryan empire]]. Afterward, the region was briefly and nominally controlled by the [[Shunga Empire|Shunga empire]]. However, with the decline of the Shungas, the region passed to local Hindu and Buddhist rulers and was interrupted by foreign rulers. Many of these foreign rulers, like the [[Indo-Parthian Kingdom|Indo-Parthians]], Sakas, and [[Kushan Empire|Kushans]] converted to [[Hinduism]] and [[Buddhism]] and promoted these [[Indian religions]] throughout central and south Asia.
+
+With the decline of the imperial Guptas, the [[Hindu Shahi]]s came to rule the area. The Hindu Shahis built two massive forts in the northern edges of Dera Ismail Khan. The forts were later renamed as "Kafir kots" (forts of the [[Kafir|Kuffar]] (Disbelievers)). These Hindu Shahi forts were known for high towers and steep defensive walls. The Hindus also built many [[Hindu temples]] around the area. However, many of them are now in rubble. The Hindu Shahis remained in control of the area until their defeat by the Turkic Muslim army of Ghaznavids.<ref name="google.com">{{Cite book |url=https://books.google.com/books?id=R4jiAAAAMAAJ&q=Dera+Ismail+Khan+hindu+shahi |title=Ancient Pakistan |publisher=Chairman, Department of Archaeology, University of Peshawar. |year=1971}}</ref>
+
+The district is part of what was historically territory inhabited by the [[Baluch people|Baloch people]] during the medieval India, who were invited to settle in the region by Shah Husseyn of the [[Langah Sultanate]] of [[Multan]]. These Baloch settlers were displaced by or assimilated into later waves of the [[Pashtuns|Pashtun]] settlement.<ref name="tolbort"/>
+
+=== British era ===
+Dera Ismail Khan district was annexed by the British from its former [[Sikhs|Sikh]] rulers after the [[Second Anglo-Sikh War]] of 1848–1849.<ref>{{Cite book |last=Banerjee |first=Abhijit |url=https://eml.berkeley.edu/~webfac/bardhan/e271_sp03/2_18.pdf |title=History, Institutions and Economic Performance: The Legacy of Colonial Land Tenure Systems in India (BREAD Working Paper No. 003) |last2=Iyer |first2=Lakshmi |date=January 2003 |publisher=Bureau for Research in Economic Analysis of Development |pages=39 |chapter=Appendix Table 1: Districts of British India, With Dates and Mode of Acquisition by the British}}</ref> [[Dera Ismail Khan]] was created as an administrative unit of the [[British India]], part of the [[Derajat|Derajat Division]] of the North-West Frontier Province (now [[Khyber Pakhtunkhwa]]). It was formerly divided into almost two equal portions by the [[Indus River|Indus river]] which intersected it from north to south. To the west of the Indus, the characteristics of the country resembled those of [[Dera Ghazi Khan]]. To the east of the present bed of the river, there is a wide track known as the Kachi, exposed to river action. Beyond this, the country rises abruptly, and a barren, almost desert plain stretches eastwards, sparsely cultivated, and inhabited by nomadic tribes.
+
+In 1901, the trans-Indus tract was allotted to the newly formed [[North-West Frontier Province (1901–1955)|North-West Frontier Province]], the cis-Indus tract remaining in the [[Punjab region|Punjab]] jurisdiction. The cis-Indus portions of the Dera Ismail Khan and the [[Bannu District|Bannu districts]] now comprise the new Punjab district of [[Mianwali District|Mianwali]]. Wheat and wool were exported. In 1901, it contained an area of {{convert|3403|sqmi|km2|abbr=on|order=flip|0}} and a population of 252,379. In 1947, it became part of the newly independent State of [[Pakistan]].<ref>{{Cite web|title=Dera Ismail Khan {{!}} Pakistan|url=https://www.britannica.com/place/Dera-Ismail-Khan|access-date=2020-10-12|website=Encyclopedia Britannica|language=en}}</ref>
+
+=== Modern era ===
+In 2016, 191,000 acres in the district were brought under cultivation with completion of the [[Gomal Zam Dam|Gomal Zam dam]], and a series of irrigation canals partially funded by the [[United States Government]].<ref>{{Cite web|url=https://pk.usembassy.gov/us-government-helping-bring-water-191000-acres-dera-ismail-khan-tank/|title = US Government Helping to Bring Water to 191,000 acres in Dera Ismail Khan and Tank|website=U.S. Embassy & Consulates in Pakistan website|date = 9 December 2016 |access-date=27 October 2023}}</ref>
+
+In 2026, [[2026 Dera Ismail Khan District bombing|a bombing]] at a wedding left seven dead, and 25 others injured.<ref>{{Cite web |date=2026-01-24 |title=Suicide bombing at Pakistan wedding celebration kills seven and injures 25 |url=https://www.the-independent.com/asia/south-asia/suicide-bomber-pakistan-wedding-attack-b2906935.html |access-date=2026-03-25 |website=The Independent |language=en}}</ref>
+
+== Demography ==
+===Population===
+{{Historical populations
+|align=center
+|percentages=pagr
+|1972 |430,051
+|1981 |550,256
+|1998 |891,985
+|2017 |1,693,594
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher =Pakistan Bureau of Statistics, Government of Pakistan website}}</ref>|2023|1,829,811}}
+
+As of the [[2023 Pakistani census|2023 census]], Dera Ismail Khan district has 270,021 households and a population of 1,829,811. The district has a sex ratio of 110.24 males to 100 females and a literacy rate of 46.58%: 58.14% for males and 33.71% for females. 559,401 (30.69% of the surveyed population) are under 10 years of age. 374,757 (20.48%) live in urban areas.<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+===Language===
+{{Pie chart
+|caption = Languages of Dera Ismail Khan District ([[2023 Pakistani census]])
+|label1 = [[Saraiki language|Saraiki]] |value1 = 65.76 |color1 = red
+|label2 = [[Pashto]] |value2 = 31.96 |color2 = gold
+|label3 = [[Urdu]] |value3 = 1.70 |color3 = green
+|label4 = [[Punjabi language|Punjabi]] |value4 = 0.3 |color4 = aqua
+|label5 = Others |value5 = 0.51  |color5 = grey
+}}
+
+[[Saraiki language|Saraiki]] are main ethnic groups in Dera Ismail Khan District in simple majority.  Total population of DI Khan District is 1,822,916 consists of  Males 956,098 & females 866,667 as of [[2023 Pakistani census]].
+
+There are 1,198,862 [[Saraiki language|Saraiki]], 582,703 [[Pashto language|Pashto]], 31,152 [[Urdu language|Urdu]], 4,765 [[Punjabi language|Punjabi]], 863 [[Sindhi language|Sindhi]], 791 [[Balochi language|Balochi]], 490 [[Kashmiri language|Kashmiri]], 2,738 [[Hindko]], 5 [[Brahui language|Brahui]], 18 [[Shina language|Shina]], 2 [[Balti language|Balti]], 3 [[Kalasha language|Kalasha]] & 524 others of total 1,822,916 speakers
+<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+
+=== Religion ===
+{| class="wikitable sortable"
+|+ Religion in contemporary Dera Ismail Khan District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941B" /><ref name="DeraIsmailKhanDistrict1941" />{{rp|22}}
+! colspan="2" |2017<ref name="2017census2">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Dera Ismail Khan |url=https://www.pbs.gov.pk/census-2017-district-wise/results/003 |archive-url= |archive-date= |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+|[[Islam]] [[File:Star and Crescent.svg|15px]]
+|205,910
+|84.92%
+|1,690,436
+|{{Percentage | 1690436 | 1693594 | 2 }}
+|1,816,418
+|99.64%
+|-
+|[[Hinduism]] [[File:Om.svg|15px]]
+|33,888
+|13.98%
+|642
+|{{Percentage | 642 | 1693594 | 2 }}
+|717
+|0.04%
+|-
+|[[Sikhism]] [[File:Khanda.svg|15px]]
+|2,000
+|0.82%
+|{{N/a}}
+|{{N/a}}
+|58
+|~0%
+|-
+|[[Christianity]] [[File:Christian cross.svg|15px]]
+|195
+|0.08%
+|2,278
+|{{Percentage | 2278 | 1693594 | 2 }}
+|5,645
+|0.31%
+|-
+|Other
+|474
+|0.20%
+|238
+|0.02%
+|78
+|0.01%
+|-
+!Total Population
+!242,467
+!100%
+!1,693,594
+!{{Percentage | 1693594 | 1693594 | 2 }}
+!1,822,916{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Dera Ismail Khan and Kulachi tehsils of erstwhile Dera Ismail Khan district, which roughly corresponds to contemporary Dera Ismail Khan district, excluding the former Frontier Region Dera Ismail Khan. District and tehsil borders have changed since 1941.}}
+|}
+
+{| class="wikitable sortable"
+|+ Religious groups in Dera Ismail Khan District ([[British North-West Frontier Province]] era)
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1881<ref name="Census1881B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25057657 |jstor=saoa.crl.25057657 |access-date=16 June 2024 |title=Census of India, 1881 Report on the Census of the Panjáb Taken on the 17th of February 1881, vol. II. |year=1881 |pages=17}}</ref>
+! colspan="2" |1891<ref name="Census1891B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25318669 |jstor=saoa.crl.25318669 |access-date=22 June 2024 |title=The Punjab and its feudatories, part II--Imperial Tables and Supplementary Returns for the British Territory |year=1891 |pages=14 |last1=Edward Maclagan |first1=Sir |volume=2 }}</ref>
+! colspan="2" |1901<ref name="Census1901B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25363739 |jstor=saoa.crl.25363739 |access-date=25 February 2024 |title=Census of India 1901. [Vol. 17A]. Imperial tables, I-VIII, X-XV, XVII and XVIII for the Punjab, with the native states under the political control of the Punjab Government, and for the North-west Frontier Province. |year=1901 |pages=34}}</ref>
+! colspan="2" |1911<ref name="Census1911B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25394102 |jstor=saoa.crl.25394102 |access-date=23 September 2021 |title=Census of India 1911. Vol. 13, North-west Frontier Province : part I, Report; part II, Tables. |year=1911 |pages=306}}</ref>
+! colspan="2" |1921<ref name="Census1921B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25430163 |jstor=saoa.crl.25430163 |access-date=2 February 2023 |title=Census of India 1921. Vol. 14, North-west Frontier Province : part I, Report; part II, Tables. |year=1921 |pages=344}}</ref>
+! colspan="2" |1931<ref name="Census1931B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25793233|jstor=saoa.crl.25793233 |access-date=7 February 2023 |title=Census of India, 1931, vol. XV. North-west frontier province. Part I-Report. Part II-Tables |last1=Mallam |first1=G. L. |last2=Dundas |first2=A. D. F. |year=1933 |publisher=Peshawar, Printed by the manager, Government stationery and printing, 1933. |pages=373}}</ref>
+! colspan="2" |1941<ref name="Census1941B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.28215543 |jstor=saoa.crl.28215543 |access-date=23 September 2021 |title=Census of India, 1941. Vol. 10, North-West Frontier Province |year=1941 |pages=22 |author1=India Census Commissioner |volume=10 }}</ref><ref name="DeraIsmailKhanDistrict1941">{{cite web|url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/|title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE|website=Jstor.org|access-date=14 October 2021}}</ref>{{rp|22}}
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+! [[Islam]] [[File:Star and Crescent.svg|15px]]
+| 385,244
+| {{Percentage | 385244 | 441649 | 2 }}
+| 420,189
+| {{Percentage | 420189 | 486201 | 2 }}
+| 218,338
+| {{Percentage | 218338 | 252379 | 2 }}
+| 224,992
+| {{Percentage | 224992 | 256120 | 2 }}
+| 218,315
+| {{Percentage | 218315 | 260767 | 2 }}
+| 235,707
+| {{Percentage | 235707 | 274064 | 2 }}
+| 255,757
+| {{Percentage | 255757 | 298131 | 2 }}
+|-
+! [[Hinduism]] [[File:Om.svg|15px]]
+| 54,446
+| {{Percentage | 54446 | 441649 | 2 }}
+| 62,961
+| {{Percentage | 62961 | 486201 | 2 }}
+| 29,434
+| {{Percentage | 29434 | 252379 | 2 }}
+| 28,617
+| {{Percentage | 28617 | 256120 | 2 }}
+| 39,311
+| {{Percentage | 39311 | 260767 | 2 }}
+| 35,822
+| {{Percentage | 35822 | 274064 | 2 }}
+| 39,167
+| {{Percentage | 39167 | 298131 | 2 }}
+|-
+! [[Sikhism]] [[File:Khanda.svg|15px]]
+| 1,691
+| {{Percentage | 1691 | 441649 | 2 }}
+| 2,840
+| {{Percentage | 2840 | 486201 | 2 }}
+| 4,362
+| {{Percentage | 4362 | 252379 | 2 }}
+| 2,175
+| {{Percentage | 2175 | 256120 | 2 }}
+| 1,904
+| {{Percentage | 1904 | 260767 | 2 }}
+| 1,878
+| {{Percentage | 1878 | 274064 | 2 }}
+| 2,390
+| {{Percentage | 2390 | 298131 | 2 }}
+|-
+! [[Christianity]] [[File:Christian cross.svg|15px]]
+| 253
+| {{Percentage | 253 | 441649 | 2 }}
+| 204
+| {{Percentage | 204 | 486201 | 2 }}
+| 230
+| {{Percentage | 230 | 252379 | 2 }}
+| 336
+| {{Percentage | 336 | 256120 | 2 }}
+| 1,237
+| {{Percentage | 1237 | 260767 | 2 }}
+| 657
+| {{Percentage | 657 | 274064 | 2 }}
+| 810
+| {{Percentage | 810 | 298131 | 2 }}
+|-
+! [[Zoroastrianism]] [[File:Faravahar.svg|15px]]
+| 13
+| {{Percentage | 13 | 441649 | 2 }}
+| 7
+| {{Percentage | 7 | 486201 | 2 }}
+| 0
+| {{Percentage | 0 | 252379 | 2 }}
+| 0
+| {{Percentage | 0 | 256120 | 2 }}
+| 0
+| {{Percentage | 0 | 260767 | 2 }}
+| 0
+| {{Percentage | 0 | 274064 | 2 }}
+| 0
+| {{Percentage | 0 | 298131 | 2 }}
+|-
+! [[Jainism]] [[File:Jain_Prateek_Chihna.svg|15px]]
+| 2
+| {{Percentage | 2 | 441649 | 2 }}
+| 0
+| {{Percentage | 0 | 486201 | 2 }}
+| 15
+| {{Percentage | 15 | 252379 | 2 }}
+| 0
+| {{Percentage | 0 | 256120 | 2 }}
+| 0
+| {{Percentage | 0 | 260767 | 2 }}
+| 0
+| {{Percentage | 0 | 274064 | 2 }}
+| 1
+| {{Percentage | 1 | 298131 | 2 }}
+|-
+! [[Buddhism]] [[File:Dharma_Wheel_(2).svg|15px]]
+| 0
+| {{Percentage | 0 | 441649 | 2 }}
+| 0
+| {{Percentage | 0 | 486201 | 2 }}
+| 0
+| {{Percentage | 0 | 252379 | 2 }}
+| 0
+| {{Percentage | 0 | 256120 | 2 }}
+| 0
+| {{Percentage | 0 | 260767 | 2 }}
+| 0
+| {{Percentage | 0 | 274064 | 2 }}
+| 5
+| {{Percentage | 5 | 298131 | 2 }}
+|-
+! [[Judaism]] [[File:Star_of_David.svg|15px]]
+| {{N/a}}
+| {{N/a}}
+| 0
+| {{Percentage | 0 | 486201 | 2 }}
+| 0
+| {{Percentage | 0 | 252379 | 2 }}
+| 0
+| {{Percentage | 0 | 256120 | 2 }}
+| 0
+| {{Percentage | 0 | 260767 | 2 }}
+| 0
+| {{Percentage | 0 | 274064 | 2 }}
+| 1
+| {{Percentage | 1 | 298131 | 2 }}
+|-
+! Others
+| 0
+| {{Percentage | 0 | 441649 | 2 }}
+| 0
+| {{Percentage | 0 | 486201 | 2 }}
+| 0
+| {{Percentage | 0 | 252379 | 2 }}
+| 0
+| {{Percentage | 0 | 256120 | 2 }}
+| 0
+| {{Percentage | 0 | 260767 | 2 }}
+| 0
+| {{Percentage | 0 | 274064 | 2 }}
+| 0
+| {{Percentage | 0 | 298131 | 2 }}
+|-
+! Total population
+! 441,649
+! {{Percentage | 441649 | 441649 | 2 }}
+! 486,201
+! {{Percentage | 486201 | 486201 | 2 }}
+! 252,379
+! {{Percentage | 252379 | 252379 | 2 }}
+! 256,120
+! {{Percentage | 256120 | 256120 | 2 }}
+! 260,767
+! {{Percentage | 260767 | 260767 | 2 }}
+! 274,064
+! {{Percentage | 274064 | 274064 | 2 }}
+! 298,131
+! {{Percentage | 298131 | 298131 | 2 }}
+|- class="sortbottom"
+| colspan="15" | {{small|Note1: [[British North-West Frontier Province]] era district borders are not an exact match in the present-day due to various bifurcations to district borders — which since created new districts — throughout the region during the post-independence era that have taken into account population increases.<br><br>Note2: Population decrease noted between 1891 census and 1901 census due to the creation of [[British North-West Frontier Province]], bifurcating from [[British Punjab province]]. The trans-Indus tract of Dera Ismail Khan district was allotted to the newly formed North-West Frontier Province, the cis-Indus tract remaining in the Punjab jurisdiction. The cis-Indus portions of the Dera Ismail Khan and the Bannu districts would comprise the new Punjab district of [[Mianwali District|Mianwali]].}}
+|}
+
+==Education==
+The Dera Ismail Khan district has many schools and colleges, predominantly in the capital of Dera Ismail Khan. 
+* [[University of Agriculture, Dera Ismail Khan]]
+* [[Gomal University]]- Two campuses in Dera Ismail Khan<ref>{{cite web|url=https://www.thenews.com.pk/print/992684-gomal-varsity-reopens-today-as-students-call-off-protest |title=Gomal varsity reopens today as students call off protest|author=Yousaf Ali|date=19 September 2022|newspaper=The News International newspaper|access-date=27 October 2023}}</ref>
+* [[Qurtuba University]]
+* [[Gomal Medical College]]
+* [[University Wensam College]]
+* [[Dar-e-Arqam School]], Dera Ismail Khan
+* [[The City School (Pakistan)|The City School]], Dera Ismail Khan
+* [[Beaconhouse School System]] 
+{{Cleanup-list|section|date=November 2025}} 
+* [[Overseas Pakistan Foundation School]]]
+* [[Educare School]]
+* [[Knowledge Home]]
+* [[Islamabad Schools]]
+* [[Mufti Mehmood Public School & College]]
+* [[Elite Education System, Haleemia Colony]], Eid Gah Kalan, Dera Ismail Khan
+* [[St. Helen's High School & College]] 
+* [[Shawn School & College]] Paharpur
+* [[Iqra Science School & College]] Paharpur
+* [[Punjab College]] Meraj Campus
+* [[Government College of Technology, Dera Ismail Khan campus]]
+* [[The Educators Dikhan campus]]
+
+== Politics ==
+The district is represented in the [[National Assembly of Pakistan|National Assembly]] by two elected MNAs who represent the following constituencies:
+
+{| class="wikitable"
+|-
+! Constituency 
+! MNA
+! Party
+|-
+|[[Constituency NA-24|NA-24]]
+|[[Fazal-ur-Rehman (politician, born 1953)|Fazal-ur-Rehman]]<ref>{{cite web |title=2013 election result (Dera Ismail Khan District winner Molana Fazal-ur-Rehman on page 21 of 511) |url=https://ecp.gov.pk/Documents/General%20Elections%202013%20report/Election%20Report%202013%20Volume-II.pdf |website=Election Commission of Pakistan website |access-date=27 October 2023 |archive-date=1 February 2018 |archive-url=https://web.archive.org/web/20180201140612/https://ecp.gov.pk/Documents/General%20Elections%202013%20report/Election%20Report%202013%20Volume-II.pdf |url-status=dead}}</ref>
+| [[Jamiat Ulama-e-Islam (F)]]
+|-
+|[[Constituency NA-39|NA-39]]
+|[[Muhammad Yaqoob Sheikh|Muhammad Yaqoob Shiekh]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+----
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+!Area
+|-
+| Ehtisham Javed ||[[Independent politician|Independent]] ||PK-95 Dera Ismail Khan-I||2018
+|Paharpur/Paniyala
+|-
+| Ahmad Kundi ||[[Pakistan Peoples Party Parliamentarians]]||PK-96 Dera Ismail Khan-II|| 2018
+|D.I.Khan North
+|-
+|  Faisal Amin Khan||[[Pakistan Tehreek-e-Insaf]]||PK-97 Dera Ismail Khan-III|| 2018
+|D.I.Khan city
+|-
+| Lutf ur Rahman||[[Muttahida Majlis-e-Amal]] ||PK-98 Dera Ismail Khan-IV||2018
+|Paroa Tehsil
+|-
+| Aghaz Ikram Ullah Gandapur ||[[Pakistan Tehreek-e-Insaf]] ||PK-99 Dera Ismail Khan-V||2018
+|Kulachi, Draban, FR DIK
+|}
+
+== Cuisine and food ==
+Sobat is a traditional dish predominantly prepared in the capital of Dera Ismail Khan.{{citation needed|date= October 2022}} It consists of [[chicken]], [[onion]]s, [[garlic]], [[tomato]]es, khusk dhania, [[garam masala]], [[turmeric]], and other spices. It is usually eaten as dinner. Sobat is known all over Pakistan, and brings a lot of attention to the district and the city.{{citation needed|date= October 2022}}
+
+== Sports ==
+Football is a very popular game in Dera Ismail Khan. Other games including [[cricket]], [[field hockey|hockey]], [[badminton]], and many more are played as well. [[Ali Amin Khan]] has also provided a platform for more involvement in sports in this region. In 2017, he introduced a [[tennis ball cricket]] league, named Dera Premier League, and the teams from different geographical regions of [[Pakistan]] competed. Season two was held in 2018. DPL became Pakistan's biggest tape ball cricket tournament.<ref>{{Cite web|date=8 October 2020|title=Factors Affecting Sports Activities: A Case Study of Gomal University, Dera Ismail Khan (DIK)|url=https://www.researchgate.net/publication/305441587|website=Researchgate.net}}</ref>
+
+Dera Ismail Khan has a cricket team as well: [[Dera Ismail Khan cricket team]]. Some cultural games ({{Transliteration|ar|kabaddi}}, {{Transliteration|ar|mailay}} and {{Transliteration|ar|kodi}}, which is played by three sportsmen called {{Transliteration|ar|pehlwaan}} where one runs while two other have to catch him in a big circular ground encircled by spectators) are still popular among native Saraiki people and have been for decades.
+
+==Administration==
+The district is subdivided into five [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]] which are divided into [[Union Councils of Pakistan|Union Councils]]:<ref name=NRB>{{cite web|url=http://www.nrb.gov.pk/lg_election/union.asp?district=55&dn=D.I.%20Khan |title=Tehsils & Unions in the District of Dera Ismail Khan|website=National Reconstruction Bureau – Government of Pakistan website|archive-url=https://web.archive.org/web/20120209042927/http://www.nrb.gov.pk/lg_election/union.asp?district=55&dn=D.I.%20Khan |archive-date=9 February 2012|access-date=27 October 2023|url-status=dead}}</ref>
+
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+!Name
+(Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Daraban Tehsil]]
+|تحصیل درابن
+|درابن تحصیل
+|1,540
+|149,447
+|97.04
+|26.89%
+|
+|-
+|[[Drazanda Tehsil]]
+|({{langx|ur|{{nq|تحصیل درازندہ}}}})
+|({{langx|ps|{{script/Arabic|درازنده تحصیل}}}})
+|2,008
+|82,386
+|41.03
+|28.67%
+|
+|-
+|[[Dera Ismail Khan Tehsil]]
+|({{langx|ur|{{nq|تحصیل ڈیره اسماعیل خان}}}})
+|({{langx|ps|{{script/Arabic|دېره اسماعيل خان تحصیل}}}})
+|1,167
+|767,979
+|658.08
+|56.97%
+|
+|-
+|[[Kulachi Tehsil]]
+|({{langx|ur|{{nq|تحصیل کلاچی}}}})
+|({{langx|ps|{{script/Arabic|کلاچی تحصیل}}}})<ref name="NRB" />
+|1,229
+|102,595
+|83.48
+|30.29%
+|
+|-
+|[[Paroa Tehsil]]
+|({{langx|ur|{{nq|تحصیل پرووا}}}})
+|({{langx|ps|{{script/Arabic|پرووا تحصیل}}}})
+|1,733
+|320,937
+|185.19
+|35.56%
+|
+|}{{Portal|Pakistan}}
+
+==See also==
+*[[Abdullah Bagh Kili]]
+* [[National Assembly of Pakistan]]
+*[[Districts of Pakistan]]
+**[[List of districts in Khyber Pakhtunkhwa|District of Khyber Pakhtunkhwa]]
+* [[Sport in Pakistan]]
+* [[President of Pakistan]]
+* [[Arif Alvi]]
+* [[Pakistani cuisine]]
+
+==References==
+{{Reflist|2}}
+
+{{Notelist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Dera-Ismail-Khan-Union-Councils}}
+{{Authority control}}
+
+{{Coord|32|00|N|70|30|E|region:PK_type:adm3rd_source:GNS-enwiki|display=title}}
+
+[[Category:Dera Ismail Khan District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

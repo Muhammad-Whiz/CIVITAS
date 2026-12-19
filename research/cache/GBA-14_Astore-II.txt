@@ -1,0 +1,88 @@
+{{Infobox constituency
+| name = GBA-14 Astore-II
+| type = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| map1 = 
+| map2 = 
+| map3 = 
+| image = File:GBA-14 Astore-II Map (2026).svg
+| district = [[Astore District]]
+| region = 
+| electorate = 33,378
+| year = 2009
+| abolished = 
+| elects_howmany = 
+| seats = 
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Rana Muhammad Farooq]]
+| previous = 
+| next = 
+}}
+
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+
+'''GBA-14 Astore-II''' is a constituency of [[Gilgit Baltistan Assembly]], which is currently being held by [[Rana Muhammad Farooq]] of [[Pakistan Muslim League (N)]].<ref>{{Cite web |title=General Elections |url=https://ecgb.gov.pk/pages/general-elections |access-date=2026-04-18 |website=Election Commission of Gilgit Baltistan}}</ref>
+
+== Members ==
+{| class="wikitable"
+! colspan="2" |Election
+!Member
+!Party
+!Votes received
+|-
+| style="background-color: {{party color|Pakistan People's Party}}" |
+|[[2009 Gilgit-Baltistan Assembly election|2009]]
+|Muhammad Naseer
+|[[Pakistan People's Party]]
+|1,915 votes
+|-
+| style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|[[2015 Gilgit Baltistan Assembly election|2015]]
+|Barkat Jamil
+|[[Pakistan Muslim League (N)]]
+| 3,994 votes
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Shamsul Haq Lone]]
+|[[Pakistan Tehreek-e-Insaf]]
+|5,237 votes
+|-
+| style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Rana Muhammad Farooq]]
+|[[Pakistan Muslim League (N)]]
+|7,058 votes
+|}
+
+== Election results ==
+
+=== Election 2009 ===
+Muhammad Naseer of [[Pakistan People's Party]] (PPP) won this seat with 1,915 votes.<ref>{{Cite web |date=2009-11-14 |title=PPP gets mandate to rule Gilgit-Baltistan |url=https://www.dawn.com/news/849868/ppp-gets-mandate-to-rule-gilgit-baltistan |access-date=2026-04-18 |website=Dawn |language=en}}</ref>
+
+=== Election 2015 ===
+Barkat Jamil of [[Pakistan Muslim League (N)]] (PML(N)) won this seat with 3,994 votes.<ref name="ElectionResults">{{cite web |date=2015 |title=ELECTIONS 2015 - RESULT OF ELECTION, 2015 |url=http://ecgb.gov.pk/election15.htm |url-status=live |archive-url=https://web.archive.org/web/20201106152300/http://ecgb.gov.pk/election15.htm |archive-date=6 November 2020 |access-date=25 November 2020 |website=ELECTION COMMISSION GB |publisher=ELECTION COMMISSION GILGIT-BALTISTAN}}</ref>
+
+=== Election 2020 ===
+[[Shamsul Haq Lone]] of [[Pakistan Tehreek-e-Insaf]] (PTI) won this seat with 5,237 votes.<ref>{{Cite web |date=2020-11-16 |title=GB Election: Official results of 12 constituencies announced |url=https://dunyanews.tv/en/Pakistan/573698-gb-election:-official-results-of-12-constituencies-announced |access-date=2026-04-18 |website=dunyanews.tv |language=en}}</ref>
+
+=== Election 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Rana Muhammad Farooq]], a candidate of PML(N), won the election with 7,058 votes.<ref>{{Citation |title=GBA-14 Form 47 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-14-form-47-2026 |access-date=2026-06-20}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-14 Astore-II}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Rana Muhammad Farooq]]|votes=7,058|percentage=35.15|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Syed Muhammad Abbas|votes=5,891|percentage=29.34|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=[[Shamsul Haq Lone]]|votes=5,144|percentage=25.62|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Barkat Jamil|votes=915|percentage=4.56|change=}}
+{{Election box candidate|party=Others|candidate=Others (twenty-nine candidates)|votes=1,070|percentage=5.33|change=}}
+{{Election box valid no change|votes=20,078|percentage=100.00}}
+{{Election box rejected|votes=0|percentage=0.00|change=}}
+{{Election box turnout|votes=20,078|percentage=53.95|change=}}
+{{Election box majority|votes=1,167|percentage=5.81|change=}}
+{{Election box registered electors|reg. electors=37,219}}
+{{Election box gain with party link no swing|winner=Pakistan Muslim League (N)|loser=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== References ==
+{{Reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

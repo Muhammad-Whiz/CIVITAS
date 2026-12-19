@@ -1,0 +1,130 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-15 Diamer-I
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Istehkam-e-Pakistan Party]]
+| member = [[Muhammad Dilpazir]]
+| image = File:GBA-15 Diamer-I Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Diamer District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 26,789
+| previous = 
+| next = 
+}}
+
+'''GBA-15 Diamer-I''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by [[Muhammad Dilpazir]] of [[Istehkam-e-Pakistan Party]].
+
+==Members==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+!Votes received
+|-
+|style="background-color: {{party color|Pakistan Muslim League (Q)}}" |
+|| [[2009 Gilgit Baltistan Assembly election|2009]] || [[Bashir Ahmed Khan|Bashir Ahmed]]|| [[Pakistan Muslim League (Q)]]
+|2,356 votes
+|-
+|style="background-color:{{party color|Jamiat Ulema-e-Islam (F)}}"  |
+|| [[2015 Gilgit Baltistan Assembly election|2015]] || [[Shah Baig|Haji Shah Baig]]|| [[Jamiat Ulema-e-Islam (F)]]
+|3,713 votes
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Shah Baig|Haji Shah Baig]]
+|[[Pakistan Tehreek-e-Insaf]]{{Efn|Baig was elected as an independent, but later joined PTI.<ref name=Baig-join-PTI>{{Cite web |date=2020-11-21 |title=PTI gains two-third majority in Gilgit-Baltistan |url=https://dunyanews.tv/en/Pakistan/574347-pti-gains-two-third-majority-in-gilgit-baltistan-&#124;-dunya-news |access-date=2026-06-17 |website=Dunya News |language=en}}</ref>}}
+|2,779 votes
+|-
+| style="background-color: {{party color|Istehkam-e-Pakistan Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Muhammad Dilpazir]]
+|[[Istehkam-e-Pakistan Party]]{{Efn|Muhammad Dilpazir was elected as an independent, but later joined IPP.<ref name="Dilpazir-join-IPP">{{Cite web |last=Nagri |first=Jamil |date=2026-06-16 |title=Four independents join Aleem Khan’s Istehkam-i-Pakistan Party in Gilgit-Baltistan |url=https://www.dawn.com/news/2008336 |access-date=2026-06-16 |website=Dawn |language=en}}</ref>}}
+|6,033 votes
+|}
+
+==Election results==
+===2009===
+Bashir Ahmed [[Pakistan Muslim League (Q)]] became member of assembly by getting 2,356 votes.<ref>{{Cite web|title = TOP PAKISTAN NEWS » Bashir Ahmed of PML-Q wins from GBLA-15|url = http://www.toppakistannews.com/bashir-ahmed-of-pml-q-wins-from-gbla-15/#|website = www.toppakistannews.com|access-date = 2016-02-18|archive-url = https://web.archive.org/web/20170305011154/http://www.toppakistannews.com/bashir-ahmed-of-pml-q-wins-from-gbla-15/|archive-date = 2017-03-05|url-status = dead}}</ref>
+
+===2015===
+Haji Shah Baig of [[Jamiat Ulema-e-Islam (F)]] won this seat by getting 3,713 votes.<ref>{{Cite web|title = Result GBLA 15 – DIAMER 1|url = http://www.gbvotes.pk/english/result-gbla-15-dmr-1/|website = GBVotes|access-date = 2016-02-18|language = en-US}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Diamir-I}}
+{{Election box candidate no change|
+   |party      = [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = Haji Shah Baig
+   |votes      = 3,713
+   |percentage = 
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPP]]
+   |candidate  = Fida Ullah
+   |votes      = 3,557
+   |percentage = 
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Noshad Alam
+   |votes      = 3,534
+   |percentage = 
+ }}
+{{Election box candidate no change| 
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Ghandal Shah
+   |votes      = 44000
+
+   |percentage = 
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independents]]
+   |candidate  = 
+   |votes      = 
+   |percentage = 
+ }}
+{{Election box turnout||votes=|percentage=|change=}}
+{{Election box gain with party link|
+   |winner     = Jamiat Ulema-e-Islam (F)
+   |loser      = Pakistan Muslim League (Q)
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. [[Shah Baig|Haji Shah Baig]], an independent candidate, won the election with 2,685 votes.<ref>{{Cite web |title=Gilgit-Baltistan Legislative Assembly Election 2020 Results- dunyanews.tv |url=https://dunyanews.tv/gbla2020/ |access-date=2026-06-17 |website=Dunya News |language=en}}</ref> He later joined [[Pakistan Tehreek-e-Insaf]] (PTI).<ref name=Baig-join-PTI />
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Muhammad Dilpazir]], an independent candidate, won the election with 6,033 votes.<ref>{{Citation |title=GBA-15 Form 49 (Re-Poll 2026) |date=2026-07-12 |url=http://archive.org/details/gba-15-form-49-re-poll-2026 |access-date=2026-07-13}}</ref> He later joined [[Istehkam-e-Pakistan Party]] (IPP).<ref name="Dilpazir-join-IPP" />{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-15 Diamer-I}}
+{{Election box winning candidate with party link|party=Independent politician|candidate=[[Muhammad Dilpazir]]|votes=6,033|percentage=20.56|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Wali ur Rehman|votes=4,639|percentage=15.81|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Bashir Ahmed Khan|votes=4,110|percentage=14.01|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Aurang Zeb|votes=3,793|percentage=12.93|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=[[Shah Baig]]|votes=3,353|percentage=11.43|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Abdul Wajid|votes=3,271|percentage=11.15|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Nowshad Alam{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}}|votes=2,480|percentage=8.45|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ashiqullah|votes=902|percentage=3.07|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (Q)|candidate=Noor ul Hubul Haq Ala|votes=637|percentage=2.17|change=}}
+{{Election box candidate|party=Others|candidate=Others (eleven candidates)|votes=120|percentage=0.41|change=}}
+{{Election box valid no change|votes=29,338|percentage=99.26}}
+{{Election box rejected|votes=219|percentage=0.74|change=}}
+{{Election box turnout|votes=29,557|percentage=65.36|change=}}
+{{Election box majority|votes=1,394|percentage=4.74|change=}}
+{{Election box registered electors|reg. electors=45,225}}
+{{Election box gain with party link no swing|winner=Independent politician|loser=Independent politician}}
+{{Election box end}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

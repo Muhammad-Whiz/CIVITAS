@@ -1,0 +1,1314 @@
+{{Short description|Administrative divisions in Pakistan}}
+{{Use Pakistani English|date=March 2021}}
+{{Use dmy dates|date=March 2021}}
+{{Infobox subdivision type
+| name=  Districts of Khyber Pakhtunkhwa    
+| alt_name=  
+| alt_name1=  
+| alt_name2=  
+| alt_name3=  
+| alt_name4=  
+      
+| map= Districts of Khyber Pakhtunkhwa, Pakistan with district names- in 2022 by Vijay Kumar.jpg
+| caption=
+| alt=         
+| category=          
+| territory=  [[Khyber Pakhtunkhwa]], Pakistan
+| upper_unit=
+       
+| start_date=  
+| start_date1=  
+| start_date2=  
+| start_date3=  
+| start_date4=  
+| legislation_begin=
+| legislation_begin1=
+| legislation_begin2=
+| legislation_begin3=
+| legislation_begin4=
+| legislation_end=
+| legislation_end1=
+| legislation_end2=
+| legislation_end3=
+| legislation_end4=
+| end_date=
+| end_date1=
+| end_date2=
+| end_date3=
+| end_date4=
+
+| current_number=40
+| number_date=Oct 2025
+
+| type=
+| type1=
+| type2=
+| type3=
+| type4=
+| status=
+| status1=
+| status2=
+| status3=
+| status4=
+| exofficio=
+| exofficio1=
+| exofficio2=
+| exofficio3=
+| exofficio4=
+
+| population_range= 169,240 ([[Upper Chitral District]]) – 4,333,770 ([[Peshawar District]]) 
+| area_range={{Convert|454|sqkm}} ([[Torghar District]]) – {{Convert|9,334|sqkm}} ([[Dera Ismail Khan District]])
+
+| government=[[Local government in Pakistan#District|District Government]]
+| government1=[[Local government in Pakistan#District|City District Government]]
+| government2=[[Local government in Pakistan#District|Zilla Council]]
+| government3=
+| government4=
+
+| subdivision=[[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| subdivision1=
+| subdivision2=
+| subdivision3=
+| subdivision4=     
+ }}
+
+The province of [[Khyber Pakhtunkhwa]], the third-largest province of [[Pakistan]] by population and the smallest province by area, is divided into 40 [[Districts of Pakistan|districts]] and seven [[Divisions of Pakistan|divisions]].
+
+Below, you will find a detailed overview of the history of Khyber Pakhtunkhwa's districts and divisions, a map showing each district, the divisions of Khyber Pakhtunkhwa and their districts, and a list showing each district's name, the division the district belongs to, the district's area, the location of the district's headquarters, the district's population and population density (in 2017), the average annual population growth rate of each district (between 1998 and 2017), and a map showing each district's location.
+
+== History ==
+
+=== 1901 to 2010 ===
+
+Districts have formed an integral part of civil administration in the subcontinent since colonial times. When the [[North-West Frontier Province]] (the former name of Khyber Pakhtunkhwa) formed in November 1901, it was divided into five "settled districts": Bannu, Dera Ismail Khan, Hazara, Kohat, and Peshawar, and a "trans-border tract" of land which encompassed five "Political Agencies": Khyber, Kurram, Malakand, Tochi, and Wano.<ref name="1911Census">{{cite web |title=Census of India, 1911. Volume XIII. North-west Frontier Province |url=http://piketty.pse.ens.fr/files/ideologie/data/CensusIndia/CensusIndia1911/1911%20-%20North%20West%20Frontier%20Province%20-%20Vol%20I%20and%20II.pdf |website=1911 - North West Frontier Province - Vol I and II.pdf |publisher=Superintendent of Census Operations |access-date=26 August 2020 |archive-url=https://web.archive.org/web/20200826193024/http://piketty.pse.ens.fr/files/ideologie/data/CensusIndia/CensusIndia1911/1911%20-%20North%20West%20Frontier%20Province%20-%20Vol%20I%20and%20II.pdf |archive-date=26 August 2020 |date=1912 |url-status=live}}</ref> The four districts Bannu, Dera Ismail Khan, Kohat, and Peshawar were considered "Trans-Indus" districts. 
+
+By the time of the [[Census of India prior to independence|1941 census]] of [[British India]], Tochi Agency had been renamed "North Waziristan Agency", Wana Agency had been renamed "South Waziristan Agency", and two tehsils of Peshawar District (Mardan and Swabi) were split off to form Mardan District, which became the fifth "Trans-Indus" district.<ref name="1941Census">{{cite web |author1=Scott, I.D. |title=Census of India, 1941 Volume X |url=http://lsi.gov.in:8081/jspui/bitstream/123456789/452/1/1699_1941_NOR.pdf |website=North-West Frontier Province, Volume X |publisher=Government of India |access-date=22 June 2020 |archive-url=https://web.archive.org/web/20200622201908/http://lsi.gov.in:8081/jspui/bitstream/123456789/452/1/1699_1941_NOR.pdf |archive-date=22 June 2020 |url-status=live}}</ref> The six districts of the North-West Frontier Province had also all been given their own "[[Frontier Regions]]", which were tribal areas that were under the control of the deputy commissioner of an adjacent district.<ref name="1941Census" />
+
+=== 1947 to 1954 ===
+
+Upon the independence of Pakistan, the six districts of the North-West Frontier Province retained their borders and status within the province, but the five tribal agencies and six frontier regions all split off from the province, creating the [[Federally Administered Tribal Areas]]. The Federally Administered Tribal Areas was an administrative unit of Pakistan governed from Islamabad which had an area larger than the province itself.<ref name="1951Census">{{cite web |date=September 1952 |title=Census of Pakistan, 1951 Urban and Rural Population & Area (Tables 1 & 1A) |url=http://www.irispunjab.gov.pk/StatisticalReport/Population%20Census/1951/Census%20of%20Pakistan%201951%20Urban%20&%20Rural%20Population%20&%20Area.pdf |url-status=live |archive-url=https://web.archive.org/web/20200826143926/http://www.irispunjab.gov.pk/StatisticalReport/Population%20Census/1951/Census%20of%20Pakistan%201951%20Urban%20&%20Rural%20Population%20&%20Area.pdf |archive-date=26 August 2020 |access-date=26 August 2020 |website=Census of Pakistan 1951 Urban & Rural Population & Area.pdf |publisher=Office of the Census Commissioner Government of Pakistan, Ministry of the Interior Karachi .}}</ref><ref name="Britannica">{{cite web |title=Khyber Pakhtunkhwa |url=https://www.britannica.com/place/Khyber-Pakhtunkhwa#ref249137 |website=Khyber Pakhtunkhwa &#124; province, Pakistan &#124; Britannica |publisher=Encyclopædia Britannica |access-date=26 August 2020 |archive-url=https://web.archive.org/web/20200826220804/https://www.britannica.com/place/Khyber-Pakhtunkhwa |archive-date=26 August 2020 |url-status=live}}</ref>
+
+In 1951, parts of Malakand Agency were split off to create the Mohmand Agency in the Federally Administered Tribal Areas.<ref name="1961Census">{{cite web |title=CENSUS OF PAKISTAN POPULATION 1961 VOLUME 1 |url=http://www.irispunjab.gov.pk/StatisticalReport/Population%20Census/1961/1961%20Population%20Census%20of%20Pakistan.pdf |website=1961 Population Census of Pakistan.pdf |publisher=THE MINISTRY OF HOME & KASHMIR AFFAIRS (HOME AFFAIRS DIVISION) GOVERNMENT OF PAKISTAN |access-date=26 August 2020 |archive-url=https://web.archive.org/web/20200826222545/http://www.irispunjab.gov.pk/StatisticalReport/Population%20Census/1961/1961%20Population%20Census%20of%20Pakistan.pdf |archive-date=26 August 2020 |date=1964 |url-status=live}}</ref>
+
+=== 1954 to 1972 ===
+
+In 1954, the [[One Unit]] policy that consolidated all of [[West Pakistan]] into one province began. From 1954 to 1970, the North-West Frontier Province ceased to exist. The death of the province brought the rise of the area's first divisions (divisions had already existed in [[Punjab, Pakistan|Punjab]] and [[East Bengal]], but none of the other provinces had any divisions until One Unit). The area that once covered the North-West Frontier Province and Federally Administered Tribal Areas was split among two divisions: Dera Ismail Khan Division and Peshawar Division. Dera Ismail Khan Division covered Bannu District, Dera Ismail Khan District, North Waziristan Agency, and South Waziristan Agency, and Peshawar Division covered Hazara District, Kohat District, Mardan District, Peshawar District, Kurram Agency, Khyber Agency, Malakand Agency, and Mohmand Agency.<ref name="1961Census" /> The frontier regions which had previously existed were absorbed into their respective districts at this time.<ref name="1961Census" />
+
+The One Unit policy ended in 1970 and the provinces returned with their original forms (which also meant that the Federally Administered Tribal Areas and the North-West Frontier Province were separate once more, and that the Frontier Regions regained their status as administrative units). The divisions that had been created as a result of the policy stayed in the North-West Frontier Province, but were abolished entirely in the Federally Administered Tribal Areas. 
+
+By the time of the [[Census in Pakistan#1972|1972 Census of Pakistan]], many changes had been made to the administrative map:<ref name="1981Census">{{cite web |title=1981 CENSUS REPORT OF PAKISTAN |url=http://www.irispunjab.gov.pk/StatisticalReport/Population%20Census/1981/Population%20Census%20of%20Pakistan%201981%20PAKISTAN.pdf |website=Population Census of Pakistan 1981 PAKISTAN.pdf |publisher=POPULATION CENSUS ORGANIZATION STATISTICS DIVISION GOVERNMENT OF PAKISTAN |access-date=27 August 2020 |archive-url=https://web.archive.org/web/20200826232450/http://www.irispunjab.gov.pk/StatisticalReport/Population%20Census/1981/Population%20Census%20of%20Pakistan%201981%20PAKISTAN.pdf |archive-date=26 August 2020 |date= December 1984|url-status=live}}</ref>
+
+* [[Malakand Division]] had been created between 1961 and 1972 using the area that covered most of the now-defunct Malakand Agency, and was split up into the districts of [[Chitral]], [[Dir (region)|Dir]], [[Malakand District|Malakand]], [[Shangla District|Shangla]] and [[Swat District|Swat]];<ref name="1981Census" />
+* The districts of Hazara and Mardan had absorbed their frontier regions;<ref name="1981Census" />
+* The [[Bajaur Agency]] was created out of the areas of the now-defunct Malakand Agency that were not placed in Malakand Division.<ref name="1981Census" />
+
+This meant that at the North-West Frontier Province was divided into three divisions and ten districts, while the [[Federally Administered Tribal Areas]] were divided into six Political Agencies and four Frontier Regions. The administrative divisions of the region were as follows (districts and divisions which do not exist anymore are in ''italic''):<ref name="1981Census" />
+{| class="wikitable sortable"
+|+Districts of Khyber Pakhtunkhwa (1954–1972)
+!Province/territory
+!Divisions
+!Districts
+|-
+| rowspan="3" |[[North-West Frontier Province]]
+|[[Dera Ismail Khan Division]]
+|
+* [[Bannu District]]
+* [[Dera Ismail Khan District]]
+|-
+|[[Malakand Division]]
+|
+* ''[[Chitral District]]''
+* ''[[Dir (region)|Dir District]]''
+* [[Malakand District]]
+* [[Swat District]]
+|-
+|[[Peshawar Division]]
+|
+* ''[[Hazara District]]''
+* [[Kohat District]]
+* [[Mardan District]]
+* [[Peshawar District]]
+|-
+| rowspan="2" |[[Federally Administered Tribal Areas]]
+|Political Agencies
+|
+* [[Bajaur Agency]]
+* [[Khyber agency|Khyber Agency]]
+* [[Kurram Agency]]
+* [[Mohmand Agency]]
+* [[North Waziristan Agency]]
+* [[South Waziristan Agency]]
+|-
+|[[Frontier Regions]]
+|
+* [[Frontier Region Bannu]]
+* [[Frontier Region Dera Ismail Khan]]
+* [[Frontier Region Kohat]]
+* [[Frontier Region Peshawar]]
+|}
+
+=== 1972 to 1981 ===
+
+Throughout the years between 1972 and 1981, new divisions and districts kept on being divided and created and changes kept on being made to the administrative map:<ref name="1981Census" /><ref name="1998Data">{{cite web |title=1951 - 1998 POPULATION OF ADMINISTRATIVE UNITS (AS ON 1st MARCH 1998) |url=http://www.irispunjab.gov.pk/StatisticalReport/Population%20Census/1998/1951-98%20Population%20of%20Administrative%20Units%20(As%20on%201st%20March,%201998).pdf |website=1951-98 Population of Administrative Units (As on 1 March 1998).pdf |publisher=POPULATION CENSUS ORGANIZATION STATISTICS DIVISION GOVERNMENT OF PAKISTAN |access-date=25 August 2020 |archive-url=https://web.archive.org/web/20200823211928/http://www.irispunjab.gov.pk/StatisticalReport/Population%20Census/1998/1951-98%20Population%20of%20Administrative%20Units%20(As%20on%201st%20March,%201998).pdf |archive-date=23 August 2020 |date=January 2002 |url-status=live}}</ref>
+
+Hazara Division was created out of the area that covered the now-defunct Hazara District and parts of Swat District, in Malakand Division. Hazara Division was split up into three districts, which were Abbottabad District (formed out of Abbottabad, Amb, and Haripur Tehsils of Hazara District), Kohistan District (formed out of six tehsils of Swat District and eight union councils of Batagram Tehsil (in Hazara District), and Mansehra District (formed out of Batagram Tehsil (exc. eight union councils which were given to Kohistan District) and Mansehra Tehsil in Hazara District).<ref name="1981Census" /><ref name="1998Data" />
+
+The agency of Orakzai was created out of parts of the Frontier Region Kohat (which still existed, but was smaller) in the Federally Administered Tribal Areas.<ref name="1981Census" /><ref name="1998Data" />
+
+This meant that by the time of the [[Census in Pakistan#1981|1981 Census of Pakistan]], the North-West Frontier Province had 12 districts (two more than in 1972) organized into four divisions (one more than in 1972) and the Federally Administered Tribal Areas had seven Political Agencies (one more than in 1972) and four Frontier Regions. You can find a list of them below (districts and divisions which do not exist anymore are in ''italic''):<ref name="1981Census" /><ref name="1998Data" />
+{| class="wikitable sortable"
+|+Districts of Khyber Pakhtunkhwa (1972–1981)
+!Province/territory
+!Divisions
+!Districts
+|-
+| rowspan="4" |[[North-West Frontier Province]]
+|[[Dera Ismail Khan Division]]
+|
+* [[Bannu District]]
+* [[Dera Ismail Khan District]]
+|-
+|[[Hazara division|Hazara Division]]
+|
+* [[Abbottabad District]]
+* ''[[Kohistan District, Pakistan|Kohistan District]]''
+* [[Mansehra District]]
+|-
+|[[Malakand Division]]
+|
+* ''[[Chitral District]]''
+* ''[[Dir (region)|Dir District]]''
+* [[Malakand District]]
+* [[Swat District]]
+|-
+|[[Peshawar Division]]
+|
+* [[Kohat District]]
+* [[Mardan District]]
+* [[Peshawar District]]
+|-
+| rowspan="2" |[[Federally Administered Tribal Areas]]
+|Political Agencies
+|
+* [[Bajaur Agency]]
+* [[Khyber agency|Khyber Agency]]
+* [[Kurram Agency]]
+* [[Mohmand Agency]]
+* [[Orakzai Agency]]
+* [[North Waziristan Agency]]
+* [[South Waziristan Agency]]
+|-
+|[[Frontier Regions]]
+|
+* [[Frontier Region Bannu]]
+* [[Frontier Region Dera Ismail Khan]]
+* [[Frontier Region Kohat]]
+* [[Frontier Region Peshawar]]
+|}
+
+=== 1981 to 1998 ===
+
+Between the 1981 and 1998 censuses of Pakistan, many changes to the administrative map of the North-West Frontier Province:<ref name="1998Data" />
+
+Dir District was split up into Lower Dir District (formed out of the sub-divisions of Dir and Wari) and Upper Dir District (formed out of the sub-divisions of Timergara and Jandool); the sub-divisions of Daggar/Buner and Alpuri were split off of Swat District to form the districts of Buner and Shangla respectively;<ref name="1998Data" />
+
+Batagram Tehsil was separated from Mansehra District to form the new Batagram District and many union councils which were once part of Abbottabad District (most of which were part of Amb Tehsil before 1981) were absorbed into Mansehra District; what was left of Abbottabad District was divided into Haripur District (formed of Haripur Tehsil and portions of Abbottabad Tehsil) and Abbottabad District (formed of Abbottabad Tehsil excluding the portions taken by Haripur District);<ref name="1998Data" />
+
+Mardan Division was formed out of Mardan District (formerly in Peshawar Division) and was split into the districts of Mardan (covering the area of Mardan Tehsil, part of Mardan District) and Swabi (covering the area of Swabi Tehsil, part of Mardan District);<ref name="1998Data" />
+
+Kohat Division was formed out of Kohat District (formerly in Peshawar Division) and was split into the districts of Karak (covering the areas of Karak Tehsil and parts of Hangu and Kohat Tehsils, all of which were formerly part of Kohat District), Kohat (covering the areas of Kohat Tehsil, minus the parts of the tehsil that were absorbed into Karak District), and Hangu (covering the areas of Hangu Tehsil minus the parts of the tehsil that were absorbed into Karak District);<ref name="1998Data" />
+
+Peshawar District was split into three districts, Charsadda (upgraded from Charsadda Tehsil), Nowshera (made from most of the area of Nowshera Tehsil), and Peshawar (made from Peshawar Tehsil and parts of the area of Nowshera Tehsil);<ref name="1998Data" />
+
+Bannu Division was formed out of Bannu District (formerly in Dera Ismail Khan Division), and was split into the districts of Bannu (covering most of the areas of Bannu Tehsil) and Lakki Marwat (covering the area of Lakki Marwat Tehsil, along with parts of Bannu Tehsil);<ref name="1998Data" />
+
+Dera Ismail Khan District was bifurcated into Dera Ismail Khan District (created from Dera Ismail Khan Tehsil) and Tank District (created from Tank Tehsil).<ref name="1998Data" />
+
+As for the Federally Administered Tribal Areas, the agencies remained the same and retained the exact same borders they had in 1981, but two more frontier regions were created: Frontier Region Lakki Marwat and Frontier Region Tank. These two frontier regions were created from parts of Frontier Region Dera Ismail Khan, which was, in 1981, split up into two non-contiguous sections. The northern section was divided into Frontier Region Lakki Marwat and Frontier Region Tank upon the creation of Lakki Marwat and Tank Districts, but Frontier Region Dera Ismail Khan retained the southern section.<ref name="1981Census" /><ref name="1998Data" />
+
+This meant that by the time of the [[1998 Pakistan Census|1998 Census of Pakistan]], the North-West Frontier Province had 24 districts (twelve more than in 1981) organized into seven divisions (three more than in 1981) and the Federally Administered Tribal Areas had seven Political Agencies and six Frontier Regions (two more than in 1981). You can find a list of them below (districts and divisions which do not exist anymore are in ''italic''):<ref name="1998Data" />
+{| class="wikitable sortable"
+|+Districts of Khyber Pakhtunkhwa (1981–1998)
+!Province/territory
+!Divisions
+!Districts
+|-
+| rowspan="7" |[[North-West Frontier Province]]
+|[[Bannu Division]]
+|
+* [[Bannu District]]
+* [[Lakki Marwat District]]
+|-
+|[[Dera Ismail Khan Division]]
+|
+* [[Dera Ismail Khan District]]
+* [[Tank District]]
+|-
+|[[Hazara Division]]
+|
+* [[Abbottabad District]]
+* [[Battagram District]]
+* [[Haripur District]]
+* ''[[Kohistan District, Pakistan|Kohistan District]]''
+* [[Mansehra District]]
+|-
+|[[Kohat Division]]
+|
+* [[Hangu District, Pakistan|Hangu District]]
+* [[Karak District]]
+* [[Kohat District]]
+|-
+|[[Malakand Division]]
+|
+* [[Buner District]]
+* ''[[Chitral District]]''
+* [[Lower Dir District]]
+* [[Malakand District]]
+* [[Shangla District]]
+* [[Swat District]]
+* [[Upper Dir District]]
+|-
+|[[Mardan Division]]
+|
+* [[Mardan District]]
+* [[Swabi District]]
+|-
+|[[Peshawar Division]]
+|
+* [[Charsadda District, Pakistan|Charsadda District]]
+* [[Nowshera District]]
+* [[Peshawar District]]
+|-
+| rowspan="2" |[[Federally Administered Tribal Areas]]
+|Political Agencies
+|
+* [[Bajaur Agency]]
+* [[Khyber agency|Khyber Agency]]
+* [[Kurram Agency]]
+* [[Mohmand Agency]]
+* [[Orakzai Agency]]
+* [[North Waziristan Agency]]
+* [[South Waziristan Agency]]
+|-
+|[[Frontier Regions]]
+|
+* [[Frontier Region Bannu]]
+* [[Frontier Region Dera Ismail Khan]]
+* [[Frontier Region Kohat]]
+* [[Frontier Region Lakki Marwat]]
+* [[Frontier Region Peshawar]]
+* [[Frontier Region Tank]]
+|}
+
+=== 1998 to 2017 ===
+
+In August 2000, [[Divisions of Pakistan#Abolition|all of the divisions throughout Pakistan were abolished]], but were [[Divisions of Pakistan#Restoration|reinstated]] in their exact previous forms eight years later after the [[2008 Pakistani general election|elections of 2008]].
+
+On the other hand, no changes occurred to the 1998 district setup for over a decade, until 2010, when the [[North-West Frontier Province]] was renamed [[Khyber Pakhtunkhwa]]. One year later, in 2011, Kala Dhaka Tehsil was separated from [[Mansehra District]] to become [[Torghar District]],<ref name="TorgharFormation">{{cite web |title=Tor Ghar: Kala Dhaka becomes 25th K-P District |url=https://tribune.com.pk/story/110387/tor-ghar-kala-dhaka-becomes-25th-k-p-district/ |website=Tor Ghar: Kala Dhaka becomes 25th K-P District - The Express Tribune |publisher=The Express Tribune |access-date=15 June 2020 |archive-url=https://web.archive.org/web/20170705173609/https://tribune.com.pk/story/110387/tor-ghar-kala-dhaka-becomes-25th-k-p-district/ |archive-date=5 July 2017 |date=28 January 2011 |url-status=dead}}</ref> the 25th district of Khyber Pakhtunkhwa. These 25 districts (the 24 districts dating to 1998 and Torghar) were the only districts recorded as a part of Khyber Pakhtunkhwa during the [[2017 Census of Pakistan|2017 Census]].<ref name="2017Districts">{{cite web |title=TABLE - 1: PROVISIONAL PROVINCE WISE POPULATION BY SEX AND RURAL/URBAN CENSUS - 2017 PAKISTAN |url=http://www.pbs.gov.pk/sites/default/files//DISTRICT_WISE_CENSUS_RESULTS_CENSUS_2017.pdf |website=DISTRICT_WISE_CENSUS_RESULTS_CENSUS_2017.pdf |publisher=Pakistan Bureau of Statistics |access-date=15 June 2020 |archive-url=https://web.archive.org/web/20200615192848/http://www.pbs.gov.pk/sites/default/files//DISTRICT_WISE_CENSUS_RESULTS_CENSUS_2017.pdf |archive-date=15 June 2020}}</ref> 
+
+This meant that by the time of the [[2017 Census of Pakistan]], Khyber Pakhtunkhwa had 25 districts (one more than in 1998) organized into seven divisions and the Federally Administered Tribal Areas had seven Political Agencies and six Frontier Regions. You can find a list of them below (districts and divisions which do not exist anymore are in ''italic''):<ref name="2017Districts" /><ref name="Population2017">{{cite web |title=PROVINCE WISE PROVISIONAL RESULTS OF CENSUS - 2017 |url=http://www.pbs.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf |website=PAKISTAN TEHSIL WISE FOR WEB CENSUS_2017.pdf |publisher=Pakistan Bureau of Statistics |access-date=16 June 2020 |archive-url=https://web.archive.org/web/20200616161839/http://www.pbs.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf |archive-date=16 June 2020}}</ref>
+{| class="wikitable sortable"
+|+Districts of Khyber Pakhtunkhwa (1998–2017)
+!Province/territory
+!Divisions
+!Districts
+|-
+| rowspan="7" |[[North-West Frontier Province]]<br>(renamed to [[Khyber Pakhtunkhwa]] in 2010)
+|[[Bannu Division]]
+|
+* [[Bannu District]]
+* [[Lakki Marwat District]]
+|-
+|[[Dera Ismail Khan Division]]
+|
+* [[Dera Ismail Khan District]]
+* [[Tank District]]
+|-
+|[[Hazara Division]]
+|
+* [[Abbottabad District]]
+* [[Battagram District]]
+* [[Haripur District]]
+* ''[[Kohistan District, Pakistan|Kohistan District]]''
+* [[Mansehra District]]
+* [[Torghar District]]
+|-
+|[[Kohat Division]]
+|
+* [[Hangu District, Pakistan|Hangu District]]
+* [[Karak District]]
+* [[Kohat District]]
+|-
+|[[Malakand Division]]
+|
+* [[Buner District]]
+* ''[[Chitral District]]''
+* [[Lower Dir District]]
+* [[Malakand District]]
+* [[Shangla District]]
+* [[Swat District]]
+* [[Upper Dir District]]
+|-
+|[[Mardan Division]]
+|
+* [[Mardan District]]
+* [[Swabi District]]
+|-
+|[[Peshawar Division]]
+|
+* [[Charsadda District, Pakistan|Charsadda District]]
+* [[Nowshera District]]
+* [[Peshawar District]]
+|-
+| rowspan="2" |[[Federally Administered Tribal Areas]]
+|Political Agencies
+|
+* [[Bajaur Agency]]
+* [[Khyber agency|Khyber Agency]]
+* [[Kurram Agency]]
+* [[Mohmand Agency]]
+* [[Orakzai Agency]]
+* [[North Waziristan Agency]]
+* [[South Waziristan Agency]]
+|-
+|[[Frontier Regions]]
+|
+* [[Frontier Region Bannu]]
+* [[Frontier Region Dera Ismail Khan]]
+* [[Frontier Region Kohat]]
+* [[Frontier Region Lakki Marwat]]
+* [[Frontier Region Peshawar]]
+* [[Frontier Region Tank]]
+|}
+
+=== 2017 to present ===
+
+In 2014, [[Kohistan District, Pakistan|Kohistan District]] was bifurcated into [[Upper Kohistan District]] and [[Lower Kohistan District]],<ref name="KohistanBifurcation">{{cite web |title=Kohistan bifurcated in lower and upper districts |url=https://www.thenews.com.pk/archive/print/479291-kohistan-bifurcated-in-lower-and-upper-districts |website=Kohistan bifurcated in lower and upper districts |publisher=The News International |access-date=15 June 2020 |archive-url=https://web.archive.org/web/20200615194250/https://www.thenews.com.pk/archive/print/479291-kohistan-bifurcated-in-lower-and-upper-districts |archive-date=15 June 2020 |date=16 January 2014}}</ref> but tensions on the bifurcation<ref name="KohistanTensions">{{cite web |author1=Nisar Ahmad Khan |title=People of Pales to seek review of SC's Kohistan bifurcation verdict |url=https://www.dawn.com/news/1310384 |website=People of Pales to seek review of SC’s Kohistan bifurcation verdict - Newspaper - DAWN.COM |publisher=Dawn |access-date=15 June 2020 |archive-url=https://web.archive.org/web/20200615194254/https://www.dawn.com/news/1310384 |archive-date=15 June 2020 |date=24 January 2017 |url-status=live}}</ref> did not resolve until late 2017 (after the 2017 census), when [[Kolai-Palas District]] was formed as well.<ref>{{cite web |title=Kolai-Palas notified as new district |url=https://www.thenews.com.pk/print/226106-Kolai-Palas-notified-as-new-district |website=Kolai-Palas notified as new district |publisher=The News International |access-date=15 June 2020 |archive-url=https://web.archive.org/web/20200615194002/https://www.thenews.com.pk/print/226106-Kolai-Palas-notified-as-new-district |archive-date=15 June 2020 |date=26 August 2017}}</ref> This meant that Kohistan District was still legally one administrative unit until after the time of the 2017 census (the bifurcation was delayed in light of the political tensions, and did not go through until late 2017, when Kohistan district was split into three districts).                  <!--If anyone knows any more about the Kohistan situation, please correct any errors-->
+
+On 31 May 2018, the [[Twenty-fifth Amendment to the Constitution of Pakistan]] was put into force. This amendment merged the [[Federally Administered Tribal Areas]] with the province of [[Khyber Pakhtunkhwa]] and changes the province's borders and layout drastically. Each of the seven agencies in the Federally Administered Tribal Areas ([[Bajaur District|Bajaur]], [[Kurram District|Kurram]], [[Khyber District|Khyber]], [[Mohmand District|Mohmand]], [[North Waziristan District|North Waziristan]], [[Orakzai District|Orakzai]], and [[South Waziristan District|South Waziristan]]) was made into its own district and added into an adjacent division (Bajaur District became a part of [[Malakand Division]], Khyber and Mohmand Districts joined [[Peshawar Division]], Kurram and Orakzai Districts joined [[Kohat Division]], North Waziristan District joined [[Bannu Division]], and South Waziristan District joined [[Dera Ismail Khan Division]]). The six [[Frontier Regions]] joined the districts they were adjacent to ([[Frontier Region Bannu]] was incorporated into Bannu District, [[Frontier Region Kohat]] was incorporated into Kohat District etc.). 
+
+In late 2018, [[Chitral District]], formerly the largest district in the province by area, was bifurcated into [[Upper Chitral District]], from Mastuj Tehsil, and [[Lower Chitral District]], from Chitral Tehsil.<ref name="ChitralBifurcation">{{cite web |title=Chitral bifurcated into two districts |url=https://www.chitraltoday.net/2018/12/chitral-bifurcated-into-two-districts/ |website=Chitral bifurcated into two districts - Chitral Today |date=21 December 2018 |publisher=Chitral Today |access-date=15 June 2020}}</ref>  In 2022, [[South Waziristan District|South Waziristan district]] was bifurcated into [[Upper South Waziristan District|Upper South Waziristan]] headquarter [[Spinkai Karzai]]  and [[Lower South Waziristan District|Lower South Waziristan]] headquarter [[Wana Tehsil|Wana]]. In January 2023, Alai was given full district status from the tehsil of Battagram. 
+
+In January 2023, [[Allai District|Allai ]] was elevated to full district status from the [[Allai Tehsil]] of Battagram.<ref>https://www.dawn.com/news/1732891/allai-tehsil-of-battagram-given-district-status</ref> In October 2025, the KP government divided the [[Swat district]] into [[Upper Swat District]] and at the same time created [[Paharpur District]] from part of Dera Ismail Khan.<ref>https://mmnews.tv/kp-govt-to-create-new-districts-in-swat-and-dera-ismail-khan/</ref>
+
+==Proposed districts==
+; Additional demands for new districts: From time to time, several chief ministers and elected representatives, such as MLAs and MPs, have proposed the following new districts 
+
+{| class="wikitable sortable" style="text-align: center;"
+|- 
+! Proposed District
+! Proposed Headquarters
+! Current District
+! Division 
+
+|-
+| Bala Kot district
+| [[Balakot]]
+| [[Mansehra district]]
+| [[Hazara division]] 
+
+|-
+| Oghi district
+| [[Oghi]]
+| [[Mansehra district]]
+| [[Hazara division]] 
+
+|-
+| Jandool district
+| [[Samarbagh]]
+| [[Lower Dir district]]
+| [[Malakand division]]
+
+|-
+| Kulachi district
+| [[Kulachi]]
+| [[Dera Ismail Khan district]]
+| [[Dera Ismail Khan division]]
+
+|}
+
+== List of the Districts by area, population, density, literacy rate etc. ==
+
+Below you will find a list of all 38 districts in the province of Khyber Pakhtunkhwa, along with the division it belongs to, the area of the district, the population and population density of the district, the average annual population growth rate of each district (between 1998 and 2017), and a map showing its location. The districts are initially listed in alphabetical order, but they can be sorted in different ways by clicking the headers of the table.
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash" style="text-align:left"
+! scope="col" |District
+! scope="col" |Headquarter
+! scope="col" |Area
+(km<sup>2</sup>)
+
+<ref name=":22">{{Cite web| title=Area, population by sex, sex ratio, population density, urban population, household size and annual growth rate, census-2023, Khyber Pakhtunkhwa | url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf | archive-url=https://web.archive.org/web/20240724210708/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf | archive-date=2024-07-24}}</ref>
+! scope="col" |Pop.
+(2023)
+
+<ref name=":22" />
+! scope="col" |Density
+(ppl/km<sup>2</sup>)
+
+<ref name=":22" />
+!Lit.
+Rate
+
+(2023)
+
+<ref>{{Cite web |title=TABLE 12 : LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Average Annual Pop. Growth Rate (1998 - 2017)<ref name="Population20172">{{cite web |title=PROVINCE WISE PROVISIONAL RESULTS OF CENSUS - 2017 |url=http://www.pbs.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf |archive-url=https://web.archive.org/web/20200616161839/http://www.pbs.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf |archive-date=16 June 2020 |access-date=16 June 2020 |website=PAKISTAN TEHSIL WISE FOR WEB CENSUS_2017.pdf |publisher=Pakistan Bureau of Statistics}}</ref>
+!Map
+! scope="col" |Division
+|-
+|[[Abbottabad District|Abbottabad]]
+|[[Abbottabad]]
+|1,967
+|1,419,072
+|721.6
+|77.34%
+|2.20% {{increase}}
+|[[File:Abbottabad District Locator.png|center|235x235px]]
+| rowspan="9" |[[Hazara Division|Hazara]]
+|-
+|[[Allai District|Allai]]
+|[[Allai Tehsil|Allai Valley]]
+|804
+|218,149
+|271.33
+|25.71%
+|2.10%
+|
+|-
+|[[Battagram District|Battagram]]
+|[[Battagram]]
+|497
+|335,984
+|676.02
+|31.20%
+|2.12%
+|[[File:Batagram_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q3240074|P242}}]]
+|-
+|[[Haripur District|Haripur]]
+|[[Haripur, Pakistan|Haripur]]
+|1,725
+|1,174,783
+|681.3
+|74.88%
+|1.97% {{increase}}
+|[[File:Haripur_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q13410476|P242}}]]
+|-
+|[[Kolai Palas District|Kolai Palas]]
+|[[Kolai]]
+|1,410
+|280,162
+|198.7
+|18.80%
+|2.71% {{increase}}
+|[[File:Kolai_Palas_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q48799343|P242}}]]
+|-
+|[[Torghar District|Torghar]]
+|[[Judba]]
+|454
+|200,445
+|441.6
+|29.74%
+|2.64% {{increase}}
+|[[File:Torghar_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2981085|P242}}]]
+|-
+|[[Upper Kohistan District|Upper Kohistan]]
+|[[Dasu]]
+|5,440
+|422,947
+|77.8
+|19.05%
+|2.69% {{increase}}
+|[[File:Upper_Kohistan_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q20972958|P242}}]]
+|-
+|[[Lower Kohistan District|Lower Kohistan]]
+|[[Pattan, Khyber Pakhtunkhwa|Pattan]]
+|642
+|340,017
+|529.5
+|22.05%
+|2.70% {{increase}}
+|[[File:Lower_Kohistan_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q25653361|P242}}]]
+|-
+|[[Mansehra District|Mansehra]]
+|[[Mansehra]]
+|4,125
+|1,797,177
+|435.6
+|63.79%
+|2.47% {{increase}}
+|[[File:Mansehra_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2358309|P242}}]]
+|-
+|[[Hangu District, Pakistan|Hangu]]
+|[[Hangu, Pakistan|Hangu]]
+|1,097
+|528,902
+|482.3
+|43.15%
+|2.66% {{increase}}
+|[[File:Hangu_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2379105|P242}}]]
+| rowspan="5" |[[Kohat Division|Kohat]]
+|-
+|[[Karak District|Karak]]
+|[[Karak, Pakistan|Karak]]
+|3,372
+|815,878
+|241.9
+|65.36%
+|2.63% {{increase}}
+|[[File:Karak_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q1114427|P242}}]]
+|-
+|[[Kohat District|Kohat]]
+|[[Kohat]]
+|2,991
+|1,234,661
+|412.9
+|58.55%
+|2.85% {{increase}}
+|[[File:Kohat_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q1250340|P242}}]]
+|-
+|[[Kurram District|Kurram]]
+|[[Parachinar]]
+|3,380
+|785,434
+|232.4
+|35.22%
+|1.71% {{increase}}
+|[[File:Kurram_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2378590|P242}}]]
+|-
+|[[Orakzai District|Orakzai]]
+|[[Kalaya]]
+|1,538
+|387,561
+|252.0
+|33.57%
+|0.64% {{increase}}
+|[[File:Orakzai_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2580389|P242}}]]
+|-
+|[[Bannu District|Bannu]]
+|[[Bannu]]
+|1,972
+|1,357,890
+|688.6
+|41.75%
+|2.96% {{increase}}
+|[[File:Bannu_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q3030995|P242}}]]
+| rowspan="3" |[[Bannu Division|Bannu]]
+|-
+|[[Lakki Marwat District|Lakki Marwat]]
+|[[Lakki Marwat]]
+|3,296
+|1,040,856
+|315.8
+|48.47%
+|3.18% {{increase}}
+|[[File:Lakki_Marwat_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2039074|P242}}]]
+|-
+|[[North Waziristan]]
+|[[Miranshah]]
+|4,707
+|693,332
+|147.3
+|32.82%
+|2.17% {{increase}}
+|[[File:North_Waziristan_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q1915545|P242}}]]
+|-
+|[[Khyber District|Khyber]]
+|[[Landi Kotal]]
+|2,576
+|1,146,267
+|445.0
+|38.45%
+|3.15% {{increase}}
+|[[File:Khyber_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2373383|P242}}]]
+| rowspan="5" |[[Peshawar Division|Peshawar]]
+|-
+|[[Mohmand District|Mohmand]]
+|[[Ghalanai]]
+|2,296
+|553,933
+|241.2
+|31.28%
+|1.77% {{increase}}
+|[[File:Mohmand_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q1579737|P242}}]]
+|-
+|[[Nowshera District|Nowshera]]
+|[[Nowshera, Khyber Pakhtunkhwa|Nowshera]]
+|1,748
+|1,740,705
+|995.8
+|56.78%
+|2.94% {{increase}}
+|[[File:Nowshera_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q1585944|P242}}]]
+|-
+|[[Peshawar District|Peshawar]]
+|[[Peshawar]]
+|1,518
+|4,758,762
+|3,135.6
+|53.28%
+|3.93% {{increase}}
+|[[File:Peshawar_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q549467|P242}}]]
+|-
+|[[Charsadda District, Pakistan|Charsadda]]
+|[[Charsadda]]
+|996
+|1,835,504
+|1,843.1
+|53.94%
+|2.43% {{increase}}
+|[[File:Charsadda_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2379089|P242}}]]
+|-
+|[[Dera Ismail Khan District|Dera Ismail Khan]]
+|[[Dera Ismail Khan]]
+|7,677
+|1,423,344
+|185.4
+|35.67%
+|1.30% {{increase}}
+|[[File:Dera_Ismail_Khan_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q284210|P242}}]]
+| rowspan="5" |[[Dera Ismail Khan Division|Dera Ismail Khan]]
+|-
+|[[Upper South Waziristan District|Upper South Waziristan]]
+|[[Spinkai]]
+|2,815
+|367,364
+|130.5
+|38.27%
+|...
+|[[File:Upper_South_Waziristan_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q111912145|P242}}]]
+|-
+|[[Lower South Waziristan District|Lower South Waziristan]]
+|[[Wana, Pakistan|Wana]]
+|3,805
+|307,851
+|80.9
+|20.96%
+|...
+|[[File:Lower_South_Waziristan_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q111912229|P242}}]]
+|-
+|[[Tank District|Tank]]
+|[[Tank, Pakistan|Tank]]
+|2,900
+|470,293
+|162.2
+|40.67%
+|2.54% {{increase}}
+|[[File:Tor_Ghar_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q10955614|P242}}]]
+|-
+|[[Paharpur District|Paharpur]]
+|[[Paharpur, Khyber Pakhtunkhwa|Paharpur]]
+|1,657
+|406,467
+|245.3
+|48.86%
+|
+|
+|-
+|[[Mardan District|Mardan]]
+|[[Mardan]]
+|1,632
+|2,744,898
+|1,681.4
+|55.79%
+|2.58% {{increase}}
+|[[File:Mardan_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2379056|P242}}]]
+| rowspan="2" |[[Mardan Division|Mardan]]
+|-
+|[[Swabi District|Swabi]]
+|[[Swabi]]
+|1,543
+|1,894,600
+|1,228.0
+|58.48%
+|2.44% {{increase}}
+|[[File:Swabi_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q281247|P242}}]]
+|-
+|[[Upper Chitral District|Upper Chitral]]
+|[[Booni]]
+|8,392
+|195,528
+|23.3
+|73.83%
+|1.24% {{increase}}
+|[[File:Upper_Chitral_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q97487829|P242}}]]
+| rowspan="11" |[[Malakand Division|Malakand]]
+|-
+|[[Upper Dir District|Upper Dir]]
+|[[Dir, Pakistan|Dir]]
+|2,216
+|488,339
+|220.3
+|46.77%
+|2.64% {{increase}}
+|[[File:Upper_Dir_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q1517502|P242}}]]
+|-
+|[[Lower Chitral District|Lower Chitral]]
+|[[Chitral]]
+|6,458
+|320,407
+|49.6
+|66.10%
+| 2.17% {{increase}}
+|[[File:Lower_Chitral_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q96694336|P242}}]]
+|-
+|[[Lower Dir District|Lower Dir]]
+|[[Timergara]]
+|1,583
+|1,650,183
+|1,042.4
+|57.36%
+|3.71% {{increase}}
+|[[File:Lower_Dir_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2358299|P242}}]]
+|-
+|[[Malakand District|Malakand]]
+|[[Batkhela]]
+|952
+|826,250
+|868.1
+|...
+|2.47% {{increase}}
+|[[File:Malakand_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q3240564|P242}}]]
+|-
+|[[Shangla District|Shangla]]
+|[[Alpuri]]
+|1,586
+|891,252
+|562.0
+|33.74%
+|2.96% {{increase}}
+|[[File:Shangla_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2379122|P242}}]]
+|-
+|[[Swat District|Swat]]
+|[[Saidu Sharif]]
+|1,362
+|1,557,030
+|1143.1
+|58.13%
+|3.24% {{increase}}
+|[[File:Swat_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q389161|P242}}]]
+|-
+|[[Upper Swat District|Upper Swat]]
+|[[Matta, Swat|Matta]]
+|3,975
+|1,130,354
+|284.3
+|41.47%
+|2.56%
+|-
+|[[Bajaur District|Bajaur]]
+|[[Khar, Bajaur|Khar]]
+|1,290
+|1,287,960
+|998.4
+|26.26%
+|3.25% {{increase}}
+|[[File:Bajaur_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q804133|P242}}]]
+|-
+|[[Buner District|Buner]]
+|[[Daggar, Pakistan|Daggar]]
+|1,865
+|1,016,869
+|545.1
+|43.75%
+|3.05% {{increase}}
+|[[File:Buner_District_Locator.png|200x200px|File:{{wikidata|property|raw|Q2039096|P242}}]]
+|-
+|[[Central Dir District]]
+|[[Wari Tehsil|Wari]]
+|1,483
+|595,227
+|401.4
+|48.26%
+|...
+|
+|}
+
+== List of districts by population over the years ==
+
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash" style="text-align:left"
+! scope="col" |District
+! scope="col" |Headquarter
+! scope="col" |Pop.
+(2023)<ref name=":22" />
+! scope="col" |Pop.
+(2017)
+!Pop.
+(1998)
+!Pop.
+(1981)
+!Pop.
+(1971)
+!Pop.
+(1961)
+!Pop.
+(1951)
+! scope="col" |Division
+|-
+|[[Abbottabad District|Abbottabad]]
+|[[Abbottabad]]
+|1,419,072
+|1,332,912
+|880,666
+|647,635
+|524,826
+|354,452
+|318,775
+| rowspan="9" |[[Hazara Division|Hazara]]
+|-
+|[[Allai District|Allai]]
+|[[Allai Tehsil|Allai Valley]]
+|218,149
+|180,414
+|121,652
+|134,955
+|56,100
+|21,963
+|...
+|-
+|[[Battagram District|Battagram]]
+|[[Battagram]]
+|335,984
+|296,198
+|307,278
+|339,119
+|174,009
+|94,357
+|...
+|-
+|[[Haripur District|Haripur]]
+|[[Haripur, Pakistan|Haripur]]
+|1,174,783
+|1,003,031
+|692,228
+|479,031
+|417,561
+|273,507
+|252,168
+|-
+|[[Kolai Palas District|Kolai Palas]]
+|[[Kolai]]
+|280,162
+|275,461<ref name="KohistanData3">{{cite web |date=3 January 2018 |title=POPULATION AND HOUSEHOLD DETAIL FROM BLOCK TO DISTRICT LEVEL KHYBER PAKHTUNKHWA (KOHISTAN DISTRICT) |url=http://www.pbs.gov.pk/sites/default/files/bwpsr/kp/KOHISTAN_BLOCKWISE.pdf |archive-url=https://web.archive.org/web/20200711200500/http://www.pbs.gov.pk/sites/default/files/bwpsr/kp/KOHISTAN_BLOCKWISE.pdf |archive-date=11 July 2020 |access-date=11 July 2020 |website=KOHISTAN_BLOCKWISE.pdf |publisher=Pakistan Bureau of Statistics}}</ref>
+|165,613
+|123,685
+|...
+|...
+|...
+|-
+|[[Torghar District|Torghar]]
+|[[Judba]]
+|200,445
+|171,395
+|174,682
+| 83,927
+|195,580
+|151,718
+|142,599
+|-
+|[[Upper Kohistan District|Upper Kohistan]]
+|[[Dasu]]
+|422,947
+|306,337<ref name="KohistanData5">{{cite web |date=3 January 2018 |title=POPULATION AND HOUSEHOLD DETAIL FROM BLOCK TO DISTRICT LEVEL KHYBER PAKHTUNKHWA (KOHISTAN DISTRICT) |url=http://www.pbs.gov.pk/sites/default/files/bwpsr/kp/KOHISTAN_BLOCKWISE.pdf |archive-url=https://web.archive.org/web/20200711200500/http://www.pbs.gov.pk/sites/default/files/bwpsr/kp/KOHISTAN_BLOCKWISE.pdf |archive-date=11 July 2020 |access-date=11 July 2020 |website=KOHISTAN_BLOCKWISE.pdf |publisher=Pakistan Bureau of Statistics}}</ref>
+|184,746
+|180,124
+|121,529
+|...
+|...
+|-
+|[[Lower Kohistan District|Lower Kohistan]]
+|[[Pattan, Khyber Pakhtunkhwa|Pattan]]
+|340,017
+|202,913<ref name="KohistanData4">{{cite web |date=3 January 2018 |title=POPULATION AND HOUSEHOLD DETAIL FROM BLOCK TO DISTRICT LEVEL KHYBER PAKHTUNKHWA (KOHISTAN DISTRICT) |url=http://www.pbs.gov.pk/sites/default/files/bwpsr/kp/KOHISTAN_BLOCKWISE.pdf |archive-url=https://web.archive.org/web/20200711200500/http://www.pbs.gov.pk/sites/default/files/bwpsr/kp/KOHISTAN_BLOCKWISE.pdf |archive-date=11 July 2020 |access-date=11 July 2020 |website=KOHISTAN_BLOCKWISE.pdf |publisher=Pakistan Bureau of Statistics}}</ref>
+|122,211
+|161,428
+|...
+|...
+|...
+|-
+|[[Mansehra District|Mansehra]]
+|[[Mansehra]]
+|1,797,177
+|1,556,460
+|978,157
+|686,308
+|552,842
+|373,975
+|260,631
+|-
+|[[Hangu District, Pakistan|Hangu]]
+|[[Hangu, Pakistan|Hangu]]
+|528,902
+|518,798
+|314,529
+|182,474
+|125,721
+|87,163
+|55,167
+| rowspan="5" |[[Kohat Division|Kohat]]
+|-
+|[[Karak District|Karak]]
+|[[Karak, Pakistan|Karak]]
+|815,878
+|706,299
+|430,796
+|249,681
+|191,204
+|121,199
+|99,908
+|-
+|[[Kohat District|Kohat]]
+|[[Kohat]]
+|1,234,661
+|1,112,452
+|651,100
+|383,862
+|308,507
+|209,817
+|...
+|-
+|[[Kurram District|Kurram]]
+|[[Parachinar]]
+|785,434
+|619,553
+|430,796
+|249,681
+|191,204
+|121,199
+|99,908
+|-
+|[[Orakzai District|Orakzai]]
+|[[Kalaya]]
+|387,561
+|254,356
+|225,441
+|358,751
+|283,557
+|209,616
+|...
+|-
+|[[Bannu District|Bannu]]
+|[[Bannu]]
+|1,357,890
+|1,211,006
+|695,260
+|485,240
+|392,468
+|...
+|...
+| rowspan="3" |[[Bannu Division|Bannu]]
+|-
+|[[Lakki Marwat District|Lakki Marwat]]
+|[[Lakki Marwat]]
+|1,040,856
+|902,541
+|...
+|...
+|...
+|...
+|...
+|-
+|[[North Waziristan]]
+|[[Miranshah]]
+|693,332
+|543,254
+|361,246
+|238,910
+|250,663
+|159,470
+|128,235
+|-
+|[[Khyber District|Khyber]]
+|[[Landi Kotal]]
+|1,146,267
+|986,973
+|546,730
+|284,256
+|378,032
+|301,319
+|216,622
+| rowspan="5" |[[Peshawar Division|Peshawar]]
+|-
+|[[Mohmand District|Mohmand]]
+|[[Ghalanai]]
+|553,933
+|466,984
+|334,453
+|163,933
+|382,922
+|294,215
+|129,300
+|-
+|[[Nowshera District|Nowshera]]
+|[[Nowshera, Khyber Pakhtunkhwa|Nowshera]]
+|1,740,705
+|1,518,540
+|874,373
+|537,638
+|410,718
+|276,937
+|222,527
+|-
+|[[Peshawar District|Peshawar]]
+|[[Peshawar]]
+|4,758,762
+|4,333,770
+|2,080,692
+|1,150,364
+|867,144
+|...
+|...
+|-
+|[[Charsadda District, Pakistan|Charsadda]]
+|[[Charsadda]]
+|1,835,504
+|1,616,198
+|1,022,364
+|630,811
+|513,193
+|364,088
+|282,618
+|-
+|[[Dera Ismail Khan District|Dera Ismail Khan]]
+|[[Dera Ismail Khan]]
+|1,829,811
+|1,695,688
+|891,985
+|550,256
+|430,051
+|...
+|...
+| rowspan="4" |[[Dera Ismail Khan Division|Dera Ismail Khan]]
+|-
+|[[Upper South Waziristan District|Upper South Waziristan]]
+|[[Spinkai]]
+|...
+|367,364
+|...
+|...
+|...
+|...
+|...
+|-
+|[[Lower South Waziristan District|Lower South Waziristan]]
+|[[Wana, Pakistan|Wana]]
+|...
+|307,851
+|...
+|...
+|...
+|...
+|...
+|-
+|[[Paharpur District|Paharpur]]
+|[[Paharpur Tehsil|Paharpur]]
+|...
+|...
+|...
+|...
+|...
+|...
+|...
+|-
+|[[Tank District|Tank]]
+|[[Tank, Pakistan|Tank]]
+|470,293
+|428,274
+|265,432
+|171,245
+|120,005
+|...
+|...
+|-
+|[[Mardan District|Mardan]]
+|[[Mardan]]
+|2,744,898
+|2,373,061
+|1,460,100
+|881,465
+|696,622
+|481,297
+|357,455
+| rowspan="2" |[[Mardan Division|Mardan]]
+|-
+|[[Swabi District|Swabi]]
+|[[Swabi]]
+|1,894,600
+|1,624,616
+|1,026,804
+|625,035
+|507,631
+|332,543
+|272,279
+|-
+|[[Upper Chitral District|Upper Chitral]]
+|[[Booni]]
+|195,528
+|169,240
+|133,815
+|86,919
+|71,383
+|58,213
+|...
+| rowspan="10" |[[Malakand Division|Malakand]]
+|-
+|[[Upper Dir District|Upper Dir]]
+|[[Dir, Pakistan|Dir]]
+|1,083,566
+|946,421
+|575,858
+|362,565
+|251,045
+|...
+|...
+|-
+|[[Lower Chitral District|Lower Chitral]]
+|[[Chitral]]
+|320,407
+|278,122
+|184,874
+| 121,641
+|87,617
+|54,844
+|...
+|-
+|[[Lower Dir District|Lower Dir]]
+|[[Timergara]]
+|1,650,183
+|1,435,917
+|717,649
+|404,844
+|277,481
+|...
+|...
+|-
+|[[Malakand District|Malakand]]
+|[[Batkhela]]
+|826,250
+|720,295
+|452,291
+|257,797
+|185,872
+|133,627
+|89,699
+|-
+|[[Shangla District|Shangla]]
+|[[Alpuri]]
+|891,252
+|757,810
+|434,563
+|251,546
+|179,813
+|121,528
+|107,731
+|-
+|[[Swat District|Swat]]
+|[[Saidu Sharif]]
+|2,687,384
+|2,309,570
+|1,257,602
+|715,938
+|520,614
+|344,859
+|283,720
+|-
+|[[Upper Swat District|Upper Swat]]
+|[[Matta (Swat)|Matta]]
+|1,130,354
+|...
+|...
+|...
+|...
+|...
+|...
+|-
+|[[Bajaur District|Bajaur]]
+|[[Khar, Bajaur|Khar]]
+|1,287,960
+|1,093,684
+|595,227
+|289,206
+|364,050
+|280,200
+|320,985
+|-
+|[[Buner District|Buner]]
+|[[Daggar, Pakistan|Daggar]]
+|1,016,869
+|897,319
+|506,048
+|265,517
+|187,984
+|123,217
+|109,147
+|-
+|[[Central Dir District]]
+|[[Wari Tehsil|Wari]]
+|...
+|595,227
+|...
+|...
+|...
+|...
+|...
+|}
+
+== See also ==
+
+* [[Districts of Pakistan]]
+** [[Districts of Punjab, Pakistan]]
+** [[Districts of Sindh]]
+** [[Districts of Balochistan, Pakistan]]
+** [[Districts of Azad Kashmir]]
+** [[Districts of Gilgit-Baltistan]]
+* [[Divisions of Pakistan]]
+* [[List of tehsils of Pakistan|Tehsils of Pakistan]]
+** [[List of tehsils of Khyber Pakhtunkhwa|Tehsils of Khyber Pakhtunkhwa]]
+
+== Notes ==
+:A. {{Note|BajaurN}} In 2017 Bajaur District was not a district of Khyber Pakhtunkhwa, but was an agency in FATA.
+
+:B. {{Note|BannuN}} In 2017 Bannu District was split into both the "Frontier Region Bannu" (a part of FATA) and "Bannu District".
+
+:C. {{Note|DIKN}} In 2017 Dera Ismail Khan District was split into both the "Frontier Region Dera Ismail Khan" (a part of FATA) and "Dera Ismail Khan District".
+
+:D. {{Note|KhyberN}} In 2017 Khyber District was not a district of Khyber Pakhtunkhwa, but was an agency in FATA.
+
+:E. {{Note|KohatN}} In 2017 Kohat District was split into both the "Frontier Region Kohat" (a part of FATA) and "Kohat District".
+
+:F. {{Note|KolaiPalasN}} In 2017 Kolai-Palas District was not a district, but a part of the erstwhile [[Kohistan District, Pakistan|Kohistan District]]. Today it occupies the area the Palas Tehsil used to occupy. Also, due to discrepancies in the source regarding the population of each of Kohistan's Tehsils (when the Tehsils are added one person is missing), a different and more up to date source<ref name="KohistanData">{{cite web |date=3 January 2018 |title=POPULATION AND HOUSEHOLD DETAIL FROM BLOCK TO DISTRICT LEVEL KHYBER PAKHTUNKHWA (KOHISTAN DISTRICT) |url=http://www.pbs.gov.pk/sites/default/files/bwpsr/kp/KOHISTAN_BLOCKWISE.pdf |archive-url=https://web.archive.org/web/20200711200500/http://www.pbs.gov.pk/sites/default/files/bwpsr/kp/KOHISTAN_BLOCKWISE.pdf |archive-date=11 July 2020 |access-date=11 July 2020 |website=KOHISTAN_BLOCKWISE.pdf |publisher=Pakistan Bureau of Statistics}}</ref> is used for the districts covering the Kohistan region. 
+
+:G. {{Note|KurramN}} In 2017 Kurram District was not a district of Khyber Pakhtunkhwa, but was an agency in FATA.
+
+:H. {{Note|LMN}} In 2017 Lakki Marwat District was split into both the "Frontier Region Lakki Marwat" (a part of FATA) and "Lakki Marwat District".
+
+:I. {{Note|LCN}} In 2017 Lower Chitral District was not a district, but a part of the erstwhile [[Chitral District]]. Today it occupies the area the Chitral Tehsil (or Chitral Subdivision) used to occupy.
+
+:J. {{Note|LKN}} In 2017 Lower Kohistan District was not a district, but a part of the erstwhile [[Kohistan District, Pakistan|Kohistan District]]. Today it occupies the area the Pattan Tehsil used to occupy. Also, due to discrepancies in the source regarding the population of each of Kohistan's Tehsils (when the Tehsils are added one person is missing), a different and more up to date source<ref name="KohistanData" /> is used for the districts covering the Kohistan region.
+
+:K. {{Note|MohmandN}} In 2017 Mohmand District was not a district of Khyber Pakhtunkhwa, but was an agency in FATA.
+
+:L. {{Note|NWN}} In 2017 North Waziristan District was not a district of Khyber Pakhtunkhwa, but was an agency in FATA.
+
+:M. {{Note|OrakzaiN}} In 2017 Orakzai District was not a district of Khyber Pakhtunkhwa, but was an agency in FATA.
+
+:N. {{Note|PeshawarN}} In 2017 Peshawar District was split into both the "Frontier Region Peshawar" (a part of FATA) and "Peshawar District".
+
+:O. {{Note|SWN}} In 2017 South Waziristan District was not a district of Khyber Pakhtunkhwa, but was an agency in FATA.
+
+:P. {{Note|TankN}} In 2017 Tank District was split into both the "Frontier Region Tank" (a part of FATA) and "Tank District".
+
+:Q. {{Note|UCN}} In 2017 Upper Chitral District was not a district, but a part of the erstwhile [[Chitral District]]. Today it occupies the area the Mastuj Tehsil (or Mastuj Subdivision) used to occupy.
+
+:R. {{Note|UKN}} In 2017 Upper Kohistan District was not a district, but a part of the erstwhile [[Kohistan District, Pakistan|Kohistan District]]. Today it occupies the area the Dassu and Kandia Tehsils used to occupy (between 1998 Kandia Tehsil split off from Dassu Tehsil). Also, due to discrepancies in the source regarding the population of each of Kohistan's Tehsils (when the Tehsils are added one person is missing), a different and more up to date source<ref name="KohistanData" /> is used for the districts covering the Kohistan region.
+
+:S. {{Note|LKKSArea}} No area data is given for Kolai-Palas District and Lower Kohistan District because in the source (dated 1998), Palas Tehsil (which became Kolai-Palas) and Pattan Tehsil (which became Lower Kohistan), even though their populations were reported separately, the area that was given was the combined area of both tehsils. The combined area of both tehsils (which are today districts) is {{convert|3334|km2|sqmi|abbr=on}}.
+
+== References ==
+<references />
+{{Khyber Pakhtunkhwa topics}}
+{{Districts of Khyber Pakhtunkhwa}}
+
+{{Pakistan topics}}
+[[Category:Districts of Khyber Pakhtunkhwa| ]]
+[[Category:Districts of Pakistan|Khyber Pakhtunkhwa]]

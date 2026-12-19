@@ -1,0 +1,119 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-19 Poonch & Sudhnoti-II
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = Sardar Aamir Altaf Khan
+| image = LA-19 Poonch & Sudhnoti-II.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Poonch District, Pakistan|Poonch District]]
+| elects_howmany = 
+| electorate = 85,778
+| previous = LA-18 Poonch & Sudhnoti-II
+| next = 
+}}
+'''LA-19 Poonch & Sudhnoti-II''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by Sardar Aamir Altaf Khan of the [[Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Hajira, Azad Kashmir|Hajira Tehsil]] in [[Poonch District, Pakistan|Poonch District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-18.html|title=LA 18 Hajira Poonch AJK Election Result 2016|website=www.electionpakistani.com|access-date=2021-07-25}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-18 Poonch & Sudhnoti-II<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Sardar Khan Bahadur Khan
+|votes      = 23,668
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Sardar Ghulam Sadiq Khan|votes=16,102|percentage=|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Sardar Kashan Masood Khan|votes=4,965|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Sardar Abdul Hameed Khan|votes=718|percentage=|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Muhammad Zahid Khan|votes=650|percentage=|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Muhammad Haleem Khan|votes=621|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Afraiz Ahmad Shaheen|votes=338|percentage=|change=}}
+{{Election box candidate
+|party      = Sunni Ittehad Council
+|candidate  = Muhammad Umar Khan
+|votes      = 307
+|percentage = 
+|change     = 
+}}
+{{Election box candidate
+|party      = National Democratic Alliance
+|candidate  = Azhar Ahmad Khan
+|votes      = 273
+|percentage = 
+|change     = 
+}}
+{{Election box candidate 
+|party      = Muttahida Kashmir Peoples National Party
+|candidate  = Muhammad Rizwan Khan Kashmiri
+|votes      = 21
+|percentage = 
+|change     = 
+}}
+{{Election box turnout|votes=47,663|percentage=|change=}}
+{{Election box end}}
+
+== By-election 2018 ==
+A by-election was held on 21 October 2018 due to the death of Sardar Khan Bahadur Khan, the previous MLA from this seat.<ref>{{Cite web |title=PML-N secures Azad Kashmir seat in second round of by-polls |url=https://dunyanews.tv/amp/english/463091.php |access-date=2023-04-28 |website=dunyanews.tv}}</ref>
+{{Election box begin |title=By-election 2018: LA-19 Poonch & Sudhnoti-II}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Sardar Aamir Altaf Khan
+|votes      = 20,688
+|percentage =47.03 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Sardar Ghulam Sadiq Khan|votes=14,613|percentage=33.22|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Sardar Kashan Masood|votes=3,188|percentage=7.25|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Sardar Muhammad Sawar Khan|votes=3,119|percentage=7.09|change=}}
+{{Election box candidate with party link|party=Jammu Kashmir Peoples Party|candidate=Sardar Nizam Khan|votes=1,331|percentage=3.03|change=}}{{Election box candidate
+|party      = Others
+|candidate  = Others (four candidates)
+|votes      = 1,053
+|percentage =2.39 
+|change     = 
+}}
+{{Election box turnout|votes=43,992|percentage=|change=}}{{Election box majority|votes=6,075|percentage=13.81|change=}}
+{{Election box hold with party link no swing|winner=Pakistan Muslim League (N)}}{{Election box end}}
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-19 Poonch & Sudhnoti-II}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Sardar Aamir Altaf Khan
+|votes      = 13,413
+|percentage =25.69 
+|change     ={{decrease}}21.34 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Saood bin Sadiq|votes=12,517|percentage=23.97|change={{decrease}}9.25}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Sardar Arzash Sadozai|votes=9,126|percentage=17.48|change={{increase}}10.39}}
+{{Election box candidate with party link|party=Independent politician|candidate=Kamran Bashir|votes=8,839|percentage=16.93|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (twelve candidates)
+|votes      = 8,326
+|percentage =15.94 
+|change     = 
+}}
+{{Election box turnout|votes=52,221|percentage=60.88|change=}}{{Election box majority|votes=896|percentage=1.72|change={{decrease}}12.09}}
+{{Election box registered electors|reg. electors=85,778}}{{Election box hold with party link no swing|winner=Pakistan Muslim League (N)}}{{Election box end}}
+
+== References ==
+<references />
+
+[[Category:Poonch District, Pakistan]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}

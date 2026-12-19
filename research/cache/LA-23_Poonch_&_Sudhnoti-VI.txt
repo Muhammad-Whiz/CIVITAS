@@ -1,0 +1,110 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = Provincial Assembly
+| name = LA-23 Poonch & Sudhnoti-VI
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Tehreek-e-Insaf]]
+| member = Sardar Muhammad Hussain Khan
+| image = LA-23 Poonch & Sudhnoti-VI.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Sudhnoti District|Sudhanoti District]]
+| elects_howmany = 
+| electorate = 107,511
+| previous = 
+| next = 
+}}
+'''LA-23 Poonch & Sudhnoti-VI''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by Sardar Muhammad Hussain Khan of the [[Pakistan Tehreek-e-Insaf]] (PTI). It covers the areas of [[Mong, Azad Kashmir|Mang Tehsil]] and [[Pallandri Tehsil]] in [[Sudhnoti District|Sudhanoti District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-21.html|title=LA 21 Pallandri Sudhanoti AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-21 Pooch & Sudhnoti-V<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Doctor Muhammad Najeeb Naqi Khan
+|votes      = 25,732
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Moulana Saeed Yousif|votes=23,191|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Sardar Muhammad Hussain|votes=3,460|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Ateeq Sakhawat|votes=1,678|percentage=|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Sardar Altaf Hussain Khan|votes=934|percentage=|change=}}
+{{Election box candidate 
+|party      = Qaumi Ittehad Party
+|candidate  = Israr Farooq
+|votes      = 116
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ejaz Ahmad|votes=111|percentage=|change=}}
+{{Election box candidate
+|party      = Sunni Ittehad Council
+|candidate  = Mukhtar Ahmad Shah
+|votes      = 46
+|percentage = 
+|change     = 
+}}
+{{Election box candidate
+|party      = Public Rights Party
+|candidate  = Naseer Khan
+|votes      = 38
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Azhar Shah|votes=18|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Gul Nawaz Khan|votes=18|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Amjad Rafiq Khan|votes=18|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Rais Khan|votes=16|percentage=|change=}}
+{{Election box candidate 
+|party      = Jammu and Kashmir National Party
+|candidate  = Iftikhar Hussain
+|votes      = 10
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Hamid Masood|votes=5|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Nassem Ahmed Khan|votes=4|percentage=|change=}}
+{{Election box turnout|votes=55,395|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-23 Pooch & Sudhnoti-VI}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = Sardar Muhammad Hussain Khan
+|votes      = 22,519
+|percentage =32.85 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Najeeb Naqi Khan|votes=19,575|percentage=28.55|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Moulana Saeed Yousaf Khan|votes=15,570|percentage=22.71|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Malik Kabir Hussain|votes=3,540|percentage=5.16|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Muhammad Raees Khan|votes=2,701|percentage=3.94|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Naseem Ahmed Khan|votes=1,394|percentage=2.03|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Junaid Altaf|votes=1,134|percentage=1.65|change=}}
+{{Election box candidate 
+|party      = Others
+|candidate  = Others (twelve candidates)
+|votes      = 2,128
+|percentage =3.10 
+|change     = 
+}}
+{{Election box turnout|votes=68,561|percentage=63.77|change=}}
+{{Election box majority|votes=2,944|percentage=4.29|change=}}{{Election box registered electors|reg. electors=107,511}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}{{Election box end}}
+
+== References ==
+<references />
+
+[[Category:Sudhanoti District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}

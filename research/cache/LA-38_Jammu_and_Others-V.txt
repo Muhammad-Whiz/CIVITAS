@@ -1,0 +1,63 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-38 Jammu and Others-V
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Choudhary Zeeshan Younas Tanda]]
+| image = LA-38 Jammu and Others-V.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Gujrat District]], [[Wazirabad District]], and [[Mandi Bahauddin District]]
+| elects_howmany = 
+| electorate = 48,504
+| previous = LA-34 Jammu and Others-V
+| next = 
+}}
+'''LA-38 Jammu and Others-V''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Choudhary Zeeshan Younas Tanda]] of the [[Pakistan Muslim League – Nawaz|Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Gujrat District]], [[Wazirabad District]], and [[Mandi Bahauddin District]]. Only refugees from [[Jammu Division|Jammu]] and [[Ladakh]] settled in Pakistan are eligible to vote in this constituency.<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-34.html|title=LA 34 Jammu and Others V Gujrat AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-34 Jammu and Others-V<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Chaudry Javid Akhtar
+|votes      = 12,938
+|percentage =39.90 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=[[Chaudhary Mohammad Akbar Ibrahim]]|votes=10,966|percentage=33.82|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Muhammad Afzal|votes=6,983|percentage=21.53|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Amjad Ali|votes=1,077|percentage=3.32|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Muhammad Akram|votes=251|percentage=0.77|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Abdul Qadoos|votes=174|percentage=0.54|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Shafiq Mirza|votes=24|percentage=0.07|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Nawaz|votes=16|percentage=0.05|change=}}
+{{Election box turnout|votes=32,429|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}Muhammad Akbar Chaudhry of the [[Pakistan Tehreek-e-Insaf]] (PTI) won the seat by getting 14,283 votes.<ref>{{Cite web|last=MASK|title=LA 38 Jammu AJK Election Result 2021 Candidate Votes Kashmir|url=https://www.electionpakistani.com/ajk2021/LA-38.html|access-date=2021-07-29|website=www.electionpakistani.com}}</ref>
+{{Election box begin|title=[[2021 Azad Kashmiri general election|General election 2021]]: LA-38 Jammu & Others-V}}{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Chaudhary Mohammad Akbar Ibrahim]]|percentage=40.18|votes=14,283|change={{increase}}18.65}}{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Choudhary Zeeshan Younas Tanda]]|votes=8,755|percentage=30.76|change={{decrease}}9.14}}{{Election box candidate with party link|party=Tehreek Labbaik Pakistan|candidate=Zafar Iqbal Chaudhry|votes=2,811|percentage=9.88|change={{increase}}9.88}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Muhammad Umer Siddique|votes=1,737|percentage=6.10|change={{decrease}}6.10}}{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Raja Shahid Iqbal|votes=382|percentage=1.34|change={{increase}}0.57}}{{Election box candidate with party link|party=Independent politician|candidate=Hassan Mehmood|votes=247|percentage=0.87|change=}}{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Mohammad Ashraf Chughtai|votes=192|percentage=0.67|change={{decrease}}2.65}}{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Iqbal|votes=54|percentage=0.19|change=}}{{Election box turnout|votes=28,461|percentage=58.68|change=}}{{Election box majority|votes=5,528|percentage=19.42|change=}}{{Election box registered electors|reg. electors=48,504}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 2 August 2026. [[Choudhary Zeeshan Younas Tanda]] won the election with 13,652 votes.<ref name=":36">{{Cite web |title=LA-38 Jammu & Others-V Form 26 (2026) |url=https://archive.org/details/la-38-form-26-2026 |access-date=2026-08-03 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-38 Jammu & Others-V}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Choudhary Zeeshan Younas Tanda]]|votes=13,652|percentage=52.11|change={{increase}}21.35}}
+{{Election box candidate with party link|party=Pakistan Muslim League (Q)|candidate=[[Chaudhary Mohammad Akbar Ibrahim]]|votes=9,523|percentage=36.35|change=}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Muhammad Umar Siddique|votes=1,755|percentage=6.70|change={{increase}}0.60}}{{Election box candidate|party=Others|candidate=Others|votes=1,269|percentage=4.84|change=}}
+{{Election box turnout|votes=26,647|percentage=53.06|change={{decrease}}5.62}}
+{{Election box total valid|votes=26,199|percentage=98.32|change=}}
+{{Election box rejected|votes=448|percentage=1.68|change=}}
+{{Election box majority|votes=4,129|percentage=15.76|change=}}
+{{Election box registered electors|reg. electors=50,225}}
+{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+<references />{{Pakistan-gov-stub}}{{Constituencies of AJK Legislative Assembly}}
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

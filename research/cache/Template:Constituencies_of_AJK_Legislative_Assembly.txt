@@ -1,0 +1,98 @@
+{{Navbox
+ | name = Constituencies of AJK Legislative Assembly
+ | title = [[List of constituencies of Pakistan|Constituencies]] of [[Azad Jammu and Kashmir Legislative Assembly]]
+ | state = {{{state<includeonly>|collapsed</includeonly>}}}
+ | bodyclass = hlist
+| image = [[File:Azad Kashmir Assembly Constituency Map.png|200px]]
+
+ | group1 = [[Azad Kashmir]]
+ | list1 =
+
+{{navbox|child
+| group1 = [[Mirpur District|Mirpur]]
+| list1 =
+* [[LA-1 Mirpur-I]]
+* [[LA-2 Mirpur-II]]
+* [[LA-3 Mirpur-III]]
+* [[LA-4 Mirpur-IV]]
+
+| group2 = [[Bhimber District|Bhimber]]
+| list2 =
+* [[LA-5 Bhimber-I]]
+* [[LA-6 Bhimber-II]]
+* [[LA-7 Bhimber-III]]
+
+| group3 = [[Kotli District|Kotli]]
+| list3 =
+* [[LA-8 Kotli-I]]
+* [[LA-9 Kotli-II]]
+* [[LA-10 Kotli-III]]
+* [[LA-11 Kotli-IV]]
+* [[LA-12 Kotli-V]]
+* [[LA-13 Kotli-VI]]
+
+| group4 = [[Bhimber District|Bhimber]]
+| list4 =
+* [[LA-14 Bagh-I]]
+* [[LA-15 Bagh-II]]
+* [[LA-16 Bagh-III]]
+
+| group5 = [[Haveli District|Haveli]]
+| list5 =
+* [[LA-17 Bagh-IV]]
+
+| group6 = [[Poonch District, Pakistan|Poonch]]
+| list6 =
+* [[LA-18 Poonch & Sudhnoti-I]]
+* [[LA-19 Poonch & Sudhnoti-II]]
+* [[LA-20 Poonch & Sudhnoti-III]]
+* [[LA-21 Poonch & Sudhnoti-IV]]
+* [[LA-22 Poonch & Sudhnoti-V]]
+
+| group7 = [[Sudhnoti District|Sudhanoti]]
+| list7 =
+* [[LA-23 Poonch & Sudhnoti-VI]]
+* [[LA-24 Poonch & Sudhnoti-VII]]
+
+| group8 = [[Neelum District|Neelum]]
+| list8 =
+* [[LA-25 Neelum-I]]
+* [[LA-26 Neelum-II]]
+
+| group9 = [[Muzaffarabad District|Muzaffarabad]]
+| list9 =
+* [[LA-27 Muzaffarabad-I]]
+* [[LA-28 Muzaffarabad-II]]
+* [[LA-29 Muzaffarabad-III]]
+* [[LA-30 Muzaffarabad-IV]]
+* [[LA-31 Muzaffarabad-V]]
+
+| group10 = [[Hattian Bala District|Hattian Bala]]
+| list10 =
+* [[LA-32 Muzaffarabad-VI]]
+* [[LA-33 Muzaffarabad-VII]]
+}}
+ | group2 = [[Jammu Division|Jammu]] & [[Ladakh|Others]]
+ | list2 =
+
+* [[LA-34 Jammu and Others-I]]
+* [[LA-35 Jammu and Others-II]]
+* [[LA-36 Jammu and Others-III]]
+* [[LA-37 Jammu and Others-IV]]
+* [[LA-38 Jammu and Others-V]]
+* [[LA-39 Jammu and Others-VI]]
+ | group3 = [[Kashmir Division|Kashmir Valley]]
+ | list3 =
+* [[LA-40 Kashmir Valley-I]]
+* [[LA-41 Kashmir Valley-II]]
+* [[LA-42 Kashmir Valley-III]]
+* [[LA-43 Kashmir Valley-IV]]
+* [[LA-44 Kashmir Valley-V]]
+* [[LA-45 Kashmir Valley-VI]]
+
+ | below = [[Election Commission of Pakistan]]
+
+}}<noinclude>
+{{collapsible option}}
+[[Category:Pakistan politics and government templates]]
+</noinclude>

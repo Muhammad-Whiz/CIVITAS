@@ -1,0 +1,464 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Lead too short|date=August 2024}}
+{{Infobox constituency
+|type=
+|name=NA-32 Peshawar-V
+|year= 1970
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|party=[[Pakistan Tehreek-e-Insaf]]|member=[[Asif Khan (Peshawar politician)|Asif Khan]]
+|image=NA-32 Peshawar-V (2024).svg
+|map1=
+|map2=
+|map3=
+|region=[[Peshawar]] city (partly) of [[Peshawar District]]
+|elects_howmany= 
+|electorate=588,973 <ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous= NA-1 Peshawar-I<br />NA-3 Peshawar-III
+|next=
+}}
+'''NA-32 Peshawar-V''' ({{Nastaliq|این اے-32، پشاور-5}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]].<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=26 November 2022 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Area==
+During the delimitation of 2018, NA-31 (Peshawar-V) acquired areas from two former constituencies namely NA-1 (Peshawar-I), and NA-3 (Peshawar-III) with most coming from NA-1 (Peshawar-I), the areas of Peshawar which are part of this constituency are listed below alongside the former constituency name from which they were acquired:
+
+;Areas acquired from NA-1 Peshawar-I
+*Dalazak Road
+*Haji Camp
+*Afghan Colony
+*[[Faqeerabad, Peshawar|Faqeerabad]]
+*Zaryab Colony
+*[[Gulbahar, Peshawar|Gulbahar]]
+*Sikandar Town
+*Sikandar Pura
+*New Rampura Gate
+*Sabz Pir Road
+*T.B. Hospital
+*Ganj Bazar
+*Mohallah Jataan
+*[[Chowk Yadgar]]
+*Shah Qabool
+*Ramdas
+*Beri Bagh
+*Murshid Abad
+*Khan Mast Colony
+
+;Areas acquired from NA-3 Peshawar-III
+*Bashir Abad
+*Coca-Cola Factory Charsadda Road<ref>{{Cite book|url=https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|title=Final List of National Assembly Constituencies|publisher=Election Commission of Pakistan|year=2018|access-date=2018-05-09|archive-url=https://web.archive.org/web/20180510050630/https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|archive-date=2018-05-10|url-status=live}}</ref><ref>{{Cite book|url=https://www.ecp.gov.pk/Documents/Delimitation2013/National%20Assembly.PDF|title=The Gazette of Pakistan|publisher=Election Commission of Pakistan|year=2013|access-date=2018-06-20|archive-url=https://web.archive.org/web/20180615004528/https://www.ecp.gov.pk/Documents/Delimitation2013/National%20Assembly.PDF|archive-date=2018-06-15|url-status=live}}</ref>
+
+==Members of Parliament==
+===1970–1977: NW-1 Peshawar-I===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Muslim League}}" |
+|| [[1970 Pakistani general election|1970]] || [[Khan Abdul Qayyum Khan|Khan Abdul Qayoum Khan]]<ref>{{cite web|url=https://electionpakistan.com/constituency-profile/?assembly=5&election=2575&constituency=1011|title=Constituency Profile – Election Pakistan|website=electionpakistan.com|access-date=1 July 2018|archive-url=https://web.archive.org/web/20180620181335/https://electionpakistan.com/constituency-profile/?assembly=5&election=2575&constituency=1011|archive-date=20 June 2018|url-status=live|df=dmy-all}}</ref>
+| [[Pakistan Muslim League (Qayyum)|PML(Qayyum)]]
+|}
+
+===1977–2002: NA-1 Peshawar-I===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Muslim League}}" |
+|| [[1977 Pakistani general election|1977]] || [[Yusuf Khattak|Muhammad Yusuf Khattak]]
+| [[Muslim League (Qayyum)|ML(Q)]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] || Muhammad Younis Elahi || [[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[1988 Pakistani general election|1988]] || [[Aftab Ahmad Sherpao|Aftab Ahmad Khan Sherpao]] || [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|Awami National Party}}" |
+|| [[1988 Pakistani general election|1988 by-election]] || rowspan="2" | [[Ghulam Ahmad Bilour]] || rowspan="2" | [[Awami National Party|ANP]]
+|-
+|style="background-color: {{party color|Awami National Party}}" |
+|| [[1990 Pakistani general election|1990]] 
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[1993 Pakistani general election|1993]] || [[Syed Zafar Ali Shah]]|| [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|Awami National Party}}" |
+|| [[1997 Pakistani general election|1997]] || [[Ghulam Ahmad Bilour]] || [[Awami National Party|ANP]]
+|}
+
+===2002–2018: NA-1 Peshawar-I===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Muttahida Majlis-e-Amal}}" |
+|| [[2002 Pakistani general election|2002]] || Shabir Ahmad Khan
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|Awami National Party}}" |
+|| [[2008 Pakistani general election|2008]] || [[Ghulam Ahmad Bilour]] || [[Awami National Party|ANP]]
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2013 Pakistani general election|2013]] || [[Imran Khan]] || [[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+|style="background-color: {{party color|Awami National Party}}" |
+|| [[2013 Pakistani general election|2013 by-election]] || [[Ghulam Ahmad Bilour]] || [[Awami National Party|ANP]]
+|}
+
+===2018–2022: NA-31 Peshawar-V===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PTI}}" |
+|[[2018 Pakistani general election|2018]]
+| [[Shokat Ali (politician)|Shaukat Ali]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+=== 2023–present: NA-32 Peshawar-V ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Sunni Ittehad Council}}" |
+|[[2024 Pakistani general election|2024]]
+| [[Asif Khan (Peshawar politician)|Asif Khan]]
+| [[Sunni Ittehad Council|SIC]]
+|}
+
+==2002 general election==
+General Elections were held on 10 October 2002. Shabir Ahmad of Muttahida Majlis-e-Amal won this seat with 37,179 votes.
+
+All Candidates receiving over 1,000 votes are listed here.
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-1 (Peshawar-I)<ref name=Result0>{{cite web|title=Election result 2002 for NA-1|url=http://www.electionpakistani.com/ge2002/NA-1.htm|publisher=Pakistani Election|access-date=8 July 2014|archive-url=https://web.archive.org/web/20140715001045/http://www.electionpakistani.com/ge2002/NA-1.htm|archive-date=15 July 2014|url-status=live|df=dmy-all}}</ref>}}
+{{Election box winning candidate with party link|
+   |party      = Muttahida Majlis-e-Amal
+   |candidate  = Shabir Ahmad
+   |votes      = 37,179
+   |percentage = 56.64
+   |change     = 
+ }}
+ {{Election box candidate with party link 
+   |party=Awami National Party
+   |candidate=Usman Bashir Bilour
+   |votes=35,675
+   |percentage=54.53
+   |change=
+}}
+{{Election box candidate with party link|
+   |party      = Pakistan Tehreek-e-Insaf
+   |candidate  = Sajid Abdullah
+   |votes      = 2,029
+   |percentage = 3.09
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Muhammad Khurshid Khan Advocate
+   |votes      = 1,537
+   |percentage = 2.34
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Pakistan Muslim League (Q)
+   |candidate  = Muhammed Muazzam Butt
+   |votes      = 1,417
+   |percentage = 2.16
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = PWP
+   |candidate  = Rabia Mufti Advocate
+   |votes      = 478
+   |percentage = 0.73
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 14,177
+  |percentage = 21.60
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 65,642
+  |percentage = 28.73
+  |change     = 
+}}
+{{Election box gain with party link
+  |winner     = Muttahida Majlis-e-Amal
+  |loser      = Awami National Party
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''1,552''' votes were rejected.''
+
+==2008 general election==
+General Elections were held on 18 February 2008. Haji Ghulam Ahmad Bilour of the Awami National Party won this seat with 44,210 votes.
+
+All candidates receiving over 1,000 votes are listed here.
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-1 (Peshawar-I)<ref name=Result>{{cite web|title=Election result 2008 for NA-1|url=http://ecp.gov.pk/electionresult2008/Search2008.aspx?constituency=NA&constituencyid=NA-1|publisher=[[Election Commission of Pakistan|ECP]]|access-date=13 October 2012|archive-url=https://web.archive.org/web/20151208091451/http://ecp.gov.pk/electionresult2008/Search2008.aspx?constituency=NA&constituencyid=NA-1|archive-date=8 December 2015|url-status=live|df=dmy-all}}</ref>}}
+{{Election box winning candidate with party link|
+   |party      = Awami National Party
+   |candidate  = [[Ghulam Ahmad Bilour]]
+   |votes      = 44,210
+   |percentage = 50.05
+   |change     = +15.01
+ }}
+{{Election box candidate with party link
+   |party      = Pakistan Peoples Party
+   |candidate  = Ayub Shah
+   |votes      = 37,682
+   |percentage = 42.66
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Muttahida Majlis-e-Amal
+   |candidate  = Haji Abdul Jalil Jan
+   |votes      = 4,103
+   |percentage = 4.65
+   |change     = -51.99
+}}
+{{Election box majority|
+  |votes      = 6,528
+  |percentage = 7.39
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 88,325
+  |percentage = 22.97
+  |change     = -5.76
+}}
+{{Election box gain with party link
+  |winner     = Awami National Party
+  |loser      = Muttahida Majlis-e-Amal
+  |swing      = {{increase}}33.50
+}}
+{{Election box end}}
+
+''A total of '''629''' votes were rejected.''
+
+==2013 general election==
+General Elections were held on 11 May 2013. [[Imran Khan]] of [[Pakistan Tehreek-e-Insaf]] won this seat with 90,500 votes.
+
+All candidates receiving over 1,000 votes are listed here.
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-1 (Peshawar-I)<ref>http://test1947.ecp.gov.pk/frmConstResult.aspx?Const_Id=NA-1&type=NA {{Dead link|date=September 2022}}</ref>}}
+{{Election box winning candidate with party link|
+   |party      = Pakistan Tehreek-e-Insaf
+   |candidate  = [[Imran Khan]]
+   |votes      = 90,500
+   |percentage = 61.97
+   |change     = +61.97
+ }}
+ {{Election box candidate with party link
+   |party=Awami National Party
+   |candidate=[[Ghulam Ahmad Bilour]]
+   |votes=24,468
+   |percentage=16.75
+   |change=-33.30
+}}
+{{Election box candidate with party link|
+   |party      = Pakistan Peoples Party
+   |candidate  = Muhammad Zulfiqar Afghani
+   |votes      = 7,121
+   |percentage = 4.88
+   |change     = -37.78
+ }}
+ {{Election box candidate with party link
+   |party=Jamaat-e-Islami
+   |candidate=Shabir Ahmad Khan
+   |votes=7,051
+   |percentage=4.83
+   |change= +4.83
+}}
+{{Election box candidate|
+   |party      = [[Mutahida Deeni Mahaz|MDM]]
+   |candidate  = Hazrat Muhammad alias Babo Maavia
+   |votes      = 4,827
+   |percentage = 3.31
+   |change     = +3.31
+ }}
+ {{Election box candidate with party link
+   |party=Jamiat Ulema-e-Islam (F)
+   |candidate=Haji Shah Nawaz
+   |votes=4,738
+   |percentage=3.24
+   |change=+3.24
+}}
+{{Election box candidate with party link|
+   |party      = Pakistan Muslim League (N)
+   |candidate  = Muhammad Afzal Khan Panyala
+   |votes      = 4,232
+   |percentage = 2.90
+   |change     = +2.90
+}}
+{{Election box candidate with party link 
+   |party=Qaumi Watan Party
+   |candidate=Jan Alam Khan Paracha
+   |votes=1,694
+   |percentage=1.16
+   |change=+1.16
+}}
+{{Election box majority|
+  |votes      = 66,032
+  |percentage = 45.22
+  |change     = +45.22
+}}
+{{Election box turnout|
+  |votes      = 146,044
+  |percentage = 46.18
+  |change     = +23.21
+}}
+{{Election box gain with party link
+  |winner     = Pakistan Tehreek-e-Insaf
+  |loser      = Awami National Party
+  |swing      = +47.64
+}}
+{{Election box end}}
+
+''A total of '''2,103''' votes were rejected.''
+
+==2013 by-election==
+
+The elected member, Imran Khan (leader of PTI), won three separate seats in the General Election, and he chose to keep [[Constituency NA-56|NA-56]]. This resulted in him vacating this seat and triggering a by-election, which took place on 22 August 2013. Alhaj Ghulam of the Awami National Party won this seat with 59,456 votes.
+
+All candidates receiving over 1000 votes are listed here.
+
+{{Election box begin |title=2013 Bye-election: NA-1 (Peshawar-I)<ref>{{cite web|url=https://electionpakistan.com/constituency-profile/?assembly=5&election=7332&constituency=1&assemblyName=National%20Assembly&electionType=By%20Election%202013&constituencyName=NA-1%20Peshawar-I|title=NA-1 Peshwar-I|website=Election Pakistan|access-date=17 July 2020}}</ref>}}
+ {{Election box winning candidate with party link
+   |party=Awami National Party
+   |candidate=[[Ghulam Ahmad Bilour]]
+   |votes=59,456
+   |percentage=79.65
+   |change=+30.59
+}}
+{{Election box candidate with party link|
+   |party      = Pakistan Tehreek-e-Insaf
+   |candidate  = Gul Badshah
+   |votes      = 28,911
+   |percentage = 39.81
+   |change     = -22.16
+ }}
+{{Election box candidate|
+   |party      = [[Mutahida Deeni Mahaz|MDM]]
+   |candidate  = [[Ibrahim Khan Qasmi|Muhammad Ibrahim Qasmi]]
+   |votes      = 6,673
+   |percentage = 9.19
+   |change     = +5.88
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Samad Mursalin
+   |votes      = 1,770
+   |percentage = 2.44
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 5,475
+  |percentage = 7.53
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 72,631
+  |percentage = 22.96
+  |change     = -23.22
+}}
+{{Election box gain with party link
+  |winner     = Awami National Party
+  |loser      = Pakistan Tehreek-e-Insaf
+  |swing      = {{increase}}26.36
+}}
+{{Election box end}}
+
+== 2018 general election ==
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-31 (Peshawar-V)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-31&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=20 August 2018}}</ref>}}
+{{Election box candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = '''[[Shokat Ali (politician)|Shaukat Ali]]'''
+|votes      = '''87,895'''
+|percentage = '''54.60'''
+|change     = {{increase}} 14.79
+}}
+{{Election box candidate with party link
+|party      = Awami National Party
+|candidate  = [[Ghulam Ahmad Bilour]]
+|votes      = 42,476
+|percentage = 26.39
+|change     = {{decrease}} 53.26
+}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (eleven candidates)
+|votes      = 30,613
+|percentage = 19.01
+|change     = 
+}}
+{{Election box turnout
+|votes      = 164,680
+|percentage = 42.20
+|change     = 
+}}
+{{Election box total valid
+|votes = 160,984
+|percentage = 97.76
+|change = 
+}}
+{{Election box rejected
+|votes = 3,696
+|percentage = 2.24
+|change     =
+}}
+{{Election box majority
+|votes = 45,419
+|percentage = 28.21
+|change     =
+}}
+{{Election box registered electors
+|reg. electors  = 390,211
+}}
+{{Election box gain with party link no swing
+|winner     = Pakistan Tehreek-e-Insaf
+|loser      = Awami National Party
+}}
+{{Election box end}}
+
+== 2022 by-election ==
+{{further|2022 Pakistan by-elections}}A by-election was held on 16 October 2022 due to the resignation of [[Shokat Ali (politician)|Shaukat Ali]], the previous MNA from this seat.
+
+{{Election box begin|title=[[2022 Pakistan by-elections|By-election 2022]]: NA-31 (Peshawar-V)}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Imran Khan]]|votes=57,818|percentage=61.14|change={{increase}}6.54}}{{Election box candidate with party link|party=Awami National Party|candidate=[[Ghulam Ahmad Bilour]]|votes=32,252|percentage=34.10|change={{increase}}7.71}}
+{{Election box candidate with party link|party=Jamaat-e-Islami Pakistan|candidate=Muhammad Aslam|votes=3,816|percentage=4.03|change=N/A<sup>†</sup>}}{{Election box candidate|party=Others|candidate=Others (five candidates)|votes=687|percentage=0.73|change=}}{{Election box turnout|votes=95,953|percentage=20.28|change={{decrease}}21.92}}
+{{Election box rejected|votes=1,380|percentage=1.44|change={{decrease}}0.80}}
+{{Election box majority|votes=25,566|percentage=27.03|change={{decrease}}1.18}}
+{{Election box registered electors|reg. electors=473,180}}
+{{Election box hold with party link no swing|winner=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}<sup>†</sup><small>''JI previously contested as part of MMA. JUI(F), which also previously contested as part of MMA, did not contest this election.''</small>
+
+== 2024 general election ==
+{{further|Pakistani general election, 2024}}
+A general election was held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Asif Khan (Peshawar politician)|Asif Khan]] won the election with 122,792 votes.{{Election box begin|title=[[2024 Pakistani general election|General election 2024]]: NA-32 Peshawar-V}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Asif Khan (Peshawar politician)|Asif Khan]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}|votes=122,792|percentage=55.69|change={{decrease}}5.45}}{{Election box candidate with party link|party=Awami National Party|candidate=[[Ghulam Ahmad Bilour]]|votes=45,846|percentage=20.79|change={{decrease}}13.31}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Hussain Ahmad Madni|votes=17,665|percentage=8.01|change=N/A}}{{Election box candidate with party link|party=Pakistan People's Party|candidate=Abid Ullah Khan|votes=10,520|percentage=4.77|change=N/A}}{{Election box candidate|party=Others|candidate=Others (twenty-one candidates)|votes=23,667|percentage=10.73|change=}}{{Election box turnout|votes=226,045|percentage=38.38|change={{increase}}18.10}}
+{{Election box rejected|votes=5,555|percentage=2.46|change=}}
+{{Election box majority|votes=76,946|percentage=34.90|change={{increase}}7.87}}
+{{Election box registered electors|reg. electors=588,973}}
+{{Election box end}}
+
+==See also==
+*[[NA-31 Peshawar-IV]]
+*[[NA-33 Nowshera-I]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|31]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|31]]

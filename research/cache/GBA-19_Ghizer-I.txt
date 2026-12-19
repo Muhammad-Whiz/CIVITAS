@@ -1,0 +1,144 @@
+{{Infobox constituency
+| type = 
+| name = GBA-19 Ghizer-I
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Syed Jalal Ali Shah]]
+| image = File:GBA-19 Ghizer-I Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Ghizer District (2019-)|Ghizer District]]
+| region = [[Ghizer District (1974-2019)|Ghizer]]
+| elects_howmany = 
+| seats = 
+| electorate = 31,256
+| previous = 
+| next = 
+}}{{Short description|Constituency for the Gilgit Baltistan Assembly}}'''GBA-19 Ghizer-I''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by [[Syed Jalal Ali Shah]] of Pakistan People's Party.
+
+==Members==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+!Votes received
+|-
+|style="background-color:{{party color|Pakistan Peoples Party}}" |
+|[[2009 Gilgit Baltistan Assembly election|2009]]
+|[[Karam Ali Shah]]
+|[[Pakistan People's Party]]
+| -
+|-
+| style="background-color:{{party color|Balawaristan National Front}}" |
+|2011 || rowspan="3" | [[Nawaz Khan Naji]]||[[Balawaristan National Front]]
+|8,299 votes
+|-
+| style="background-color:{{party color|Balawaristan National Front}}" |
+|[[2015 Gilgit Baltistan Assembly election|2015]]
+|[[Balawaristan National Front]]{{Efn|Elected as an independent, assembly records indicate he joined [[Balawaristan National Front]] afterwards.<ref name="2015Allegiance">{{cite web |date=2015–2020 |title=MEMBERS |url=https://gba.gov.pk/members/?tenure=2&member_name=&party_name=6&constituency=&seat_type=&district= |url-status=live |archive-url=https://web.archive.org/web/20201123184509/https://gba.gov.pk/members/?tenure=2&member_name=&party_name=6&constituency=&seat_type=&district= |archive-date=23 November 2020 |website=Members - Gilgit-Baltistan Assembly |publisher=Gilgit-Baltistan Assembly}}</ref>}}
+|5,229 votes
+|-
+| style="background-color:{{party color|Balawaristan National Front}}" |
+|[[2020 Gilgit Baltistan Assembly election|2020]] 
+|[[Balawaristan National Front (Naji)]]{{Efn|Naji is the leader of [[Balawaristan National Front (Naji)]], but contested and served as an independent. |name=Naji-Independent}}
+|6,468 votes
+|-
+|style="background-color:{{party color|Pakistan Peoples Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Syed Jalal Ali Shah]]
+|[[Pakistan People's Party]]
+|9,331 votes
+|}
+
+==Election results==
+
+=== 2009 ===
+[[Karam Ali Shah]], a candidate of the [[Pakistan People's Party]] (PPP) won the [[2009 Gilgit-Baltistan Assembly election|2009 elections]]. The election for this seat was postponed to 22 December 2009 due to the death of a candidate.<ref>{{Cite web |title=General Elections |url=https://ecgb.gov.pk/pages/general-elections |access-date=2025-08-18 |website=[[Election Commission Gilgit-Baltistan]]}}</ref><ref>{{Cite web |date=2009-12-25 |title=Death of student: Protests paralyse life after by-poll violence in Ghizer |url=https://www.dawn.com/news/949311/death-of-student-protests-paralyse-life-after-by-poll-violence-in-ghizer |access-date=2025-08-18 |website=DAWN.COM |language=en}}</ref><ref>{{Cite web |last= |first= |date=2009-11-13 |title=PPP in sight of majority in Gilgit-Baltistan |url=https://www.dawn.com/news/502507/ppp-in-sight-of-majority-in-gilgit-baltistan |access-date=2025-08-18 |website=DAWN.COM |language=en}}</ref>
+
+===2011===
+A by-election was held in 2011, due to Karam Ali Shah, the previous member from this seat, becoming the [[Governor of Gilgit-Baltistan|governor]]. [[Nawaz Khan Naji]], a candidate and the leader of the [[Balawaristan National Front (Naji)|Balawaristan National Front]] (BNF) was elected.<ref>{{Cite web |title=Bye Elections |url=https://ecgb.gov.pk/pages/bye-elections |access-date=2025-08-18 |website=[[Election Commission Gilgit-Baltistan]]}}</ref><ref name="2009-1">{{cite web |date=30 April 2011 |title=Gilgit-Baltistan shocker: Nationalist candidate wins Ghizer by-poll |url=https://tribune.com.pk/story/159772/gilgit-baltistan-shocker-nationalist-candidate-wins-ghizer-by-poll |url-status=live |archive-url=https://web.archive.org/web/20190328030454/https://tribune.com.pk/story/159772/gilgit-baltistan-shocker-nationalist-candidate-wins-ghizer-by-poll/ |archive-date=28 March 2019 |access-date=18 November 2020 |website=Gilgit-Baltistan shocker: Nationalist candidate wins Ghizer by-poll &#124; The Express Tribune |publisher=The Express Tribune |quote="GILGIT/GAKHUCH: The founder of the Balwaristan National Front (BNF), Nawaz Khan Naji, won the by-election in Gilgit-Baltistan’s Ghizer constituency, hometown of Gilgit-Baltistan Governor Pir Karam Ali Shah, on Friday."}}</ref>
+
+===2015===
+[[Nawaz Khan Naji]], an independent candidate and leader of BNF, won this seat again by getting 5,259 votes.<ref>{{Cite web|title = ELECTION COMMISSION GB|url = http://ecgb.gov.pk/GBLA-19.htm|website = ecgb.gov.pk|access-date = 2016-02-19|archive-url = https://web.archive.org/web/20160302070716/http://ecgb.gov.pk/GBLA-19.htm|archive-date = 2016-03-02|url-status = dead}}</ref> Assembly records indicate he later joined BNF.<ref name="2015Allegiance" />
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Ghizer-I}}
+{{Election box candidate no change| 
+   |party      = [[Independent politician|Independent]]
+   |candidate  = [[Nawaz Khan Naji]]{{Efn|name=Naji-Independent}}
+   |votes      = 5,259
+   |percentage = 26.99%
+ }}
+{{Election box candidate no change| 
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Shakeel Ahmad
+   |votes      = 5,158
+   |percentage = 26.98%
+ }}
+{{Election box candidate no change| 
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Zaffar Muhammad
+   |votes      = 5,135
+   |percentage = 26.35%
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Niamat Shah
+   |votes      = 1,667
+   |percentage = 8.55%
+ }}
+{{Election box candidate no change|
+   |party      = [[All Pakistan Muslim League|APML]]
+   |candidate  = Syed Madad Shah
+   |votes      = 1,010
+   |percentage = 5.18%
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPP]]
+   |candidate  = Badr-U-Din
+   |votes      = 909
+   |percentage = 4.66%
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independents & Others]]
+   |candidate  = 
+   |votes      = 344
+   |percentage = 1.76%
+ }}
+{{Election box turnout||votes=19,482|percentage=62.33%|change=}}
+{{Election box hold with party link|
+|style="background-color:{{party color|BNF}}" |
+   |winner     = Balawaristan National Front
+   |loser      = 
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. Nawaz Khan Naji, an independent candidate and leader of [[Balawaristan National Front (Naji)]] (BNF(N)), won the election with 6,208 votes.<ref>{{Cite web |title=Gilgit-Baltistan Legislative Assembly Election 2020 Results- dunyanews.tv |url=https://dunyanews.tv/gbla2020/ |access-date=2026-06-18 |website=Dunya News |language=en}}</ref>
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections ere held on 7 June 2026. [[Syed Jalal Ali Shah]], a candidate of [[Pakistan People's Party]] (PPP) won the election with 9,331 votes.<ref>{{Citation |title=GBA-19 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-19-form-49-2026 |access-date=2026-06-18}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-19 Ghizer-I}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Syed Jalal Ali Shah]]|votes=9,331|percentage=34.06|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Zafar Muhammad|votes=7,460|percentage=27.23|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=[[Nawaz Khan Naji]]{{Efn|name=Naji-Independent}}|votes=7,075|percentage=25.82|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Atif Salman|votes=1,589|percentage=5.80|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Sher Azeem Khan{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}}|votes=1,272|percentage=4.64|change=}}
+{{Election box candidate|party=Others|candidate=Others (three candidates)|votes=671|percentage=2.45|change=}}
+{{Election box valid no change|votes=27,398|percentage=97.43}}
+{{Election box rejected|votes=723|percentage=2.57|change=}}
+{{Election box turnout|votes=28,121|percentage=61.29|change=}}
+{{Election box majority|votes=1,871|percentage=6.83|change=}}
+{{Election box registered electors|reg. electors=45,885}}
+{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Independent politician}}
+{{Election box end}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

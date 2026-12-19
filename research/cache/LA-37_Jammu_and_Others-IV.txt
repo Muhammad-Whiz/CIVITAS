@@ -1,0 +1,63 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-37 Jammu and Others-IV
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Maryam Javed]]
+| image = LA-37 Jammu and Others-IV.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Narowal District]]
+| elects_howmany = 
+| electorate = 95,694
+| previous = LA-33 Jammu and Others-IV
+| next = 
+}}
+'''LA-37 Jammu and Others-IV''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Maryam Javed]] the [[Pakistan Muslim League – Nawaz|Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Narowal District]]. Only refugees from [[Jammu Division|Jammu]] and [[Ladakh]] settled in Pakistan are eligible to vote in this constituency.<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-33.html|title=LA 33 Jammu and Others IV Narowal AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-33 Jammu and Others-IV<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Mian Muhammad Yasir Rasheed
+|votes      = 26,440
+|percentage =54.52 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Muhammad Akmal Sargala|votes=19,781|percentage=40.79|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Muhammad Faiz Chaudhary|votes=1,825|percentage=3.76|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Syed Ishtiaq ul Hassan Gillani|votes=234|percentage=0.48|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Bashir Ahmad Qadri|votes=151|percentage=0.31|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Zahid|votes=63|percentage=0.13|change=}}
+{{Election box turnout|votes=48,494|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}Muhammad Akmal Sargala of the [[Pakistan Tehreek-e-Insaf]] (PTI) won the seat by obtaining 26,039 votes.<ref>{{Cite web|last=MASK|title=LA 37 Narowal Jammu AJK Election Result 2021 Candidate Votes Kashmir|url=https://www.electionpakistani.com/ajk2021/LA-37.html|access-date=2021-07-29|website=www.electionpakistani.com}}</ref>{{Election box begin|title=[[2021 Azad Kashmiri general election|General election 2021]]: LA-37 Jammu & Others-IV}}{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Muhammad Akmal Sargala|votes=26,039|percentage=42.11|change={{increase}}1.32}}{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Siddique Chaudhry|votes=25,726|percentage=41.61|change={{decrease}}12.91}}{{Election box candidate with party link|party=Tehreek Labbaik Pakistan|candidate=Arslan Rasheed|votes=4,378|percentage=7.08|change={{increase}}7.08}}{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Muhammad Rabiah|votes=2,247|percentage=3.63|change={{decrease}}0.13}}{{Election box candidate|party=Others|candidate=Others (seven candidates)|percentage=5.57|change=|votes=3,443}}{{Election box turnout|votes=61,833|percentage=64.62|change=}}{{Election box majority|votes=313|percentage=0.51|change=}}{{Election box registered electors|reg. electors=95,694}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 2 August 2026. [[Maryam Javed]] won the election with 28,547 votes.<ref name=":35">{{Cite web |title=LA-37 Jammu & Others-IV Form 27 (2026) |url=https://archive.org/details/la-37-form-27-2026 |access-date=2026-08-03 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-37 Jammu & Others-IV}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Maryam Javed]]|votes=28,547|percentage=51.27|change={{increase}}9.66}}
+{{Election box candidate with party link|party=Jammu Kashmir United Movement|candidate=Usman Aleem|votes=22,937|percentage=41.19|change=}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Muhammad Iqbal|votes=2,181|percentage=3.92|change=}}{{Election box candidate|party=Others|candidate=Others|votes=2,017|percentage=3.62|change=}}
+{{Election box turnout|votes=56,408|percentage=50.73|change={{decrease}}13.89}}
+{{Election box total valid|votes=55,682|percentage=98.71|change=}}
+{{Election box rejected|votes=726|percentage=1.29|change=}}
+{{Election box majority|votes=5,610|percentage=10.08|change=}}
+{{Election box registered electors|reg. electors=111,203}}
+{{Election box gain with party link no swing|winner=Pakistan Muslim League (N)|loser=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== References ==
+<references />
+
+
+{{Constituencies of AJK Legislative Assembly}}{{Pakistan-gov-stub}}
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

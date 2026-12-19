@@ -1,0 +1,106 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-22 Ghanche-I
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Muhammad Ibrahim Sanai]]
+| image = File:GBA-22 Ghanche-I Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Ghanche District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 24,721
+| previous = 
+| next = 
+}}
+
+'''GBA-22 Ghanche-I''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by [[Muhammad Ibrahim Sanai]] of [[Pakistan Muslim League (N)]].
+
+==Members==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+!Votes received
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[2009 Gilgit Baltistan Assembly election|2009]] || Muhammad Jaffer|| [[Pakistan Peoples Party]]
+|3,772 votes
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2015 Gilgit Baltistan Assembly election|2015]] ||[[Muhammad Ibrahim Sanai]]||[[Pakistan Muslim League (N)]]
+|11,382 votes
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Mushtaq Hussain]]
+|[[Pakistan Tehreek-e-Insaf]]{{Efn|Hussain was elected as an independent, but later joined PTI.<ref name=Mushtaq-join-PTI>{{Cite web |last=Nagri |first=Jamil |date=2020-11-20 |title=Bilawal hits out at govt as five GB independents join PTI |url=https://www.dawn.com/news/1591360 |access-date=2026-06-17 |website=Dawn |language=en}}</ref>}}
+|5,360 votes
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Muhammad Ibrahim Sanai]]
+|[[Pakistan Muslim League (N)]]
+|10,136 votes
+|}
+
+==Election results==
+===2009===
+Muhammad Jaffer of [[Pakistan Peoples Party|PPP]] became member of assembly by getting 3,772 votes.<ref>{{Cite web|title = Gilgit Baltistan Election Results 2009|url = https://sadani.wordpress.com/2009/11/13/gilgit-baltistan-election-results-2009/|website = Welcome To Adeel Danish's Weblog|access-date = 2016-02-18}}</ref>
+
+===2015===
+[[Muhammad Ibrahim Sanai]] of [[Pakistan Muslim League (N)|PML-N]] won this seat by getting 11,382 votes.<ref>{{Cite web|title = ELECTION COMMISSION GB|url = http://ecgb.gov.pk/GBLA-22.htm|website = ecgb.gov.pk|access-date = 2016-02-20|archive-url = https://web.archive.org/web/20160302182632/http://ecgb.gov.pk/GBLA-22.htm|archive-date = 2016-03-02|url-status = dead}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Ghanche-I}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Muhammad Ibrahim Sanai]]
+   |votes      = 11,382
+   |percentage = 85.95
+ }}
+{{Election box candidate no change| 
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Amina Bibi Ansari
+   |votes      = 1,860
+   |percentage = 14.05
+ }}
+{{Election box turnout||votes=13,242|percentage=53.57|change=}}
+{{Election box gain with party link|
+   |winner     = Pakistan Muslim League (N)
+   |loser      = Pakistan People's Party
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. [[Mushtaq Hussain]], an independent candidate, won the election with 6,051 votes.<ref>{{Cite web |title=Gilgit-Baltistan Legislative Assembly Election 2020 Results- dunyanews.tv |url=https://dunyanews.tv/gbla2020/ |access-date=2026-06-18 |website=Dunya News |language=en}}</ref> He later joined [[Pakistan Tehreek-e-Insaf]] (PTI).<ref name="Mushtaq-join-PTI" />
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Muhammad Ibrahim Sanai]], a candidate of PML(N), won the election with 10,136 votes.<ref>{{Citation |title=GBA-22 Form 47 (2026) |date=2026-06-07 |url=http://archive.org/details/gba-22-form-47-2026 |access-date=2026-06-20}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-22 Ghanche-I}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Muhammad Ibrahim Sanai]]|votes=10,136|percentage=47.18|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Ashiq Hussain|votes=9,498|percentage=44.21|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ibrahim|votes=1,060|percentage=4.93|change=}}
+{{Election box candidate with party link|party=Independent|candidate=Shakoor Ali|votes=777|percentage=3.62|change=}}
+{{Election box candidate|party=Others|candidate=Others (three candidates)|votes=12|percentage=0.06|change=}}
+{{Election box valid no change|votes=21,483|percentage=100.00}}
+{{Election box rejected|votes=0|percentage=0.00|change=}}
+{{Election box turnout|votes=21,483|percentage=58.41|change=}}
+{{Election box majority|votes=638|percentage=2.97|change=}}
+{{Election box registered electors|reg. electors=36,778}}
+{{Election box gain with party link no swing|winner=Pakistan Muslim League (N)|loser=Independent politician}}
+{{Election box end}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

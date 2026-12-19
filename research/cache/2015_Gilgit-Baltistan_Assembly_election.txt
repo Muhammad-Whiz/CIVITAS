@@ -1,0 +1,678 @@
+{{Short description|Pakistani territorial election}}
+{{Infobox election
+| election_name = 2015 Gilgit-Baltistan Assembly Election
+| country = Gilgit-Baltistan
+| flag_image = 
+| type = parliamentary
+| previous_election = 2009 Gilgit-Baltistan Assembly election
+| previous_year = 2009
+| outgoing_members = [[List of members of the 1st Assembly of Gilgit Baltistan|Outgoing Members]]
+| election_date = {{Start date|2015|6|8}}
+| elected_members = [[List of members of the 2nd Assembly of Gilgit-Baltistan|Elected Members]]
+| next_election = 2020 Gilgit-Baltistan Assembly election
+| next_year = 2020
+| seats_for_election = All 33 seats in the [[Gilgit-Baltistan Assembly]]
+| majority_seats = 17
+| registered = 618,364<ref name="ElectionResults">{{cite web |title=ELECTIONS 2015 - RESULT OF ELECTION, 2015 |url=http://ecgb.gov.pk/election15.htm |website=ELECTION COMMISSION GB |publisher=ELECTION COMMISSION GILGIT-BALTISTAN |access-date=25 November 2020 |archive-url=https://web.archive.org/web/20201106152300/http://ecgb.gov.pk/election15.htm |archive-date=6 November 2020 |date=2015 |url-status=live}}</ref>
+| turnout = 61.29%<ref name="ElectionResults" />
+| image_size = 120x140px
+
+<!-- PML(N) Displayed first due to receiving the highest number of directly elected seats -->| image1 = Flag of the Pakistan Muslim League – N.png
+| party1 = Pakistan Muslim League (N)
+| seats_before1 = 
+| seats1 = '''21'''
+| seat_change1 = {{increase}} 19
+| popular_vote1 = '''129,526'''
+| percentage1 = '''34.17%'''
+| image3 = [[File:Majlis Wahdat-e-Muslimeen Pakistan - Flag.PNG|102x102px]]
+| party3 = Majlis Wahdat-e-Muslimeen
+| seats_before3 = 
+| seats3 = 3
+| seat_change3 = {{increase}} 3
+| popular_vote3 = 39,800
+| percentage3 = 10.50%
+| image2 = [[File:Tjp flag.jpg|140x140px]]
+| party2 = Islami Tehreek Pakistan
+| seats_before2 = 
+| seats2 = 4
+| seat_change2 = {{increase}} 4
+| popular_vote2 = 18,491
+| percentage2 = 4.88%
+| image4 = [[File:Flag of Pakistan People's Party.svg|140x140px]]
+| party4 = Pakistan Peoples Party
+| seats_before4 = 
+| seats4 = 1
+| seat_change4 = {{decrease}} 19
+| popular_vote4 = 69,216
+| percentage4 = 18.26%
+| image5 = [[File:Flag of the Pakistan Tehreek-e-Insaf.svg|140x140px]]
+| party5 = Pakistan Tehreek-e-Insaf
+| seats_before5 = 
+| seats5 = 1
+| seat_change5 = {{increase}} 1
+| popular_vote5 = 42,101
+| percentage5 = 11.11%
+
+<!-- bottom -->| title = Chief Minister
+| before_election = [[Syed Mehdi Shah]]
+| before_party = [[Pakistan Peoples Party]]
+| after_election = [[Hafiz Hafeezur Rehman]]
+| after_party = [[Pakistan Muslim League (Nawaz)]]
+| ongoing = No
+| leader1 = '''[[Hafiz Hafeezur Rehman]]'''
+| leader2 = Syed Ahmed Iqbal Rizvi
+| leader3 = [[Syed Sajid Ali Naqvi]]
+| leader4 = [[Syed Mehdi Shah]]
+| leader5 = Not declared
+| leaders_seat1 = [[Constituency GBLA-2|Gilgit-II]] ''(won)''
+| leaders_seat2 = ''Did not contest''
+| leaders_seat3 = ''Did not contest''
+| leaders_seat4 = [[GBA-7 (Skardu-I)|Skardu-I]] ''(lost)''
+| leaders_seat5 = -
+| map_image = File:2015 Gilgit Baltistan Assembly election results map.svg
+| map_caption = Map of Gilgit Baltistan showing Assembly Constituencies and winning parties
+| last_election1 = 2 seats
+| last_election2 = 0 seats
+| last_election3 = 0 seats
+| last_election4 = 20 seats
+| last_election5 = ''Did not contest''
+}}
+
+The '''2015 Gilgit-Baltistan Assembly elections''' were held on 8 June 2015.<ref name="ElectionDate1">{{cite web |last1=Mahmud |first1=Ershad |title=The battle for Gilgit-Baltistan |url=https://www.thenews.com.pk/tns/detail/558793-the-battle-for-gilgit-baltistan |website=The battle for Gilgit-Baltistan &#124; thenews.com.pk |publisher=The News International |access-date=25 November 2020 |archive-url=https://web.archive.org/web/20201125221725/https://www.thenews.com.pk/tns/detail/558793-the-battle-for-gilgit-baltistan |archive-date=25 November 2020 |date=7 June 2015 |url-status=live}}</ref> Elections were held in 24 constituencies, each electing one member to the 2nd [[Gilgit-Baltistan Assembly]].<ref name="AssemblyStructure1">{{cite web |title=Members |url=https://gba.gov.pk/members/ |website=Members - Gilgit-Baltistan Assembly |publisher=Gilgit-Baltistan Assembly |accessdate=25 November 2020 |archiveurl=https://web.archive.org/web/20200215121723/http://gba.gov.pk/members/ |archivedate=15 February 2020 |url-status=live}}</ref><ref name="AssemblyStructure2">{{cite web |title=Election Commission Gilgit-Baltistan |url=http://ecgb.gov.pk/index.htm |website=Election Commission GB |accessdate=25 November 2020 |archiveurl=https://web.archive.org/web/20200923223137/http://ecgb.gov.pk/index.htm |archivedate=23 September 2020 |url-status=live}}</ref> 269 candidates contested these elections,<ref name="ElectionResults" /> either representing one of the political parties of Gilgit-Baltistan (at the time of the 2020 elections) or being an independent candidate.<ref name="ElectionResults" />
+
+618,364 voters in Gilgit-Baltistan had the ability to exercise their right to vote in the elections and were able to vote across the province.<ref name="ElectionResults" /> 329,475 of the people registered to vote were male and 288,889 were female (a gender gap of 8%).<ref name="VoterComparison1520">{{cite web |author1=Amir Wasim |title=Gender gap among GB voters widens: Fafen |url=https://www.dawn.com/news/1589405 |website=Gender gap among GB voters widens: Fafen - Pakistan |publisher=[[DAWN.COM]] |accessdate=14 November 2020 |archiveurl=https://web.archive.org/web/20201114223656/https://www.dawn.com/news/1589405 |archivedate=14 November 2020 |date=9 November 2020 |url-status=live}}</ref>
+
+== Background ==
+
+In 2009, the [[Government of Pakistan]] passed "The Gilgit-Baltistan Empowerment and Self-governance Order, 2009, and the [[President of Pakistan]] [[Asif Ali Zardari]]. This order renamed the Northern Areas as "[[Gilgit-Baltistan]]" and gave it a limited amount of internal autonomy within Pakistan and self-governance by allowing the people of Gilgit-Baltistan to have elections, where they could elect members of the "[[Gilgit-Baltistan Assembly|Gilgit-Baltistan Legislative Assembly"]]. The position "[[Chief Minister of Gilgit-Baltistan]]" was also made. The Assembly would have five-year-long terms.<ref name="2009Order">{{cite web |title=AN ORDER |url=https://www.satp.org/Docs/Document/845.pdf |website=TO BE PUBLISHED IN THE NEXT ISSUE OF THE |publisher=GOVERNMENT OF PAKISTAN MINISTRY OF KASHMIR AFFAIRS AND NORTHERN AREAS |access-date=27 November 2020 |archive-url=https://web.archive.org/web/20201114061348/https://www.satp.org/Docs/Document/845.pdf |archive-date=14 November 2020 |date=9 September 2009 |url-status=live}}</ref>
+
+The first Gilgit-Baltistan elections [[2009 Gilgit-Baltistan Assembly election|were held in 2009]], and the [[Pakistan Peoples Party]], who then ruled at the federal level as well, won the election by a large margin and formed the government,<ref name="GBHistory1">{{cite web |title=GB Elections 2020: Who is likely to win? |url=https://www.globalvillagespace.com/gb-elections-2020-who-is-likely-to-win/ |website=GB Elections 2020: Who is likely to win? - Global Village Space |publisher=Global Village Space |access-date=27 November 2020 |archive-url=https://web.archive.org/web/20201127184844/https://www.globalvillagespace.com/gb-elections-2020-who-is-likely-to-win/ |archive-date=27 November 2020 |date=2 November 2020 |url-status=live}}</ref> and [[Syed Mehdi Shah]] became the first [[Chief Minister of Gilgit-Baltistan]].
+
+== Campaign and Polling ==
+495 candidates from different political parties and Independents submitted their nomination papers out of which 50 nominations were rejected. 445 candidates took part in elections. Parties like [[Pakistan Muslim League (N)]], [[Pakistan Tehreek-e-Insaf]] and [[Pakistan Peoples Party]] stood candidates on all 24 assembly seats.<ref>{{Cite web|url=https://www.pakistantoday.com.pk/2015/05/16/political-parties-announce-candidates-for-gb-elections/|title=Political parties announce candidates for GB elections {{!}} Pakistan Today|website=www.pakistantoday.com.pk|access-date=2019-07-05|archive-date=2019-07-05|archive-url=https://web.archive.org/web/20190705125745/https://www.pakistantoday.com.pk/2015/05/16/political-parties-announce-candidates-for-gb-elections/|url-status=live}}</ref>
+
+Polling took place on June 8, 2015 without any break from morning 8 am to evening 4 pm. Total number of 1143 polling stations were set up across the province. Out of 1143 polling stations, 282 were declared highly sensitive, while 269 polling stations were declared sensitive. About 5500 Military Soldiers along with 4356 policemen were deployed to perform security duties to make peaceful polling across the province.<ref>{{Cite web|url=https://www.thenews.com.pk/print/44727-gb-legislative-assembly-elections-today|title=GB Legislative Assembly elections today|date=2015-06-07|website=www.thenews.com.pk|language=en|access-date=2019-07-05|archive-date=2019-07-05|archive-url=https://web.archive.org/web/20190705125744/https://www.thenews.com.pk/print/44727-gb-legislative-assembly-elections-today|url-status=live}}</ref><ref>{{Cite web|url=https://abbtakk.tv/en|title=Abbtakk.tv: Latest News Breaking Pakistan, World, Live Videos|website=Abb Takk News|language=en-US|access-date=2019-07-05|archive-date=2019-07-04|archive-url=https://web.archive.org/web/20190704170053/https://abbtakk.tv/en/|url-status=live}}</ref>
+
+==Results==
+The two tables below show the results of the elections. The first table shows the results for the elections across all 24 constituencies, and shows each political party's standing after independents joining different parties and the allotment of reserved seats. The second table shows the winner of each of the 24 constituencies, 6 reserved seats for women, and 3 reserved seats for technocrats.<ref name="2015Election">{{cite web |date=2015 |title=Elections 2015 RESULT OF ELECTION, 2015 |url=http://ecgb.gov.pk/election15.htm |url-status=live |archive-url=https://web.archive.org/web/20201107154028/http://ecgb.gov.pk/election15.htm |archive-date=7 November 2020 |access-date=18 November 2020 |website=ELECTION COMMISSION GB |publisher=ELECTION COMMISSION GILGIT BALTISTAN}}</ref><ref name=":0">{{Cite news |title=Members - Gilgit-Baltistan Assembly |url=https://gba.gov.pk/members/?tenure=2&member_name=&party_name=&constituency=&seat_type=&district= |archive-url=https://web.archive.org/web/20231127080231/https://gba.gov.pk/members/?tenure=2&member_name=&party_name=&constituency=&seat_type=&district= |archive-date=2023-11-27 |access-date=2026-06-22 |work=Gilgit-Baltistan Assembly |language=en-US}}</ref>
+{| class="wikitable"
+|+
+! colspan="10" |[[File:Gilgit_Baltistan_assembly.svg]]
+|-
+! colspan="2" rowspan="2" |Party
+! rowspan="2" |Votes
+! rowspan="2" |%
+! colspan="6" |Seats
+|-
+!General
+!Women
+!Technocrat
+!Independents joined
+!Total
+!+/-
+|-
+! style="background:{{party color|Pakistan Muslim League (N)}};" |
+|[[Pakistan Muslim League (N)]]
+|129,526
+|34.17
+|15
+|4
+|2
+|1<ref name="FidaKhan-join-PMLN">{{Cite news |last=Mir |first=Shabbir |date=2015-06-11 |title=Towards victory: Swelling ranks tilt odds in PML-N’s favour |url=https://tribune.com.pk/story/902034/towards-victory-swelling-ranks-tilt-odds-in-pml-ns-favour |access-date=2026-06-18 |work=[[The Express Tribune]]}}</ref>
+|22
+| +20
+|-
+! style="background:{{party color|Pakistan Peoples Party}};" |
+|[[Pakistan People's Party]]
+|69,216
+|18.26
+|1
+|0
+|0
+|0
+|1
+| -20
+|-
+! style="background:{{party color|Pakistan Tehreek-e-Insaf}};" |
+|[[Pakistan Tehreek-e-Insaf]]
+|42,101
+|11.11
+|1
+|0
+|0
+|0
+|1
+| +1
+|-
+! style="background:#2c89a0;" |
+|[[Majlis Wahdat-e-Muslimeen]]
+|39,800
+|10.50
+|2
+|1
+|0
+|0
+|3
+| +3
+|-
+! style="background:#550000;" |
+|[[Islami Tehreek Pakistan]]
+|18,491
+|4.88
+|2
+|1
+|1
+|0
+|4
+| +3
+|-
+! style="background:{{party color|Jamiat Ulema-e-Islam (F)}};" |
+|[[Jamiat Ulema-e-Islam (F)]]
+|11,148
+|2.94
+|1
+|0
+|0
+|0
+|1
+| -3
+|-
+! style="background:#800080;" |
+|[[Balawaristan National Front]]
+|5,259
+|1.39
+|0
+|0
+|0
+|1<ref name="2015Allegiance">{{cite web |date=2015–2020 |title=MEMBERS |url=https://gba.gov.pk/members/?tenure=2&member_name=&party_name=6&constituency=&seat_type=&district= |url-status=live |archive-url=https://web.archive.org/web/20201123184509/https://gba.gov.pk/members/?tenure=2&member_name=&party_name=6&constituency=&seat_type=&district= |archive-date=23 November 2020 |website=Members - Gilgit-Baltistan Assembly |publisher=Gilgit-Baltistan Assembly}}</ref>
+|1
+| -
+|-
+! style="background:{{party color|All Pakistan Muslim League}};" |
+|[[All Pakistan Muslim League]]
+|4,485
+|1.18
+|0
+|0
+|0
+|0
+|0
+| -
+|-
+! style="background:{{party color|Jamaat-e-Islami Pakistan}};" |
+|[[Jamaat-e-Islami Pakistan]]
+|3,237
+|0.85
+|0
+|0
+|0
+|0
+|0
+| -
+|-
+! style="background:{{party color|Muttahida Qaumi Movement}};" |
+|[[Muttahida Qaumi Movement – London|Muttahida Qaumi Movement]]
+|591
+|0.16
+|0
+|0
+|0
+|0
+|0
+| -1
+|-
+! style="background:{{party color|Other parties}};" |
+|Other parties
+|5,842
+|1.54
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+! style="background:{{party color|Independent politician}};" |
+|Independents
+|49,336
+|13.02
+|2
+|0
+|0
+| -2<ref name="FidaKhan-join-PMLN" /><ref name="2015Allegiance" />
+|0
+| -
+|-
+| colspan="2" |'''Total'''
+|'''379,032'''
+|'''100.00'''
+|'''24'''
+|'''6'''
+|'''3'''
+|'''0'''
+|'''33'''
+|'''-'''
+|-
+| colspan="2" |Registered voters/turnout
+|618,364
+|61.30
+| colspan="6" |
+|-
+| colspan="10" |Source: <ref name="ElectionResults" />
+|}
+
+=== By constituency ===
+{| class="wikitable sortable"
+! colspan="2" |Constituency
+! colspan="4" |Winner
+! colspan="4" |Runner-up
+! rowspan="2" |Margin
+! rowspan="2" |Registered
+Voters
+! rowspan="2" |Votes
+Cast
+! rowspan="2" |Voter
+Turnout
+|-
+!District
+!Name
+!Candidate
+!Party
+!Votes
+!{{abbr|%|Percentage of total vote}}
+!Candidate
+!Party
+!Votes
+!{{abbr|%|Percentage of total vote}}
+|-
+! rowspan="3" |'''[[Gilgit District|Gilgit]]'''
+![[GBA-1 Gilgit-I|GBA-1]]
+|[[Jafarullah Khan]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|7,171
+|36.38%
+|[[Amjad Hussain Azar]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|6,297
+|31.95%
+|874
+|30,397
+|19,710
+|64.84%
+|-
+![[GBA-2 Gilgit-II|GBA-2]]
+|[[Hafiz Hafeezur Rehman|Hafeezur Rehman]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|10,739
+|48.18%
+|[[Jamil Ahmad (Gilgit-Baltistan politician)|Jamil Ahmad]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|7,176
+|32.20%
+|3,563
+|34,225
+|22,288
+|65.12%
+|-
+![[GBA-3 Gilgit-III|GBA-3]]
+|Muhammad Iqbal
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|7,852
+|35.38%
+|Muhammad Shafi
+| style = "background:#880000;" |'''[[Islami Tehreek Pakistan|<span style="color:white">ITP</span>]]'''
+|4,555
+|20.52%
+|3,297
+|34,413
+|22,193
+|64.49%
+|-
+! rowspan="3" |[[Hunza–Nagar District|Hunza–Nagar]]
+![[GBA-4 Nagar-I|GBA-4]]
+|Muhammad Ali Haidar
+| style = "background:#880000;" |'''[[Islami Tehreek Pakistan|<span style="color:white">ITP</span>]]'''
+|5,039
+|36.90%
+|Javed Hussain
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|4,091
+|29.96%
+|948
+|18,818
+|13,657
+|72.57%
+|-
+![[GBA-5 Nagar-II|GBA-5]]
+|Rizwan Ali
+| style = "background:#2c89a0;" |'''[[Majlis Wahdat-e-Muslimeen|<span style="color:white">MWM</span>]]'''
+|2,171
+|28.43%
+|Prince Qasim Ali
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''
+|1,547
+|20.26%
+|624
+|11,992
+|7,635
+|63.67%
+|-
+![[GBA-6 Hunza|GBA-6]]
+|[[Mir Ghazanfar Ali Khan]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|8,242
+|41.18%
+|[[Baba Jan (politician)|Baba Jan]]
+| style = "background:{{party color|Awami Workers Party}};" |'''[[Awami Workers Party|<span style="color:white">AWP</span>]]'''
+|4,641
+|23.19%
+|3,601
+|36,417
+|20,013
+|54.96%
+|-
+! rowspan="6" |[[Skardu District|Skardu]]
+![[GBA-7 Skardu-I|GBA-7]]
+|Muhammad Akbar
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|3,331
+|29.09%
+|[[Raja Jalal Hussain Maqpoon]]
+| style = "background:{{party color|Pakistan Tehreek-e-Insaf}};" |'''[[Pakistan Tehreek-e-Insaf|<span style="color:white">PTI</span>]]'''
+|3,330
+|29.08%
+|1<ref>{{Cite web |date=2015-06-11 |title=Skardu: PML-N candidate wins ballot recount |url=https://www.thenews.com.pk/latest/5217-skardu-pml-n-candidate-wins-ballot-recount |access-date=2026-06-23 |website=The News International |language=en}}</ref>
+|16,484
+|11,452
+|69.47%
+|-
+![[GBA-8 Skardu-II|GBA-8]]
+|Kacho Imtiaz Haider
+| style = "background:#2c89a0;" |'''[[Majlis Wahdat-e-Muslimeen|<span style="color:white">MWM</span>]]'''
+|10,411
+|48.41%
+|Syed Muhammad Ali
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|4,841
+|22.51%
+|5,570
+|34,281
+|21,508
+|62.74%
+|-
+![[GBA-9 Skardu-III|GBA-9]]
+|[[Fida Muhammad Nashad]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|6,201
+|49.74%
+|[[Wazir Muhammad Saleem]]
+| style = "background:#2c89a0;" |'''[[Majlis Wahdat-e-Muslimeen|<span style="color:white">MWM</span>]]'''
+|5,730
+|45.96%
+|471
+|20,580
+|12,468
+|60.58%
+|-
+![[GBA-10 Skardu-IV|GBA-10]]
+|Muhammad Sikandar
+| style = "background:#880000;" |'''[[Islami Tehreek Pakistan|<span style="color:white">ITP</span>]]'''
+|4,949
+|32.44%
+|[[Raja Nasir Ali Khan Maqpoon]]
+| style = "background:#2c89a0;" |'''[[Majlis Wahdat-e-Muslimeen|<span style="color:white">MWM</span>]]'''
+|4,933
+|32.34%
+|16
+|21,806
+|15,254
+|69.95%
+|-
+![[GBA-11 Kharmang|GBA-11]]
+|[[Iqbal Hassan (Pakistani politician)|Iqbal Hassan]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|5,165
+|40.86%
+|[[Syed Amjad Ali Zaidi]]
+| style = "background:{{party color|Pakistan Tehreek-e-Insaf}};" |'''[[Pakistan Tehreek-e-Insaf|<span style="color:white">PTI</span>]]'''
+|4,985
+|39.44%
+|180
+|21,958
+|12,640
+|57.56%
+|-
+![[GBA-12 Shigar|GBA-12]]
+|[[Imran Nadeem]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|10,422
+|46.05%
+|[[Raja Azam Khan Amacha]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|9,930
+|43.88%
+|492
+|30,413
+|22,632
+|74.42%
+|-
+! rowspan="2" |[[Astore District|Astore]]
+![[GBA-13 Astore-I|GBA-13]]
+|[[Rana Farman Ali]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|5,942
+|36.95%
+|[[Khalid Khurshid]]
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''
+|4,019
+|24.99%
+|1,923
+|27,699
+|16,081
+|58.06%
+|-
+![[GBA-14 Astore-II|GBA-14]]
+|Barkat Jamil<ref>{{Cite news |last=shabbir.mir |date=2015-07-02 |title=Inspired by the leadership: G-B’s youngest lawmaker listens when constituents talk {{!}} The Express Tribune |url=https://tribune.com.pk/story/913751/inspired-by-the-leadership-g-bs-youngest-lawmaker-listens-when-constituents-talk |archive-url=https://web.archive.org/web/20250909172501/https://tribune.com.pk/story/913751/inspired-by-the-leadership-g-bs-youngest-lawmaker-listens-when-constituents-talk |archive-date=2025-09-09 |access-date=2026-06-23 |work=The Express Tribune |language=en-US}}</ref>
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|3,994
+|25.49%
+|Abdul Sami
+| style = "background:{{party color|Jamaat-e-Islami Pakistan}};" |'''[[Jmaat-e-Islami (Pakistan)|<span style="color:white">JI</span>]]'''
+|2,379
+|15.18%
+|1,615
+|24,452
+|15,667
+|64.07%
+|-
+! rowspan="4" |'''[[Diamer District|Diamer]]'''
+![[GBA-15 Diamer-I|GBA-15]]
+|[[Shah Baig]]
+| style = "background:{{party color|Jamiat Ulema-e-Islam (F)}};" |'''[[Jamiat Ulema-e-Islam (F)|<span style="color:white">JUI(F)</span>]]'''
+|3,713
+|22.87%
+|Fidaullah
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|3,557
+|21.91%
+|156
+|27,080
+|16,232
+|59.94%
+|-
+![[GBA-16 Diamer-II|GBA-16]]
+|Janbaz Khan
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|3,622
+|26.95%
+|Abdul Aziz
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''
+|3,162
+|23.53%
+|460
+|27,937
+|13,441
+|48.11%
+|-
+![[GBA-17 Diamer-III|GBA-17]]
+|[[Haider Khan (Pakistani politician)|Haider Khan]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|4,184
+|36.46%
+|[[Rehmat Khaliq]]
+| style = "background:{{party color|Jamiat Ulema-e-Islam (F)}};" |'''[[Jamiat Ulema-e-Islam (F)|<span style="color:white">JUI(F)</span>]]'''
+|3,689
+|32.15%
+|495
+|25,622
+|11,475
+|44.79%
+|-
+![[GBA-18 Diamer-IV|GBA-18]]
+|Muhammad Wakeel
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|3,761
+|52.04%
+|[[Gulbar Khan]]
+| style = "background:{{party color|Jamiat Ulema-e-Islam (F)}};" |'''[[Jamiat Ulema-e-Islam (F)|<span style="color:white">JUI(F)</span>]]'''
+|2,438
+|33.73%
+|1,323
+|15,700
+|7,227
+|46.03%
+|-
+! rowspan="3" |[[Ghizer District|Ghizer]]
+![[GBA-19 Ghizer-I|GBA-19]]
+|[[Nawaz Khan Naji]]
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''
+|5,259
+|26.99%
+|Shakeel Ahmed
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|5,158
+|26.48%
+|101
+|31,256
+|19,482
+|62.33%
+|-
+![[GBA-20 Ghizer-II|GBA-20]]
+|Fida Khan
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''
+|4,991
+|22.87%
+|Sultan Madad
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|3,362
+|15.41%
+|1,629
+|34,400
+|21,820
+|63.43%
+|-
+![[GBA-21 Ghizer-III|GBA-21]]
+|Raja Jehanzaib
+| style = "background:{{party color|Pakistan Tehreek-e-Insaf}};" |'''[[Pakistan Tehreek-e-Insaf|<span style="color:white">PTI</span>]]'''
+|7,252
+|39.17%
+|[[Ghulam Muhammad (Gilgit-Baltistan politician)|Ghulam Muhammad]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|5,602
+|30.26%
+|1,650
+|27,577
+|18,513
+|67.13%
+|-
+! rowspan="3" |[[Ghanche District|Ghanche]]
+![[GBA-22 Ghanche-I|GBA-22]]
+|[[Muhammad Ibrahim Sanai]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|11,382
+|85.95%
+|Amina Bibi Ansari
+| style = "background:{{party color|Pakistan Tehreek-e-Insaf}};" |'''[[Pakistan Tehreek-e-Insaf|<span style="color:white">PTI</span>]]'''
+|1,860
+|14.05%
+|9,522
+|34,721
+|13,242
+|38.14%
+|-
+![[GBA-23 Ghanche-II|GBA-23]]
+|Ghulam Hussain
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|6,657
+|51.07%
+|Amina Bibi Ansari
+| style = "background:{{party color|Pakistan Tehreek-e-Insaf}};" |'''[[Pakistan Tehreek-e-Insaf|<span style="color:white">PTI</span>]]'''
+|5,710
+|43.81%
+|947
+|23,286
+|13,035
+|55.98%
+|-
+![[GBA-24 Ghanche-III|GBA-24]]
+|[[Mohammad Shafiq (politician)|Mohammad Shafiq]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|5,226
+|45.98%
+|[[Muhammad Ismail (Pakistani politician)|Muhammad Ismail]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|5,193
+|45.68%
+|33
+|16,850
+|11,367
+|67.46%
+|-
+! colspan="2" rowspan="6" |Reserved seats
+for women
+|[[Sobia Jabeen]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+| colspan="10" rowspan="9" |
+|-
+|Nasreen Bano
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|-
+|Rani Attiqa Ghazanfar
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|-
+|Shireen Akhtar
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|-
+|Rehana Ibadi
+| style = "background:#880000;" |'''[[Islami Tehreek Pakistan|<span style="color:white">ITP</span>]]'''
+|-
+|Bibi Saleema
+| style = "background:#2c89a0;" |'''[[Majlis Wahdat-e-Muslimeen|<span style="color:white">MWM</span>]]'''
+|-
+! colspan="2" rowspan="3" |Reserved seats
+for technocrats
+|Aurangzeb Khan
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|-
+|Muhammad Amin
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|-
+|Muhammad Shafi
+| style = "background:#880000;" |'''[[Islami Tehreek Pakistan|<span style="color:white">ITP</span>]]'''
+|-
+| colspan="14" |Sources: <ref name="ElectionResults" /><ref name=":0" />
+|}
+
+== Aftermath ==
+The newly elected assembly members took oath on 24 June 2015.<ref>{{Cite web|url=https://tribune.com.pk/story/909186/maiden-session-33-members-of-g-b-assembly-take-oath/|title=Maiden session: 33 members of G-B Assembly take oath|last=Tribune.com.pk|date=2015-06-25|website=The Express Tribune|language=en|access-date=2019-07-21|archive-date=2019-08-07|archive-url=https://web.archive.org/web/20190807184209/https://tribune.com.pk/story/909186/maiden-session-33-members-of-g-b-assembly-take-oath/|url-status=live}}</ref> On 25 June, [[Fida Muhammad Nashad]] and [[Jafarullah Khan]], both of PML(N), were elected unopposed as Speaker and Deputy Speaker, respectively.<ref>{{Cite news |last=shabbir.mir |date=2015-06-25 |title=Ushering in the new: G-B Assembly speaker, deputy speaker announced unopposed {{!}} The Express Tribune |url=https://tribune.com.pk/story/909855/ushering-in-the-new-g-b-assembly-speaker-deputy-speaker-announced-unopposed |archive-url=https://web.archive.org/web/20251013151027/https://tribune.com.pk/story/909855/ushering-in-the-new-g-b-assembly-speaker-deputy-speaker-announced-unopposed |archive-date=2025-10-13 |access-date=2026-07-12 |work=The Express Tribune |language=en-US}}</ref> Moreover, on 26 June 2015, [[Hafiz Hafeezur Rehman]], also of PML(N), was elected as the 2nd [[Chief Minister of Gilgit-Baltistan|Chief Minister]] of [[Gilgit-Baltistan|Gilgit Baltistan]] unopposed.<ref>{{Cite news |last=Mir |first=Shabbir |date=2015-06-26 |title=Sworn-in: New G-B chief minister vows to end corruption {{!}} The Express Tribune |url=https://tribune.com.pk/story/910511/sworn-in-new-g-b-chief-minister-vows-to-end-corruption |archive-url=https://web.archive.org/web/20250719085603/https://tribune.com.pk/story/910511/sworn-in-new-g-b-chief-minister-vows-to-end-corruption |archive-date=2025-07-19 |access-date=2026-06-23 |work=The Express Tribune |language=en-US}}</ref> He took oath on the same day.<ref>{{Cite web|url=https://www.dawn.com/news/1190781|title=Hafeezur Rehman sworn in as new GB chief minister|last=|first=|date=2015-06-27|website=[[DAWN.COM]]|language=en|access-date=2019-07-21|archive-date=2019-07-21|archive-url=https://web.archive.org/web/20190721123727/https://www.dawn.com/news/1190781|url-status=live}}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+*[https://electionpakistan.com/2015-gilgit-baltistan-legislative-assembly-elections/ Election Pakistan], retrieved 19 October 2018
+
+{{Gilgit-Baltistan elections}}
+
+[[Category:Elections in Gilgit-Baltistan]]
+[[Category:2015 elections in Pakistan]]

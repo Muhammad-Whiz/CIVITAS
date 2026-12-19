@@ -1,0 +1,2986 @@
+{{Short description|Pakistani provincial election}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox election
+| country = Khyber Pakhtunkhwa
+| type = parliamentary
+| ongoing = no
+| previous_election = [[2018 Khyber Pakhtunkhwa provincial election]]
+| previous_year = [[2018 Khyber Pakhtunkhwa provincial election|2018]]<br />{{nowrap|[[2019 Khyber Pakhtunkhwa provincial election|2019 (FATA)]] ←}}
+| election_date = 8 February 2024
+| next_election = 
+| next_year = ''Next''
+| seats_for_election = 115 out of 145 seats in the [[Provincial Assembly of Khyber Pakhtunkhwa|Khyber Pakhtunkhwa Assembly]]{{efn|name=seats|26 seats are reserved for women and 8 are reserved for non-Muslims filled through Proportional representation}}
+| majority_seats = 73
+| turnout = 39.5% ({{decrease}}6.02%)<ref>{{Cite web|url=https://fafen.org/wp-content/uploads/2024/02/FAFEN_GE-2024_Turnout_Analysis_Final.pdf|title=Fafen Analysis Of Voter Turnout|website=fafen.org}}</ref>
+| previous_mps = List of members of the Provincial Assembly of Khyber Pakhtunkhwa (2018–23)
+| next_mps = 
+| elected_mps = List of members of the 12th Provincial Assembly of Khyber Pakhtunkhwa
+| image_size = 100x100px
+| image1 = [[File:Ali Amin Gandapur, 22 April 2024, Chief Minister KP Ali Amin Gandapur Press Conference in Peshawar.png|100x100px]]
+| leader1 = '''[[Ali Amin Gandapur]]'''
+| party1 = [[Pakistan Tehreek-e-Insaf|PTI]] (designated as [[Independent politician|IND]])
+| leader_since1 = 3 June 2023
+| leaders_seat1 = [[PK-113 Dera Ismail Khan-III|Dera Ismail Khan-III]]
+| seats1 = '''93'''
+| seat_change1 = {{decrease }} 2
+| seats_needed1 = 
+| popular_vote1 = '''3,160,946'''
+| percentage1 = '''38.44%'''
+| swing1 = {{increase}} 6.12[[percentage point|pp]]
+| image2 = [[File:Flag of the Jamiat Ulema-e Islam.svg|100x100px]]
+| leader2 = [[Akram Khan Durrani]]
+| party2 = Jamiat Ulema-e-Islam (F)
+| leader_since2 = 2 October 2018
+| leaders_seat2 = [[PK-102 Bannu-IV|Bannu-IV]]
+| seats2 = 19
+| seat_change2 = {{increase}} 6
+| last_election2 = ''Did not contest''{{efn|name=JUIF|JUI (F) did not contest the 2018 elections, as they were part of an electoral alliance called [[Muttahida Majlis-e-Amal]], which had won 13 seats and 18.01% of the vote}}
+| seats_needed2 = 
+| popular_vote2 = 1,269,230
+| percentage2 = 15.44%
+| swing2 = {{decrease}} 2.57[[percentage point|pp]]
+| image3 = Amir Muqam (cropped).jpg
+| leader3 = [[Amir Muqam]]
+| leader_since3 = 18 April 2017
+| party3 = Pakistan Muslim League (N)
+| color3 = 
+| leaders_seat3 = [[PK-5 Swat-III|Swat-III]] (''lost'')
+| seats3 = 19
+| seat_change3 = {{increase}} 12
+| last_election3 = 6 seats, 10.47%
+| seats_needed3 = 
+| popular_vote3 = 625,515
+| percentage3 = 7.61%
+| swing3 = {{decrease}} 2.86[[percentage point|pp]]
+| map_image = 2024 Khyber Pakthunkhwa provincial election result.svg
+| map_size = 
+| map_alt = 
+| map = 
+| map_caption = Map of Khyber Pakhtunkhwa showing Provincial Assembly constituencies and winning parties.
+| title = [[Chief Minister of Khyber Pakhtunkhwa|Chief Minister]]
+| before_election = [[Mahmood Khan]]
+| before_party = Pakistan Tehreek-e-Insaf
+| after_election = [[Ali Amin Gandapur]]
+| after_party = [[Pakistan Tehreek-e-Insaf|PTI]]-[[Independent politician|Ind.]]
+| seats_before1 = 95
+| seats_before2 = 13
+| seats_before3 = 7
+| registered = 21,928,119
+| last_election1 = 85 seats, 32.32%
+}}
+'''Provincial elections''' were held in the [[Administrative units of Pakistan|Pakistani province]] of [[Khyber Pakhtunkhwa]] on 8 February 2024 to elect members of the 12th [[Provincial Assembly of Khyber Pakhtunkhwa]]. On 5 August 2023, the results of the [[2023 Pakistani census|2023 digital census]] were approved by the [[Council of Common Interests]] headed by [[Prime Minister of Pakistan|Prime Minister]] [[Shehbaz Sharif]]. Therefore, elections have been delayed for several months, as new delimitations will be published on 14 December 2023, as announced by the [[Election Commission of Pakistan]] (ECP).<ref>{{Cite web |title=Pakistan's general election may be delayed by new census |url=https://www.aljazeera.com/news/2023/8/5/pakistans-general-election-may-be-delayed-by-new-census |access-date=2023-08-06 |website=www.aljazeera.com |language=en}}</ref><ref>{{Cite web |last=Sadozai |first=Irfan |date=2023-08-17 |title=Election delay all but certain as ECP decides to go for fresh delimitation |url=https://www.dawn.com/news/1770628 |access-date=2023-08-17 |website=DAWN.COM |language=en}}</ref> On 2 November 2023, the ECP announced, in agreement with the [[President of Pakistan]], [[Arif Alvi]], that the elections would be held on 8 February 2024.<ref>{{Cite web |last1=Sadozai |first1=Irfan |last2=Guramani |first2=Nadir |last3=Bhatti |first3=Haseeb |last4=Momand |first4=Abdullah |date=2023-11-02 |title=President, ECP agree on holding elections on Feb 8 |url=https://www.dawn.com/news/1785760 |access-date=2023-11-02 |website=DAWN.COM |language=en}}</ref> This election was held concurrently with [[2024 Pakistani general election|nationwide general elections]] and [[2024 Pakistani provincial elections|other provincial elections]].
+
+== Background ==
+In the [[2018 Khyber Pakhtunkhwa provincial election|2018 election]], the [[Pakistan Tehreek-e-Insaf]] (PTI) won a landslide victory in the province by securing a two-thirds majority in the [[Provincial Assembly of Khyber Pakhtunkhwa|Khyber Pakhtunkhwa Assembly]]. The PTI became the only party in the province's history to return to government with more seats after completing a 5-year term.<ref>{{Cite web |date=2018-07-28 |title=PTI votes surged by 120% in general elections 2018 |url=http://tribune.com.pk/story/1768649/pti-votes-surged-120-general-elections-2018 |access-date=2022-09-26 |website=The Express Tribune |language=en}}</ref><ref>{{Cite web |date=2018-07-26 |title=PTI remains on top with 65 PA seats in KP |url=https://nation.com.pk/26-Jul-2018/pti-remains-on-top-with-65-pa-seats-in-kp |access-date=2022-09-26 |website=The Nation |language=en}}</ref>
+
+Before the 2018 elections, [[Jamiat Ulema-e-Islam (F)]] (JUI-F) and [[Jamaat-e-Islami Pakistan|Jamaat-e-Islami]] (JI) restored their electoral alliance, the [[Muttahida Majlis-e-Amal]], to counter the PTI's support but failed to make gains and in fact lost even more seats.<ref>{{Cite web |date=2018-08-12 |title=Changing trends in religious vote |url=https://nation.com.pk/13-Aug-2018/changing-trends-in-religious-vote |access-date=2022-09-26 |website=The Nation |language=en}}</ref><ref>{{Cite web |title=Religious parties announce restoration of Muttahida Majlis-e-Amal |url=https://www.geo.tv/latest/166882-muttahida-majlis-e-amal-restored |access-date=2022-09-26 |website=www.geo.tv |date=9 November 2017 |language=en}}</ref>
+
+The Pashtun nationalist and leftist [[Awami National Party]] (ANP) also failed to counter the PTI, but slightly increased their share of seats.
+
+The conservative [[Pakistan Muslim League (N)|Pakistan Muslim league (N)]] (PML-N) once the most popular party in the [[Hazara Division]], also faced defeat and was nearly wiped out from the region.
+
+Due to circumstances arising after the successful [[No-confidence motion against Imran Khan|motion of no confidence against Prime Minister Imran Khan]], a motion of no confidence was also filed to remove [[Chief Minister of Khyber Pakhtunkhwa|Chief Minister]] [[Mahmood Khan]] from office. The motion was rejected on 11 April 2022, as 88 votes were cast against the motion to just 2 in favor.<ref>{{Cite web |date=2022-04-11 |title=K-P Assembly reposes trust in CM Mahmood |url=http://tribune.com.pk/story/2352018/k-p-assembly-reposes-trust-in-cm-mahmood |access-date=2022-09-26 |website=The Express Tribune |language=en}}</ref>
+
+On 26 June 2022, the PTI flipped the [[PK-8 Swat-VI|PK-7 Swat-VI]] constituency in a by-election, winning by a margin of 4,341 votes and defeated the ANP, which enjoyed the support of the [[Pakistan Democratic Movement]] (PDM), particularly the JUI(F) and PML(N).<ref>{{Cite web |date=2022-06-26 |title=PTI defeats joint opp in PK-7 Swat by-poll |url=http://tribune.com.pk/story/2363448/pti-defeats-joint-opp-in-pk-7-swat-by-poll |access-date=2022-09-26 |website=The Express Tribune |language=en}}</ref>
+
+On 17 January 2023, Chief Minister Khan sent a letter to [[Governor of Khyber Pakhtunkhwa|Governor]] [[Haji Ghulam Ali]], advising him to dissolve the Provincial Assembly. Ali accepted the advice the next day. Elections must be conducted within 90 days of the dissolution, meaning by or before 18 April 2023.<ref>{{Cite news |last=Hayat |first=Arif |date=17 January 2023 |title=CM Mahmood sends summary for dissolution of KP Assembly to governor |work=[[DAWN News]] |url=https://www.dawn.com/news/1732148/cm-mahmood-sends-summary-for-dissolution-of-kp-assembly-to-governor |access-date=17 January 2023}}</ref><ref>{{Cite news |last=Hayat |first=Arif |date=18 January 2023 |title=KP Assembly dissolved as governor approves CM Mahmood's summary |work=[[DAWN News]] |url=https://www.dawn.com/news/1732291/kp-assembly-dissolved-as-governor-approves-cm-mahmoods-summary |access-date=18 January 2023}}</ref>
+
+After two days of talks, on 20 January 2023, the [[Government of Khyber Pakhtunkhwa|government]] and opposition agreed on appointing [[Muhammad Azam Khan (civil servant)|Muhammad Azam Khan]], a former bureaucrat, as the [[Caretaker government|caretaker]] Chief Minister.<ref>{{Cite news |last=Hayat |first=Arif |date=20 January 2023 |title=KP govt, opposition pick Azam Khan as caretaker CM |work=[[DAWN News]] |url=https://www.dawn.com/news/1732689/kp-govt-opposition-pick-azam-khan-as-caretaker-cm |access-date=20 January 2023}}</ref>
+
+After a month of delay from Governor Ali and the [[Election Commission of Pakistan]] (ECP), [[President of Pakistan|President]] [[Arif Alvi]] decided to unilaterally appoint 9 April 2023 as the date for the provincial election.<ref>{{Cite news |last=Siddiqui |first=Naveed |date=20 February 2023 |title=President Alvi unilaterally announces April 9 as Punjab, KP election date |work=[[DAWN News]] |url=https://www.dawn.com/news/1738185/president-alvi-unilaterally-announces-april-9-as-punjab-kp-election-date |access-date=20 February 2023}}</ref>
+
+On 1 March 2023, in a 3-2 split verdict, the [[Supreme Court of Pakistan|Supreme Court]] ruled that since Governor Ali had dissolved the Assembly, he was "in breach of his constitutional duty" by not appointing an election date and should immediately do so, after consultation with the ECP. As a consequence, the date appointed by President Alvi was set aside.<ref>{{Cite news |last1=Bhatti |first1=Haseeb |last2=Iqbal |first2=Nasir |date=1 March 2023 |title=Elections in Punjab, KP to be held in 90 days, rules SC in 3-2 verdict |work=[[DAWN News]] |url=https://www.dawn.com/news/1739739/elections-in-punjab-kp-to-be-held-in-90-days-rules-sc-in-3-2-verdict}}</ref>
+
+On 15 March 2023, Governor Ali suggested the date for the provincial election to be 28 May 2023. However, on 24 March, in a letter to the ECP, he sought a postponement of the elections to 8 October. Consequently, on 29 March, the ECP announced that they would hold the provincial elections on 8 October.<ref>{{Cite news |last=Khan |first=Iftikhar |date=15 March 2023 |title=Governor fixes May 28 for KP assembly polls |work=[[DAWN News]] |url=https://www.dawn.com/news/1742266/governor-fixes-may-28-for-kp-assembly-polls |access-date=15 March 2023}}</ref><ref>{{Cite news |last=Farooq |first=Umer |date=25 March 2023 |title=KP governor follows ECP's lead on poll date |work=[[DAWN News]] |url=https://www.dawn.com/news/1744059 |access-date=25 March 2023}}</ref><ref>{{Cite web |last=Sadozai |first=Irfan |date=2023-03-29 |title=After Punjab, ECP sets KP election date for October 8 |url=https://www.dawn.com/news/1744838 |access-date=2023-03-29 |website=DAWN.COM |language=en}}</ref>
+
+On 25 March 2023, [[Mushtaq Ahmed Ghani]], the Speaker of the Provincial Assembly of Khyber Pakhtunkhwa, filed a constitutional petition and a contempt of court petition in the Supreme Court on behalf of the PTI, over the violation of the Supreme Court's March 1 verdict. However, no verdict had been issued.<ref>{{Cite web |last=Habib |first=Rashid |date=2023-03-25 |title=PTI challenges postponement of Punjab, KP elections in SC |url=https://arynews.tv/pti-challenges-postponement-punjab-kp-elections-in-sc/ |access-date=2023-03-25 |website=ARY NEWS |language=en-US}}</ref>
+
+After the [[2023 Pakistani protests]], [[Pervez Khattak]], the Chief Minister of the province from 2013 to 2018, was accused of inciting other PTI members to leave the party. Due to this, his basic party membership was terminated on 12 July 2023. Five days later, on 17 July, Khattak announced the formation of his new party, [[Pakistan Tehreek-e-Insaf Parliamentarians]] (PTI-P) and many politicians across the province, mainly from the PTI, joined the new party. The most notable of these politicians was Chief Minister [[Mahmood Khan]].<ref>{{Cite web |last= |first= |date=2023-07-12 |title=PTI strips basic party membership of Parvez Khattak |url=https://www.samaaenglish.tv/news/40042055 |access-date=2023-07-12 |website=Samaa |language=en |archive-url=https://web.archive.org/web/20230712162807/https://www.samaaenglish.tv/news/40042055 |archive-date=12 July 2023 |url-status=dead}}</ref><ref>{{Cite web |last=Hakeem |first=Abdul |date=2023-07-17 |title=Khattak launches breakaway faction PTI-Parliamentarians |url=https://www.dawn.com/news/1765262 |access-date=2023-07-17 |website=DAWN.COM |language=en}}</ref>
+
+In July, 52 former MPAs of the PTI signed a letter to the ECP seeking a "level-playing field" and alleging that the caretaker cabinet "consists almost exclusively of nominees from parties of [[Pakistan Democratic Movement]] and their allies like PPP and ANP". A month later, the ECP asked caretaker Chief Minister [[Muhammad Azam Khan (civil servant)|Muhammad Azam Khan]] to sack ministers who were openly involved in politics. As a result, on 10 August 2023, twenty-five members of the caretaker cabinet had tendered their resignations to the Chief Minister. One day later, the Governor accepted all of their resignations.<ref>{{Cite web |last=Hayat |first=Arif |date=2023-08-10 |title=19 members of KP caretaker cabinet resign on ECP's directions: interim minister |url=https://www.dawn.com/news/1769437 |access-date=2023-08-10 |website=DAWN.COM |language=en}}</ref>
+
+=== Ban on PTI from contesting as a party ===
+On 22 December 2023, the [[Election Commission of Pakistan]] (ECP) decided against letting the PTI retain its electoral symbol, arguing that the party had failed to hold intra-party elections. On 22 December, the PTI approached the [[Peshawar High Court]] (PHC) against the ECP's order and hence, a single-member bench suspended the ECP's order until 9 January 2024. On 30 December 2023, the ECP filed a review application within the PHC, and days later, a two-member bench withdrew the suspension order as it heard the case. However, on 10 January 2024, the two-member bench had declared the ECP's order to be "illegal, without any lawful authority, and of no legal effect. On 11 January, the ECP challenged this ruling in the [[Supreme Court of Pakistan|Supreme Court]], and on 13 January, a three-member bench ruled in favor of the ECP and stripped the PTI of its electoral symbol. As a consequence of this ruling, the PTI could not allot party tickets to any of its candidates. Therefore, all candidates of the party will be listed as [[Independent politician|independent candidates]] and each will have a different electoral symbol.<ref>{{Cite web |last=Bhatti |first=Haseeb |date=2024-01-13 |title=PTI bat-tered, loses iconic electoral symbol as SC restores ECP order |url=https://www.dawn.com/news/1805488 |access-date=2024-01-13 |website=DAWN.COM |language=en}}</ref>
+
+==Schedule==
+The schedule of the election was announced by the [[Election Commission of Pakistan]] (ECP) on 15 December 2023.<ref>{{Cite web |last=Sadozai |first=Irfan |date=2023-12-15 |title=ECP issues election schedule for Feb 8 general polls |url=https://www.dawn.com/news/1798171 |access-date=2023-12-15 |website=DAWN.COM |language=en}}</ref> The by-elections for PK-22 and PK-91 constituencies, which were postponed due to an ISIS-K assassination and an unexpected heart failure, respectively, were announced by the ECP on 14 March and took place on 21 April 2024.<ref>{{Cite news |date=14 March 2024 |title=Pakistan announces by-elections for vacant seats in National and provincial assemblies on April 21 |url=https://timesofindia.indiatimes.com/world/pakistan/pakistan-announces-by-elections-for-vacant-seats-in-national-and-provincial-assemblies-on-april-21/articleshow/108495111.cms |work=[[Times of India]]}}</ref>
+
+{|class="wikitable"
+!Sr no
+!Poll Event
+!Schedule
+|-
+|1
+|Public Notice Issued by the Returning Officers
+|19 December 2023
+|-
+|2
+|Dates of filing Nomination papers with the Returning Officers by the candidates
+|20 December 2023 to 24 December 2023
+|-
+|3
+|Publication of names of the nominated candidates.
+|24 December 2023
+|-
+|4
+|Last date of scrutiny of nomination papers by the Returning Officer
+|25 December 2023 to 30 December 2023
+|-
+|5
+|Last date of filing appeals against decisions of the Returning Officer rejecting/accepting nomination papers.
+|3 January 2024
+|-
+|6
+|Last date for deciding of appeals by the Appellate Tribunal
+|10 January 2024
+|-
+|7
+|Publication of revised list of candidates
+|11 January 2024
+|-
+|8
+|Last date of withdrawal of candidate and publication of revised list of candidates
+|12 January 2024
+|-
+|9
+|Allotment of election symbol to contesting candidates
+|13 January 2024
+|-
+|10
+|Polling and preliminary vote counts
+|8 February 2024
+|-
+|11
+|Postponed elections in PK-22 and PK-91 constituencies
+|21 April 2024
+|-
+|'''12'''
+|'''Publication of final vote counts'''
+|'''''Unknown'''''
+|}
+
+== Electoral system ==
+The 145 seats of the [[Provincial Assembly of Khyber Pakhtunkhwa|Khyber Pakhtunkhwa Assembly]] consist of 115 general seats, whose members are elected by the [[First-past-the-post voting|first-past-the-post]] voting system through single-member constituencies. 26 seats are reserved for women and 8 seats are reserved for non-Muslims. The members on these seats are elected through proportional representation based on the total number of general seats secured by each political party.
+
+== Opinion polls ==
+{| class="wikitable sortable" style="text-align:center;font-size:90%;line-height:14px"
+|- style="height:40px;"
+! style="width:105px;" rowspan="2"|Polling firm
+! style="width:105px;" rowspan="2"|Last date<br />of polling
+! rowspan="2" |Link
+! class="unsortable" style="width:40px;"|[[Pakistan Tehreek-e-Insaf|PTI]]
+![[Jamiat Ulema-e-Islam (F)|JUIF]]
+! class="unsortable" style="width:40px;" |[[Awami National Party|ANP]]
+! class="unsortable" style="width:40px;" |[[Pakistan Muslim League (N)|PML(N)]]
+! class="unsortable" style="width:40px;" |[[Pakistan Peoples Party|PPP]]
+![[Jamaat-e-Islami (Pakistan)|JI]]
+! class="unsortable" style="width:40px;" |[[Muttahida Majlis-e-Amal|MMA]]
+! class="unsortable" style="width:40px;"|[[Independent politician|{{abbr|Ind.|Independent}}]]
+! class="unsortable" style="width:40px;" |[[List of political parties in Pakistan|{{abbr|Other|Other Political Parties}}]]
+! rowspan="2" |Lead
+! rowspan="2" |Sample<br />size
+! rowspan="2" |Undecideds &<br />Non-voters{{efn|name=IndsNon|This is a column that lists the percentage of undecided voters and non-voters in certain polls that publish this data. As some polls do not publish any data whatsoever on undecided voters and non-voters, the columns with survey participants that had a preference when polled are all that is needed to reach 100%. In surveys that do include data on non-voters and undecided voters, a scaling factor is applied to the margin of error and the rest of the data (for example, if the number of undecideds and non-voters equals 20%, each party would have their vote share scaled up by a factor of 100/80 (the formula is 100/(100-UndecidedPercentage)). This is done to keep consistency between the different polls and the different types data they provide.}}
+|-
+! style="background:{{party color|Pakistan Tehreek-e-Insaf}};" data-sort-type="number"|
+!  style="background:{{party color|Jamiat Ulema-e-Islam}};" data-sort-type="number"|
+! style="background:{{party color|Awami National Party}};" data-sort-type="number" |
+! style="background:{{party color|Pakistan Muslim League (N)}};" data-sort-type="number" |
+! style="background:{{party color|Pakistan Peoples Party}};" data-sort-type="number" |
+! style="background:{{party color|Jamaat-e-Islami}};" data-sort-type="number" |
+! style="background:{{party color|Muttahida Majlis-e-Amal}};" data-sort-type="number" |
+! style="background:{{party color|Independent}};" data-sort-type="number"|
+! style="background:#888888;" data-sort-type="number" |
+|-
+|[[Gallup Pakistan]]
+|30 June 2023
+|[https://gallup.com.pk/wp/wp-content/uploads/2023/09/Public-Pulse-Report-June-2023-3.pdf PDF]
+| style="background:rgb(248, 193, 190)" |'''69%'''
+| 1%
+|1%
+|12%
+|2%
+| 0%
+| --
+| colspan="2" | 15%
+| style="background:{{party color|Pakistan Tehreek-e-Insaf}}" |<span style="color:#FFFFFF">57%</span>
+|3,500
+|N/A{{efn|name=IndsNonNoData|This poll or crosstabulation did not include any data about undecided voters or non-voters and cut them out completely from the published results.}}
+|-
+|[[Provincial Assembly of Khyber Pakhtunkhwa|PA]]
+|18 January 2023
+| colspan="13" |'''The [[Provincial Assembly of Khyber Pakhtunkhwa|Provincial Assembly]] is dissolved and a provincial [[2023 Khyber Pakhtunkhwa provincial election|snap election]] is called.'''
+|-
+| rowspan="1" | [[National Assembly of Pakistan|NA]]
+| data-sort-value="2022-04-11" |11-12 April 2022|| colspan="13" | '''[[Imran Khan]] is removed from office in a [[No-confidence motion against Imran Khan|no-confidence motion]]'''
+|-
+|IPOR ([[International Republican Institute|IRI]])
+|{{dts|21 March 2022}}
+|[https://ipor.com.pk/uploads/6241be438e13a.pdf PDF]
+| style="background:rgb(248, 193, 190)" |'''38%'''
+| 23%
+|8%
+|13%
+|8%
+| 3%
+| rowspan="4" | --
+| colspan="2" |7%
+| style="background:{{party color|Pakistan Tehreek-e-Insaf}}" |<span style="color:#FFFFFF">15%</span>
+|~600
+|N/A{{efn|name=IndsNonNoData|This poll or crosstabulation did not include any data about undecided voters or non-voters and cut them out completely from the published results.}}
+|-
+|[[Gallup Pakistan]]
+|{{dts|31 January 2022}}
+|[https://web.archive.org/web/20220327022056/https://gallup.com.pk/wp/wp-content/uploads/2022/02/Public-Pulse-2022_Performance-Ratings-Of-Government.pdf PDF]
+| style="background:rgb(248, 193, 190)" |'''32%'''
+|9%
+|4%
+|15%
+|6%
+|2%
+|1%
+|3%
+| style="background:{{party color|Pakistan Tehreek-e-Insaf}}" |<span style="color:#FFFFFF">17%</span>
+|~970
+|28%
+|-
+|IPOR ([[International Republican Institute|IRI]])
+|{{dts|9 January 2022}}
+|[https://web.archive.org/web/20220403215238/https://ipor.com.pk/uploads/620569c4e015e.pdf PDF]
+| style="background:rgb(248, 193, 190)" |'''44%'''
+|17%
+|11%
+|11%
+|7%
+|3%
+| colspan="2" |7%
+| style="background:{{party color|Pakistan Tehreek-e-Insaf}}" |<span style="color:#FFFFFF">27%</span>
+|641
+|N/A{{efn|name=IndsNonNoData}}
+|-
+|IPOR ([[International Republican Institute|IRI]])
+|{{dts|11 November 2020}}
+|[https://web.archive.org/web/20201121190902/http://ipor.com.pk/wp-content/uploads/2020/11/A-Nation-wide-Opinion-Survey-PTI-vs-PDM-.pdf PDF]
+| style="background:rgb(248, 193, 190)" |'''34%'''
+|8%
+|3%
+|12%
+|4%
+|3%
+| colspan="2" |36%
+| style="background:{{party color|Pakistan Tehreek-e-Insaf}}" |<span style="color:#FFFFFF">22%</span>
+|331
+|N/A{{efn|name=IndsNonNoData}}
+|-
+![[2018 Khyber Pakhtunkhwa provincial election|2018 Elections]]
+!{{dts|25 July 2018}}
+![https://web.archive.org/web/20220129041608/https://www.ecp.gov.pk/frmVotebank.aspx ECP]
+! style="background:rgb(248, 193, 190)" |'''32.3%'''
+!New
+!12.2%
+!10.5%
+!9.7%
+!New
+!17.1%
+!14.9%
+!3.3%
+! style="background:{{party color|Pakistan Tehreek-e-Insaf}}" |<span style="color:#FFFFFF">20.4%</span>
+!6,255,014
+!N/A
+|}
+
+== Results ==
+=== Result by party ===
+{| style="width:80%; text-align:center;"
+|- style="color:white;"
+| style="background:{{party color|Pakistan Tehreek-e-Insaf}}; width:73.04%;" | '''58'''
+| style="background:{{party color|Jamiat Ulema-e-Islam (F)}}; width:6.09%;" | '''9'''
+| style="background:{{party color|Pakistan Muslim League (N)}}; width:4.35%;" | '''9'''
+| style="background:{{party color|Pakistan Peoples Party}}; width:3.48%;" | '''5'''
+| style="background:#e57373; width:1.74%;" | '''2'''
+| style="background:#8b0000; width:0.87%;" | '''2'''
+| style="background:#a6caf0; width:6.96%;" | '''31'''
+|-
+| {{color|{{party color|Pakistan Tehreek-e-Insaf}}|'''PTI'''}}
+| {{color|{{party color|Jamiat Ulema-e-Islam (F)}}|'''JUI (F)'''}}
+| {{color|{{party color|Pakistan Muslim League (N)}}|'''PML(N)'''}}
+| {{color|{{party color|Pakistan Peoples Party}}|'''PPP'''}}
+| {{color|#e57373|'''PTI(P)'''}}
+| {{color|#8b0000|'''ANP'''}}
+| '''IND'''
+|}
+
+{{Pie chart|caption='''Vote Share of different parties in the election.'''
+|value1=38.44
+|label1=[[Pakistan Tehreek-e-Insaf|PTI]]
+|color1={{party color|Pakistan Tehreek-e-Insaf}}
+|value2=15.44
+|label2=[[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+|color2={{party color|Jamiat Ulema-e-Islam (F)}}
+|value3=8.46
+|label3=[[Awami National Party|ANP]]
+|color3=#8b0000
+|value4=5.31
+|label4=[[Jamaat-e-Islami Pakistan|JI]]
+|color4={{party color|Jamaat-e-Islami Pakistan}}
+|value5=7.61
+|label5=[[Pakistan Muslim League (N)|PML(N)]]
+|color5={{party color|Pakistan Muslim League (N)}}
+|value6=6.21
+|label6=[[Pakistan People's Party|PPP]]
+|color6={{party color|Pakistan People's Party}}
+|value7=3.88
+|label7=[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]
+|color7=#e57373
+|value8=14.65
+|label8=[[Istehkam-e-Pakistan Party|IPP]] 
+|color8={{party color|Istehkam-e-Pakistan Party}}
+|value9=
+|label9=
+|color9=
+}}
+
+{{Pie chart|caption='''Seat Share of different parties in the election.'''
+|value1=80.00
+|label1=[[Pakistan Tehreek-e-Insaf|PTI]]
+|color1={{party color|Pakistan Tehreek-e-Insaf}}
+|value2=6.21
+|label2=[[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+|color2={{party color|Jamiat Ulema-e-Islam (F)}}
+|value3=6.21
+|label3=[[Pakistan Muslim League (N)|PML(N)]]
+|color3={{party color|Pakistan Muslim League (N)}}
+|value4=3.45
+|label4=[[Pakistan Peoples Party|PPP]]
+|color4={{party color|Pakistan Peoples Party}}
+|value5=1.38
+|label5=[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]
+|color5=#e57373
+|value6=0.69
+|label6=[[Awami National Party|ANP]]
+|color6=#8b0000
+|value7=0.69
+|label7=[[Istehkam-e-Pakistan Party|IPP]]
+|color7={{party color|Istehkam-e-Pakistan Party}}
+|value8=1.38|color8=#a9a9a9|label8=Postponed}}
+
+{{Election results
+|image=
+|seattype1=General
+|seattype2=Independents joined
+|seattype3=Women
+|seattype4=Minority
+|seattype5=Total
+
+|party1=[[Pakistan Tehreek-e-Insaf|PTI]]
+|votes1=3160946
+|st1t1=87
+|st2t1=4
+|st3t1=
+|st4t1=
+|st5t1=91
+|color1={{party colour|Pakistan Tehreek-e-Insaf}}
+
+|party2=[[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+|votes2=1269230
+|st1t2=7
+|st2t2=0
+|st3t2=2
+|st4t2=0
+|st5t2=9
+
+|party3=[[Awami National Party|ANP]]
+|votes3=695738
+|st1t3=1
+|st2t3=0
+|st3t3=0
+|st4t3=0
+|st5t3=2
+
+|party4=[[Jamaat-e-Islami Pakistan|JIP]]
+|votes4=436383
+|st1t4=0
+|st2t4=0
+|st3t4=0
+|st4t4=0
+|st5t4=0
+
+|party5=[[Pakistan Muslim League (N)|PMLN]]
+|votes5=625515
+|st1t5=5
+|st2t5=2
+|st3t5=2
+|st4t5=0
+|st5t5=9
+
+|party6=[[Pakistan People's Party|PPP]]
+|votes6=510982
+|st1t6=4
+|st2t6=0
+|st3t6=1
+|st4t6=0
+|st5t6=5
+
+|party7=[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]
+|votes7=319026
+|st1t7=2
+|st2t7=0
+|st3t7=0
+|st4t7=0
+|st5t7=2
+
+|party8=[[Istehkam-e-Pakistan Party|IPP]]
+|votes8=1205007
+|st1t8=0
+|st2t8=0
+|st3t8=0
+|st4t8=0
+|st5t8=0
+
+|party9=[[Tehreek-e-Labbaik Pakistan|TLP]]
+|votes9=12558,26789
+|st1t9=0
+|st2t9=0
+|st3t9=0
+|st4t9=0
+|st5t9=0
+
+|row10=
+|st1t10=
+|st2t10=
+|st3t10=
+|st4t10=
+|st5t10=
+
+|invalid=
+|electorate=
+|source=[https://www.elections.gov.pk/kp-assembly ECP]
+[https://www.galluppakistandigitalanalytics.com/general-elections-2024-pakistan-dashboard/ Gallup]
+}}
+
+=== Results by division ===
+{| class="wikitable sortable" style="text-align:center;"
+!Division
+!Seats
+| style="background:#E70404;" |[[Pakistan Tehreek-e-Insaf|<span style="color:white;">'''PTI'''</span>]]{{efn|Contesting as independent candidates in all constituencies|name=PTI Status}}
+| style="background:#528d6b;" |[[Jamiat Ulema-e-Islam (F)|<span style="color:white;">'''JUI(F)'''</span>]]
+| style="background:#228b22;" |[[Pakistan Muslim League (N)|<span style="color:white;">'''PML(N)'''</span>]]
+| style="background:#000000;" |[[Pakistan People's Party|<span style="color:white;">'''PPP'''</span>]] 
+| style="background:#e57373;" |[[Pakistan Tehreek-e-Insaf Parliamentarians|<span style="color:white;">'''PTI(P)'''</span>]]
+| style="background:#8b0000;" |[[Awami National Party|<span style="color:white;">'''ANP'''</span>]]
+| bgcolor="{{Party color|Independent}}" |[[Independent politician|<span style="color:black;">'''IND'''</span>]]
+| bgcolor="{{Party color|Other}}" |<span style="color:black;">'''Others'''</span>
+| bgcolor="#a9a9a9" |<span style="color:black;">'''Postponed'''</span>
+|-
+![[Malakand Division|Malakand]]
+!30
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''27'''</span>
+|0
+|'''2'''
+|0
+|0
+|'''1'''
+|0
+|0
+|0
+|-
+![[Hazara Division|Hazara]]
+!18
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''13'''</span>
+|'''1'''
+|'''1'''
+|0
+|0
+|0
+|'''3'''
+|0
+|0
+|-
+![[Mardan Division|Mardan]]
+!13
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''13'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Peshawar Division|Peshawar]]
+!28
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''19'''</span>
+|'''1'''
+|'''2'''
+|'''2'''
+|'''1'''
+|'''1'''
+|'''2'''
+|0
+|0
+|-
+![[Kohat Division|Kohat]]
+!9
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''7'''</span>
+|'''1'''
+|0
+|0
+|0
+|0
+|'''1'''
+|0
+|0
+|-
+![[Bannu Division|Bannu]]
+!9
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''5'''</span>
+|'''2'''
+|0
+|0
+|'''1'''
+|0
+|'''1'''
+|0
+|0
+|-
+![[Dera Ismail Khan Division|Dera Ismail Khan]]
+!8
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''4'''</span>
+|'''2'''
+|0
+|'''2'''
+|0
+|0
+|0
+|0
+|0
+|-
+!Total
+!115
+!88
+!7
+!5
+!4
+!2
+!2
+!7
+!0
+!0
+|}
+
+=== Results by district ===
+{| class="wikitable sortable" style="text-align:center;"
+!Division
+!District
+!Seats
+| style="background:#E70404;" |[[Pakistan Tehreek-e-Insaf|<span style="color:white;">'''PTI'''</span>]]{{efn|name=PTI Status}}
+| style="background:#528d6b;" |[[Jamiat Ulema-e-Islam (F)|<span style="color:white;">'''JUI(F)'''</span>]]
+| style="background:#228b22;" |[[Pakistan Muslim League (N)|<span style="color:white;">'''PML(N)'''</span>]]
+| style="background:#000000;" |[[Pakistan People's Party|<span style="color:white;">'''PPP'''</span>]] 
+| style="background:#e57373;" |[[Pakistan Tehreek-e-Insaf Parliamentarians|<span style="color:white;">'''PTI(P)'''</span>]]
+| style="background:#8b0000;" |[[Awan National Party|<span style="color:white;">'''ANP'''</span>]]
+| bgcolor="{{Party color|Independent}}" |[[Independent politician|<span style="color:black;">'''IND'''</span>]]
+| bgcolor="{{Party color|Other}}" |<span style="color:black;">'''Others'''</span>
+| bgcolor="#a9a9a9" |<span style="color:black;">'''Postponed'''</span>
+|-
+! rowspan="9" |[[Malakand Division|Malakand]]
+![[Upper Chitral District|Upper Chitral]]
+!1
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''1'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Lower Chitral District|Lower Chitral]]
+!1
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''1'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Swat District|Swat]]
+!8
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''8'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Upper Dir District|Upper Dir]]
+!3
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''3'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Lower Dir District|Lower Dir]]
+!5
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''5'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Bajaur District|Bajaur]]
+!4
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''3'''</span>
+|0
+|0
+|0
+|0
+|'''1'''
+|0
+|0
+|0
+|-
+![[Malakand District|Malakand]]
+!2
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''2'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Buner District|Buner]]
+!3
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''3'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Shangla District|Shangla]]
+!3
+|'''1'''
+|0
+| bgcolor="#228b22" |<span style="color: white;">'''2'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+! rowspan="8" |[[Hazara Division|Hazara]]
+![[Upper Kohistan District|Upper Kohistan]]
+!1
+|0
+|0
+|0
+|0
+|0
+|0
+|bgcolor="{{Party color|Independent}}"|<span style="color: black;">'''1'''</span>
+|0
+|0
+|-
+![[Lower Kohistan District|Lower Kohistan]]
+!1
+|0
+| bgcolor="#528d6b" |<span style="color: white;">'''1'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Kolai-Palas District|Kolai-Palas]]
+!1
+|0
+|0
+|0
+|0
+|0
+|0
+|bgcolor="{{Party color|Independent}}"|<span style="color: black;">'''1'''</span>
+|0
+|0
+|-
+![[Battagram District|Battagram]]
+!2
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''2'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Mansehra District|Mansehra]]
+!5
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''4'''</span>
+|0
+|'''1'''
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Torghar District|Torghar]]
+!1
+|0
+|0
+|0
+|0
+|0
+|0
+|bgcolor="{{Party color|Independent}}"|<span style="color: black;">'''1'''</span>
+|0
+|0
+|-
+![[Abbottabad District|Abbottabad]]
+!4
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''4'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Haripur District|Haripur]]
+!3
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''3'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+! rowspan="2" |[[Mardan Division|Mardan]]
+![[Swabi District|Swabi]]
+!5
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''5'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Mardan District|Mardan]]
+!8
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''8'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+! rowspan="5" |[[Peshawar Division|Peshawar]]
+![[Charsadda District, Pakistan|Charsadda]]
+!5
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''4'''</span>
+|0
+|0
+|0
+|0
+|0
+|bgcolor="{{Party color|Independent}}"|<span style="color: black;">'''1'''</span>
+|0
+|0
+|-
+![[Mohmand District|Mohmand]]
+!2
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''2'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Khyber District|Khyber]]
+!3
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''3'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Peshawar District|Peshawar]]
+!13
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''5'''</span>
+|'''1'''
+|'''2'''
+|'''2'''
+|'''1'''
+|'''1'''
+|'''1'''
+|0
+|0
+|-
+![[Nowshera District|Nowshera]]
+!5
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''5'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+! rowspan="5" |[[Kohat Division|Kohat]]
+![[Kohat District|Kohat]]
+!3
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''3'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|
+|-
+![[Hangu District, Pakistan|Hangu]]
+!1
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''1'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Orakzai District|Orakzai]]
+!1
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''1'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Kurram District|Kurram]]
+!2
+|0
+| bgcolor="#749683" |<span style="color: white;">'''1'''</span>
+|0
+|0
+|0
+|0
+|'''1'''
+|0
+|0
+|-
+![[Karak District|Karak]]
+!2
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''2'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+! rowspan="3" |[[Bannu Division|Bannu]]
+![[Bannu District|Bannu]]
+!4
+|bgcolor="#fa6666"|<span style="color: white;">'''2'''</span>
+| bgcolor="#749683" |<span style="color: white;">'''2'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[North Waziristan District|North Waziristan]]
+!2
+|bgcolor="#fa6666"|<span style="color: white;">'''1'''</span>
+|0
+|0
+|0
+|bgcolor="#b24b4b"|<span style="color: white;">'''1'''</span>
+|0
+|0
+|0
+|0
+|-
+![[Lakki Marwat District|Lakki Marwat]]
+!3
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''2'''</span>
+|0
+|0
+|0
+|0
+|0
+|'''1'''
+|0
+|0
+|-
+! rowspan="4" |[[Dera Ismail Khan Division|Dera Ismail Khan]]
+![[Tank District|Tank]]
+!1
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''1'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Upper South Waziristan District|Upper South Waziristan]]
+!1
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''1'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Lower South Waziristan District|Lower South Waziristan]]
+!1
+|bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}"|<span style="color: white;">'''1'''</span>
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|0
+|-
+![[Dera Ismail Khan District|Dera Ismail Khan]]
+!5
+|'''1'''
+| bgcolor="#749683" |<span style="color: white;">'''2'''</span>
+|0
+| bgcolor="#787878" |<span style="color: white;">'''2'''</span>
+|0
+|0
+|0
+|0
+|0
+|-
+! colspan="2" |Total
+!115
+!88
+!7
+!5
+!4
+!2
+!2
+!7
+!0
+!0
+|}
+
+=== Results by constituency{{Static row numbers}} ===
+{|class="wikitable sortable static-row-numbers" style=text-align:left
+|+
+! rowspan="2" |District
+! colspan="2" |Constituency
+! colspan="5" |Winner
+! colspan="5" |Runner Up
+! rowspan="2" |Margin
+! rowspan="2" |Turnout
+%
+|-
+!No.
+!Name
+!Candidate
+! colspan="2" |Party
+!Votes
+!'''%'''
+!Candidate
+! colspan="2" |Party
+!Votes
+!'''%'''
+|-
+|[[Upper Chitral District|Upper Chitral]]
+|PK-1
+|[[PK-1 Upper Chitral#Election 2024|Upper Chitral]]
+|[[Suraya Bibi]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|18,914
+|29.50
+|Shakeel Ahmad
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|10,533
+|16.43
+|8,381
+|50.48
+|-
+|[[Lower Chitral District|Lower Chitral]]
+|PK-2
+|[[PK-2 Lower Chitral#Election 2024|Lower Chitral]]
+|[[Fateh-ul-Mulk Ali Nasir|Fateh ul-Mulk Nasir]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|28,510
+|28.96
+|[[Saleem Khan (politician)|Saleem Khan]]
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|22,995
+|23.36
+|5,515
+|55.45
+|-
+| rowspan="8" |[[Swat District|Swat]]
+|PK-3
+|[[PK-3 Swat-I#Election 2024|Swat-I]]
+|[[Sharafat Ali]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|25,170
+|37.51
+|Jahangir
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|11,774
+|17.54
+|13,396
+|32.73
+|-
+|PK-4
+|[[PK-4 Swat-II#Election 2024|Swat-II]]
+|[[Ali Shah (Pakistani politician)|Ali Shah]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|30,022
+|47.31
+|[[Sardar Khan (Pakistan Muslim League (N) politician)|Sardar Khan]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|12,514
+|19.72
+|17,508
+|38.28
+|-
+|PK-5
+|[[PK-5 Swat-III#Election 2024|Swat-III]]
+|[[Akhtar Khan (Pakistani politician)|Akhtar Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|24,055
+|40.47
+|Sanaullah Khan
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|15,462
+|26.01
+|8,593
+|41.34
+|-
+|PK-6
+|[[PK-6 Swat-IV#Election 2024|Swat-IV]]
+|[[Fazal Hakim]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|25,330
+|32.65
+|Iftikhar Ahmad
+| style="color:inherit;background:#e57373" |
+|[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI(P)]]
+|19,422
+|25.04
+|5,908
+|40.35
+|-
+|PK-7
+|[[PK-7 Swat-V#Election 2024|Swat-V]]
+|[[Amjad Ali (Pakistani politician)|Amjad Ali]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|25,129
+|38.66
+|Habib Ali Shah
+| style="color:inherit;background:#e57373" |
+|[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI(P)]]
+|13,917
+|21.41
+|11,212
+|39.01
+|-
+|PK-8
+|[[PK-8 Swat-VI#Election 2024|Swat-VI]]
+|[[Hamid Ur Rahman]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|33,152
+|47.67
+|Jalat
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|15,007
+|21.58
+|18,145
+|34.05
+|-
+|PK-9
+|[[PK-9 Swat-VII#Election 2024|Swat-VII]]
+|[[Sultan e Rum]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|28,525
+|51.09
+|[[Muhib Ullah Khan]]
+| style="color:inherit;background:#e57373" |
+|[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]
+|6,913
+|12.38
+|21,612
+|31.67
+|-
+|PK-10
+|[[PK-10 Swat-VIII#Election 2024|Swat-VIII]]
+|[[Muhammad Naeem Khan (Swat politician)|Muhammad Naeem Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|21,681
+|41.47
+|[[Mahmood Khan]]
+| style="color:inherit;background:#e57373" |
+|[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]
+|10,537
+|20.16
+|11,144
+|29.45
+|-
+| rowspan="3" |[[Upper Dir District|Upper Dir]]
+|PK-11
+|[[PK-11 Upper Dir-I#Election 2024|Upper Dir-I]]
+|[[Gul Ibrahim Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|20,130
+|31.35
+|Muhammad Ali
+| style="color:inherit;background:#0080ff" |
+|[[Jamaat-e-Islami Pakistan|JI]]
+|14,533
+|22.63
+|5,597
+|34.12
+|-
+|PK-12
+|[[PK-12 Upper Dir-II#Election 2024|Upper Dir-II]]
+|[[Muhammad Yamin (Pakistani politician)|Muhammad Yamin]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|23,915
+|37.19
+|Azam Khan
+| style="color:inherit;background:#0080ff" |
+|[[Jamaat-e-Islami Pakistan|JI]]
+|12,531
+|19.48
+|11,384
+|34.45
+|-
+|PK-13
+|[[PK-13 Upper Dir-III#Election 2024|Upper Dir-III]]
+|[[Muhammad Anwar Khan (Upper Dir politician)|Muhammad Anwar Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|32,043
+|42.22
+|[[Inayatullah Khan (Pakistani politician)|Inayatullah Khan]]
+| style="color:inherit;background:#0080ff" |
+|[[Jamaat-e-Islami Pakistan|JI]]
+|22,457
+|29.59
+|9,586
+|39.84
+|-
+| rowspan="5" |[[Lower Dir District|Lower Dir]]
+|PK-14
+|[[PK-14 Lower Dir-I#Election 2024|Lower Dir-I]]
+|[[Muhammad Azam Khan (Pakistani politician)|Muhammad Azam Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|31,200
+|44.68
+|[[Sahibzada Muhammad Yaqoob]]
+| style="color:inherit;background:#0080ff" |
+|[[Jamaat-e-Islami Pakistan|JI]]
+|16,552
+|23.71
+|14,648
+|39.24
+|-
+|PK-15
+|[[PK-15 Lower Dir-II#Election 2024|Lower Dir-II]]
+|[[Humayun Khan (politician)|Hamayun Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|31,246
+|41.64
+|Naeemullah
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|14,691
+|19.58
+|16,555
+|43.12
+|-
+|PK-16
+|[[PK-16 Lower Dir-III|Lower Dir-III]]
+|[[Shafi Ullah]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|31,208
+|41.90
+|Shad Nawaz Khan
+| style="color:inherit;background:#0080ff" |
+|[[Jamaat-e-Islami (Pakistan)|JI]]
+|11,525
+|15.48
+|19,683
+|44.52
+|-
+|PK-17
+|[[PK-17 Lower Dir-IV#Election 2024|Lower Dir-IV]]
+|[[Ubaidur Rahman (politician)|Ubaidur Rahman]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|23,229
+|34.90
+|[[Izazul Mulk]]
+| style="color:inherit;background:#0080ff" |
+|[[Jamaat-e-Islami Pakistan|JI]]
+|19,990
+|30.04
+|3,239
+|39.75
+|-
+|PK-18
+|[[PK-18 Lower Dir-V#Election 2024|Lower Dir-V]]
+|[[Liaqat Ali Khan (Khyber Pakhtunkhwa politician)|Liaqat Ali Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|24,625
+|49.79
+|[[Saeed Gul]]
+| style="color:inherit;background:#0080ff" |
+|[[Jamaat-e-Islami Pakistan|JI]]
+|16,059
+|32.47
+|8,566
+|31.15
+|-
+| rowspan="4" |[[Bajaur District|Bajaur]]
+|PK-19
+|[[PK-19 Bajaur-I#Election 2024|Bajaur-I]]
+|[[Hamid Ur Rehman]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|23,044
+|44.29
+|Khalid Khan
+| bgcolor="{{Party color|Barabri Party Pakistan}}" |
+|[[Barabri Party Pakistan|BPP]]
+|13,571
+|26.08
+|9,473
+|29.48
+|-
+|PK-20
+|[[PK-20 Bajaur-II#Election 2024|Bajaur-II]]
+|[[Anwar Zeb Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|12,917
+|31.89
+|[[Shahab Uddin Khan]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|6,969
+|17.20
+|5,948
+|28.39
+|-
+|PK-21
+|[[PK-21 Bajaur-III#Election 2024|Bajaur-III]]
+|[[Ajmal Khan (Pakistani politician)|Ajmal Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|16,712
+|41.96
+|Sardar Khan
+| style="color:inherit;background:#0080ff" |
+|[[Jamaat-e-Islami Pakistan|JI]]
+|8,128
+|20.41
+|8,548
+|25.47
+|-
+|PK-22{{Efn|PK-22 election was postponed after independent candidate (Rehan Zeb Khan) was assassinated by ISIS-K. Mubarak Zeb, an independent candidate won the subsequent by-election but then vacated the seat. The ANP won the subsequent by-election.}}
+|[[PK-22 Bajaur-IV#Election 2024|Bajaur-IV]]
+|Muhammad Nisar
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|11,926
+|26.56
+|Najibullah Khan
+| bgcolor="{{Party color|Barabri Party Pakistan}}" |
+|[[Barabri Party Pakistan|BPP]]
+|10,622
+|23.66
+|1,304
+|2.91
+|-
+| rowspan="2" |[[Malakand District|Malakand]]
+|PK-23
+|[[PK-23 Malakand-I#Election 2024|Malakand-I]]
+|[[Shakeel Ahmad (Pakistani politician)|Shakil Ahmad]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|51,939
+|50.97
+|Hamayun Khan
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|23,064
+|22.63
+|28,875
+|42.80
+|-
+|PK-24
+|[[PK-24 Malakand-II#Election 2024|Malakand-II]]
+|[[Musavir Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|43,193
+|46.07
+|[[Syed Muhammad Ali Shah Bacha]]
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|22,191
+|23.67
+|21,002
+|43.59
+|-
+| rowspan="3" |[[Buner District|Buner]]
+|PK-25
+|[[PK-25 Buner-I#Election 2024|Buner-I]]
+|[[Riaz Khan (politician)|Riaz Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|28,490
+|43.80
+|Fazli Ghafoor
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|12,702
+|19.53
+|15,788
+|33.25
+|-
+|PK-26
+|[[PK-26 Buner-II#Election 2024|Buner-II]]
+|[[Syed Fakhr e Jehan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|26,782
+|40.00
+|Nasir Ali
+| style="color:inherit;background:#0080ff" |
+|[[Jamaat-e-Islami Pakistan|JI]]
+|15,216
+|22.71
+|11,566
+|38.03
+|-
+|PK-27
+|[[PK-27 Buner-III#Election 2024|Buner-III]]
+|[[Abdul Kabir Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|27,821
+|40.34
+|[[Sardar Hussain Babak]]
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|15,439
+|22.38
+|12,382
+|41.63
+|-
+| rowspan="3" |[[Shangla District|Shangla]]
+|PK-28
+|[[PK-28 Shangla-I#Election 2024|Shangla-I]]
+|[[Muhammad Rashad Khan]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|17,172
+|35.81
+|[[Shaukat Ali Yousafzai]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|11,873
+|24.76
+|5,299
+|32.41
+|-
+|PK-29
+|[[PK-29 Shangla-II#Election 2024|Shangla-II]]
+|[[Abdul Munim]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|14,255
+|28.16
+|Shaukat Ali
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|13,160
+|26.00
+|1,095
+|31.83
+|-
+|PK-30
+|[[PK-30 Shangla-III#Election 2024|Shangla-III]]
+|[[Ibadullah Khan]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|14,221
+|32.26
+|Sadar ur-Rehman
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|13,863
+|31.45
+|358
+|30.87
+|-
+|[[Upper Kohistan District|Upper Kohistan]]
+|PK-31
+|[[PK-31 Kohistan Upper#Election 2024|Kohistan Upper]]
+|[[Fazal e Haq (Pakistani politician)|Fazal-e Haq]]
+| bgcolor="{{Party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|14,384
+|38.26
+|Satbar Khan
+| bgcolor="{{Party color|Independent}}" |
+|[[Independent politician|IND]]
+|9,181
+|24.42
+|5,203
+|50.43
+|-
+|[[Lower Kohistan District|Lower Kohistan]]
+|PK-32
+|[[PK-32 Kohistan Lower#Election 2024|Kohistan Lower]]
+|[[Sajjad Ullah]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|13,826
+|33.54
+|Khan Member
+| bgcolor="{{Party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|12,496
+|30.32
+|1,330
+|54.68
+|-
+|[[Kolai-Palas District|Kolai-Palas]]
+|PK-33
+|[[PK-33 Kolai Palas#Election 2024|Kolai Palas]]
+|[[Muhammad Riaz (Pakistani politician)]]
+| bgcolor="{{Party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|7,118
+|36.72
+|Jamaluddin
+| bgcolor="{{Party color|Independent}}" |
+|[[Independent politician|IND]]
+|3,657
+|18.86
+|3,461
+|45.32
+|-
+| rowspan="2" |[[Battagram District|Battagram]]
+|PK-34
+|[[PK-34 Battagram-I#Election 2024|Battagram-I]]
+|[[Zubair Khan (Pakistani politician)|Zubair Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|13,501
+|33.07
+|[[Shah Hussain Khan]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|11,628
+|28.48
+|1,873
+|25.97
+|-
+|PK-35
+|[[PK-35 Battagram-II#Election 2024|Battagram-II]]
+|[[Taj Muhammad (politician)|Taj Muhammad]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|24,142
+|48.85
+|[[Nawab Zada Wali Muhammad Khan]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|17,340
+|35.09
+|6,802
+|31.10
+|-
+| rowspan="5" |[[Mansehra District|Mansehra]]
+|PK-36
+|[[PK-36 Mansehra-I#Election 2024|Mansehra-I]]
+|[[Munir Hussain (Pakistani politician)|Munir Hussain]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|35,074
+|31.92
+|Syed Junaid Al Qasim
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|30,414
+|27.68
+|4,660
+|45.24
+|-
+|PK-37
+|[[PK-37 Mansehra-II#Election 2024|Mansehra-II]]
+|[[Babar Saleem Swati]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|35,213
+|52.04
+|[[Zahoor Ahmad]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|20,950
+|30.96
+|14,263
+|46.75
+|-
+|PK-38
+|[[PK-38 Mansehra-III#Election 2024|Mansehra-III]]
+|[[Zahid Chanzeb]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|38,804
+|42.20
+|[[Naeem Sakhi Tanoli]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|26,601
+|28.93
+|12,203
+|42.14
+|-
+|PK-39
+|[[PK-39 Mansehra-IV#Election 2024|Mansehra-IV]]
+|[[Ikram Ullah]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|23,853
+|28.78
+|Muhammad Arif
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|19,331
+|23.32
+|4,522
+|36.05
+|-
+|PK-40
+|[[PK-40 Mansehra-V#Election 2024|Mansehra-V]]
+|[[Shahjahan Yousuf]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|44,012
+|43.71
+|Abdul Shakoor
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|43,680
+|43.38
+|332
+|43.56
+|-
+|[[Torghar District|Torghar]]
+|PK-41
+|[[PK-41 Torghar#Election 2024|Torghar]]
+|[[Laiq Muhammad Khan]]
+| bgcolor="{{Party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|11,059
+|30.79
+|[[Zareen Gul]]
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|9,469
+|26.36
+|1,590
+|30.45
+|-
+| rowspan="4" |[[Abbottabad District|Abbottabad]]
+|PK-42
+|[[PK-42 Abbottabad-I#Election 2024|Abbottabad-I]]
+|[[Nazir Ahmed Abbasi]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|35,443
+|35.37
+|Sardar Farid Ahmed Khan
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|27,623
+|27.57
+|7,820
+|44.79
+|-
+|PK-43
+|[[PK-43 Abbottabad-II#Election 2024|Abbottabad-II]]
+|[[Rajab Ali Khan Abbasi]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|41,242
+|35.36
+|[[Muhammad Javed Abbasi]]
+| bgcolor="{{Party color|Independent}}" |
+|[[Independent politician|IND]]
+|20,869
+|17.89
+|20,373
+|45.54
+|-
+|PK-44
+|[[PK-44 Abbottabad-III#Election 2024|Abbottabad-III]]
+|[[Iftikhar Ahmad Jadoon]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|34,867
+|37.69
+|[[Aurangzeb Nalota]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|32,858
+|35.51
+|2,009
+|42.52
+|-
+|PK-45
+|[[PK-45 Abbottabad-IV#Election 2024|Abbottabad-IV]]
+|[[Mushtaq Ahmed Ghani]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|50,143
+|49.50
+|Muhammad Arshad
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|27,498
+|27.15
+|22,645
+|45.17
+|-
+| rowspan="3" |[[Haripur District|Haripur]]
+|PK-46
+|[[PK-46 Haripur-I#Election 2024|Haripur-I]]
+|[[Akbar Ayub Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|68,835
+|57.33
+|[[Qazi Muhammad Asad Khan]]
+| bgcolor="{{Party color|Independent}}" |
+|[[Independent politician|IND]]
+|28,327
+|23.59
+|40,508
+|48.18
+|-
+|PK-47
+|[[PK-47 Haripur-II#Election 2024|Haripur-II]]
+|[[Arshad Ayub Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|73,038
+|59.31
+|[[Raja Faisal Zaman]]
+| bgcolor="{{Party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|34,620
+|28.11
+|38,418
+|52.30
+|-
+|PK-48
+|[[PK-48 Haripur-III#Election 2024|Haripur-III]]
+|[[Malik Adeel Iqbal]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|41,777
+|38.66
+|[[Gohar Nawaz Khan]]
+| bgcolor="{{Party color|Independent}}" |
+|[[Independent politician|IND]]
+|21,737
+|20.12
+|20,040
+|49.75
+|-
+| rowspan="5" |[[Swabi District|Swabi]]
+|PK-49
+|[[PK-49 Swabi-I#Election 2024|Swabi-I]]
+|[[Rangez Ahmad]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|36,692
+|47.41
+|Ghafoor Khan Jadoon
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|15,312
+|19.79
+|21,380
+|38.56
+|-
+|PK-50
+|[[PK-50 Swabi-II#Election 2024|Swabi-II]]
+|[[Aqibullah Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|40,870
+|44.13
+|Babar Khan
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|21,089
+|22.77
+|19,781
+|40.81
+|-
+|PK-51
+|[[PK-51 Swabi-III#Election 2024|Swabi-III]]
+|[[Abdul Karim (Khyber Pakhtunkhwa politician)|Abdul Kareem]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|39,653
+|45.91
+|Nawabzada
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|17,898
+|20.72
+|21,755
+|41.26
+|-
+|PK-52
+|[[PK-52 Swabi-IV#Election 2024|Swabi-IV]]
+|[[Faisal Khan (Pakistani politician)|Faisal Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|42,269
+|47.68
+|Touseef Ijaz
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|23,317
+|26.30
+|18,952
+|40.56
+|-
+|PK-53
+|[[PK-53 Swabi-V#Election 2024|Swabi-V]]
+|[[Murtaza Khan (Pakistani politician)|Murtaza Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|40,825
+|51.31
+|Muhammad Zahid
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|20,661
+|25.97
+|20,164
+|37.02
+|-
+| rowspan="8" |[[Mardan District|Mardan]]
+|PK-54
+|[[PK-54 Mardan-I#Election 2024|Mardan-I]]
+|[[Zarshad Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|42,754
+|52.61
+|Gohar Ali Shah
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|17,064
+|21.00
+|25,690
+|43.96
+|-
+|PK-55
+|[[PK-55 Mardan-II#Election 2024|Mardan-II]]
+|[[Tufail Anjum]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|41,084
+|44.13
+|Adnan Khan
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|28,623
+|30.74
+|12,461
+|45.68
+|-
+|PK-56
+|[[PK-56 Mardan-III#Election 2024|Mardan-III]]
+|[[Amir Farzand Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|33,430
+|45.37
+|Abdul Aziz
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|16,823
+|22.83
+|16,607
+|40.37
+|-
+|PK-57
+|[[PK-57 Mardan-IV#Election 2024|Mardan-IV]]
+|[[Muhammad Zahir Shah (politician)|Muhammad Zahir Shah]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|34,437
+|45.34
+|[[Ahmed Khan Bahadur]]
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|16,237
+|21.38
+|18,200
+|42.03
+|-
+|PK-58
+|[[PK-58 Mardan-V#Election 2024|Mardan-V]]
+|[[Muhammad Abdul Salam]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|38,126
+|46.89
+|[[Haider Khan Hoti]]
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|26,497
+|32.59
+|11,629
+|38.28
+|-
+|PK-59
+|[[PK-59 Mardan-VI#Election 2024|Mardan-VI]]
+|[[Tariq Mehmood Aryani]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|28,349
+|38.88
+|Muhammad Haroon Khan
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|14,256
+|19.55
+|14,093
+|42.07
+|-
+|PK-60
+|[[PK-60 Mardan-VII#Election 2024|Mardan-VII]]
+|[[Iftikhar Ali Mushwani]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|29,186
+|35.86
+|Sher Afghan Khan
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|15,203
+|18.68
+|13,983
+|44.97
+|-
+|PK-61
+|[[PK-61 Mardan-VIII#Election 2024|Mardan-VIII]]
+|[[Ihtisham Ali]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|32,984
+|38.91
+|[[Jamshid Khan (politician)|Jamshaid Khan Mohmand]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|20,645
+|24.35
+|12,339
+|46.29
+|-
+| rowspan="5" |[[Charsadda District, Pakistan|Charsadda]]
+|PK-62
+|[[PK-62 Charsadda-I#Election 2024|Charsadda-I]]
+|[[Khalid Khan (politician)|Khalid Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|29,402
+|36.89
+|[[Sikandar Hayat Khan Sherpao]]
+| style="color:inherit;background:#d1188c" |
+|[[Qaumi Watan Party|QWP]]
+|17,310
+|21.72
+|12,092
+|42.63
+|-
+|PK-63
+|[[PK-63 Charsadda-II#Election 2024|Charsadda-II]]
+|[[Arshad Ali (Pakistani politician)|Arshad Ali]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|35,273
+|43.24
+|[[Shakeel Bashir Khan]]
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|24,369
+|29.87
+|10,904
+|42.04
+|-
+|PK-64
+|[[PK-64 Charsadda-III#Election 2024|Charsadda-III]]
+|[[Iftikhar Ullah Jan]]
+| bgcolor="{{Party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|39,538
+|43.70
+|[[Sultan Mohammad Khan (politician)|Sultan Mohammad Khan]]
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|19,022
+|21.02
+|20,516
+|40.56
+|-
+|PK-65
+|[[PK-65 Charsadda-IV#Election 2024|Charsadda-IV]]
+|[[Fazle Shakoor Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|43,103
+|49.37
+|Muhammad Ahmad Khan
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|18,266
+|20.92
+|24,837
+|38.00
+|-
+|PK-66
+|[[PK-66 Charsadda-V#Election 2024|Charsadda-V]]
+|[[Mohammad Arif]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|33,155
+|44.77
+|Haji Zafar Ali Khan
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|17,598
+|23.77
+|15,557
+|36.29
+|-
+| rowspan="2" |[[Mohmand District|Mohmand]]
+|PK-67
+|[[PK-67 Mohmand-I#Election 2024|Mohmand-I]]
+|[[Mehboob Sher]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|15,127
+|35.47
+|[[Nisar Mohmand]]
+| style="color:inherit;background:#9b2b2b" |
+|[[Awami National Party|ANP]]
+|7,413
+|17.38
+|7,714
+|31.14
+|-
+|PK-68
+|[[PK-68 Mohmand-II#Election 2024|Mohmand-II]]
+|[[Muhammad Israr]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|20,690
+|39.97
+|Haneef Ul Zaman
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|12,156
+|23.49
+|8,534
+|24.41
+|-
+| rowspan="3" |[[Khyber District|Khyber]]
+|PK-69
+|[[PK-69 Khyber-I#Election 2024|Khyber-I]]
+|[[Muhammad Adnan Qadri]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|25,596
+|60.28
+|[[Shafiq Sher Afridi]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|10,095
+|23.78
+|15,501
+|21.66
+|-
+|PK-70
+|[[PK-70 Khyber-II#Election 2024|Khyber-II]]
+|[[Muhammad Sohail Afridi]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|31,649
+|61.61
+|[[Bilawal Afridi]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|7,401
+|14.41
+|24,248
+|26.22
+|-
+|PK-71
+|[[PK-71 Khyber-III#Election 2024|Khyber-III]]
+|[[Abdul Ghani (Khyber Pakhtunkhwa politician)|Abdul Ghani]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|15,061
+|36.64
+|Khan Wali
+| style="color:inherit;background:#0080ff" |
+|[[Jamaat-e-Islami Pakistan|JI]]
+|7,903
+|19.23
+|7,158
+|18.18
+|-
+| rowspan="13" |[[Peshawar District|Peshawar]]
+|PK-72
+|[[PK-72 Peshawar-I#Election 2024|Peshawar-I]]
+|[[Kiramat Ullah Khan]]
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|18,527
+|31.63
+|[[Mehmood Jan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|14,332
+|24.47
+|4,195
+|37.13
+|-
+|PK-73
+|[[PK-73 Peshawar-II#Election 2024|Peshawar-II]]
+|[[Arbab Muhammad Wasim Khan]]
+| style="color:inherit;background:#e57373" |
+|[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]
+|21,949
+|43.38
+|Abdul Haseeb
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|14,752
+|29.15
+|7,197
+|39.61
+|-
+|PK-74
+|[[PK-74 Peshawar-III#Election 2024|Peshawar-III]]
+|[[Ijaz Muhammad]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|45,959
+|49.06
+|[[Arbab Jahandad Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|21,817
+|23.28
+|24,142
+|62.20
+|-
+|PK-75
+|[[PK-75 Peshawar-IV#Election 2024|Peshawar-IV]]
+|[[Arbab Muhammad Usman Khan]]
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|44,564
+|50.37
+|Malik Shahab Hussain
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|26,126
+|29.53
+|18,438
+|64.00
+|-
+|PK-76
+|[[PK-76 Peshawar-V#Election 2024|Peshawar-V]]
+|[[Samiullah Khan (politician)|Samiullah Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|18,888
+|39.12
+|[[Khush Dil Khan]]
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|12,986
+|26.90
+|5,902
+|37.62
+|-
+|PK-77
+|[[PK-77 Peshawar-VI#Election 2024|Peshawar-VI]]
+|[[Sher Ali Afridi (Pakistani politician)|Sher Ali Afridi]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|30,544
+|56.62
+|Sifatullah
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|7,615
+|14.12
+|22,929
+|32.40
+|-
+|PK-78
+|[[PK-78 Peshawar-VII#Election 2024|Peshawar-VII]]
+|[[Zahir Khan (Pakistani politician)|Zahir Khan]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|22,559
+|35.20
+|Zahir Shah
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|7,558
+|11.80
+|15,001
+|44.50
+|-
+|PK-79
+|[[PK-79 Peshawar-VIII#Election 2024|Peshawar-VIII]]
+|[[Jalal Khan (politician)|Jalal Khan]]
+| style="color:inherit;background:#228b22" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|16,031
+|39.29
+|[[Taimur Khan Jhagra]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|11,495
+|28.17
+|4,536
+|37.98
+|-
+|PK-80
+|[[PK-80 Peshawar-IX#Election 2024|Peshawar-IX]]
+|[[Arbab Zarak Khan]]
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|23,311
+|44.31
+|[[Hamid Ul Haq]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|10,251
+|19.49
+|13,060
+|36.19
+|-
+|PK-81
+|[[PK-81 Peshawar-X#Election 2024|Peshawar-X]]
+|[[Syed Qasim Ali Shah]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|44,310
+|61.85
+|Arslan Khan Nazim
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|8,177
+|11.41
+|36,133
+|35.31
+|-
+|PK-82
+|[[PK-82 Peshawar-XI#Election 2024|Peshawar-XI]]
+|[[Malik Tariq Awan]]
+| bgcolor="{{Party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|20,334
+|34.09
+|[[Kamran Khan Bangash]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|14,030
+|23.52
+|6,304
+|36.67
+|-
+|PK-83
+|[[PK-83 Peshawar-XII#Election 2024|Peshawar-XII]]
+|[[Meena Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|38,117
+|38.52
+|[[Samar Haroon Bilour]]
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|33,500
+|33.85
+|4,617
+|34.88
+|-
+|PK-84
+|[[PK-84 Peshawar-XIII#Election 2024|Peshawar-XIII]]
+|[[Fazal Elahi]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|14,829
+|27.94
+|Farhad Khan
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|8,248
+|15.54
+|6,581
+|34.82
+|-
+| rowspan="5" |[[Nowshera District|Nowshera]]
+|PK-85
+|[[PK-85 Nowshera-I#Election 2024|Nowshera-I]]
+|[[Zar Alam Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|32,075
+|46.11
+|Hamid Ali Khan
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|11,056
+|15.89
+|21,019
+|45.93
+|-
+|PK-86
+|[[PK-86 Nowshera-II#Election 2024|Nowshera-II]]
+|[[Muhammad Idrees]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|38,030
+|49.82
+|Masood Abbas Khattak
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|12,860
+|16.85
+|25,170
+|47.63
+|-
+|PK-87
+|[[PK-87 Nowshera-III#Election 2024|Nowshera-III]]
+|[[Khaliq-ur-Rehman]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|44,762
+|44.47
+|[[Pervez Khattak]]
+| style="color:inherit;background:#e57373" |
+|[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]
+|18,176
+|18.05
+|26,586
+|46.01
+|-
+|PK-88
+|[[PK-88 Nowshera-IV#Election 2024|Nowshera-IV]]
+|[[Mian Muhammad Umar]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|38,384
+|52.16
+|Ahad Khattak
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|12,071
+|16.40
+|26,313
+|42.69
+|-
+|PK-89
+|[[PK-89 Nowshera-V#Election 2024|Nowshera-V]]
+|[[Ishfaq Ahmed (politician)|Ishfaq Ahmed]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|30,416
+|35.95
+|[[Mian Iftikhar Hussain]]
+| style="color:inherit;background:#8b0000" |
+|[[Awami National Party|ANP]]
+|15,630
+|18.47
+|14,786
+|49.91
+|-
+| rowspan="3" |[[Kohat District|Kohat]]
+|PK-90
+|[[PK-90 Kohat-I#Election 2024|Kohat-I]]
+|[[Aftab Alam Afridi]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|45,358
+|47.22
+|[[Amjad Khan Afridi]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|34,354
+|35.77
+|11,004
+|40.67
+|-
+|PK-91{{Efn|PK-91 election was postponed as ANP candidate (Asmatullah Khattak) died from a heart attack on 30 January 2024.}}
+|[[PK-91 Kohat-II#Election 2024|Kohat-II]]
+|[[Daud Shah Afridi]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|23,496
+|42.87
+|[[Imtiaz Shahid]]
+| bgcolor="{{Party color|Istehkam-e-Pakistan Party}}" |
+|[[Istehkam-e-Pakistan Party|IPP]]
+|16,518
+|30.14
+|6,978
+|24
+|-
+|PK-92
+|[[PK-92 Kohat-III#Election 2024|Kohat-III]]
+|[[Shafi Ullah Jan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|42,254
+|56.87
+|[[Zia Ullah Khan Bangash]]
+| style="color:inherit;background:#e57373" |
+|[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]
+|13,609
+|18.32
+|28,645
+|37.69
+|-
+|[[Hangu District, Pakistan|Hangu]]
+|PK-93
+|[[PK-93 Hangu#Election 2024|Hangu]]
+|[[Shah Abu Tarab Khan Bangash]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|31,136
+|39.17
+|Maulana Tehseenullah
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|16,933
+|21.31
+|14,203
+|24.96
+|-
+|[[Orakzai District|Orakzai]]
+|PK-94
+|[[PK-94 Orakzai#Election 2024|Orakzai]]
+|[[Aurangzeb Khan (politician)|Aurangzeb Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|18,648
+|34.84
+|Abdul Rehman
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|8,274
+|14.45
+|10,374
+|24.42
+|-
+| rowspan="2" |[[Kurram District|Kurram]]
+|PK-95
+|[[PK-95 Kurram-I#Election 2024|Kurram-I]]
+|[[Muhammad Riaz Shaheen]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|29,379
+|51.23
+|Imran Khan
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|23,059
+|40.21
+|6,320
+|29.38
+|-
+|PK-96
+|[[PK-96 Kurram-II#Election 2024|Kurram-II]]
+|[[Ali Hadi (politician)|Ali Hadi]]
+| bgcolor="{{Party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|38,593
+|40.26
+|Wasi Syed Mian
+| bgcolor="{{Party color|Independent}}" |
+|[[Independent politician|IND]]
+|24,874
+|25.95
+|13,719
+|45.79
+|-
+| rowspan="2" |[[Karak District|Karak]]
+|PK-97
+|[[PK-97 Karak-I#Election 2024|Karak-I]]
+|[[Muhammad Khurshid]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|51,994
+|46.51
+|[[Nisar Gul]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|21,387
+|19.13
+|30,607
+|43.36
+|-
+|PK-98
+|[[PK-98 Karak-II#Election 2024|Karak-II]]
+|[[Muhammad Sajjad]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|37,160
+|36.31
+|[[Malik Qasim Khan Khattak]]
+| bgcolor="{{Party color|Independent}}" |
+|[[Independent politician|IND]]
+|31,853
+|31.12
+|5,307
+|46.69
+|-
+| rowspan="4" |[[Bannu District|Bannu]]
+|PK-99
+|[[PK-99 Bannu-I#Election 2024|Bannu-I]]
+|[[Zahid Ullah Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|27,792
+|45.18
+|[[Sher Azam Khan]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|27,253
+|44.31
+|539
+|37.18
+|-
+|PK-100
+|[[PK-100 Bannu-II#Election 2024|Bannu-II]]
+|[[Pakhtoon Yar Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|30,925
+|44.02
+|[[Akram Khan Durrani]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|23,909
+|34.04
+|7,016
+|39.58
+|-
+|PK-101
+|[[PK-101 Bannu-III#Election 2024|Bannu-III]]
+|[[Adnan Wazir]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|25,513
+|44.56
+|[[Shah Muhammad Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|21,369
+|37.33
+|4,144
+|36.02
+|-
+|PK-102
+|[[PK-102 Bannu-IV#Election 2024|Bannu-IV]]
+|[[Akram Khan Durrani]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|39,061
+|44.01
+|Haji Malik Adnan Khan
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|35,825
+|40.36
+|3,236
+|42.74
+|-
+| rowspan="2" |[[North Waziristan District|North Waziristan]]
+|PK-103
+|[[PK-103 North Waziristan-I#Election 2024|North Waziristan-I]]
+|[[Muhammad Iqbal Wazir]]
+| style="color:inherit;background:#e57373" |
+|[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]
+|24,229
+|33.05
+|Asadullah
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|17,723
+|24.18
+|6,506
+|40.76
+|-
+|PK-104
+|[[PK-104 North Waziristan-II#Election 2024|North Waziristan-II]]
+|[[Nek Muhammad Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|11,281
+|24.12
+|Pir Muhammad Aql Shah
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|10,422
+|22.28
+|859
+|19.66
+|-
+| rowspan="3" |[[Lakki Marwat District|Lakki Marwat]]
+|PK-105
+|[[PK-105 Lakki Marwat-I#Election 2024|Lakki Marwat-I]]
+|[[Johar Muhammad]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|36,757
+|42.38
+|[[Munawar Khan]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|26,122
+|30.12
+|10,635
+|52.88
+|-
+|PK-106
+|[[PK-106 Lakki Marwat-II#Election 2024|Lakki Marwat-II]]
+|[[Hisham Inamullah Khan]]
+| bgcolor="{{Party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|32,268
+|37.00
+|Noor Saleem Malik
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|26,900
+|30.84
+|5,368
+|45.24
+|-
+|PK-107
+|[[PK-107 Lakki Marwat-III#Election 2024|Lakki Marwat-III]]
+|[[Tariq Saeed (politician)|Tariq Saeed]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|34,400
+|50.49
+|Muhammad Fawad Raza Zakori
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|21,679
+|31.82
+|12,721
+|46.61
+|-
+|[[Tank District|Tank]]
+|PK-108
+|[[PK-108 Tank#Election 2024|Tank]]
+|[[Mohammad Usman (Khyber Pakhtunkhwa politician)|Muhammad Usman]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|42,611
+|49.88
+|[[Mahmood Ahmad Khan]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|30,770
+|36.02
+|11,841
+|39.18
+|-
+|[[Upper South Waziristan District|Upper South Waziristan]]
+|PK-109
+|[[PK-109 Upper South Waziristan#Election 2024|Upper South Waziristan]]
+|[[Asif Khan (Waziristan politician)|Asif Khan]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|11,519
+|34.45
+|Saeed Anwar
+| bgcolor="{{Party color|Independent}}" |
+|[[Independent politician|IND]]
+|7,668
+|22.93
+|3,851
+|11.93
+|-
+|[[Lower South Waziristan District|Lower South Waziristan]]
+|PK-110
+|[[PK-110 Lower South Waziristan#Election 2024|Lower South Waziristan]]
+|[[Ajab Gul (politician)|Ajab Gul]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|12,525
+|31.03
+|Taj Muhammad
+| bgcolor="{{Party color|Independent}}" |
+|[[Independent politician|IND]]
+|5,354
+|13.26
+|7,171
+|24.07
+|-
+| rowspan="5" |[[Dera Ismail Khan District|Dera Ismail Khan]]
+|PK-111
+|[[PK-111 Dera Ismail Khan-I#Election 2024|Dera Ismail Khan-I]]
+|[[Makhdoom Zada Muhammad Aftab Haider]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|41,052
+|34.70
+|[[Ehtesham Javed Akber Khan]]
+| style="color:inherit;background:#e57373" |
+|[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]
+|37,008
+|31.28
+|4,044
+|60.98
+|-
+|PK-112
+|[[PK-112 Dera Ismail Khan-II#Election 2024|Dera Ismail Khan-II]]
+|[[Ahmad Kundi]]
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|33,312
+|36.00
+|Samiullah
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|25,360
+|27.40
+|7,952
+|59.54
+|-
+|PK-113
+|[[PK-113 Dera Ismail Khan-III#Election 2024|Dera Ismail Khan-III]]
+|[[Ali Amin Gandapur]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|35,454
+|43.19
+|Muhammad Kafeel Ahmad
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|21,885
+|26.66
+|13,569
+|45.25
+|-
+|PK-114
+|[[PK-114 Dera Ismail Khan-IV#Election 2024|Dera Ismail Khan-IV]]
+|[[Maulana Lutfur Rehman]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|30,291
+|37.92
+|Qaizar Khan
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|27,606
+|34.56
+|2,685
+|57.77
+|-
+|PK-115
+|[[PK-115 Dera Ismail Khan-V#Election 2024|Dera Ismail Khan-V]]
+|[[Ehsanullah Khan]]
+| style="color:inherit;background:#000000" |
+|[[Pakistan People's Party|PPP]]
+|31,861
+|47.70
+|[[Aghaz Ikramullah Gandapur]]
+| style="color:inherit;background:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|19,865
+|29.74
+|11,996
+|38.39
+|}
+
+=== Members elected on Reserved seats ===
+{| class="wikitable"
+|+
+!Reserved Seats
+! colspan="2" |Party
+!Members
+|-
+| rowspan="26" |For Women
+| rowspan="21" |
+| rowspan="21" |TBA<ref>{{Cite web |title=Members elected on Reserved seats for KPK assembly announced |url=https://www.samaa.tv/2087310264-ecp-allocates-minority-seats-in-na-and-kp-assembly-pml-n-and-ppp-secure-majority}}</ref>
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+|
+|-
+| rowspan="2" style="background-color:#528d6b" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|[[Rehana Ismail]]
+|-
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|Amina Aslam
+|-
+| rowspan="2" style="background-color:{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|[[Sobia Shahid]]
+|-
+|[[Pakistan Muslim League (N)|PML(N)]]
+|[[Shehla Bano]]
+|-
+|style="background-color:{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|Nelofar Babar
+|-
+| rowspan="4" |For Non-Muslims
+| rowspan="4" |
+| rowspan="4" |TBA
+|
+|-
+|
+|-
+|
+|-
+|
+|}
+
+== Aftermath ==
+After Elections all [[Pakistan Tehreek-e-Insaf|PTI]] backed Independents except [[Ali Amin Gandapur|Ali Amin Khan Gandapur]] joined [[Sunni Ittehad Council]] as per party policy.<ref>{{Cite web |date=2024-02-25 |title=Gohar, Ayub not joining SIC for PTI's internal polls |url=https://tribune.com.pk/story/2457529/gohar-ayub-not-joining-sic-for-ptis-internal-polls |access-date=2024-03-07 |website=The Express Tribune |language=en}}</ref><ref>{{Cite web |last=Dawn.com |date=2024-02-19 |title=PTI-backed independents to join Sunni Ittehad Council: Barrister Gohar |url=https://www.dawn.com/news/1815498 |access-date=2024-03-07 |website=DAWN.COM |language=en}}</ref> 2 Independents from [[PK-82 Peshawar-XI#Election 2024|PK-82 Peshawar-XI]] and [[PK-106 Lakki Marwat-II#Election 2024|PK-106 Lakki Marwat-II]] joined [[Pakistan Muslim League (N)|PML(N)]].<ref>{{Cite web |last=Raja |first=AHMD |date=2024-02-17 |title=Independent candidate Malik Tariq Awan joins PML-N |url=https://www.app.com.pk/national/independent-candidate-malik-tariq-awan-joins-pml-n/ |access-date=2024-03-07 |language=en-US}}</ref><ref>{{Cite web |date=2024-02-19 |title=Seven Independent MNAs, 21 Independent MPAs Join PML-N |url=https://thefridaytimes.com/19-Feb-2024/seven-independent-mnas-21-independent-mpas-join-pml-n |access-date=2024-03-07 |website=The Friday Times |language=en}}</ref>
+
+=== Elections for Speaker and Deputy Speaker ===
+[[Babar Saleem Swati]] and [[Suraya Bibi]] elected as Speaker and Deputy Speaker of Khyber Pakhtunkhwa Assembly.<ref>{{Cite web |title=Imran Khan's PTI-backed independent candidates take oath as Speaker Deputy Speaker in Pak's KPK assembly |url=https://www.theweek.in/wire-updates/international/2024/02/29/fes35-pak-kpk-speaker.html |access-date=2024-03-07 |website=The Week |language=en}}</ref><ref>{{Cite web |last=Ali |first=Sajjad |date=2024-02-29 |title=Babar Salim Swati Elected Speaker of Khyber Pakhtunkhwa Assembly |url=https://khybernews.tv/babar-salim-swati-elected-speaker-of-khyber-pakhtunkhwa-assembly/ |access-date=2024-03-07 |website=Pashto News and Current Affairs Channel {{!}} Khyber News |language=en-US}}</ref>
+{|class="wikitable"
+|+
+!colspan=2|Candidate
+!Party
+!Contesting for
+!Votes Obtained<ref name=":1">{{Cite web |date=2024-02-29 |title=Speaker, deputy speaker elected for Khyber Pakhtunkhwa, Balochistan provincial assemblies in Pakistan |url=https://arab.news/z8pqp |access-date=2024-03-07 |website=Arab News PK |language=en}}</ref>
+|-
+!colspan=4|Required majority →
+!73 out of 145
+|-
+|style="color:inherit;background:{{party color|Pakistan Tehreek-e-Insaf}}"|
+|'''[[Babar Saleem Swati]]'''
+|rowspan=2|'''{{nowrap|[[Pakistan Tehreek-e-Insaf|PTI]]-[[Sunni Ittehad Council|SIC]]}}'''
+|Speaker
+|style="text-align:center;"|'''89''' {{tick|15}}
+|-
+|style="color:inherit;background:{{party color|Pakistan Tehreek-e-Insaf}}"|
+|'''[[Suraya Bibi]]'''
+|Deputy Speaker
+|style="text-align:center;"|'''87''' {{tick|15}}
+|-
+|style="color:inherit;background:{{party color|Pakistan Peoples Party}}"|
+|[[Ehsanullah Khan]]
+|rowspan=2|{{nowrap|[[Pakistan Peoples Party|PPP]]}}<br />{{nowrap|[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]}}
+|Speaker
+|style="text-align:center;"|17 {{cross|15}}
+|-
+|style="color:inherit;background:{{party color|Pakistan Tehreek-e-Insaf Parliamentarians}}"|
+|[[Arbab Muhammad Wasim Khan|Arbab Waseem]]
+|Deputy Speaker
+|style="text-align:center;"|19 {{cross|15}}
+|}
+
+=== Election for Chief Minister ===
+[[Ali Amin Gandapur]] elected as [[Chief Minister of Khyber Pakhtunkhwa]] of [[Khyber Pakhtunkhwa]] by securing 90 votes.<ref name="brecorder.com">{{Cite web |date=2024-03-01 |title=PTI's Ali Amin Gandapur elected KPK chief minister |url=https://www.brecorder.com/news/40291514 |access-date=2024-03-07 |website=Brecorder |language=en}}</ref> He was sworn in [[Governor's House, Peshawar|Governor House]] [[Peshawar]] day after.<ref>{{Cite web |title=Ali Amin Gandapur sworn in as Chief Minister of KPK |url=https://www.radio.gov.pk/02-03-2024/ali-amin-gandapur-sworn-in-as-kp-cm |website=Radio Pakistan}}</ref>
+{|class="wikitable"
+|+
+|-
+! colspan="2" |Candidate
+!Party
+!Votes Obtained<ref name="brecorder.com" />
+|-
+! colspan="3" |Required majority →
+!73 out of 145
+|-
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Ali Amin Gandapur|'''Ali Amin Khan Gandapur''']]
+|'''{{nowrap|[[Pakistan Tehreek-e-Insaf|PTI]]-[[Sunni Ittehad Council|SIC]]}}'''
+| style="text-align:center;" |'''90''' {{tick|15}}
+|-
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Ibadullah Khan]]
+|{{nowrap|[[Pakistan Muslim League (N)|PML(N)]]}}
+| style="text-align:center;" |16 {{cross|15}}
+|}
+
+==See also==
+* [[2024 Pakistani general election|2024 Pakistan General Election]]
+* [[2024 Punjab provincial election]]
+* [[2024 Sindh provincial election|2024 Sindh Provincial election]]
+* [[2024 Balochistan provincial election|2024 Balochistan Provincial election]]
+
+==Notes==
+<references group="lower-alpha"></references>
+
+==References==
+{{reflist}}
+
+== External links ==
+* [https://www.elections.gov.pk/kp-assembly ECP Official KPK Assembly Results Dashboard]
+* [https://drive.google.com/drive/folders/1YU3tVBiWsxtlaJvKh5Z_Ol-wO5TR-WY3 ECP Official KPK Assembly Results (Form-74s)]
+{{Pakistani general election, 2024}}
+{{Khyber Pakhtunkhwa elections}}
+
+[[Category:2024 elections in Pakistan|Khyber Pakhtunkhwa]]
+[[Category:February 2024 in Pakistan|Khyber Pakhtunkhwa]]
+[[Category:Elections in Khyber Pakhtunkhwa]]

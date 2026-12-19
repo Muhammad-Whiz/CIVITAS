@@ -1,0 +1,1727 @@
+[
+ {
+  "district": "Upper Chitral",
+  "pk": "PK-1",
+  "name": "Upper Chitral",
+  "winner": {
+   "name": "Suraya Bibi",
+   "party": "PTI",
+   "votes": "18,914"
+  },
+  "runner": {
+   "name": "Shakeel Ahmad",
+   "party": "JUI(F)",
+   "votes": "10,533"
+  }
+ },
+ {
+  "district": "Lower Chitral",
+  "pk": "PK-2",
+  "name": "Lower Chitral",
+  "winner": {
+   "name": "Fateh ul-Mulk Nasir",
+   "party": "PTI",
+   "votes": "28,510"
+  },
+  "runner": {
+   "name": "Saleem Khan",
+   "party": "PPP",
+   "votes": "22,995"
+  }
+ },
+ {
+  "district": "Swat",
+  "pk": "PK-3",
+  "name": "Swat-I",
+  "winner": {
+   "name": "Sharafat Ali",
+   "party": "PTI",
+   "votes": "25,170"
+  },
+  "runner": {
+   "name": "Jahangir",
+   "party": "PML(N)",
+   "votes": "11,774"
+  }
+ },
+ {
+  "district": "Swat",
+  "pk": "PK-4",
+  "name": "Swat-II",
+  "winner": {
+   "name": "Ali Shah",
+   "party": "PTI",
+   "votes": "30,022"
+  },
+  "runner": {
+   "name": "Sardar Khan",
+   "party": "PML(N)",
+   "votes": "12,514"
+  }
+ },
+ {
+  "district": "Swat",
+  "pk": "PK-5",
+  "name": "Swat-III",
+  "winner": {
+   "name": "Akhtar Khan",
+   "party": "PTI",
+   "votes": "24,055"
+  },
+  "runner": {
+   "name": "Sanaullah Khan",
+   "party": "JUI(F)",
+   "votes": "15,462"
+  }
+ },
+ {
+  "district": "Swat",
+  "pk": "PK-6",
+  "name": "Swat-IV",
+  "winner": {
+   "name": "Fazal Hakim",
+   "party": "PTI",
+   "votes": "25,330"
+  },
+  "runner": {
+   "name": "Iftikhar Ahmad",
+   "party": "PTI(P)",
+   "votes": "19,422"
+  }
+ },
+ {
+  "district": "Swat",
+  "pk": "PK-7",
+  "name": "Swat-V",
+  "winner": {
+   "name": "Amjad Ali",
+   "party": "PTI",
+   "votes": "25,129"
+  },
+  "runner": {
+   "name": "Habib Ali Shah",
+   "party": "PTI(P)",
+   "votes": "13,917"
+  }
+ },
+ {
+  "district": "Swat",
+  "pk": "PK-8",
+  "name": "Swat-VI",
+  "winner": {
+   "name": "Hamid Ur Rahman",
+   "party": "PTI",
+   "votes": "33,152"
+  },
+  "runner": {
+   "name": "Jalat",
+   "party": "PML(N)",
+   "votes": "15,007"
+  }
+ },
+ {
+  "district": "Swat",
+  "pk": "PK-9",
+  "name": "Swat-VII",
+  "winner": {
+   "name": "Sultan e Rum",
+   "party": "PTI",
+   "votes": "28,525"
+  },
+  "runner": {
+   "name": "Muhib Ullah Khan",
+   "party": "PTI-P",
+   "votes": "6,913"
+  }
+ },
+ {
+  "district": "Swat",
+  "pk": "PK-10",
+  "name": "Swat-VIII",
+  "winner": {
+   "name": "Muhammad Naeem Khan",
+   "party": "PTI",
+   "votes": "21,681"
+  },
+  "runner": {
+   "name": "Mahmood Khan",
+   "party": "PTI-P",
+   "votes": "10,537"
+  }
+ },
+ {
+  "district": "Upper Dir",
+  "pk": "PK-11",
+  "name": "Upper Dir-I",
+  "winner": {
+   "name": "Gul Ibrahim Khan",
+   "party": "PTI",
+   "votes": "20,130"
+  },
+  "runner": {
+   "name": "Muhammad Ali",
+   "party": "JI",
+   "votes": "14,533"
+  }
+ },
+ {
+  "district": "Upper Dir",
+  "pk": "PK-12",
+  "name": "Upper Dir-II",
+  "winner": {
+   "name": "Muhammad Yamin",
+   "party": "PTI",
+   "votes": "23,915"
+  },
+  "runner": {
+   "name": "Azam Khan",
+   "party": "JI",
+   "votes": "12,531"
+  }
+ },
+ {
+  "district": "Upper Dir",
+  "pk": "PK-13",
+  "name": "Upper Dir-III",
+  "winner": {
+   "name": "Muhammad Anwar Khan",
+   "party": "PTI",
+   "votes": "32,043"
+  },
+  "runner": {
+   "name": "Inayatullah Khan",
+   "party": "JI",
+   "votes": "22,457"
+  }
+ },
+ {
+  "district": "Lower Dir",
+  "pk": "PK-14",
+  "name": "Lower Dir-I",
+  "winner": {
+   "name": "Muhammad Azam Khan",
+   "party": "PTI",
+   "votes": "31,200"
+  },
+  "runner": {
+   "name": "Sahibzada Muhammad Yaqoob",
+   "party": "JI",
+   "votes": "16,552"
+  }
+ },
+ {
+  "district": "Lower Dir",
+  "pk": "PK-15",
+  "name": "Lower Dir-II",
+  "winner": {
+   "name": "Hamayun Khan",
+   "party": "PTI",
+   "votes": "31,246"
+  },
+  "runner": {
+   "name": "Naeemullah",
+   "party": "PPP",
+   "votes": "14,691"
+  }
+ },
+ {
+  "district": "Lower Dir",
+  "pk": "PK-16",
+  "name": "Lower Dir-III",
+  "winner": {
+   "name": "Shafi Ullah",
+   "party": "PTI",
+   "votes": "31,208"
+  },
+  "runner": {
+   "name": "Shad Nawaz Khan",
+   "party": "JI",
+   "votes": "11,525"
+  }
+ },
+ {
+  "district": "Lower Dir",
+  "pk": "PK-17",
+  "name": "Lower Dir-IV",
+  "winner": {
+   "name": "Ubaidur Rahman",
+   "party": "PTI",
+   "votes": "23,229"
+  },
+  "runner": {
+   "name": "Izazul Mulk",
+   "party": "JI",
+   "votes": "19,990"
+  }
+ },
+ {
+  "district": "Lower Dir",
+  "pk": "PK-18",
+  "name": "Lower Dir-V",
+  "winner": {
+   "name": "Liaqat Ali Khan",
+   "party": "PTI",
+   "votes": "24,625"
+  },
+  "runner": {
+   "name": "Saeed Gul",
+   "party": "JI",
+   "votes": "16,059"
+  }
+ },
+ {
+  "district": "Bajaur",
+  "pk": "PK-19",
+  "name": "Bajaur-I",
+  "winner": {
+   "name": "Hamid Ur Rehman",
+   "party": "PTI",
+   "votes": "23,044"
+  },
+  "runner": {
+   "name": "Khalid Khan",
+   "party": "BPP",
+   "votes": "13,571"
+  }
+ },
+ {
+  "district": "Bajaur",
+  "pk": "PK-20",
+  "name": "Bajaur-II",
+  "winner": {
+   "name": "Anwar Zeb Khan",
+   "party": "PTI",
+   "votes": "12,917"
+  },
+  "runner": {
+   "name": "Shahab Uddin Khan",
+   "party": "PML(N)",
+   "votes": "6,969"
+  }
+ },
+ {
+  "district": "Bajaur",
+  "pk": "PK-21",
+  "name": "Bajaur-III",
+  "winner": {
+   "name": "Ajmal Khan",
+   "party": "PTI",
+   "votes": "16,712"
+  },
+  "runner": {
+   "name": "Sardar Khan",
+   "party": "JI",
+   "votes": "8,128"
+  }
+ },
+ {
+  "district": "Bajaur",
+  "pk": "PK-22",
+  "name": "Bajaur-IV",
+  "winner": {
+   "name": "Muhammad Nisar",
+   "party": "ANP",
+   "votes": "11,926"
+  },
+  "runner": {
+   "name": "Najibullah Khan",
+   "party": "BPP",
+   "votes": "10,622"
+  }
+ },
+ {
+  "district": "Malakand",
+  "pk": "PK-23",
+  "name": "Malakand-I",
+  "winner": {
+   "name": "Shakil Ahmad",
+   "party": "PTI",
+   "votes": "51,939"
+  },
+  "runner": {
+   "name": "Hamayun Khan",
+   "party": "PPP",
+   "votes": "23,064"
+  }
+ },
+ {
+  "district": "Malakand",
+  "pk": "PK-24",
+  "name": "Malakand-II",
+  "winner": {
+   "name": "Musavir Khan",
+   "party": "PTI",
+   "votes": "43,193"
+  },
+  "runner": {
+   "name": "Syed Muhammad Ali Shah Bacha",
+   "party": "PPP",
+   "votes": "22,191"
+  }
+ },
+ {
+  "district": "Buner",
+  "pk": "PK-25",
+  "name": "Buner-I",
+  "winner": {
+   "name": "Riaz Khan",
+   "party": "PTI",
+   "votes": "28,490"
+  },
+  "runner": {
+   "name": "Fazli Ghafoor",
+   "party": "JUI(F)",
+   "votes": "12,702"
+  }
+ },
+ {
+  "district": "Buner",
+  "pk": "PK-26",
+  "name": "Buner-II",
+  "winner": {
+   "name": "Syed Fakhr e Jehan",
+   "party": "PTI",
+   "votes": "26,782"
+  },
+  "runner": {
+   "name": "Nasir Ali",
+   "party": "JI",
+   "votes": "15,216"
+  }
+ },
+ {
+  "district": "Buner",
+  "pk": "PK-27",
+  "name": "Buner-III",
+  "winner": {
+   "name": "Abdul Kabir Khan",
+   "party": "PTI",
+   "votes": "27,821"
+  },
+  "runner": {
+   "name": "Sardar Hussain Babak",
+   "party": "ANP",
+   "votes": "15,439"
+  }
+ },
+ {
+  "district": "Shangla",
+  "pk": "PK-28",
+  "name": "Shangla-I",
+  "winner": {
+   "name": "Muhammad Rashad Khan",
+   "party": "PML(N)",
+   "votes": "17,172"
+  },
+  "runner": {
+   "name": "Shaukat Ali Yousafzai",
+   "party": "PTI",
+   "votes": "11,873"
+  }
+ },
+ {
+  "district": "Shangla",
+  "pk": "PK-29",
+  "name": "Shangla-II",
+  "winner": {
+   "name": "Abdul Munim",
+   "party": "PTI",
+   "votes": "14,255"
+  },
+  "runner": {
+   "name": "Shaukat Ali",
+   "party": "JUI(F)",
+   "votes": "13,160"
+  }
+ },
+ {
+  "district": "Shangla",
+  "pk": "PK-30",
+  "name": "Shangla-III",
+  "winner": {
+   "name": "Ibadullah Khan",
+   "party": "PML(N)",
+   "votes": "14,221"
+  },
+  "runner": {
+   "name": "Sadar ur-Rehman",
+   "party": "PTI",
+   "votes": "13,863"
+  }
+ },
+ {
+  "district": "Upper Kohistan",
+  "pk": "PK-31",
+  "name": "Kohistan Upper",
+  "winner": {
+   "name": "Fazal-e Haq",
+   "party": "PTI",
+   "votes": "14,384"
+  },
+  "runner": {
+   "name": "Satbar Khan",
+   "party": "IND",
+   "votes": "9,181"
+  }
+ },
+ {
+  "district": "Lower Kohistan",
+  "pk": "PK-32",
+  "name": "Kohistan Lower",
+  "winner": {
+   "name": "Sajjad Ullah",
+   "party": "JUI(F)",
+   "votes": "13,826"
+  },
+  "runner": {
+   "name": "Khan Member",
+   "party": "PTI",
+   "votes": "12,496"
+  }
+ },
+ {
+  "district": "Kolai-Palas",
+  "pk": "PK-33",
+  "name": "Kolai Palas",
+  "winner": {
+   "name": "Muhammad Riaz (Pakistani politician)",
+   "party": "PTI",
+   "votes": "7,118"
+  },
+  "runner": {
+   "name": "Jamaluddin",
+   "party": "IND",
+   "votes": "3,657"
+  }
+ },
+ {
+  "district": "Battagram",
+  "pk": "PK-34",
+  "name": "Battagram-I",
+  "winner": {
+   "name": "Zubair Khan",
+   "party": "PTI",
+   "votes": "13,501"
+  },
+  "runner": {
+   "name": "Shah Hussain Khan",
+   "party": "JUI(F)",
+   "votes": "11,628"
+  }
+ },
+ {
+  "district": "Battagram",
+  "pk": "PK-35",
+  "name": "Battagram-II",
+  "winner": {
+   "name": "Taj Muhammad",
+   "party": "PTI",
+   "votes": "24,142"
+  },
+  "runner": {
+   "name": "Nawab Zada Wali Muhammad Khan",
+   "party": "JUI(F)",
+   "votes": "17,340"
+  }
+ },
+ {
+  "district": "Mansehra",
+  "pk": "PK-36",
+  "name": "Mansehra-I",
+  "winner": {
+   "name": "Munir Hussain",
+   "party": "PTI",
+   "votes": "35,074"
+  },
+  "runner": {
+   "name": "Syed Junaid Al Qasim",
+   "party": "PML(N)",
+   "votes": "30,414"
+  }
+ },
+ {
+  "district": "Mansehra",
+  "pk": "PK-37",
+  "name": "Mansehra-II",
+  "winner": {
+   "name": "Babar Saleem Swati",
+   "party": "PTI",
+   "votes": "35,213"
+  },
+  "runner": {
+   "name": "Zahoor Ahmad",
+   "party": "PML(N)",
+   "votes": "20,950"
+  }
+ },
+ {
+  "district": "Mansehra",
+  "pk": "PK-38",
+  "name": "Mansehra-III",
+  "winner": {
+   "name": "Zahid Chanzeb",
+   "party": "PTI",
+   "votes": "38,804"
+  },
+  "runner": {
+   "name": "Naeem Sakhi Tanoli",
+   "party": "PML(N)",
+   "votes": "26,601"
+  }
+ },
+ {
+  "district": "Mansehra",
+  "pk": "PK-39",
+  "name": "Mansehra-IV",
+  "winner": {
+   "name": "Ikram Ullah",
+   "party": "PTI",
+   "votes": "23,853"
+  },
+  "runner": {
+   "name": "Muhammad Arif",
+   "party": "PML(N)",
+   "votes": "19,331"
+  }
+ },
+ {
+  "district": "Mansehra",
+  "pk": "PK-40",
+  "name": "Mansehra-V",
+  "winner": {
+   "name": "Shahjahan Yousuf",
+   "party": "PML(N)",
+   "votes": "44,012"
+  },
+  "runner": {
+   "name": "Abdul Shakoor",
+   "party": "PTI",
+   "votes": "43,680"
+  }
+ },
+ {
+  "district": "Torghar",
+  "pk": "PK-41",
+  "name": "Torghar",
+  "winner": {
+   "name": "Laiq Muhammad Khan",
+   "party": "PTI",
+   "votes": "11,059"
+  },
+  "runner": {
+   "name": "Zareen Gul",
+   "party": "ANP",
+   "votes": "9,469"
+  }
+ },
+ {
+  "district": "Abbottabad",
+  "pk": "PK-42",
+  "name": "Abbottabad-I",
+  "winner": {
+   "name": "Nazir Ahmed Abbasi",
+   "party": "PTI",
+   "votes": "35,443"
+  },
+  "runner": {
+   "name": "Sardar Farid Ahmed Khan",
+   "party": "PML(N)",
+   "votes": "27,623"
+  }
+ },
+ {
+  "district": "Abbottabad",
+  "pk": "PK-43",
+  "name": "Abbottabad-II",
+  "winner": {
+   "name": "Rajab Ali Khan Abbasi",
+   "party": "PTI",
+   "votes": "41,242"
+  },
+  "runner": {
+   "name": "Muhammad Javed Abbasi",
+   "party": "IND",
+   "votes": "20,869"
+  }
+ },
+ {
+  "district": "Abbottabad",
+  "pk": "PK-44",
+  "name": "Abbottabad-III",
+  "winner": {
+   "name": "Iftikhar Ahmad Jadoon",
+   "party": "PTI",
+   "votes": "34,867"
+  },
+  "runner": {
+   "name": "Aurangzeb Nalota",
+   "party": "PML(N)",
+   "votes": "32,858"
+  }
+ },
+ {
+  "district": "Abbottabad",
+  "pk": "PK-45",
+  "name": "Abbottabad-IV",
+  "winner": {
+   "name": "Mushtaq Ahmed Ghani",
+   "party": "PTI",
+   "votes": "50,143"
+  },
+  "runner": {
+   "name": "Muhammad Arshad",
+   "party": "PML(N)",
+   "votes": "27,498"
+  }
+ },
+ {
+  "district": "Haripur",
+  "pk": "PK-46",
+  "name": "Haripur-I",
+  "winner": {
+   "name": "Akbar Ayub Khan",
+   "party": "PTI",
+   "votes": "68,835"
+  },
+  "runner": {
+   "name": "Qazi Muhammad Asad Khan",
+   "party": "IND",
+   "votes": "28,327"
+  }
+ },
+ {
+  "district": "Haripur",
+  "pk": "PK-47",
+  "name": "Haripur-II",
+  "winner": {
+   "name": "Arshad Ayub Khan",
+   "party": "PTI",
+   "votes": "73,038"
+  },
+  "runner": {
+   "name": "Raja Faisal Zaman",
+   "party": "PML(N)",
+   "votes": "34,620"
+  }
+ },
+ {
+  "district": "Haripur",
+  "pk": "PK-48",
+  "name": "Haripur-III",
+  "winner": {
+   "name": "Malik Adeel Iqbal",
+   "party": "PTI",
+   "votes": "41,777"
+  },
+  "runner": {
+   "name": "Gohar Nawaz Khan",
+   "party": "IND",
+   "votes": "21,737"
+  }
+ },
+ {
+  "district": "Swabi",
+  "pk": "PK-49",
+  "name": "Swabi-I",
+  "winner": {
+   "name": "Rangez Ahmad",
+   "party": "PTI",
+   "votes": "36,692"
+  },
+  "runner": {
+   "name": "Ghafoor Khan Jadoon",
+   "party": "JUI(F)",
+   "votes": "15,312"
+  }
+ },
+ {
+  "district": "Swabi",
+  "pk": "PK-50",
+  "name": "Swabi-II",
+  "winner": {
+   "name": "Aqibullah Khan",
+   "party": "PTI",
+   "votes": "40,870"
+  },
+  "runner": {
+   "name": "Babar Khan",
+   "party": "PML(N)",
+   "votes": "21,089"
+  }
+ },
+ {
+  "district": "Swabi",
+  "pk": "PK-51",
+  "name": "Swabi-III",
+  "winner": {
+   "name": "Abdul Kareem",
+   "party": "PTI",
+   "votes": "39,653"
+  },
+  "runner": {
+   "name": "Nawabzada",
+   "party": "PML(N)",
+   "votes": "17,898"
+  }
+ },
+ {
+  "district": "Swabi",
+  "pk": "PK-52",
+  "name": "Swabi-IV",
+  "winner": {
+   "name": "Faisal Khan",
+   "party": "PTI",
+   "votes": "42,269"
+  },
+  "runner": {
+   "name": "Touseef Ijaz",
+   "party": "ANP",
+   "votes": "23,317"
+  }
+ },
+ {
+  "district": "Swabi",
+  "pk": "PK-53",
+  "name": "Swabi-V",
+  "winner": {
+   "name": "Murtaza Khan",
+   "party": "PTI",
+   "votes": "40,825"
+  },
+  "runner": {
+   "name": "Muhammad Zahid",
+   "party": "ANP",
+   "votes": "20,661"
+  }
+ },
+ {
+  "district": "Mardan",
+  "pk": "PK-54",
+  "name": "Mardan-I",
+  "winner": {
+   "name": "Zarshad Khan",
+   "party": "PTI",
+   "votes": "42,754"
+  },
+  "runner": {
+   "name": "Gohar Ali Shah",
+   "party": "ANP",
+   "votes": "17,064"
+  }
+ },
+ {
+  "district": "Mardan",
+  "pk": "PK-55",
+  "name": "Mardan-II",
+  "winner": {
+   "name": "Tufail Anjum",
+   "party": "PTI",
+   "votes": "41,084"
+  },
+  "runner": {
+   "name": "Adnan Khan",
+   "party": "JUI(F)",
+   "votes": "28,623"
+  }
+ },
+ {
+  "district": "Mardan",
+  "pk": "PK-56",
+  "name": "Mardan-III",
+  "winner": {
+   "name": "Amir Farzand Khan",
+   "party": "PTI",
+   "votes": "33,430"
+  },
+  "runner": {
+   "name": "Abdul Aziz",
+   "party": "ANP",
+   "votes": "16,823"
+  }
+ },
+ {
+  "district": "Mardan",
+  "pk": "PK-57",
+  "name": "Mardan-IV",
+  "winner": {
+   "name": "Muhammad Zahir Shah",
+   "party": "PTI",
+   "votes": "34,437"
+  },
+  "runner": {
+   "name": "Ahmed Khan Bahadur",
+   "party": "ANP",
+   "votes": "16,237"
+  }
+ },
+ {
+  "district": "Mardan",
+  "pk": "PK-58",
+  "name": "Mardan-V",
+  "winner": {
+   "name": "Muhammad Abdul Salam",
+   "party": "PTI",
+   "votes": "38,126"
+  },
+  "runner": {
+   "name": "Haider Khan Hoti",
+   "party": "ANP",
+   "votes": "26,497"
+  }
+ },
+ {
+  "district": "Mardan",
+  "pk": "PK-59",
+  "name": "Mardan-VI",
+  "winner": {
+   "name": "Tariq Mehmood Aryani",
+   "party": "PTI",
+   "votes": "28,349"
+  },
+  "runner": {
+   "name": "Muhammad Haroon Khan",
+   "party": "ANP",
+   "votes": "14,256"
+  }
+ },
+ {
+  "district": "Mardan",
+  "pk": "PK-60",
+  "name": "Mardan-VII",
+  "winner": {
+   "name": "Iftikhar Ali Mushwani",
+   "party": "PTI",
+   "votes": "29,186"
+  },
+  "runner": {
+   "name": "Sher Afghan Khan",
+   "party": "ANP",
+   "votes": "15,203"
+  }
+ },
+ {
+  "district": "Mardan",
+  "pk": "PK-61",
+  "name": "Mardan-VIII",
+  "winner": {
+   "name": "Ihtisham Ali",
+   "party": "PTI",
+   "votes": "32,984"
+  },
+  "runner": {
+   "name": "Jamshaid Khan Mohmand",
+   "party": "PML(N)",
+   "votes": "20,645"
+  }
+ },
+ {
+  "district": "Charsadda",
+  "pk": "PK-62",
+  "name": "Charsadda-I",
+  "winner": {
+   "name": "Khalid Khan",
+   "party": "PTI",
+   "votes": "29,402"
+  },
+  "runner": {
+   "name": "Sikandar Hayat Khan Sherpao",
+   "party": "QWP",
+   "votes": "17,310"
+  }
+ },
+ {
+  "district": "Charsadda",
+  "pk": "PK-63",
+  "name": "Charsadda-II",
+  "winner": {
+   "name": "Arshad Ali",
+   "party": "PTI",
+   "votes": "35,273"
+  },
+  "runner": {
+   "name": "Shakeel Bashir Khan",
+   "party": "ANP",
+   "votes": "24,369"
+  }
+ },
+ {
+  "district": "Charsadda",
+  "pk": "PK-64",
+  "name": "Charsadda-III",
+  "winner": {
+   "name": "Iftikhar Ullah Jan",
+   "party": "PTI",
+   "votes": "39,538"
+  },
+  "runner": {
+   "name": "Sultan Mohammad Khan",
+   "party": "ANP",
+   "votes": "19,022"
+  }
+ },
+ {
+  "district": "Charsadda",
+  "pk": "PK-65",
+  "name": "Charsadda-IV",
+  "winner": {
+   "name": "Fazle Shakoor Khan",
+   "party": "PTI",
+   "votes": "43,103"
+  },
+  "runner": {
+   "name": "Muhammad Ahmad Khan",
+   "party": "JUI(F)",
+   "votes": "18,266"
+  }
+ },
+ {
+  "district": "Charsadda",
+  "pk": "PK-66",
+  "name": "Charsadda-V",
+  "winner": {
+   "name": "Mohammad Arif",
+   "party": "PTI",
+   "votes": "33,155"
+  },
+  "runner": {
+   "name": "Haji Zafar Ali Khan",
+   "party": "JUI(F)",
+   "votes": "17,598"
+  }
+ },
+ {
+  "district": "Mohmand",
+  "pk": "PK-67",
+  "name": "Mohmand-I",
+  "winner": {
+   "name": "Mehboob Sher",
+   "party": "PTI",
+   "votes": "15,127"
+  },
+  "runner": {
+   "name": "Nisar Mohmand",
+   "party": "ANP",
+   "votes": "7,413"
+  }
+ },
+ {
+  "district": "Mohmand",
+  "pk": "PK-68",
+  "name": "Mohmand-II",
+  "winner": {
+   "name": "Muhammad Israr",
+   "party": "PTI",
+   "votes": "20,690"
+  },
+  "runner": {
+   "name": "Haneef Ul Zaman",
+   "party": "JUI(F)",
+   "votes": "12,156"
+  }
+ },
+ {
+  "district": "Khyber",
+  "pk": "PK-69",
+  "name": "Khyber-I",
+  "winner": {
+   "name": "Muhammad Adnan Qadri",
+   "party": "PTI",
+   "votes": "25,596"
+  },
+  "runner": {
+   "name": "Shafiq Sher Afridi",
+   "party": "PML(N)",
+   "votes": "10,095"
+  }
+ },
+ {
+  "district": "Khyber",
+  "pk": "PK-70",
+  "name": "Khyber-II",
+  "winner": {
+   "name": "Muhammad Sohail Afridi",
+   "party": "PTI",
+   "votes": "31,649"
+  },
+  "runner": {
+   "name": "Bilawal Afridi",
+   "party": "PML(N)",
+   "votes": "7,401"
+  }
+ },
+ {
+  "district": "Khyber",
+  "pk": "PK-71",
+  "name": "Khyber-III",
+  "winner": {
+   "name": "Abdul Ghani",
+   "party": "PTI",
+   "votes": "15,061"
+  },
+  "runner": {
+   "name": "Khan Wali",
+   "party": "JI",
+   "votes": "7,903"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-72",
+  "name": "Peshawar-I",
+  "winner": {
+   "name": "Kiramat Ullah Khan",
+   "party": "PPP",
+   "votes": "18,527"
+  },
+  "runner": {
+   "name": "Mehmood Jan",
+   "party": "PTI",
+   "votes": "14,332"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-73",
+  "name": "Peshawar-II",
+  "winner": {
+   "name": "Arbab Muhammad Wasim Khan",
+   "party": "PTI-P",
+   "votes": "21,949"
+  },
+  "runner": {
+   "name": "Abdul Haseeb",
+   "party": "JUI(F)",
+   "votes": "14,752"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-74",
+  "name": "Peshawar-III",
+  "winner": {
+   "name": "Ijaz Muhammad",
+   "party": "JUI(F)",
+   "votes": "45,959"
+  },
+  "runner": {
+   "name": "Arbab Jahandad Khan",
+   "party": "PTI",
+   "votes": "21,817"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-75",
+  "name": "Peshawar-IV",
+  "winner": {
+   "name": "Arbab Muhammad Usman Khan",
+   "party": "ANP",
+   "votes": "44,564"
+  },
+  "runner": {
+   "name": "Malik Shahab Hussain",
+   "party": "PTI",
+   "votes": "26,126"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-76",
+  "name": "Peshawar-V",
+  "winner": {
+   "name": "Samiullah Khan",
+   "party": "PTI",
+   "votes": "18,888"
+  },
+  "runner": {
+   "name": "Khush Dil Khan",
+   "party": "ANP",
+   "votes": "12,986"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-77",
+  "name": "Peshawar-VI",
+  "winner": {
+   "name": "Sher Ali Afridi",
+   "party": "PTI",
+   "votes": "30,544"
+  },
+  "runner": {
+   "name": "Sifatullah",
+   "party": "JUI(F)",
+   "votes": "7,615"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-78",
+  "name": "Peshawar-VII",
+  "winner": {
+   "name": "Zahir Khan",
+   "party": "PML(N)",
+   "votes": "22,559"
+  },
+  "runner": {
+   "name": "Zahir Shah",
+   "party": "JUI(F)",
+   "votes": "7,558"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-79",
+  "name": "Peshawar-VIII",
+  "winner": {
+   "name": "Jalal Khan",
+   "party": "PML(N)",
+   "votes": "16,031"
+  },
+  "runner": {
+   "name": "Taimur Khan Jhagra",
+   "party": "PTI",
+   "votes": "11,495"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-80",
+  "name": "Peshawar-IX",
+  "winner": {
+   "name": "Arbab Zarak Khan",
+   "party": "PPP",
+   "votes": "23,311"
+  },
+  "runner": {
+   "name": "Hamid Ul Haq",
+   "party": "PTI",
+   "votes": "10,251"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-81",
+  "name": "Peshawar-X",
+  "winner": {
+   "name": "Syed Qasim Ali Shah",
+   "party": "PTI",
+   "votes": "44,310"
+  },
+  "runner": {
+   "name": "Arslan Khan Nazim",
+   "party": "ANP",
+   "votes": "8,177"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-82",
+  "name": "Peshawar-XI",
+  "winner": {
+   "name": "Malik Tariq Awan",
+   "party": "PML(N)",
+   "votes": "20,334"
+  },
+  "runner": {
+   "name": "Kamran Khan Bangash",
+   "party": "PTI",
+   "votes": "14,030"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-83",
+  "name": "Peshawar-XII",
+  "winner": {
+   "name": "Meena Khan",
+   "party": "PTI",
+   "votes": "38,117"
+  },
+  "runner": {
+   "name": "Samar Haroon Bilour",
+   "party": "ANP",
+   "votes": "33,500"
+  }
+ },
+ {
+  "district": "Peshawar",
+  "pk": "PK-84",
+  "name": "Peshawar-XIII",
+  "winner": {
+   "name": "Fazal Elahi",
+   "party": "PTI",
+   "votes": "14,829"
+  },
+  "runner": {
+   "name": "Farhad Khan",
+   "party": "ANP",
+   "votes": "8,248"
+  }
+ },
+ {
+  "district": "Nowshera",
+  "pk": "PK-85",
+  "name": "Nowshera-I",
+  "winner": {
+   "name": "Zar Alam Khan",
+   "party": "PTI",
+   "votes": "32,075"
+  },
+  "runner": {
+   "name": "Hamid Ali Khan",
+   "party": "ANP",
+   "votes": "11,056"
+  }
+ },
+ {
+  "district": "Nowshera",
+  "pk": "PK-86",
+  "name": "Nowshera-II",
+  "winner": {
+   "name": "Muhammad Idrees",
+   "party": "PTI",
+   "votes": "38,030"
+  },
+  "runner": {
+   "name": "Masood Abbas Khattak",
+   "party": "ANP",
+   "votes": "12,860"
+  }
+ },
+ {
+  "district": "Nowshera",
+  "pk": "PK-87",
+  "name": "Nowshera-III",
+  "winner": {
+   "name": "Khaliq-ur-Rehman",
+   "party": "PTI",
+   "votes": "44,762"
+  },
+  "runner": {
+   "name": "Pervez Khattak",
+   "party": "PTI-P",
+   "votes": "18,176"
+  }
+ },
+ {
+  "district": "Nowshera",
+  "pk": "PK-88",
+  "name": "Nowshera-IV",
+  "winner": {
+   "name": "Mian Muhammad Umar",
+   "party": "PTI",
+   "votes": "38,384"
+  },
+  "runner": {
+   "name": "Ahad Khattak",
+   "party": "JUI(F)",
+   "votes": "12,071"
+  }
+ },
+ {
+  "district": "Nowshera",
+  "pk": "PK-89",
+  "name": "Nowshera-V",
+  "winner": {
+   "name": "Ishfaq Ahmed",
+   "party": "PTI",
+   "votes": "30,416"
+  },
+  "runner": {
+   "name": "Mian Iftikhar Hussain",
+   "party": "ANP",
+   "votes": "15,630"
+  }
+ },
+ {
+  "district": "Kohat",
+  "pk": "PK-90",
+  "name": "Kohat-I",
+  "winner": {
+   "name": "Aftab Alam Afridi",
+   "party": "PTI",
+   "votes": "45,358"
+  },
+  "runner": {
+   "name": "Amjad Khan Afridi",
+   "party": "PPP",
+   "votes": "34,354"
+  }
+ },
+ {
+  "district": "Kohat",
+  "pk": "PK-91",
+  "name": "Kohat-II",
+  "winner": {
+   "name": "Daud Shah Afridi",
+   "party": "PTI",
+   "votes": "23,496"
+  },
+  "runner": {
+   "name": "Imtiaz Shahid",
+   "party": "IPP",
+   "votes": "16,518"
+  }
+ },
+ {
+  "district": "Kohat",
+  "pk": "PK-92",
+  "name": "Kohat-III",
+  "winner": {
+   "name": "Shafi Ullah Jan",
+   "party": "PTI",
+   "votes": "42,254"
+  },
+  "runner": {
+   "name": "Zia Ullah Khan Bangash",
+   "party": "PTI-P",
+   "votes": "13,609"
+  }
+ },
+ {
+  "district": "Hangu",
+  "pk": "PK-93",
+  "name": "Hangu",
+  "winner": {
+   "name": "Shah Abu Tarab Khan Bangash",
+   "party": "PTI",
+   "votes": "31,136"
+  },
+  "runner": {
+   "name": "Maulana Tehseenullah",
+   "party": "JUI(F)",
+   "votes": "16,933"
+  }
+ },
+ {
+  "district": "Orakzai",
+  "pk": "PK-94",
+  "name": "Orakzai",
+  "winner": {
+   "name": "Aurangzeb Khan",
+   "party": "PTI",
+   "votes": "18,648"
+  },
+  "runner": {
+   "name": "Abdul Rehman",
+   "party": "JUI(F)",
+   "votes": "8,274"
+  }
+ },
+ {
+  "district": "Kurram",
+  "pk": "PK-95",
+  "name": "Kurram-I",
+  "winner": {
+   "name": "Muhammad Riaz Shaheen",
+   "party": "JUI(F)",
+   "votes": "29,379"
+  },
+  "runner": {
+   "name": "Imran Khan",
+   "party": "PTI",
+   "votes": "23,059"
+  }
+ },
+ {
+  "district": "Kurram",
+  "pk": "PK-96",
+  "name": "Kurram-II",
+  "winner": {
+   "name": "Ali Hadi",
+   "party": "PTI",
+   "votes": "38,593"
+  },
+  "runner": {
+   "name": "Wasi Syed Mian",
+   "party": "IND",
+   "votes": "24,874"
+  }
+ },
+ {
+  "district": "Karak",
+  "pk": "PK-97",
+  "name": "Karak-I",
+  "winner": {
+   "name": "Muhammad Khurshid",
+   "party": "PTI",
+   "votes": "51,994"
+  },
+  "runner": {
+   "name": "Nisar Gul",
+   "party": "JUI(F)",
+   "votes": "21,387"
+  }
+ },
+ {
+  "district": "Karak",
+  "pk": "PK-98",
+  "name": "Karak-II",
+  "winner": {
+   "name": "Muhammad Sajjad",
+   "party": "PTI",
+   "votes": "37,160"
+  },
+  "runner": {
+   "name": "Malik Qasim Khan Khattak",
+   "party": "IND",
+   "votes": "31,853"
+  }
+ },
+ {
+  "district": "Bannu",
+  "pk": "PK-99",
+  "name": "Bannu-I",
+  "winner": {
+   "name": "Zahid Ullah Khan",
+   "party": "PTI",
+   "votes": "27,792"
+  },
+  "runner": {
+   "name": "Sher Azam Khan",
+   "party": "JUI(F)",
+   "votes": "27,253"
+  }
+ },
+ {
+  "district": "Bannu",
+  "pk": "PK-100",
+  "name": "Bannu-II",
+  "winner": {
+   "name": "Pakhtoon Yar Khan",
+   "party": "PTI",
+   "votes": "30,925"
+  },
+  "runner": {
+   "name": "Akram Khan Durrani",
+   "party": "JUI(F)",
+   "votes": "23,909"
+  }
+ },
+ {
+  "district": "Bannu",
+  "pk": "PK-101",
+  "name": "Bannu-III",
+  "winner": {
+   "name": "Adnan Wazir",
+   "party": "JUI(F)",
+   "votes": "25,513"
+  },
+  "runner": {
+   "name": "Shah Muhammad Khan",
+   "party": "PTI",
+   "votes": "21,369"
+  }
+ },
+ {
+  "district": "Bannu",
+  "pk": "PK-102",
+  "name": "Bannu-IV",
+  "winner": {
+   "name": "Akram Khan Durrani",
+   "party": "JUI(F)",
+   "votes": "39,061"
+  },
+  "runner": {
+   "name": "Haji Malik Adnan Khan",
+   "party": "PTI",
+   "votes": "35,825"
+  }
+ },
+ {
+  "district": "North Waziristan",
+  "pk": "PK-103",
+  "name": "North Waziristan-I",
+  "winner": {
+   "name": "Muhammad Iqbal Wazir",
+   "party": "PTI-P",
+   "votes": "24,229"
+  },
+  "runner": {
+   "name": "Asadullah",
+   "party": "JUI(F)",
+   "votes": "17,723"
+  }
+ },
+ {
+  "district": "North Waziristan",
+  "pk": "PK-104",
+  "name": "North Waziristan-II",
+  "winner": {
+   "name": "Nek Muhammad Khan",
+   "party": "PTI",
+   "votes": "11,281"
+  },
+  "runner": {
+   "name": "Pir Muhammad Aql Shah",
+   "party": "JUI(F)",
+   "votes": "10,422"
+  }
+ },
+ {
+  "district": "Lakki Marwat",
+  "pk": "PK-105",
+  "name": "Lakki Marwat-I",
+  "winner": {
+   "name": "Johar Muhammad",
+   "party": "PTI",
+   "votes": "36,757"
+  },
+  "runner": {
+   "name": "Munawar Khan",
+   "party": "JUI(F)",
+   "votes": "26,122"
+  }
+ },
+ {
+  "district": "Lakki Marwat",
+  "pk": "PK-106",
+  "name": "Lakki Marwat-II",
+  "winner": {
+   "name": "Hisham Inamullah Khan",
+   "party": "PML(N)",
+   "votes": "32,268"
+  },
+  "runner": {
+   "name": "Noor Saleem Malik",
+   "party": "PTI",
+   "votes": "26,900"
+  }
+ },
+ {
+  "district": "Lakki Marwat",
+  "pk": "PK-107",
+  "name": "Lakki Marwat-III",
+  "winner": {
+   "name": "Tariq Saeed",
+   "party": "PTI",
+   "votes": "34,400"
+  },
+  "runner": {
+   "name": "Muhammad Fawad Raza Zakori",
+   "party": "JUI(F)",
+   "votes": "21,679"
+  }
+ },
+ {
+  "district": "Tank",
+  "pk": "PK-108",
+  "name": "Tank",
+  "winner": {
+   "name": "Muhammad Usman",
+   "party": "PTI",
+   "votes": "42,611"
+  },
+  "runner": {
+   "name": "Mahmood Ahmad Khan",
+   "party": "JUI(F)",
+   "votes": "30,770"
+  }
+ },
+ {
+  "district": "Upper South Waziristan",
+  "pk": "PK-109",
+  "name": "Upper South Waziristan",
+  "winner": {
+   "name": "Asif Khan",
+   "party": "PTI",
+   "votes": "11,519"
+  },
+  "runner": {
+   "name": "Saeed Anwar",
+   "party": "IND",
+   "votes": "7,668"
+  }
+ },
+ {
+  "district": "Lower South Waziristan",
+  "pk": "PK-110",
+  "name": "Lower South Waziristan",
+  "winner": {
+   "name": "Ajab Gul",
+   "party": "PTI",
+   "votes": "12,525"
+  },
+  "runner": {
+   "name": "Taj Muhammad",
+   "party": "IND",
+   "votes": "5,354"
+  }
+ },
+ {
+  "district": "Dera Ismail Khan",
+  "pk": "PK-111",
+  "name": "Dera Ismail Khan-I",
+  "winner": {
+   "name": "Makhdoom Zada Muhammad Aftab Haider",
+   "party": "JUI(F)",
+   "votes": "41,052"
+  },
+  "runner": {
+   "name": "Ehtesham Javed Akber Khan",
+   "party": "PTI-P",
+   "votes": "37,008"
+  }
+ },
+ {
+  "district": "Dera Ismail Khan",
+  "pk": "PK-112",
+  "name": "Dera Ismail Khan-II",
+  "winner": {
+   "name": "Ahmad Kundi",
+   "party": "PPP",
+   "votes": "33,312"
+  },
+  "runner": {
+   "name": "Samiullah",
+   "party": "JUI(F)",
+   "votes": "25,360"
+  }
+ },
+ {
+  "district": "Dera Ismail Khan",
+  "pk": "PK-113",
+  "name": "Dera Ismail Khan-III",
+  "winner": {
+   "name": "Ali Amin Gandapur",
+   "party": "PTI",
+   "votes": "35,454"
+  },
+  "runner": {
+   "name": "Muhammad Kafeel Ahmad",
+   "party": "JUI(F)",
+   "votes": "21,885"
+  }
+ },
+ {
+  "district": "Dera Ismail Khan",
+  "pk": "PK-114",
+  "name": "Dera Ismail Khan-IV",
+  "winner": {
+   "name": "Maulana Lutfur Rehman",
+   "party": "JUI(F)",
+   "votes": "30,291"
+  },
+  "runner": {
+   "name": "Qaizar Khan",
+   "party": "PPP",
+   "votes": "27,606"
+  }
+ },
+ {
+  "district": "Dera Ismail Khan",
+  "pk": "PK-115",
+  "name": "Dera Ismail Khan-V",
+  "winner": {
+   "name": "Ehsanullah Khan",
+   "party": "PPP",
+   "votes": "31,861"
+  },
+  "runner": {
+   "name": "Aghaz Ikramullah Gandapur",
+   "party": "JUI(F)",
+   "votes": "19,865"
+  }
+ }
+]

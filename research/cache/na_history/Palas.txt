@@ -1,0 +1,34 @@
+{{Short description|German medieval castle hall}}
+{{Other uses}}
+{{Distinguish|Palace|Palais (disambiguation){{!}}Palais}}
+{{italic title}}
+[[File:Wartburg-Courtyard.01.JPG|thumb|''Palas'' of the [[Wartburg]], courtyard side]]
+[[File:Goslar kaiserpfalz.jpg|thumb|''Palas'' of the [[Kaiserpfalz Goslar]]]]
+[[File:Münzenberg Palas.JPG|thumb|The Münzenberg ''palas'' at [[Münzenberg Castle]]]]
+A '''''palas''''' ({{IPA|de|ˈpaːlas|lang}}) is a German term for the imposing or prestigious building of a medieval ''[[Königspfalz|Pfalz]]'' or [[castle]] that contained the [[great hall]]. Such buildings appeared during the [[Romanesque architecture|Romanesque]] period (11th to 13th century) and, according to Thompson, are "peculiar to German castles".<ref>Thompson, M. W. ''The Rise of the Castle''. Cambridge: CUP, 1991, p. 22.</ref>
+
+Thanks to 19th-century studies of castles ("castle science"), the term ''palas'' is often used as a generic term used for covered halls in castles; however, the architectural and historical use of the term is restricted by other authors to the Romanesque hall building.<ref>
+{{citation|author=Thomas Biller|title=Die Adelsburg in Deutschland : Entstehung, Form und Bedeutung|publisher=[[Deutscher Kunstverlag]]|location=München |pages=149f|isbn=3-422-06093-6|date=1993|language=German}}: {{Quote|Amongst the persistent legacies of "castle science" is the habit of applying the term ''palas'' not only to those Romanesque halls, whose earliest examples are to be found in the imperial palaces (''Pfalzen''), but to apply it to every habitable building within a castle, regardless of size, spatial subdivision, formal design or development time. In this way the term is of no use, not just because it lumps together rooms of different shape and function, but also because it obscures an important point in the development of castles.}}</ref>
+
+== Design ==
+The stone hall of a ''palas'' has an elongated rectangular floor plan. Frequently, the building has cellars or is provided with a [[basement]]. The main floors (usually two, sometimes even more) are well lit by arched windows that are often grouped to form [[arcade (architecture)|arcades]]. Rich [[architectural sculpture]] is often found here in order to enhance the prestige of the hall. The [[great hall]], located on the first floor, occupies the entire floor area of the building and is reached by a separate staircase. Often, the hall is divided by a row of columns into two aisles, but can also be vaulted. Multi-storey ''palas'' buildings may also contain several superimposed halls. The great hall was used mainly in the summer, because it was difficult to heat, whilst in winter the [[cabinet (room)|cabinet]] (''Kemenate'') was the preferred living room. The heated area was often referred to as the ''[[Dürnitz]]'' and usually located on the ground floor, below the great hall. The ''palas'' was usually covered by a [[gabled roof]]. According to Robert R. Taylor, "the Palas was usually distinguishable from the keep. Often rectangular In plan and two storeys high, it was constructed over a cellar. On the upper level was a large room, or great hall... Sleeping quarters were often adjacent to or above the great hall. Near at hand were the cistern or well and kitchens. Most castles had chapels, sometimes outside the walls, occasionally over a gateway..."<ref>{{cite book |last1=Taylor |first1=Robert R. |title=The Castles of the Rhine: Recreating the Middle Ages in Modern Germany |publisher=Wilfrid Laurier University Press |isbn=978-0889202689}}</ref>
+
+== Distribution ==
+The ''palas'' first appeared as a type of building in imperial palaces or ''[[Königspfalz|Pfalzen]]'', where they could accommodate the king's hall or ''[[aula regia]]''. In this room public acts of state took place under the direction of the king, for example [[imperial court (Holy Roman Empire)|imperial court]] sessions, the administration of justice or the reception of secular and religious dignitaries.
+
+From the second half of the 12th century in the [[Holy Roman Empire]] the Romanesque ''palas'' was also part of the architecture of a number of castles of the higher nobility. The most important element was still the great hall, which offered a prestigious setting for receptions and parties.
+
+== See also ==
+* [[Palace]]
+* ''[[Kaiserpfalz]]'' (or ''[[Königspfalz]]'')
+* [[Imperial castle]] (''Reichsburg'')
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Commons category}}
+
+{{Authority control}}
+
+[[Category:Castle architecture]]

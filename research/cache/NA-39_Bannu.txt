@@ -1,0 +1,378 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Infobox constituency
+| type           = 
+| name           = NA-39 Bannu
+| year           = 
+| abolished      = 
+| parl_name      = [[National Assembly of Pakistan]]
+| party          = [[Pakistan Tehreek-e-Insaf]]|member=[[Naseem Ali Shah]]
+| image          = NA-39 Bannu (2024).svg
+| map1           = 
+| map2           = 
+| map3           = 
+| region         = [[Bannu District]]
+| elects_howmany = 
+| electorate     = 723,459 <ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+| previous       = NA-26 Bannu
+| next           = 
+}}
+
+'''NA-39 Bannu''' ({{nastaliq|این اے-39، بنوں}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. It covers the whole of district [[Bannu District|Bannu]]. The constituency was formerly known as NA-26 Bannu from 1977 to 2018. The name changed to NA-35 Bannu after the delimitation in 2018.<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=2022-11-26 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+== Members of Parliament ==
+
+=== 1977–2002: NA-26 Bannu ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PNA}}" |
+|| [[1977 Pakistani general election|1977]] || Sahibzada Saifullah
+| [[Pakistan National Alliance|PNA]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] || Sahibzada Fateh-ullah
+|[[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|PPPP}}" |
+|| [[1988 Pakistani general election|1988]] || M. Hanif Khan
+|| [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|IJI}}" |
+|| [[1990 Pakistani general election|1990]] || Ahmed Hassan || [[Islami Jamhoori Ittehad|IJI]]
+|-
+|style="background-color: {{party color|PPPP}}" |
+|| [[1993 Pakistani general election|1993]] || Malik Muzafar Khan || [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1997 Pakistani general election|1997]] || Muhammad Khan || [[Pakistan Muslim League (N)|PML-N]]
+|}
+
+=== 2002–present: NA-39 Bannu ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || [[Syed Nasib Ali Shah|Maulana Nasib Ali Shah]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2008 Pakistani general election|2008]] || [[Fazal-ur-Rehman (politician, born 1953)|Maulana Fazal ur Rehman]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|JUI-F}}" |
+|| [[2013 Pakistani general election|2013]] || [[Akram Khan Durrani]]
+| [[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2018 Pakistani general election|2018]]
+| [[Imran Khan]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+|style="background-color: {{party color|Muttahida Majlis-e-Amal}}" |
+|[[2018 Pakistani by-elections|By-election 2018]]
+| [[Zahid Akram Durrani]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2024 Pakistani general election|2024]]
+| [[Naseem Ali Shah]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+== Elections since 2002 ==
+=== 2002 general election ===
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-26 Bannu <ref>{{Cite web |url=http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf |title={title} |access-date=2017-04-22 |archive-url=https://web.archive.org/web/20151222124528/http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf |archive-date=2015-12-22 |url-status=dead }}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''[[Syed Nasib Ali Shah]]'''
+   |votes      = '''78,886'''
+   |percentage = '''70.12'''
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Mustafa Khan|votes=31,867|percentage=28.33|change=}}
+{{Election box candidate|
+   |party      = [[National Alliance (Pakistan)|National Alliance]]
+   |candidate  = Saifur Rehman
+   |votes      = 1,140
+   |percentage = 1.01
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Muttahida Qaumi Movement.svg|20px]] [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Muhammad Roshan
+   |votes      = 603
+   |percentage = 0.54
+   |change     = 
+ }}
+{{Election box majority||votes=47,019|percentage=41.79|change=}}
+{{Election box turnout||votes=112,496|percentage=38.53|change=}}
+{{Election box gain|
+  |winner     = MMA
+  |loser      = PML (N)
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''2,106''' votes were rejected.''
+
+=== 2008 general election ===
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-26 Bannu <ref name="ecp.gov.pk">{{cite web |title=General Elections: List of Elections with their Bye-Elections |url=http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-26&type=NA |url-status=dead |archive-url=https://web.archive.org/web/20170421085328/http://test1947.ecp.gov.pk/AllResults.aspx |archive-date=2017-04-21 |access-date=2024-03-14 |website=Election Commission of Pakistan }}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''[[Fazal-ur-Rehman (politician, born 1953)|Fazal-ur-Rehman]]'''
+   |votes      = '''91,484'''
+   |percentage = '''55.62'''
+   |change     = '''-14.50'''
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Malik Nasir Khan|votes=56,546|percentage=34.38|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Lt. Colonel Alhaj Inamullah Wazir|votes=11,588|percentage=7.05|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Mustafa Khan|votes=3,633|percentage=2.21|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Abdul Hafeez|votes=626|percentage=0.38|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Muttahida Qaumi Movement.svg|20px]] [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Muhammad Roshan Khan
+   |votes      = 586
+   |percentage = 0.36
+   |change     = -0.18
+ }}
+{{Election box majority||votes=34,938|percentage=21.24|change=}}
+{{Election box turnout||votes=164,463|percentage=43.42|change=+4.89}}
+{{Election box end}}
+
+''A total of '''2,792''' votes were rejected.''
+
+=== 2013 general election ===
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-26 Bannu <ref name="ecp.gov.pk"/>}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = '''[[Akram Khan Durrani]]'''
+   |votes      = '''78,294'''
+   |percentage = '''44.74'''
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=[[Naseem Ali Shah]]|votes=45,270|percentage=25.87|change=}}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = Matiullah Khan
+   |votes      = 25,392
+   |percentage = 14.51
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Jamaat-e-Islami Pakistan|JI]]
+   |candidate  = [[Muhammad Ibrahim Khan (Pakistani senator)|Muhammad Ibrahim Khan]]
+   |votes      = 12,831
+   |percentage = 7.33
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Alamgir Khan|votes=4,594|percentage=2.63|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Malik Akhtar Ali Khan|votes=3,260|percentage=1.86|change=}}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPP]]
+   |candidate  = [[Anwar Saifullah Khan]]
+   |votes      = 2,320
+   |percentage = 1.33
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Doctor Raham Baz Khan|votes=806|percentage=0.46|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Abdul Samad Khan|votes=432|percentage=0.25|change=}}
+{{Election box candidate|
+   |party      =  [[Tehreek-e-Tahaffuz-e-Pakistan|TTP]]
+   |candidate  = Nek Daraz Khan
+   |votes      = 404
+   |percentage = 0.23
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pashtunkhwa Milli Awami Party.svg|20px]] [[Pakhtunkhwa Milli Awami Party|PkMAP]]
+   |candidate  = Main Asmatullah Shah
+   |votes      = 348
+   |percentage = 0.20
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Zafar Jehangir Khan|votes=323|percentage=0.18|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Muttahida Qaumi Movement.svg|20px]] [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Imran Khan
+   |votes      = 260
+   |percentage = 0.15
+   |change     = -0.21
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Hayat Khan|votes=251|percentage=0.14|change=}}
+{{Election box candidate|
+   |party      = [[Mutahida Deeni Mahaz|MDM]]
+   |candidate  = Faridullah
+   |votes      = 112
+   |percentage = 0.06
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muqarab Khan Wazir|votes=58|percentage=0.03|change=}}
+{{Election box candidate|
+   |party      =[[All Pakistan Muslim League|APML]] 
+   |candidate  = Hizbullah
+   |votes      = 52
+   |percentage = 0.03
+   |change     = 
+ }}
+{{Election box majority||votes=33,024|percentage=18.87|change=}}
+{{Election box turnout||votes=175,007|percentage=39.00|change=-4.42}}
+{{Election box gain|
+  |winner     = JUI (F)
+  |loser      = MMA
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''5,300''' votes were rejected.''
+
+=== 2018 general election ===
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018. [[Imran Khan]], the chairman of [[Pakistan Tehreek-e-Insaf]], won the election but vacated this constituency in favor of [[NA-95 (Mianwali-I)]].<ref>{{cite web|url=https://www.geo.tv/amp/207301|title=Eight additional seats vacated by federal lawmakers before taking oath|website=www.geo.tv|date=13 August 2018|access-date=13 August 2018|archive-url=https://web.archive.org/web/20180813144200/https://www.geo.tv/amp/207301|archive-date=2018-08-13|url-status=live}}</ref>
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-35 Bannu <ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-35&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=24 August 2018}}</ref>}}
+{{Election box winning candidate with party link
+  |party      = Pakistan Tehreek-e-Insaf
+  |candidate  = [[Imran Khan]]
+  |votes      = 113,822
+  |percentage = 47.63
+  |change     = 
+}}
+{{Election box candidate with party link
+  |party      = Muttahida Majlis-e-Amal
+  |candidate  = [[Akram Khan Durrani]]
+  |votes      = 106,820
+  |percentage = 44.70
+  |change     = 
+}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (ten candidates)
+  |votes      = 18,320
+  |percentage = 7.67
+  |change     = 
+}}
+{{Election box turnout
+  |votes      = 246,318
+  |percentage = 42.55
+  |change     = {{increase}}3.55
+}}
+{{Election box total valid
+  |votes = 238,962
+  |percentage = 97.01
+  |change = 
+}}
+{{Election box rejected
+  |votes = 7,356
+  |percentage = 2.99
+  |change = 
+}}
+{{Election box majority
+  |votes = 7,002
+  |percentage = 2.93
+  |change = 
+}}
+{{Election box registered electors
+  |reg. electors = 578,872
+}}
+{{Election box gain with party link no swing
+  |winner     = Pakistan Tehreek-e-Insaf
+  |loser      = Jamiat Ulema-e-Islam (F)
+}}
+{{Election box end}}
+
+=== By-election 2018 ===
+{{further|Pakistani by-elections, 2018}}
+By-elections were held in this constituency on 14 October 2018.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP – Election Commission of Pakistan|first=metatags|last=generator|website=www.ecp.gov.pk|access-date=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[2018 Pakistani by-elections|By-election 2018]]: NA-35 Bannu <ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly – Google Drive|website=drive.google.com|access-date=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+  |party      = Muttahida Majlis-e-Amal
+  |candidate  = [[Zahid Akram Durrani]]
+  |votes      = 60,993
+  |percentage = 49.33
+  |change     = {{increase}}4.63
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Naseem Ali Shah]]|votes=37,622|percentage=30.43|change={{decrease}}17.20}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Malik Nasir Khan|votes=21,821|percentage=17.65|change={{increase}}17.65}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (five candidates)
+|votes      = 3,203
+|percentage = 2.59
+|change     = 
+}}
+{{Election box turnout|votes=124,916|percentage=21.43|change={{decrease}}21.12}}
+{{Election box total valid 
+|votes = 123,639
+|percentage = 98.98
+|change = {{increase}}1.97
+}}
+{{Election box rejected 
+|votes = 1,281
+|percentage = 1.02
+|change = {{decrease}}1.97
+}}
+{{Election box majority|votes=23,371|percentage=18.90|change={{increase}}21.83}}
+{{Election box registered electors
+|reg. electors = 582,785
+}}
+{{Election box gain with party link
+|winner     = Muttahida Majlis-e-Amal
+|loser      = Pakistan Tehreek-e-Insaf
+|swing = {{increase}}10.98
+}}
+{{Election box end}}
+
+=== 2024 general election ===
+{{further|Pakistani general election, 2024}}
+
+General elections were held on 8 February 2024. [[Naseem Ali Shah]] won with 146,667 votes.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-39 Bannu}}
+{{Election box winning candidate with party link
+  |party      = Pakistan Tehreek-e-Insaf
+  |candidate  = [[Nasim Ali Shah]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}
+  |votes      = 146,667
+  |percentage = 52.71
+  |change     = {{increase}}22.32
+}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=[[Zahid Akram Durrani]]|votes=111,293|percentage=40.00|change={{decrease}}9.41}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (seventeen candidates)
+|votes      = 20,298
+|percentage = 7.29
+|change     = 
+}}
+{{Election box turnout|votes=285,505|percentage=39.46|change={{increase}}18.07}}
+{{Election box total valid 
+|votes = 278,258
+|percentage = 97.46
+|change = 
+}}
+{{Election box rejected 
+|votes = 1,281
+|percentage = 2.54
+|change = 
+}}
+{{Election box majority|votes=35,374|percentage=12.71|change=}}
+{{Election box registered electors
+|reg. electors = 723,459
+}}
+{{Election box end}}
+
+== See also ==
+* [[NA-38 Karak]]
+* [[NA-40 North Waziristan]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|35]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|35]]

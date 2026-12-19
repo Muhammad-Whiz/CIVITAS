@@ -1,0 +1,165 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-9 Skardu-III
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = 
+| member = 
+| image = File:GBA-9 Skardu-III Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Skardu District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 20,559
+| previous = 
+| next = 
+}}
+
+'''GBA-9 Skardu-III''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently vacant.
+
+==Members ==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+!Votes received
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[2009 Gilgit Baltistan Assembly election|2009]] || Wazir Shakeel|| [[Pakistan Peoples Party]]
+|6,432 votes
+|-
+| style="background-color:{{party color|Pakistan Muslim League (N)}}" |
+|2013
+|[[Fida Muhammad Nashad]]
+|[[Pakistan Muslim League (N)]]
+|8,391 votes
+|-
+|style="background-color:{{party color|Pakistan Muslim League (N)}}" |
+|| [[2015 Gilgit Baltistan Assembly election|2015]] ||[[Fida Muhammad Nashad]]||[[Pakistan Muslim League (N)]]
+|6,246 votes
+|-
+| style="background-color:{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Wazir Muhammad Saleem]]
+|[[Pakistan Tehreek-e-Insaf]]{{Efn|Saleem was elected as an independent, but later joined PTI.<ref name=Saleem-join-PTI>{{Cite web |last=Nagri |first=Jamil |date=2020-11-20 |title=Bilawal hits out at govt as five GB independents join PTI |url=https://www.dawn.com/news/1591360 |access-date=2026-06-17 |website=Dawn |language=en}}</ref>}}
+|6,865 votes
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|''[[Fida Muhammad Nashad]]''{{Efn|Nashad was elected to the 4th Gilgit-Baltistan Assembly, but was disqualified by the [[Supreme Appellate Court Gilgit-Baltistan]] on 9 July 2026, before he could be sworn in.<ref name="Nashad-Disqualified">{{Cite web |last=Nagri |first=Jamil |date=2026-07-10 |title=GB top court disqualifies PPP candidate for concealing assets |url=https://www.dawn.com/news/2014283 |access-date=2026-07-12 |website=Dawn |language=en}}</ref>}}
+|[[Pakistan Peoples Party]]
+|6,578 votes
+|}
+
+==Election results==
+===2009===
+Wazir Shakil Ahmed of [[Pakistan Peoples Party|PPP]] became member of assembly by getting 6,432 votes.<ref>{{Cite web|title = Gilgit Baltistan Election Results(Unofficial) GBLA-9 Skardu 3|url = http://awazapni.blogspot.com/2009/11/gilgit-baltistan-election_13.html|website = Awaz Apni|access-date = 2016-02-16}}</ref>
+
+=== 2013 by-election ===
+A by-election was held on 6 October 2013 due to Wazir Shakil Ahmed, the previous member from this seat, being appointed as a judge. [[Fida Muhammad Nashad]], a candidate of [[Pakistan Muslim League (N)]] (PML(N)), won the election with 8,391 votes.<ref>{{Cite web |title=Taking over: PML-N sweeps by-polls in Baltistan – The Express Tribune |url=http://tribune.com.pk:80/story/614905/taking-over-pml-n-sweeps-by-polls-in-baltistan/ |archive-url=https://web.archive.org/web/20131009074214/http://tribune.com.pk:80/story/614905/taking-over-pml-n-sweeps-by-polls-in-baltistan/ |archive-date=2013-10-09 |access-date=2026-07-12 |website=tribune.com.pk |language=en-US}}</ref>
+
+===2015===
+[[Fida Muhammad Nashad]] of PML(N) won this seat by getting 6,246 votes.<ref>{{Cite web|title = Result GBLA 9 – SKARDU 3|url = http://www.gbvotes.pk/english/result-gbla-9-skardu-3/|website = GBVotes|access-date = 2016-02-17|language = en-US|archive-date = 2016-03-08|archive-url = https://web.archive.org/web/20160308012525/http://www.gbvotes.pk/english/result-gbla-9-skardu-3/|url-status = dead}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Skardu-III}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Fida Muhammad Nashad]]
+   |votes      = 6,246
+   |percentage = 50.10
+ }}
+{{Election box candidate no change|
+   |party      = [[Majlis-e-Wahdat-e-Muslimeen|MWM]]
+   |candidate  = [[Wazir Muhammad Saleem]]
+   |votes      = 5,554
+   |percentage = 44.55
+}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPP]]
+   |candidate  = Ghulam Raza Haidri
+   |votes      = 462
+   |percentage = 3.71
+ }}
+{{Election box candidate no change|
+   |party      = [[Tehreek-Jaafria Pakistan|ITP]]
+   |candidate  = Syed Mohammad Abbas Rizvi
+   |votes      = 48
+   |percentage = 0.39
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Ali Kazim
+   |votes      = 13
+   |percentage = 0.10
+ }}
+{{Election box candidate no change|
+   |party      = [[All Pakistan Muslim League|APML]]
+   |candidate  = Syed Abbas Almosvi
+   |votes      = 13
+   |percentage = 0.10
+ }}
+{{Election box turnout||votes=12,467|percentage=60.64|change=}}
+{{Election box gain with party link|
+   |winner     = Pakistan Muslim League (N)
+   |loser      = Pakistan Peoples Party
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. [[Wazir Muhammad Saleem]], an independent candidate, won the election with 6,865 votes.<ref>{{cite web |title=Gilgit-Baltistan Legislative Assembly Election 2020 |url=https://dunyanews.tv/gbla2020/ |accessdate=2020-11-17 |website=dunyanews.tv}}</ref> He later joined [[Pakistan Tehreek-e-Insaf]] (PTI).<ref name=Saleem-join-PTI />
+
+[[Fida Muhammad Nashad]] of PML(N) won this seat by getting 6,246 votes.
+
+{{Election box begin no change|title=[[2020 Gilgit Baltistan Assembly election|2020]]: Skardu-III}}
+{{Election box candidate no change||party=Ind|candidate=Wazir Saleem|votes=6626|percentage=50.10}}
+{{Election box candidate no change||party=PTI|candidate=Fida Nashad|votes=5518|percentage=45}}
+{{Election box candidate no change||party=|candidate=|votes=|percentage=}}
+{{Election box candidate no change||party=|candidate=|votes=|percentage=}}
+{{Election box candidate no change||party=|candidate=|votes=|percentage=}}
+{{Election box candidate no change||party=PPP|candidate=Wazir Waqar Ali|votes=1894|percentage=}}
+{{Election box turnout|votes=14000|percentage=60|change=10|}}
+{{Election box gain with party link||winner=Independent politician|loser=Pakistan Tehreek-e-Insaf|swing=}} 
+ {{Election box end}}
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Fida Muhammad Nashad]], a candidate of [[Pakistan People's Party]] (PPP), won the election with 6,578 votes.<ref>{{Citation |title=GBA-9 Form 49 (2026) |date=2026-06-14 |url=http://archive.org/details/gba-9-form-49-2026 |access-date=2026-06-16}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-9 Skardu-III}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Fida Muhammad Nashad]]|votes=6,578|percentage=39.06|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=[[Wazir Muhammad Saleem]]|votes=6,353|percentage=37.73|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Ajmal Hussain|votes=2,718|percentage=16.14|change=}}
+{{Election box candidate with party link|party=Majlis Wahdat-e-Muslimeen|candidate=Wazir Azhar Mehdi|votes=1,094|percentage=6.50|change=}}
+{{Election box candidate|party=Others|candidate=Others (eight candidates)|votes=97|percentage=0.58|change=}}
+{{Election box valid no change|votes=16,840|percentage=95.56}}
+{{Election box rejected|votes=782|percentage=4.44|change=}}
+{{Election box turnout|votes=17,622|percentage=52.37|change=}}
+{{Election box majority|votes=225|percentage=1.34|change=}}
+{{Election box registered electors|reg. electors=33,649}}
+{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Independent politician}}
+{{Election box end}}Nashad was inititally barred from contesting the election by the returning officer for concealing his assets. This decision was upheld by an election tribunal, but after a successful challenge in the [[Gilgit-Baltistan Chief Court]] (GBCC), Nashad was allowed to run. After the election, Zakir Hussain, an unsuccessful independent candidate who tied for seventh place, went to the [[Supreme Appellate Court Gilgit-Baltistan]] (SACGB) challenged Nashad's eligibility to become a member of the Assembly. On 9 July 2026, the SACGB set aside the GBCC's order and disqualified Nashad. As a result, although being elected to the [[List of members of the 4th Assembly of Gilgit-Baltistan|4th Assembly of Gilgit-Baltistan]], he did not take oath as a member.<ref name="Nashad-Disqualified" />
+
+=== 2026 by-election ===
+A by-election was held on 5 September 2026 due to the disqualification of Fida Muhammad Nashad, the previous winner from this seat.<ref name="Nashad-Disqualified" /><ref name=":1">{{Cite web |last=Nagri |first=Jamil |date=2026-07-28 |title=Seven PPP members of GB cabinet take oath |url=https://www.dawn.com/news/2018914 |access-date=2026-07-28 |website=Dawn |language=en}}</ref> [[Akhtar Abbas]], a candidate of PPP and Nashad's son, won the by-election with 8,399 votes.<ref>{{Citation |title=GBA-9 Skardu-III Form 47 (2026 by-election) |date=2026-09-06 |url=http://archive.org/details/gba-9-form-47-by-election-2026 |access-date=2026-09-06}}</ref>{{Election box begin|title=By-election 2026: GBA-9 Skardu-III}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Akhtar Abbas]]|votes=8,500|percentage=49.17|change={{increase}}10.11}}
+{{Election box candidate with party link|party=Independent politician|candidate=[[Wazir Muhammad Saleem]]|votes=8,370|percentage=48.38|change={{increase}}9.65}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Ajmal Hussain|votes=444|percentage=2.60|change={{decrease}}13.54}}
+{{Election box candidate|party=Others|candidate=Others (ten candidates)|votes=145|percentage=0.85|change=}}
+{{Election box valid no change|votes=17,082|percentage=98.38}}
+{{Election box rejected|votes=281|percentage=1.62|change=}}
+{{Election box turnout|votes=17,363|percentage=51.79|change={{decrease}}0.58}}
+{{Election box majority|votes=305|percentage=1.79|change={{increase}}0.45}}
+{{Election box registered electors|reg. electors=33,526}}
+{{Election box hold with party link no swing|winner=Pakistan People's Party}}
+{{Election box end}}
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

@@ -1,0 +1,76 @@
+{{Short description|Election in Azad Kashmir}}
+{{Infobox election
+| previous_election = 2001 Azad Kashmiri general election
+| previous_year = 2001
+| election_date = 11 July 2006
+| next_election = 2011 Azad Kashmiri general election
+| next_year = 2011
+| election_name = 2006 Azad Kashmir general election
+| type = Parliamentary
+| ongoing = No
+| party1 = All Jammu and Kashmir Muslim Conference
+| seats1 = 27
+| party2 = Pakistan People's Party
+| seats2 = 8
+| party3 = [[People's Muslim League|PML]]
+| seats3 = 4
+| party4 = Muttahida Qaumi Movement – London
+| seats4 = 2
+| party5 = Independent
+| seats5 = 6
+| before_election = [[Sikandar Hayat Khan (Azad Kashmir politician)|Sardar Sikandar Hayat Khan]]
+| after_election = [[Attique Ahmed Khan]]
+| before_party = All Jammu and Kashmir Muslim Conference
+| after_party = All Jammu and Kashmir Muslim Conference
+| title = [[Prime Minister of Azad Kashmir|Prime Minister]]
+| seats_for_election = 41 of the 49 seats in the [[Azad Kashmir Legislative Assembly]]
+| majority_seats = 25
+| leader1 = [[Attique Ahmed Khan]]
+| colour3 = B5E61D
+| leader4 = Tahir Khokhar
+| leader3 = [[Sultan Mehmood Chaudhry]]
+| map_image = File:2006 Azad Kashmiri general election results map.svg
+| map_caption = Map of Azad Kashmir showing Assembly Constituencies and winning parties
+| leader5 = N/A
+| leader2 = [[Sahibzada Muhammad Ishaq Zaffar]]
+| country = Azad Kashmir
+| image1 = [[File:Flag of the All Jammu and Kashmir Muslim Conference.png|105x105px]]
+| image2 = [[File:Flag of Pakistan People's Party.svg|105x105px]]
+| image4 = [[File:Flag of the Muttahida Qaumi Movement.svg|105x105px]]
+| leaders_seat1 = [[LA-14 Bagh-I|Bagh-I]]
+| leaders_seat2 = [[LA-32 Muzaffarabad-VI|Muzaffarabad-V]]
+| leaders_seat3 = [[LA-3 Mirpur-III|Mirpur-III]]
+| leaders_seat4 = [[LA-34 Jammu and Others-I|Jammu and Others-I]]
+| last_election1 = 27
+| last_election2 = 17
+| last_election3 = ''Did not contest''
+| last_election4 = ''Did not contest''
+| last_election5 = 3
+| seat_change1 = {{nochange}}
+| seat_change2 = {{decrease}}9
+| seat_change3 = {{increase}}4
+| seat_change4 = {{increase}}2
+| seat_change5 = {{increase}}3
+}}
+{{Use dmy dates|date=September 2019}}
+General elections were held in [[Azad Kashmir]] on 11 July 2006 to elect the [[Azad Kashmir Legislative Assembly|members of eighth assembly of Azad Kashmir]]. [[Sardar Attique Ahmed Khan]] and [[Raja Zulqarnain Khan]] were elected as [[Prime Minister of Azad Kashmir|Prime Minister]] and [[President of Azad Kashmir]], respectively.<ref name=parlhist>{{Cite web |url=http://ajkassembly.gok.pk/parliamentary_history.htm |title = Azad Jammu & Kashmir Legislative Assembly  |access-date=23 December 2017 |archive-date=30 December 2017 |archive-url=https://web.archive.org/web/20171230151831/http://www.ajkassembly.gok.pk/parliamentary_history.htm |url-status=dead }}</ref>
+
+== Results ==
+The [[All Jammu and Kashmir Muslim Conference]] (AJKMC) won twenty general seats, the [[Pakistan People's Party]] seven, the People's Muslim League (PML) four the [[Muttahida Qaumi Movement – London|Muttahida Qaumi Movement]] (MQM) two, and the [[Jammu Kashmir Peoples Party]] (JKPP) one. Six independents also won seats, although three of them joined the AJKMC after the election. [[LA-37 Jammu and Others-IV|LA-33 Jammu and Others-IV]] had its election postponed by four days, which saw another AJKMC victory. Following the elections, the AJKMC managed to win four seats reserved for women and one reserved seat each for [[Ulama|ulema]], [[Technocracy|technocrats]], and [[Overseas constituency|overseas]]. On the other hand, the PPP only won one reserved seat for women.<ref name="auto">{{Cite web |date=13 July 2006 |title=Ruling MC secures 20 seats, AJKPP 7: Manipulation of results alleged |url=https://www.dawn.com/news/201154/ruling-mc-secures-20-seats-ajkpp-7-manipulation-of-results-alleged |website=DAWN.COM}}</ref><ref>{{Cite book |last=Lansford |first=Tom |url=https://books.google.com/books?id=K23EEAAAQBAJ&dq=ishaq+zafar+election+ajk&pg=PA2022-IA142 |title=Political Handbook of the World 2022-2023 |date=2023-06-09 |publisher=CQ Press |isbn=978-1-0718-5305-4 |language=en}}</ref><ref>{{Cite journal |last=Shekhawat |first=Seema |date=2007 |title=Electoral Politics in Pakistan-Occupied Kashmir |url=https://www.jstor.org/stable/45073208 |journal=India Quarterly |volume=63 |issue=3 |pages=145–167 |jstor=45073208 |issn=0974-9284}}</ref>
+
+Therefore, the AJKMC managed to have thirty-one members in the Assembly, the PPP eight, the PML four, independents three, the MQM two, and the JKPP one.<ref>{{Cite web |date=2006-07-23 |title=Attique, Zaffar in run for PM |url=https://www.dawn.com/news/202716/attique-zaffar-in-run-for-pm |access-date=2023-08-22 |website=DAWN.COM |language=en}}</ref>
+
+== Aftermath ==
+The AJKMC continued governing Azad Kashmir, easily electing its leader, [[Attique Ahmed Khan]], as the next [[Prime Minister of Azad Kashmir|Prime Minister]]. Khan had received 35 votes and defeated [[Sahibzada Muhammad Ishaq Zaffar]] of the PPP, who received only eight votes. The AJKMC was also able to elect Shah Ghulam Qadir and [[Sardar Farooq Ahmed Tahir|Sardar Farooq Tahir]] as Speaker and Deputy Speaker of the Assembly, respectively.<ref>{{Cite web |date=2006-09-03 |title=Ishaq Zafar dies of heart attack |url=https://www.dawn.com/news/208780/ishaq-zafar-dies-of-heart-attack |access-date=2023-08-22 |website=DAWN.COM |language=en}}</ref><ref>{{Cite web |date=2006-07-24 |title=Atiq Ahmed Khan elected new PM of PoK |url=https://www.hindustantimes.com/india/atiq-ahmed-khan-elected-new-pm-of-pok/story-q0DzdaR6eEUHesPIVFzNMO.html |access-date=2023-08-22 |website=Hindustan Times |language=en}}</ref>
+
+==Controversies==
+Candidates from the [[Jammu Kashmir Liberation Front]] and other pro-independence groups were not allowed to run; local law prohibits persons expressing views counter to "the ideology of Pakistan, the ideology of the State’s accession to Pakistan or the sovereignty, integrity of Pakistan" from running for office. Opposition groups saw the vote as rigged in favour of the Pakistani federal government.<ref name=hrw>{{cite web |title="With Friends Like These…" Human Rights Violations in Azad Kashmir |url=https://www.hrw.org/reports/2006/pakistan0906/6.htm |publisher=Human Rights Watch |accessdate=9 August 2018}}</ref><ref name="auto"/>
+
+==References==
+{{reflist}}
+
+{{Azad Kashmiri elections}}
+[[Category:Elections in Azad Kashmir]]
+[[Category:2006 elections in Pakistan|Azad]]
+[[Category:July 2006 in Pakistan]]
+[[Category:July 2006 elections]]

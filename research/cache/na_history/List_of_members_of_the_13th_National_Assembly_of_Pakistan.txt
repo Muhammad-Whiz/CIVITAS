@@ -1,0 +1,2451 @@
+{{Short description|none}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox legislative session
+| name                  = 13th National Assembly
+| before                = [[List of members of the 12th National Assembly of Pakistan|12th National Assembly]]
+| after                 = [[List of members of the 14th National Assembly of Pakistan|14th National Assembly]]
+| image_size            =
+| caption               =
+| body                  = [[National Assembly of Pakistan]]
+| country               = [[Pakistan]]
+| state                 =
+| meeting_place         = Parliament House, [[Islamabad]]-44030
+| election              = [[2008 Pakistani general election]]
+| government            = [[Government of Pakistan]]
+| term_start            = 2008
+| term_end              = 2013
+| image                 = PK National Assembly.jpg
+| website               = {{official website|http://www.na.gov.pk}}
+| chamber1              = [[National Assembly of Pakistan]]
+| membership1           = 342
+| control1              =
+| chamber1_leader1_type = [[Speaker of the National Assembly of Pakistan|Speaker]]
+| chamber1_leader1      = [[Chaudhry Amir Hussain]]<br>[[Fahmida Mirza]]
+| chamber1_leader2_type = [[Prime Minister of Pakistan|Prime Minister]]
+| chamber1_leader2      = [[Yusuf Raza Gilani]]<br>[[Raja Pervaiz Ashraf]]
+| chamber1_leader4_type = [[President of Pakistan|President]]
+| chamber1_leader4      = [[Pervez Musharraf]]<br>[[Asif Ali Zardari]]
+| chamber1_leader3_type = [[Leader of the Opposition (Pakistan)|Leader of the Opposition]]
+| chamber1_leader3      = [[Parvez Elahi]]<br>[[Nisar Ali Khan]]
+}}
+The '''13th Parliament of Pakistan''' is the legislature of Pakistan following the [[2008 Pakistani general election|2008 general election]] of members of parliament (MPs) to the [[National Assembly of Pakistan]], the lower house of the bicameral [[Parliament of Pakistan|Majlis-e-Shura]]. The National Assembly is a democratically elected body consisting of 342 members, who are referred to as Members of the National Assembly (MNAs), of which 272 are directly elected members; 70 reserved seats for women and religious minorities are allocated to the political parties according to their proportion of the total vote.
+
+==Members==
+{| class="wikitable sortable" style="width: 100%;"
+! class="unsortable" | 
+! | Region 
+!  class="unsortable"  | Constituency 
+! | Political party 
+!  class="unsortable" | Member  
+! class="unsortable"  | Ref 
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-1|NA-1 (Peshawar-I)]]
+| [[Awami National Party]]
+| [[Ghulam Ahmad Bilour]]
+| rowspan="272" | <ref name="na.gov.pk/list">{{cite web|title=Former Members (13th Assembly)|url=http://www.na.gov.pk/en/former.php?id=1|website=na.gov.pk|publisher=National Assembly of Pakistan|accessdate=26 July 2017}}</ref>
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-2|NA-2 (Peshawar-II)]]
+| [[Pakistan Peoples Party]]
+| [[Arbab Alamgir Khan]]
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-3|NA-3 (Peshawar-III)]]
+| [[Pakistan Peoples Party]]
+| [[Noor Alam Khan]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-4|NA-4 (Peshawar-IV)]]
+| [[Awami National Party]]
+| [[Arbab Muhammad Zahir]]
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-5|NA-5 (Nowshera-I)]]
+| [[Pakistan Peoples Party]]
+| [[Muhammad Tariq Khattak]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-6|NA-6 (Nowshera-II)]]
+| [[Awami National Party]]
+| [[Masood Abbas]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-7|NA-7 (Charsadda-I)]]
+| [[Awami National Party]]
+| '''[[Asfandyar Wali Khan]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-8|NA-8 (Charsadda-II)]]
+| [[Pakistan Peoples Party (Sherpao)]]
+| [[Aftab Ahmad Sherpao]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-9|NA-9 (Mardan-I)]]
+| [[Awami National Party]]
+| [[Himayat Ullah Mayar]]
+|-
+|align=center style="background-color:#C9FFE5" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-10|NA-10 (Mardan-II)]]
+| [[Muttahida Majlis-e-Amal]]
+| [[Moulana Mohammad Qasim]]
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-11|NA-11 (Mardan-III)]]
+| [[Pakistan Peoples Party]]
+| [[Khanzada Khan (Pakistani politician)|Khanzada Khan]]
+|-
+|align=center style="background-color: White" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-12|NA-12 (Swabi-I)]]
+| Independent
+| [[Usman Khan Tarrakai]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-13|NA-13 (Swabi-II)]]
+| [[Awami National Party]]
+| [[Pervaiz Khan]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa 
+||[[Constituency NA-14|NA-14 (Kohat)]]
+| [[Awami National Party]]
+| [[Dilawar Shah|Pir Dilawar Shah]]
+|-
+|align=center style="background-color:#C9FFE5" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-15|NA-15 (Karak)]]
+| [[Muttahida Majlis-e-Amal]]
+| [[Mufti Ajmal Khan]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-16|NA-16 (Hangu)]]
+| [[Awami National Party]]
+| [[Haider Ali Shah (politician)|Syed Haider Ali Shah]]
+|-
+|align=center style="background-color: #9999FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-17|NA-17 (Abbottabad-I)]]
+| [[Pakistan Muslim League (N)]]
+| '''[[Sardar Mehtab Ahmed Khan]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-18|NA-18 (Abbottabad-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Murtaza Javed Abbasi]]
+|-
+|align=center style="background-color: #9999FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-19|NA-19 (Haripur)]]
+| [[Pakistan Muslim League (N)]]
+| [[Muhammad Mushtaq Khan (politician)|Muhammad Mushtaq Khan]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-20|NA-20 (Mansehra-I)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Shahjahan Yousuf|Sardar Shahjehan Yousaf]]
+|-
+|align=center style="background-color:#C9FFE5" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-21|NA-21 (Mansehra-II)]]
+| [[Muttahida Majlis-e-Amal]]
+| [[Laiq Muhammad Khan]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-22|NA-22 (Battagram)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Muhammad Nawaz Allai]]
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-23|NA-23 (Kohistan)]]
+| [[Pakistan Peoples Party]]
+| [[Mehboob Ullah Jan]]
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-24|NA-24 (D.I.Khan)]]
+| [[Pakistan Peoples Party]]
+| [[Faisal Karim Kundi]]
+|-
+|align=center style="background-color:#C9FFE5" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-25|NA-25 (D.I.Khan-Tank)]]
+| [[Muttahida Majlis-e-Amal]]
+| '''[[Atta-ur-Rehman (politician)|Atta-ur-Rahman]]'''
+|-
+|align=center style="background-color:#C9FFE5" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-26|NA-26 (Bannu)]]
+| [[Muttahida Majlis-e-Amal]]
+| [[Fazl-ur-Rehman (politician)|Maulana Fazl-ur-Rehman]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-27|NA-27 (Lakki Marwat)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Humayun Saifullah Khan]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-28|NA-28 (Buner)]]
+| [[Awami National Party]]
+| [[Istiqbal Khan]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-29|NA-29 (Swat-I)]]
+| [[Awami National Party]]
+| [[Muzafer-ul-Mulk]]
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-30|NA-30 (Swat-II)]]
+| [[Pakistan Peoples Party]]
+| [[Alla-ud-Din|Syed Alla-ud-Din]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-31|NA-31 (Shangla)]]
+| [[Pakistan Muslim League (Q)]]
+| '''[[Amir Muqam]]'''
+|-
+| align=center style="background-color: #E0FFFF" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-32|NA-32 (Chitral)]]
+| [[Pakistan Muslim League (Q)]]
+| '''[[Muhi-ud-din]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa 
+||[[Constituency NA-33|NA-33 (Upper Dir)]]
+| [[Pakistan Peoples Party]]
+| [[Najmuddin Khan]]
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-34|NA-34 (Lower Dir)]]
+| [[Pakistan Peoples Party]]
+| [[Malak Azmat Khan]]
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa 
+|[[Constituency NA-35|NA-35 (Malakand)]]
+| [[Pakistan Peoples Party]]
+| [[Lal Muhammad Khan]]
+|-
+|align=center style="background-color: White" |
+! FATA
+|[[Constituency NA-36|NA-36 (Mohmand Agency)]]
+| Independent
+| [[Bilal Rehman]]
+|-
+|align=center style="background-color: White" |
+! FATA
+|[[Constituency NA-37|NA-37 (Kurram Agency)]]
+| Independent
+| [[Sajid Hussain]]
+|-
+|align=center style="background-color: White" |
+! FATA
+|[[Constituency NA-38|NA-38 (Kurram Agency)]]
+| Independent
+| [[Munir Khan Orakzai]]
+|-
+|align=center style="background-color: White" |
+! FATA
+|[[Constituency NA-39|NA-39 (Orakzai Agency)]]
+| Independent
+| [[Jawad Hussain (politician)|Jawad Hussain]]
+|-
+|align=center style="background-color: White" |
+! FATA
+|[[Constituency NA-40|NA-40 (North Waziristan Agency)]]
+| Independent
+| [[Mohammad Kamran Khan]]
+|-
+|align=center style="background-color: White" |
+! FATA
+|[[Constituency NA-41|NA-41 (South Waziristan Agency)]]
+| Independent
+| [[Abdul Maalik Wazir]]
+|-
+|
+! FATA
+|[[Constituency NA-42|NA-42 (South Waziristan Agency)]]
+|— 
+|''Vacant''
+|-
+|
+! FATA
+|[[Constituency NA-43|NA-43 (Bajaur Agency)]]
+|—
+|''Vacant''
+|-
+|align=center style="background-color: White" |
+! FATA
+|[[Constituency NA-44|NA-44 (Bajaur Agency)]]
+| Independent
+| [[Akhonzada Chitan]]
+|-
+|align=center style="background-color: White" |
+! FATA
+|[[Constituency NA-45|NA-45 (Khyber Agency)]]
+| Independent
+| [[Noor-ul-Haq Qadri]]
+|-
+|align=center style="background-color: White" |
+! FATA
+|[[Constituency NA-46|NA-46 (Khyber Agency)]]
+| Independent
+| [[Hameed Ullah Jan Afridi]]
+|-
+|align=center style="background-color: White" |
+! FATA
+|[[Constituency NA-47|NA-47 (Frontier Regions)]]
+| Independent
+| [[Zafar Beg Bhittani]]
+|-
+|align=center style="background-color: #9999FF" |
+! Islamabad
+|[[Constituency NA-48|NA-48 (Islamabad-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Anjum Aqeel Khan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Islamabad
+|[[Constituency NA-49|NA-49 (Islamabad-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Tariq Fazal Chaudhary]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-50|NA-50 (Rawalpindi-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Shahid Khaqan Abbasi]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-51|NA-51 (Rawalpindi-II)]]
+| [[Pakistan Peoples Party]]
+| '''[[Raja Pervez Ashraf]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-52|NA-52 (Rawalpindi-III)]]
+| [[Pakistan Muslim League (N)]]
+| [[Muhammad Safdar Awan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-53|NA-53 (Rawalpindi-IV)]]
+| [[Pakistan Muslim League (N)]]
+| [[Nisar Ali Khan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-54|NA-54 (Rawalpindi-V)]]
+| [[Pakistan Muslim League (N)]]
+| [[Malik Abrar Ahmad]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-55|NA-55 (Rawalpindi-VI)]]
+| [[Pakistan Muslim League (N)]]
+| [[Malik Shakeel Awan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-56|NA-56 (Rawalpindi-VII)]]
+| [[Pakistan Muslim League (N)]]
+| '''[[Muhammad Hanif Abbasi]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-57|NA-57 (Attock-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Sheikh Aftab Ahmed]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-58|NA-58 (Attock-II)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Chaudhry Pervaiz Elahi]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-59|NA-59 (Attock-III)]]
+| [[Pakistan Peoples Party]]
+| [[Sardar Salim Haider Khan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-60|NA-60 (Chakwal-I)]]
+| [[Pakistan Muslim League (N)]]
+| '''[[Ayaz Amir]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-61|NA-61 (Chakwal-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Sardar Mumtaz Khan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-62|NA-62 (Jhelum-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Raja Muhammad Safdar Khan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-63|NA-63 (Jhelum-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Raja Muhammad Asad Khan]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-64|NA-64 (Sargodha-I)]]
+| [[Pakistan Peoples Party]]
+| [[Nadeem Afzal Gondal]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-65|NA-65 (Sargodha-II)]]
+| [[Pakistan Muslim League (Q)]]
+| '''[[Ghias Mela]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-66|NA-66 (Sargodha-III)]]
+| [[Pakistan Peoples Party]]
+| [[Tasneem Ahmed Qureshi]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-67|NA-67 (Sargodha-IV)]]
+| [[Pakistan Muslim League (Q)]]
+| '''[[Anwar Ali Cheema]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-68|NA-68 (Sargodha-V)]]
+| [[Pakistan Muslim League (N)]]
+| [[Sardar Shafqat Hayat Khan]]
+|-
+|
+! Punjab
+|[[Constituency NA-69|NA-69 (Khushab-I)]]
+|—
+| ''Vacant''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-70|NA-70 (Khushab-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Malik Shakir Bashir Awan]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-71|NA-71 (Mianwali-I)]]
+| [[Pakistan Peoples Party]]
+| '''[[Nawabzada Malik Amad Khan]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-72|NA-72 (Mianwali-II)]]
+| [[Pakistan Muslim League (N)]]
+| '''[[Humair Hayat Khan Rokhri]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-73|NA-73 (Bhakkar-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Abdul Majeed Khan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-74|NA-74 (Bhakkar-II)]]
+| [[Pakistan Muslim League (N)]]
+| '''[[Rashid Akbar Khan]]''' 
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-75|NA-75 (Faisalabad-I)]]
+| [[Pakistan Peoples Party]]
+| [[Tariq Mahmood Bajwa]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-76|NA-76 (Faisalabad-II)]]
+| [[Pakistan Peoples Party]]
+| [[Malik Nawab Sher Waseer]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-77|NA-77 (Faisalabad-III)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Muhammad Asim Nazir]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-78|NA-78 (Faisalabad-IV)]]
+| [[Pakistan Peoples Party]]
+| [[Rahela Baloch]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-79|NA-79 (Faisalabad-V)]]
+| [[Pakistan Peoples Party]]
+| [[Rana Muhammad Farooq Saeed Khan]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-80|NA-80 (Faisalabad-VI)]]
+| [[Pakistan Muslim League (Q)]]
+| '''[[Rana Asif Tauseef]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-81|NA-81 (Faisalabad-VII)]]
+| [[Pakistan Peoples Party]]
+| [[Chaudhry Saeed Iqbal]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-82|NA-82 (Faisalabad-VIII)]]
+| [[Pakistan Muslim League (N)]]
+| '''[[Muhammad Fazal Karim]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-83|NA-83 (Faisalabad-IX)]]
+| [[Pakistan Peoples Party]]
+| [[Muhammad Ijaz Virk]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-84|NA-84 (Faisalabad-X)]]
+| [[Pakistan Muslim League (N)]]
+| [[Abid Sher Ali]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-85|NA-85 (Faisalabad-XI)]]
+| [[Pakistan Muslim League (N)]]
+| [[Akram Ansari]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-86|NA-86 (Jhang-I)]]
+| [[Pakistan Peoples Party]]
+| '''[[Syed Anayat Ali Shah]]'''
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-87|NA-87 (Jhang-II)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Ghulam Bibi Bharwana]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-88|NA-88 (Jhang-III)]]
+| [[Pakistan Muslim League (Q)]]
+| '''[[Faisal Saleh Hayat]]'''
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-89|NA-89 (Jhang-IV)]]
+| [[Pakistan Muslim League (Q)]]
+| '''[[Sheikh Waqas Akram]]'''
+|-
+|align=center style="background-color: White" |
+! Punjab
+|[[Constituency NA-90|NA-90 (Jhang-V)]]
+| Independent
+| '''[[Saima Akhtar Bharwana]]'''
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-91|NA-91 (Jhang-VI)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Sahabzada Muhammad Mehboob Sultan]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-92|NA-92 (Toba Tek Singh-I)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Farkhanda Amjad]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-93|NA-93 (Toba Tek Singh-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Muhammad Junaid Anwar Chaudhry]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-94|NA-94 (Toba Tek Singh-III)]]
+| [[Pakistan Muslim League (Q)]]
+| '''[[Riaz Fatyana]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-95|NA-95 (Gujranwala-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Usman Ibrahim]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-96|NA-96 (Gujranwala-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Khurram Dastgir Khan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-97|NA-97 (Gujranwala-III)]]
+| [[Pakistan Muslim League (N)]]
+| [[Chaudhry Mehmood Bashir]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-98|NA-98 (Gujranwala-IV)]]
+| [[Pakistan Peoples Party]]
+| '''[[Imtiaz Safdar Warriach]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-99|NA-99 (Gujranwala-V)]]
+| [[Pakistan Muslim League (N)]]
+| '''[[Rana Nazeer Ahmed Khan]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-100|NA-100 (Gujranwala-VI)]]
+| [[Pakistan Peoples Party]]
+| '''[[Chaudry Tussadiq Masud Khan]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-101|NA-101 (Gujranwala-VII)]]
+| [[Pakistan Muslim League (N)]]
+| [[Iftikhar Ahmad Cheema]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-102|NA-102 (Hafizabad-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Saira Afzal Tarar]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-103|NA-103 (Hafizabad-II)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Liaqat Abbas Bhatti]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-104|NA-104 (Gujrat-I)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Chaudhry Wajahat Hussain]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-105|NA-105 (Gujrat-II)]]
+| [[Pakistan Peoples Party]]
+| '''[[Ahmad Mukhtar]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-106|NA-106 (Gujrat-III)]]
+| [[Pakistan Peoples Party]]
+| '''[[Qamar Zaman Kaira]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-107|NA-107 (Gujrat-IV)]]
+| [[Pakistan Muslim League (N)]]
+| [[Muhammad Hanif Malik]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-108|NA-108 (Mandi Bahauddin-I)]]
+| [[Pakistan Peoples Party]]
+| '''[[Muhammad Tariq Tarar]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-109|NA-109 (Mandi Bahauddin-II)]]
+| [[Pakistan Peoples Party]]
+| '''[[Ch. Nazar Muhammad Gondal|Nazar Muhammad Gondal]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-110|NA-110 (Sialkot-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Khawaja Muhammad Asif]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-111|NA-111 (Sialkot-II)]]
+| [[Pakistan Peoples Party]]
+| '''[[Firdous Ashiq Awan]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-112|NA-112 (Sialkot-III)]]
+| [[Pakistan Muslim League (N)]]
+| [[Rana Abdul Sattar]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-113|NA-113 (Sialkot-IV)]]
+| [[Pakistan Muslim League (N)]]
+| [[Sahabzada Syed Murtaza Amin]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-114|NA-114 (Sialkot-V)]]
+| [[Pakistan Muslim League (N)]]
+| [[Zahid Hamid]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-115|NA-115 (Narowal-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Sumaira Yasir Rasheed]] 
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-116|NA-116 (Narowal-II)]]
+| [[Pakistan Peoples Party]]
+| [[Muhammad Tariq Anis]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-117|NA-117 (Narowal-III)]]
+| [[Pakistan Muslim League (N)]]
+| [[Ahsan Iqbal]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-118|NA-118 (Lahore-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Muhammad Riaz Malik]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-119|NA-119 (Lahore-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Hamza Shahbaz Sharif]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-120|NA-120 (Lahore-III)]]
+| [[Pakistan Muslim League (N)]]
+| [[Bilal Yasin]] 
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-121|NA-121 (Lahore-IV)]]
+| [[Pakistan Muslim League (N)]]
+| [[Mian Marghoob Ahmad]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[NA-122 (Lahore-V)]]
+| [[Pakistan Muslim League (N)]]
+| [[Sardar Ayaz Sadiq]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-123|NA-123 (Lahore-VI)]]
+| [[Pakistan Muslim League (N)]]
+| [[Muhammad Pervaiz Malik]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-124|NA-124 (Lahore-VII)]]
+| [[Pakistan Muslim League (N)]]
+| [[Shaikh Rohale Asghar]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-125|NA-125 (Lahore-VIII)]]
+| [[Pakistan Muslim League (N)]]
+| [[Khawaja Saad Rafique]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-126|NA-126 (Lahore-IX)]]
+| [[Pakistan Muslim League (N)]]
+| [[Omer Sohail Zia Butt]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-127|NA-127 (Lahore-X)]]
+| [[Pakistan Muslim League (N)]]
+| '''[[Naseer Ahmed Bhutta]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-128|NA-128 (Lahore-XI)]]
+| [[Pakistan Muslim League (N)]]
+| [[Afzal Khokhar]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-129|NA-129 (Lahore-XII)]]
+| [[Pakistan Peoples Party]]
+| '''[[Tariq Shabbir Khan Mayo]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-130|NA-130 (Lahore-XIII)]]
+| [[Pakistan Peoples Party]]
+| '''[[Samina Khalid Ghurki]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-131|NA-131 (Sheikhupura-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Rana Afzaal Hussain]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-132|NA-132 (Sheikhupura-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Rana Tanveer Hussain]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-133|NA-133 (Sheikhupura-III)]]
+| [[Pakistan Muslim League (N)]]
+| [[Mian Javed Latif]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-134|NA-134 (Sheikhupura-IV)]]
+| [[Pakistan Muslim League (N)]]
+| [[Irfan Dogar]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-135|NA-135 (Sheikhupura-V)]]
+| [[Pakistan Muslim League (N)]]
+| [[Barjees Tahir]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-136|NA-136 (Sheikhupura-VI)]]
+| [[Pakistan Muslim League (N)]]
+| [[Choudhry Bilal Ahmed]]
+|-
+|align=center style="background-color: White" |
+! Punjab
+|[[Constituency NA-137|NA-137 (Sheikhupura-VII)]]
+| Independent
+| [[Saeed Ahmed Zafar]]
+|-
+|
+! Punjab
+|[[Constituency NA-138|NA-138 (Kasur-I)]]
+|—
+|  ''Vacant''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-139|NA-139 (Kasur-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Waseem Akhtar Shaikh]]
+|-
+|align=center style="background-color: White" |
+! Punjab
+|[[Constituency NA-140|NA-140 (Kasur-III)]]
+|  Independent
+| [[Malik Rasheed Ahmed Khan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[NA-141 (Kasur-IV)]]
+| [[Pakistan Muslim League (N)]]
+| [[Rana Muhammad Ishaq]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[NA-142 (Kasur-V)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Sardar Talib Hassan Nakai]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-143|NA-143 (Okara-I)]]
+| [[Pakistan Peoples Party]]
+| [[Rai Ghulam Mujtaba Kharral]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-144|NA-144 (Okara-II)]]
+| [[Pakistan Peoples Party]]
+| [[Sajjad-ul-Hassan]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-145|NA-145 (Okara-III)]]
+| [[Pakistan Peoples Party]]
+| '''[[Syed Samsam Bukhari]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-146|NA-146 (Okara-IV)]]
+| [[Pakistan Peoples Party]]
+| '''[[Mian Manzoor Ahmad Wattoo]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-147|NA-147 (Okara-V)]]
+| [[Pakistan Peoples Party]]
+| [[Khuram Jehangir Wattoo]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-148|NA-148 (Multan-I)]]
+| [[Pakistan Peoples Party]]
+| [[Ali Musa Gillani|Syed Ali Musa Gillani]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-149|NA-149 (Multan-II)]]
+| [[Pakistan Muslim League (N)]]
+| '''[[Sheikh Tariq Rashid]]'''
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-150|NA-150 (Multan-III)]]
+| [[Pakistan Muslim League (N)]]
+| [[Rana Mahmood-ul-Hassan]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-151|NA-151 (Multan-IV)]]
+| [[Pakistan Peoples Party]]
+| [[Abdul Kadir Gillani]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-152|NA-152 (Multan-V)]]
+| [[Pakistan Peoples Party]]
+| [[Liaqat Ali Khan (Mutlan politician)|Liaqat Ali Khan]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-153|NA-153 (Multan-VI)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Syed Ashiq Hussain Bukhari]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-154|NA-154 (Lodhran-I)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Siddique Khan Baloch]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-155|NA-155 (Lodhran-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Muhammad Akhtar Khan Kanju]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-156|NA-156 (Khanewal-I)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Mohammad Raza Hayat Harraj]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-157|NA-157 (Khanewal-II)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Hamid Yar Hiraj]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-158|NA-158 (Khanewal-III)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Pir Aslam Bodla]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-159|NA-159 (Khanewal-IV)]]
+| [[Pakistan Peoples Party]]
+| [[Chaudhry Iftikhar Nazir]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-160|NA-160 (Sahiwal-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Syed Imran Ahmed]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-161|NA-161 (Sahiwal-II)]]
+| [[Pakistan Peoples Party]]
+| [[Ghulam Farid Kathia]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-162|NA-162 (Sahiwal-III)]]
+| [[Pakistan Peoples Party]]
+| [[Chaudhry Zahid Iqbal]]<ref group=Note name=''retained''>Was disqualified. Retained the seat later in by-election.</ref>
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-163|NA-163 (Sahiwal-IV)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Nauman Ahmad Langrial]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-164|NA-164 (Pakpattan-I)]]
+| [[Pakistan Muslim League (N)]]
+| [[Sardar Mansab Ali Dogar]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-165|NA-165 (Pakpattan-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Muhammad Salman Mohsin Gillani]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-166|NA-166 (Pakpattan-III)]]
+| [[Pakistan Muslim League (N)]]
+| [[Rana Zahid Hussain]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-167|NA-167 (Vehari-I)]]
+| [[Pakistan Peoples Party]]
+| [[Asghar Ali Jutt]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-168|NA-168 (Vehari-II)]]
+| [[Pakistan Peoples Party]]
+| [[Natasha Daultana]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-169|NA-169 (Vehari-III)]]
+| [[Pakistan Muslim League (N)]]
+| [[Tehmina Daultana]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-170|NA-170 (Vehari-IV)]]
+| [[Pakistan Peoples Party]]
+| [[Mehmood Hayat Khan]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-171|NA-171 (D.G.Khan-I)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Khawaja Sheraz Mehmood]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[NA-172 (Dera Ghazi Khan-II)|NA-172 (D.G.Khan-II)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Awais Leghari]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-173|NA-173 (D.G.Khan-III)]]
+| [[Pakistan Muslim League (N)]]
+| [[Muhammad Saif-ud-Din Khosa]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-174|NA-174 (Rajanpur-I)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Sardar Muhammad Jaffar Khan Leghari]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-175|NA-175 (Rajanpur-II)]]
+| [[Pakistan Peoples Party]]
+| [[Dost Muhammad Mazari]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[NA-176 (Muzaffargarh-I)]]
+| [[Pakistan Peoples Party]]
+| [[Muhammad Mohsin Ali Qureshi]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[NA-177 (Muzaffargarh-II)]]
+| [[Pakistan Peoples Party]]
+| '''[[Hina Rabbani Khar]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[NA-178 (Muzaffargarh-III)]]
+| [[Pakistan Peoples Party]]
+| [[Jamshed Dasti]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-179|NA-179 (Muzaffargarh-IV)]]
+| [[Pakistan Peoples Party]]
+| [[Muhammad Moazam Ali Khan Jatoi]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-180|NA-180 (Muzaffargarh-V)]]
+| [[Pakistan Peoples Party]]
+| [[Abdul Qayyum Khan Jatoi]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-181|NA-181 (Layyah-I)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Sardar Bahadur Ahmed Khan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-182|NA-182 (Layyah-II)]]
+| [[Pakistan Muslim League (N)]]
+| [[Syed Muhammad Saqlain]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-183|NA-183 (Bhawalpur-I)]]
+| [[Pakistan Peoples Party]]
+| [[Arif Aziz Sheikh]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-184|NA-184 (Bahawalpur-II)]]
+| [[Pakistan Peoples Party]]
+| [[Khadija Aamir Yar Malik]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-185|NA-185 (Bahawalpur-III)]]
+| [[Pakistan Muslim League (N)]]
+| [[Muhammad Baligh Ur Rehman]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-186|NA-186 (Bahawalpur-IV)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Riaz Hussain Pirzada]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-187|NA-187 (Bahawalpur-V)]]
+| [[Pakistan Muslim League (N)]]
+| [[Chaudhry Saud Majeed]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[Constituency NA-188|NA-188 (Bahawalnager-I)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Khadim Hussain Wattoo]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-189|NA-189 (Bahawalnager-II)]]
+| [[Pakistan Peoples Party]]
+| '''[[Syed Mumtaz Alam Gillani]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-190|NA-190 (Bahawalnagar-III)]]
+| [[Pakistan Peoples Party]]
+| [[Abdul Ghafoor Chaudhry]]
+|-
+|
+! Punjab
+|[[Constituency NA-191|NA-191 (Bahawalnagar-IV)]]
+| —
+|  ''Vacant''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-192|NA-192 (Rahim Yar Khan-I)]]
+| [[Pakistan Peoples Party]]
+| '''[[Hamid Saeed Kazmi]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-193|NA-193 (Rahim Yar Khan-II)]]
+| [[Pakistan Peoples Party]]
+| [[Mian Abdul Sattar]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-194|NA-194 (Rahim Yar Khan-III)]]
+| [[Pakistan Peoples Party]]
+| '''[[Makhdoom Shahabuddin]]'''
+|-
+|align=center style="background-color: #E6E6AA" |
+! Punjab
+|[[Constituency NA-195|NA-195 (Rahim Yar Khan-IV)]]
+| [[Pakistan Muslim League (F)]]
+| [[Mustafa Mehmood]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-196|NA-196 (Rahim Yar Khan-V)]]
+| [[Pakistan Peoples Party]]
+| [[Javed Iqbal Warraich]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-197|NA-197 (Rahim Yar Khan-VI)]]
+| [[Pakistan Muslim League (N)]]
+| [[Arshad Khan Leghari]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-198|NA-198 (Sukkur-I)]]
+| [[Pakistan Peoples Party]]
+| [[Nauman Islam Shaikh]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-199|NA-199 (Sukkur-II)]]
+| [[Pakistan Peoples Party]]
+| [[Syed Khurshid Ahmed Shah]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-200|NA-200 (Ghotki-I)]]
+| [[Pakistan Peoples Party]]
+| [[Abdul Haq (politician)|Mian Abdul Haq]]
+|-
+|align=center style="background-color: White" |
+! Sindh
+|[[Constituency NA-201|NA-201 (Ghotki-II)]]
+| Independent
+| [[Ali Mohammad Mahar]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-202|NA-202 (Shikarpur-I)]]
+| [[Pakistan Peoples Party]]
+| [[Aftab Shaban Mirani]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Sindh
+|[[Constituency NA-203|NA-203 (Shikarpur-II)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Ghous Bux Khan Mahar]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-204|NA-204 (Larkana-I)]]
+| [[Pakistan Peoples Party]]
+| [[Shahid Hussain Bhutto]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-205|NA-205 (Larkana-II)]]
+| [[Pakistan Peoples Party]]
+| [[Nazir Ahmed Bughio]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-206|NA-206 (Larkana-III)]]
+| [[Pakistan Peoples Party]]
+| [[Mir Aamir Ali Khan Magsi]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-207|NA-207 (Larkana-IV)]]
+| [[Pakistan Peoples Party]]
+| [[Faryal Talpur]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-208|NA-208 (Jacobabad-I)]]
+| [[Pakistan Peoples Party]]
+| [[Aijaz Hussain Jakhrani]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-209|NA-209 (Jacobabad-II)]]
+| [[Pakistan Peoples Party]]
+| [[Hazar Khan Bijarani]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-210|NA-210 (Jacobabad-III)]]
+| [[Pakistan Peoples Party]]
+| [[Gul Muhammad Khan Jakhrani]]
+|-
+| align=center style="background-color: Orange" |
+! Sindh
+|[[Constituency NA-211|NA-211 (Naushero Feroze-I)]]
+| [[National Peoples Party (Pakistan)]]
+| [[Ghulam Murtaza Khan Jatoi]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-212|NA-212 (Naushero Feroze-II)]]
+| [[Pakistan Peoples Party]]
+| '''[[Syed Zafar Ali Shah]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-213|NA-213 (Nawabshah-I)]]
+| [[Pakistan Peoples Party]]
+| [[Azra Fazal Pechuho]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-214|NA-214 (Nawabshah-II)]]
+| [[Pakistan Peoples Party]]
+| [[Syed Gulam Mustafa Shah]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-215|NA-215 (Khairpur-I)]]
+| [[Pakistan Peoples Party]]
+| [[Nawab Ali Wassan]]
+|-
+|align=center style="background-color: #E6E6AA" |
+! Sindh
+|[[Constituency NA-216|NA-216 (Khairpur-II)]]
+| [[Pakistan Muslim League (F)]]
+| [[Pir Sadaruddin Shah]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-217|NA-217 (Khairpur-III)]]
+| [[Pakistan Peoples Party]]
+| '''[[Fazal Ali Shah]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-218|NA-218 (Hyderabad-I)]]
+| [[Pakistan Peoples Party]]
+| '''[[Ameen Faheem]]'''
+|-
+|
+! Sindh
+|[[Constituency NA-219|NA-219 (Hyderabad-II)]]
+|—
+|  ''Vacant''
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-220|NA-220 (Hyderabad-III)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Shaikh Salahuddin (Hyderabad politician)|Salah-ud-Din]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-221|NA-221 (Hyderabad-IV)]]
+| [[Pakistan Peoples Party]]
+| [[Syed Amir Ali Shah Jamote]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-222|NA-222 (Hyderabad-V)]]
+| [[Pakistan Peoples Party]]
+| [[Syed Naveed Qamar]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-223|NA-223 (Hyderabad-VI)]]
+| [[Pakistan Peoples Party]]
+| [[Shamshad Sattar Bachani]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-224|NA-224 (Badin-I)]]
+| [[Pakistan Peoples Party]]
+| [[Ghulam Ali Nizamani]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-225|NA-225 (Badin-II)]]
+| [[Pakistan Peoples Party]]
+| [[Fehmida Mirza]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-226|NA-226 (Mirpurkhas-I)]]
+| [[Pakistan Peoples Party]]
+| [[Aftab Hussain Shah Jillani]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-227|NA-227 (Mirpurkhas-II)]]
+| [[Pakistan Peoples Party]]
+| [[Mir Munawar Ali]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-228|NA-228 (Mirpurkhas-III)]]
+| [[Pakistan Peoples Party]]
+| [[Nawab Muhammad Yousuf]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Sindh
+|[[Constituency NA-229|NA-229 (Tharparkar-I)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Arbab Zakaullah]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Sindh
+|[[Constituency NA-230|NA-230 (Tharparkar-II)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Ghulam Hyder Samejo]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-231|NA-231 (Dadu-I)]]
+| [[Pakistan Peoples Party]]
+| [[Abdul Ghani Talpur]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-232|NA-232 (Dadu-II)]]
+| [[Pakistan Peoples Party]]
+| [[Rafiq Ahmed Jamali]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-233|NA-233 (Dadu-III)]]
+| [[Pakistan Peoples Party]]
+| [[Talat Mahesar]]
+|-
+|align=center style="background-color: #E6E6AA" |
+! Sindh
+|[[Constituency NA-234|NA-234 (Sanghar-I)]]
+| [[Pakistan Muslim League (F)]]
+| [[Muhammad Jadam Mangrio]]
+|-
+|align=center style="background-color: #E6E6AA" |
+! Sindh
+|[[Constituency NA-235|NA-235 (Sanghar-II)]]
+| [[Pakistan Muslim League (F)]]
+| '''[[Haji Khuda Bux Rajar]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-236|NA-236 (Sanghar-III)]]
+| [[Pakistan Peoples Party]]
+| [[Roshan Din Junejo]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-237|NA-237 (Thatta-I)]]
+| [[Pakistan Peoples Party]]
+| [[Abdul Wahid Soomro]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Sindh
+|[[Constituency NA-238|NA-238 (Thatta-II)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Syed Ayaz Ali Shah Sheerazi]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-239|NA-239 (Karachi-I)]]
+| [[Pakistan Peoples Party]]
+| '''[[Abdul Qadir Patel]]'''
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-240|NA-240 (Karachi-II)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Khuwaja Sohail Mansoor]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-241|NA-241 (Karachi-III)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Iqbal Qadri]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-242|NA-242 (Karachi-IV)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Abdul Kadir Khanzada]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[NA-252 (Karachi West-V)|NA-243 (Karachi-V)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Abdul Waseem]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-244|NA-244 (Karachi-VI)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Sheikh Salahuddin (Karachi politician)|Sheikh Salah-ud-Din]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-245|NA-245 (Karachi-VII)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Muhammad Rehan Hashmi]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-246|NA-246 (Karachi-VIII)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Sufiyan Yousuf]]
+|-
+|
+! Sindh
+|[[Constituency NA-247|NA-247 (Karachi-IX)]]
+| —
+|  ''Vacant''
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-248|NA-248 (Karachi-X)]]
+| [[Pakistan Peoples Party]]
+| '''[[Nabil Gabol]]'''
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-249|NA-249 (Karachi-XI)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Farooq Sattar]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-250|NA-250 (Karachi-XII)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Khushbakht Shujaat]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-251|NA-251 (Karachi-XIII)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| '''[[Waseem Akhtar]]'''
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-252|NA-252 (Karachi-XIV)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Abdul Rashid Godil]]
+|-
+|
+! Sindh
+|[[Constituency NA-253|NA-253 (Karachi-XV)]]
+| —
+|  ''Vacant''
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-254|NA-254 (Karachi-XVI)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Muhammad Ayub Sheikh]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-255|NA-255 (Karachi-XVII)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Syed Asif Husnain]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-256|NA-256 (Karachi-XVIII)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Iqbal Muhammad Ali Khan]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+|[[Constituency NA-257|NA-257 (Karachi-XIX)]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Sajid Ahmed]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+|[[Constituency NA-258|NA-258 (Karachi-XX)]]
+| [[Pakistan Peoples Party]]
+| [[Sher Muhammad Baloch]]
+|-
+|align=center style="background-color: #3CB371" |
+! Balochistan
+|[[Constituency NA-259|NA-259 (Quetta)]]
+| [[Pakistan Peoples Party]]
+| '''[[Syed Nasir Ali Shah]]'''
+|-
+|align=center style="background-color: #3CB371" |
+! Balochistan
+|[[Constituency NA-260|NA-260 (Quetta-Chagai-Mastung)]]
+| [[Pakistan Peoples Party]]
+| [[Sardar Al-Haj Mohammad Umar]]
+|-
+|align=center style="background-color:#C9FFE5" |
+! Balochistan
+|[[Constituency NA-261|NA-261 (Pishin-Ziarat)]]
+| [[Muttahida Majlis-e-Amal]]
+| [[Moulvi Agha Muhammad]]
+|-
+|align=center style="background-color:#C9FFE5" |
+! Balochistan
+|[[Constituency NA-262|NA-262 (Killa Abdullah)]]
+| [[Muttahida Majlis-e-Amal]]
+| [[Haji Roz-ud-Din]]
+|-
+|align=center style="background-color: #9999FF" |
+! Balochistan
+|[[Constituency NA-263|NA-263 (Loralai)]]
+| [[Pakistan Muslim League (N)]]
+| '''[[Yaqoob Khan Nasar (politician)|Sardar Muhammad Yaqoob Khan]]''' <ref group=Note name=''retained''>Was disqualified. Retained the seat later in by-election.</ref>
+|-
+|align=center style="background-color: White" |
+! Balochistan
+|[[Constituency NA-264|NA-264 (Zhob-Killa Saifullah)]]
+| Independent
+| [[Maulvi Asmatullah]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Balochistan
+|[[Constituency NA-265|NA-265 (Sibi-Kohlu-Dera Bugti)]]
+| [[Pakistan Muslim League (Q)]]
+| [[Mir Ahmadan Khan Bugti]]
+|-
+|align=center style="background-color: #3CB371" |
+! Balochistan
+|[[Constituency NA-266|NA-266 (Nasirabad)]]
+| [[Pakistan Peoples Party]]
+| [[Mir Changez Khan Jamali]]
+|-
+|align=center style="background-color: #3CB371" |
+! Balochistan
+|[[Constituency NA-267|NA-267 (Kachhi)]]
+| [[Pakistan Peoples Party]]
+| [[Mir Humayun Aziz Kurd]]
+|-
+|align=center style="background-color: #3CB371" |
+! Balochistan
+|[[Constituency NA-268|NA-268 (Kalat-Mastung)]]
+| [[Pakistan Peoples Party]]
+| '''[[Ayatullah Durrani]]'''
+|-
+|align=center style="background-color: White" |
+! Balochistan
+|[[Constituency NA-269|NA-269 (Khuzdar)]]
+| Independent
+| [[Mohammad Usman (Balochistan politician)|Mohammad Usman]]
+|-
+|
+! Balochistan
+|[[Constituency NA-270|NA-270 (Awaran-Lasbela)]]
+| —
+|  ''Vacant''
+|-
+|align=center style="background-color: #9999FF" |
+! Balochistan
+|[[Constituency NA-271|NA-271 (Kharan-Panjgur)]]
+| [[Pakistan Muslim League (N)]]
+| [[Abdul Qadir Baloch]]
+|-
+|align=center style="background-color: yellow" |
+! Balochistan
+|[[Constituency NA-272|NA-272 (Kech-Gwadar)]]
+| [[Balochistan National Party Awami]]
+| [[Yaqoob Bizanjo]]
+|-
+! colspan="7" | Indirectly elected on reserved seats 
+|-
+|align=center style="background-color:#C9FFE5" |
+! Balochistan
+| Reserved seats for women	
+| [[Muttahida Majlis-e-Amal]]
+| [[Aasiya Nasir]]
+| rowspan="67" | <ref name="na.gov.pk/list" />
+|-
+|align=center style="background-color: #3CB371" |
+! Balochistan
+| Reserved seats for women	
+| [[Pakistan Peoples Party]]
+| [[Zil-e-Huma (Balochistan politician)|Zil-e-Huma]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Balochistan
+| Reserved seats for women	
+|  [[Pakistan Muslim League (Q)]]
+| [[Zubaida Jalal]]
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Asma Arbab Alamgir]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa
+| Reserved seats for women	
+| [[Awami National Party]]
+| [[Bushra Gohar]]
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Farhat Khan (politician)|Farhat Khan]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Khyber Pakhtunkhwa
+| Reserved seats for women	
+|  [[Pakistan Muslim League (Q)]]
+| [[Farzana Mushtaq Ghani]]
+|-
+|align=center style="background-color: #9999FF" |
+! Khyber Pakhtunkhwa
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Imtiaz Sultan Bukhari]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa
+| Reserved seats for women	
+| [[Awami National Party]]
+| [[Jamila Gilani]]
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa
+| Reserved seats for women	
+| [[Awami National Party]]
+| [[Khurshid Begum Saeed]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+| [[Pakistan Peoples Party]]
+| [[Fouzia Habib]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Palwasha Khan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Anusha Rahman]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (Q)]]
+| [[Attiya Inayatullah]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Nasim Akhtar Chaudhry]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Belum Hasnain]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (Q)]]
+| [[Bushra Rahman]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (Q)]]
+| [[Donya Aziz]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Fakhar-un-Nisa]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Farzana Raja]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Begum Ishrat Ashraf]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (Q)]]
+| [[Kashmala Tariq]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Khalida Mansoor]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Mehreen Anwar Raja]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Nighat Parveen]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Nisar Tanveer]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (Q)]]
+| [[Nosheen Saeed]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Parveen Masood Bhatti]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Qudsia Arshad]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Rukhsana Bangash]] 
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (Q)]]
+| [[Rukhsana Jamshed Buttar]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Samina Mushtaq]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Seema Mohiuddin Jameeli]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Shaheen Ashfaq]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Shaheen Shafiq]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Shahnaz Saleem Malik]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Shahnaz Wazir Ali]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Shakeela Khanam Rashid]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Shireen Arshad Khan]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Surriya Ashgar]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Tahira Aurangzeb]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (Q)]]
+| [[Tanzila Aamir Cheema]]
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Muslim League (N)]]
+| [[Tasneem Siddiqui]]
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Yasmeen Rehman]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! Sindh 
+| Reserved seats for women	
+| [[Pakistan Muslim League (Q)]]
+| [[Fiza Junejo]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh 
+| Reserved seats for women	
+|  [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Imrana Saeed Jamil]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh 
+| Reserved seats for women	
+|  [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Kishwer Zehra]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh 
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Mahreen Razaque Bhutto]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh 
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Munira Shakir]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh 
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Nafisa Shah]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh 
+| Reserved seats for women	
+|  [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Nahid Shahid Ali]]
+|-
+|align=center style="background-color: #E6E6AA" |
+! Sindh 
+| Reserved seats for women	
+| [[Pakistan Muslim League (F)]]
+| [[Reena Kumari (politician)|Reena Kumari]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh 
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Rubina Saadat Qaim Khani]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh 
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Shagufta Jumani]]
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh 
+| Reserved seats for women	
+|  [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Shagufta Sadiq]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh 
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Shazia Marri]]
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh 
+| Reserved seats for women	
+|  [[Pakistan Peoples Party]]
+| [[Suraiya Jatoi]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! National 
+| Reserved seats for minorities
+| [[Pakistan Muslim League (Q)]]
+| [[Akram Masih Gill]]
+|-
+|align=center style="background-color: #9999FF" |
+! National 
+| Reserved seats for minorities
+| [[Pakistan Muslim League (N)]]
+| [[Bhawan Das]]
+|-
+|align=center style="background-color: #9999FF" |
+! National 
+| Reserved seats for minorities
+|  [[Pakistan Muslim League (N)]]
+| [[Darshan Punshi]]
+|-
+|align=center style="background-color: #3CB371" |
+! National 
+| Reserved seats for minorities
+| [[Pakistan Peoples Party]]
+| [[Khatu Mal Jeewan]]
+|-
+| align=center style="background-color: #E0FFFF" |
+! National 
+| Reserved seats for minorities
+| [[Pakistan Muslim League (Q)]]
+| [[Kishan Chand Parwani]]
+|-
+|align=center style="background-color: #3CB371" |
+! National 
+| Reserved seats for minorities
+| [[Pakistan Peoples Party]]
+| [[Lal Chand (member of National Assembly)|Lal Chand]]
+|-
+|align=center style="background-color: #3CB371" |
+! National 
+| Reserved seats for minorities
+| [[Pakistan Peoples Party]]
+| '''[[Mahesh Kumar]]'''
+|-
+|align=center style="background-color: #6495ED" |
+! National 
+| Reserved seats for minorities
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Manwer Lal]]
+|-
+|align=center style="background-color: #9999FF" |
+! National 
+| Reserved seats for minorities	
+|  [[Pakistan Muslim League (N)]]
+| [[Nelson Azeem]]
+|-
+|align=center style="background-color: #3CB371" |
+! National 
+| Reserved seats for minorities	
+| [[Pakistan Peoples Party]]
+| [[Ramesh Lal]]
+|}
+{{Reflist|group=Note|2}}
+
+==Former members==
+{| class="wikitable sortable" style="width: 100%;"
+! rowspan=2 class="unsortable"  | 
+! rowspan=2 class="unsortable"  | Region 
+!  rowspan=2 class="unsortable" | Constituency  
+!! colspan=3 class="unsortable" |  Incumbent elected in 2008 general elections for the 13th National Assembly
+! rowspan=2 class="unsortable" | Ref 
+|-
+!  |  Political party
+! class="unsortable" | Member
+!  class="unsortable" | Notes
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa
+| [[Constituency NA-9]]
+| [[Awami National Party]]
+| [[Muhammad Khan Hoti]]
+| Resigned, quit ANP to join PTI
+| <ref>{{cite news|last1=Ali|first1=Kalbe|title=By-election for 10 NA, PA seats being held today|url=https://www.dawn.com/news/698033|accessdate=26 July 2017|work=DAWN.COM|date=24 February 2012|language=en}}</ref><ref name="dawn/5jan2012" />
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa
+|[[Constituency NA-11]]
+| [[Pakistan Peoples Party]]
+| [[Abdul Akbar Khan]]
+| Resigned to retain the seat won in the [[Provincial Assembly of Khyber Pakhtunkhwa]]
+| <ref>{{cite news|title=MARDAN: PPP leader to contest election as independent|url=https://www.dawn.com/news/304392|accessdate=25 July 2017|work=DAWN.COM|date=26 May 2008|language=en}}</ref>
+|-
+| align=center style="background-color: #9999FF" |
+! Khyber Pakhtunkhwa
+|[[Constituency NA-21]]
+| [[Pakistan Muslim League (N)]]
+| Faiz Muhammad Khan
+| Died
+|<ref>{{cite news|title=PPP-S backs JUI-F in by-poll|url=https://www.dawn.com/news/894451/ppp-s-backs-jui-f-in-by-poll|accessdate=25 July 2017|work=DAWN.COM|date=10 January 2010|language=en}}</ref><ref>{{cite news|last1=Report|first1=Dawn|title=PESHAWAR: PML-N regains lost glory in Hazara region|url=https://www.dawn.com/news/290120|accessdate=25 July 2017|work=DAWN.COM|date=20 February 2008|language=en}}</ref>
+|-
+| align=center style="background-color: #E0B0FF" |
+! Khyber Pakhtunkhwa
+|[[Constituency NA-28]]
+| [[Awami National Party]]
+| [[Abdul Matin Khan]]
+|Died 
+|<ref>{{cite news|title=By-election in Buner|url=https://www.thenews.com.pk/archive/print/150294-by-election-in-buner|accessdate=25 July 2017|work=www.thenews.com.pk|language=en}}</ref><ref>{{cite news|author=<!-- Staff writer(s); no by-line --> |title=JI leads in NA-28 by-election|url=https://www.dawn.com/news/435974|accessdate=26 July 2017|work=DAWN.COM|date=29 December 2008|language=en}}</ref>
+|-
+| align=center style="background-color: White" |
+! FATA
+| [[Constituency NA-43]]
+| Independent 
+| [[Shaukatullah Khan]]
+| Resigned to become [[Governor of Khyber Pakhtunkhwa]]
+| <ref>{{cite news|title=KP Governor Engineer Shaukatullah tenders resignation|url=https://www.dawn.com/news/1098530|accessdate=26 July 2017|work=DAWN.COM|date=8 April 2014|language=en}}</ref>
+|-
+| align=center style="background-color: White" |
+! Punjab 
+| [[Constituency NA-61]]
+| Independent 
+| Muhammad Faiz Tamman
+| Disqualified, fake degree
+| <ref>{{cite news|title='Graduate' legislator has only FA certificate|url=https://www.dawn.com/news/945983|accessdate=25 July 2017|work=DAWN.COM|date=23 July 2010|language=en}}</ref>
+|-
+| align=center style="background-color: #9999FF" |
+! Punjab
+| [[Constituency NA-68]]
+| [[Pakistan Muslim League (N)]]
+| Syed Javed Hassnain Shah
+| Disqualified, fake degree
+| <ref>{{cite news|author=<!-- Staff writer(s); no by-line --> |title=Ex-MNA acquitted in degree case|url=https://www.dawn.com/news/1150919|accessdate=25 July 2017|work=DAWN.COM|date=15 December 2014|language=en}}</ref>
+|-
+|align=center style="background-color: #E0FFFF" |
+! Punjab
+| [[Constituency NA-69]]
+| [[Pakistan Muslim League (Q)]]
+| [[Sumaira Malik]]
+| Disqualified, fake degree
+| <ref>{{cite news|last1=Reporter|first1=The Newspaper's Staff|title=Plea seeking Sumaira's disqualification dismissed|url=https://www.dawn.com/news/800695|accessdate=25 July 2017|work=DAWN.COM|date=6 April 2013|language=en}}</ref>
+|-
+| align=center style="background-color: White" |
+! Punjab
+| [[Constituency NA-100]]
+| Independent 
+| Mudassar Qayyum Nahra 
+| Disqualified, fake degree
+| <ref>{{cite news|title=PML-N MNA disqualified|url=https://www.dawn.com/news/850090|accessdate=25 July 2017|work=DAWN.COM|date=22 June 2010|language=en}}</ref>
+|-
+| align=center style="background-color: #9999FF" |
+! Punjab
+| [[Constituency NA-107]]
+| [[Pakistan Muslim League (N)]]
+| [[Muhammad Jamil Malik]]
+| Disqualified, dual nationality 
+| <ref>{{cite news|title=By-polls for nine NA, PA seats underway|url=https://www.dawn.com/news/768826|accessdate=26 July 2017|work=DAWN.COM|date=4 December 2012|language=en}}</ref>
+|-
+| align=center style="background-color: #9999FF" |
+! Punjab
+| [[Constituency NA-138]]
+| [[Pakistan Muslim League (N)]]
+| Mazhar Hayat Khan
+| Disqualified, fake degree 
+| <ref>{{cite news|last1=Newspaper|first1=the|title=Ex-MNA jailed in degree case|url=https://www.dawn.com/news/794294|accessdate=26 July 2017|work=DAWN.COM|date=26 April 2013|language=en}}</ref>
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| [[Constituency NA-140]]
+| [[Pakistan Peoples Party]] 
+| [[Aseff Ahmad Ali]]
+|Resigned, quit PPP to join PTI
+| <ref>{{cite news|last1=Newspaper|first1=the|title=Both Kasuri and Assef eye NA-140 for next poll|url=https://www.dawn.com/news/683513|accessdate=26 July 2017|work=DAWN.COM|date=26 December 2011|language=en}}</ref><ref>{{cite news|last1=Almeida|first1=Cyril|title=An intense four-way contest|url=https://www.dawn.com/news/1024886|work=DAWN.COM|date=22 April 2013|language=en}}</ref>
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| [[Constituency NA-148]]
+| [[Pakistan Peoples Party]]
+| [[Shah Mehmood Qureshi]]
+| Resigned, quit PPP to join PTI
+| <ref name="dawn/5jan2012" /><ref>{{cite news|last1=Reporter|first1=The Newspaper's Staff|title=Resignation of six MNAs accepted|url=https://www.dawn.com/news/685744/resignation-of-six-mnas-accepted|accessdate=26 July 2017|work=DAWN.COM|date=5 January 2012|language=en}}</ref>
+|-
+| align=center style="background-color: #9999FF" |
+! Punjab
+|[[Constituency NA-149]]
+| [[Pakistan Muslim League (N)]]
+| [[Javed Hashmi]]
+| Resigned, quit PML (N) to join PTI
+| <ref name="dawn/5jan2012" /><ref>{{cite news|last1=Wasim|first1=Amir|title=PML-N seeks applications for by-polls|url=https://www.dawn.com/news/688842|accessdate=26 July 2017|work=DAWN.COM|date=17 January 2012|language=en}}</ref>
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-151]]
+| [[Pakistan Peoples Party]]
+| [[Yousaf Raza Gillani]]
+| Disqualified for contempt of court ('''Prime Minister''')
+| <ref>{{cite news|author=<!-- Staff writer(s); no by-line --> |title=Yousuf Raza Gilani is sent packing|url=https://www.dawn.com/news/727782|accessdate=26 July 2017|work=DAWN.COM|date=19 June 2012|language=en}}</ref><ref>{{cite news|title=Profile: Yousuf Raza Gilani|url=https://www.dawn.com/news/727775/yousuf-raza-gilani|accessdate=26 July 2017|work=DAWN.COM|date=19 June 2012|language=en}}</ref>
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+|[[Constituency NA-155]]
+| [[Pakistan Peoples Party]]
+| Hayatullah Khan Tareen
+| Disqualified, fake degree
+|<ref>{{cite news|last1=Report|first1=Dawn|title=By-poll shock for PPP, PML-N|url=https://www.dawn.com/news/551372|accessdate=25 July 2017|work=DAWN.COM|date=6 August 2010|language=en}}</ref>
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| [[Constituency NA-168]]
+| [[Pakistan Peoples Party]]
+| [[Azeem Daultana]]
+| Died 
+| <ref>{{cite news|title=MNA Azeem Daultana dies in road accident|url=https://www.dawn.com/news/687033|accessdate=26 July 2017|work=DAWN.COM|date=10 January 2012|language=en}}</ref>
+|-
+|align=center style="background-color: #E0FFFF" |
+! Punjab
+| [[Constituency NA-167]]
+| [[Pakistan Muslim League (Q)]]
+| [[Ch. Nazir Ahmed Jatt]]
+| Disqualified, fake degree
+|<ref>{{cite news|title=Dasti pulled up over fake degree; resigns|url=https://www.dawn.com/news/855253|accessdate=25 July 2017|work=DAWN.COM|date=26 March 2010|language=en}}</ref>
+|-
+|align=center style="background-color: #E0FFFF" |
+! Punjab
+|[[NA-172 (Dera Ghazi Khan-II)|Constituency NA-172]]
+| [[Pakistan Muslim League (Q)]]
+| [[Farooq Leghari]]
+| Died
+| <ref>{{cite news|title=Former President Farooq Leghari passes away|url=https://www.dawn.com/news/957956|accessdate=26 July 2017|work=DAWN.COM|date=20 October 2010|language=en}}</ref>
+|-
+|align=center style="background-color: #3CB371" |
+! Punjab
+| [[Constituency NA-191]]
+| [[Pakistan Peoples Party]]
+| [[Muhammad Afzal Sindhu]]
+| Resigned, left PPP to join PTI
+| <ref>{{cite news|last1=Newspaper|first1=the|title=PUNJAB: The sheikh's domain|url=https://www.dawn.com/news/1010774|accessdate=26 July 2017|work=DAWN.COM|date=11 May 2013|language=en}}</ref>
+|-
+|align=center style="background-color: #E6E6AA" |
+! Punjab
+| [[Constituency NA-195]]
+| [[Pakistan Muslim League (F)]]
+| [[Jehangir Khan Tareen]]
+| Resigned, left PML-F to join PTI 
+| <ref name="dawn/5jan2012" /><ref>{{cite news|title=Tareen, Legharis and other PML-Q leaders join PTI|url=https://www.dawn.com/news/681706|accessdate=26 July 2017|work=DAWN.COM|date=19 December 2011|language=en}}</ref>
+|-
+|align=center style="background-color: #E0FFFF" |
+! Sindh 
+| [[Constituency NA-210]]
+| [[Pakistan Muslim League (Q)]]
+|Mir Nasrullah Khan Bijarani
+| Died
+|<ref>{{cite news|title=Bijarani laid to rest|url=https://www.dawn.com/news/325383|accessdate=25 July 2017|work=DAWN.COM|date=15 October 2008|language=en}}</ref>
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh 
+| [[Constituency NA-219]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Tayyab Hussain]]
+| Disqualified, dual nationality  
+| <ref name="thenation/3dec2012">{{cite news|title=Now four MQM 'dual nationals' quit National Assembly|url=http://nation.com.pk/national/03-Dec-2012/now-four-mqm-dual-nationals-quit-national-assembly|accessdate=26 July 2017|work=The Nation|date=3 December 2012}}</ref>
+|-
+| align=center style="background-color: #E6E6AA" |
+! Sindh
+| [[Constituency NA-235]]
+| [[Pakistan Muslim League (F)]]
+| Ghulam Dastagir Rajar
+| Disqualified, fake degree
+| <ref>{{cite news|title=PML-F man elected unopposed|url=https://www.dawn.com/news/548352|accessdate=25 July 2017|work=DAWN.COM|date=21 July 2010|language=en}}</ref>
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh 
+| [[Constituency NA-245]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Farhat Mohammad Khan]]
+| Disqualified, dual nationality 
+| <ref>{{cite news|title=Dual nationality: SC suspends membership of 2 MQM lawmakers|url=https://www.geo.tv/latest/47267-dual-nationality-sc-suspends-membership-of-2-mqm-lawmakers|accessdate=25 July 2017|work=www.geo.tv}}</ref>
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh 
+| [[Constituency NA-247]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Nadeem Ehsan]]
+| Disqualified, dual nationality  
+| <ref name="thenation/3dec2012" />
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh 
+| [[Constituency NA-253]]
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Haidar Abbas Rizvi]]
+| Disqualified, dual nationality   
+| <ref name="thenation/3dec2012" />
+|-
+|align=center style="background-color: #E0FFFF" |
+! Balochistan 
+| [[Constituency NA-263]]
+| [[Pakistan Muslim League (Q)]]
+| Muhammad Israr Tareen
+| Ineligible, voting irregularities.	 
+| <ref>{{cite news|last1=Reporter|first1=A|title=MNA's petition dismissed|url=https://www.dawn.com/news/741028|accessdate=26 July 2017|work=DAWN.COM|date=9 August 2012|language=en}}</ref>
+|-
+| align=center style="background-color: #9999FF" |
+! Balochistan
+| [[Constituency NA-266]]
+| [[Pakistan Muslim League (N)]]
+| [[Taj Muhammad Jamali]]
+|Died
+| <ref>{{cite news|last1=Shahid|first1=Saleem|title=Largely a family matter|url=https://www.dawn.com/news/1010600|accessdate=25 July 2017|work=DAWN.COM|date=10 May 2013|language=en}}</ref>
+|-
+|align=center style="background-color: #E0FFFF" |
+! Balochistan
+| [[Constituency NA-270]]
+| [[Pakistan Muslim League (Q)]]
+| [[Jam Mohammad Yousaf]]
+| Died
+| <ref>{{cite news|author=<!-- Staff writer(s); no by-line --> |title=Jam Yousuf laid to rest|url=https://www.dawn.com/news/783401|accessdate=26 July 2017|work=DAWN.COM|date=3 February 2013|language=en}}</ref>
+|-
+|align=center style="background-color: #3CB371" |
+! Khyber Pakhtunkhwa
+| Reserved seats for women
+| [[Pakistan Peoples Party]]
+| [[Malik Mehr un Nisa Afridi]]
+| Died
+| <ref>{{cite news|title=PPP MNA Mehrunnisa Afridi passes away|url=http://www3.pakobserver.net/201303/05/detailnews.asp?id=198863|accessdate=26 July 2017|date=17 June 2015|url-status=bot: unknown|archiveurl=https://web.archive.org/web/20150617102309/http://www3.pakobserver.net/201303/05/detailnews.asp?id=198863|archivedate=17 June 2015}}</ref>
+|-
+| align=center style="background-color: #9999FF" |
+! Punjab 
+| Reserved seats for women
+| [[Pakistan Muslim League (N)]]
+| [[Mamoona Hashmi]]
+| Resigned, quit PML (N) to join PTI
+| <ref name="dawn/5jan2012">{{cite news|last1=Reporter|first1=The Newspaper's Staff|title=Resignation of six MNAs accepted|url=https://www.dawn.com/news/685744|accessdate=26 July 2017|work=DAWN.COM|date=5 January 2012|language=en}}</ref>
+|-
+|align=center style="background-color: #E0FFFF" |
+! Punjab
+| Reserved seats for women
+| [[Pakistan Muslim League (Q)]]
+| [[Marvi Memon]]
+| Resigned, quit PML (Q) to join PML (N)
+|<ref>{{cite news|last1=Newspaper|first1=the|title=Resignation of Marvi Memon accepted|url=https://www.dawn.com/news/638825|accessdate=26 July 2017|work=DAWN.COM|date=23 June 2011|language=en}}</ref>
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab 
+| Reserved seats for women
+| [[Pakistan Muslim League (N)]]
+| [[Nuzhat Sadiq]]
+| Resigned to elect as a Senator
+| <ref>{{cite news|last1=Newspaper|first1=the|title=12 elected unopposed to Senate from Punjab|url=https://www.dawn.com/news/695996|accessdate=26 July 2017|work=DAWN.COM|date=16 February 2012|language=en}}</ref>
+|-
+|align=center style="background-color: #9999FF" |
+! Punjab
+| Reserved seats for women
+| [[Pakistan Muslim League (N)]]
+| [[Sabeen Rizvi]]
+| Disqualified, dual nationality  
+| <ref>{{cite news|title=Dual nationality case: PML-N MNA Sabeen Rizvi resigns|url=https://www.dawn.com/news/768605|accessdate=26 July 2017|work=DAWN.COM|date=3 December 2012|language=en}}</ref>
+|-
+|align=center style="background-color: #E0FFFF" |
+! Punjab
+| Reserved seats for women
+| [[Pakistan Muslim League (Q)]]
+| [[Shehnaz Sheikh (politician)|Shehnaz Sheikh]]
+| Disqualified, dual nationality 
+| <ref>{{cite news|last1=Reporter|first1=The Newspaper's Staff|title=Ex-MNA Shahnaz urges SC to halt recovery of salary|url=https://www.dawn.com/news/780491|accessdate=26 July 2017|work=DAWN.COM|date=21 January 2013|language=en}}</ref>
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+| Reserved seats for women
+| [[Pakistan Peoples Party]]
+| [[Farahnaz Ispahani]]
+| Disqualified, dual nationality  
+| <ref>{{cite news|title=SC suspends Ispahani's NA membership over dual nationality|url=https://www.dawn.com/news/721239|accessdate=26 July 2017|work=DAWN.COM|date=25 May 2012|language=en}}</ref>
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh
+| Reserved seats for women
+| [[Pakistan Peoples Party]]
+| [[Fauzia Wahab]]
+| Died
+| <ref>{{cite news|last1=Ghori|first1=Habib Khan|title=Fauzia Wahab passes away|url=https://www.dawn.com/news/727306|accessdate=26 July 2017|work=DAWN.COM|date=17 June 2012|language=en}}</ref>
+|-
+|align=center style="background-color: #6495ED" |
+! Sindh
+| Reserved seats for women
+| [[Muttahida Qaumi Movement – Pakistan|Muttahida Qaumi Movement]]
+| [[Fouzia Ejaz Khan]]
+| Disqualified, dual nationality  
+| <ref name="thenation/3dec2012" />
+|-
+|align=center style="background-color: #3CB371" |
+! Sindh  
+| Reserved seats for women
+| [[Pakistan Peoples Party]]
+| [[Sherry Rehman]]
+| Resigned to be appointed as [[Pakistan Ambassador to the United States]]
+| <ref>{{cite news|title=Sherry Rehman resigns from NA seat|url=https://www.geo.tv/latest/34632-sherry-rehman-resigns-from-na-seat|accessdate=26 July 2017|work=www.geo.tv}}</ref><ref>{{cite news|title=Ambassador to US, Sherry Rehman resigns|url=https://www.dawn.com/news/1011217|accessdate=26 July 2017|work=DAWN.COM|date=14 May 2013|language=en}}</ref>
+|-
+|align=center style="background-color: #9999FF" |
+! Khyber Pakhtunkhwa
+| Reserved seats for minorities
+| [[Pakistan Muslim League (N)]]
+| Araish Kumar
+| Disqualified, dual nationality  
+|<ref>{{cite news|title=Dual nationals: NA speaker accepts PML-N MNA resignation - The Express Tribune|url=https://tribune.com.pk/story/475391/dual-nationals-na-speaker-accepts-pml-n-mna-resignation/|accessdate=26 July 2017|work=The Express Tribune|date=5 December 2012}}</ref>
+|}
+
+== See also ==
+
+* [[List of members of the 1st National Assembly of Pakistan]]
+* [[List of members of the 2nd National Assembly of Pakistan]]
+* [[List of members of the 3rd National Assembly of Pakistan]]
+* [[List of members of the 4th National Assembly of Pakistan]]
+* [[List of members of the 5th National Assembly of Pakistan]]
+* [[List of members of the 6th National Assembly of Pakistan]]
+* [[List of members of the 7th National Assembly of Pakistan]]
+* [[List of members of the 8th National Assembly of Pakistan]]
+* [[List of members of the 9th National Assembly of Pakistan]]
+* [[List of members of the 10th National Assembly of Pakistan]]
+* [[List of members of the 11th National Assembly of Pakistan]]
+* [[List of members of the 12th National Assembly of Pakistan]]
+* List of members of the 13th National Assembly of Pakistan
+* [[List of members of the 14th National Assembly of Pakistan]]
+* [[List of members of the 15th National Assembly of Pakistan]]
+
+==References==
+{{Reflist|30em}}
+
+==External links==
+* [http://www.na.gov.pk National Assembly of Pakistan]
+{{Members of the National Assembly of Pakistan}}
+
+{{DEFAULTSORT:List of members of the National Assembly of Pakistan (2008-13)}}
+[[Category:Pakistani MNAs 2008–2013| List]]
+[[Category:Lists of members of the National Assembly of Pakistan by term]]

@@ -1,0 +1,63 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| name = LA-44 Kashmir Valley-V
+| type = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| map1 = 
+| map2 = 
+| map3 = 
+| image = LA-44 Kashmir Valley-V.svg
+| district = [[Attock District]], [[Rawalpindi District]] (excluding [[Rawalpindi]] city), and [[Islamabad Capital Territory]]
+| region_label = 
+| electorate = 6,340
+| year = 
+| abolished = 
+| elects_howmany = 
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Muhammad Ahmed Raza Qadri]]
+| previous = LA-40 Kashmir Valley-V
+| next = 
+}}
+'''LA-44 Kashmir Valley-V''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Muhammad Ahmed Raza Qadri]] of the [[Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Attock District]], [[Rawalpindi District]] (excluding [[Rawalpindi]] city), and the [[Islamabad Capital Territory]]. Only refugees from the [[Kashmir Valley]] settled in Pakistan are eligible to vote in this constituency.<ref>{{Cite web|title=LA 40 Rawalpindi Kashmir Valley AJK Election Result 2016|url=https://www.electionpakistani.com/azad-kashmir/LA-40.html|access-date=2019-09-02|website=www.electionpakistani.com}}</ref>
+
+== Election 2016 ==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref> {{cite web|title=ECP - Election Commission of Pakistan|url=https://www.ecp.gov.pk/|url-status=live|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|website=www.ecp.gov.pk|accessdate=19 August 2018}} </ref>
+{{Election box begin|title=[[Azad Kashmir Election 2016|General election 2016]]: LA-40 Kashmir Valley-V<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Muhammad Ahmed Raza Qadri]]|votes=2,085|percentage=46.86|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Mehar un Nisa|votes=1,053|percentage=23.67|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Abdul Salam Butt|votes=858|percentage=19.29|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Shabbir Ahmad Tantray|votes=410|percentage=9.22|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Chaudhary Muhammad Nazir|votes=39|percentage=0.88|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Zafar Iqbal Qureishi|votes=2|percentage=0.04|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Nasir Islam Butt|votes=2|percentage=0.04|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Abdul Aziz|votes=0|percentage=0.00|change=}}
+{{Election box turnout|votes=4,449|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}Muhammad Ahmad Raza Qadri of the [[Pakistan Muslim League (N)]] (PML(N)) won this seat by obtaining 2,027 votes.<ref>{{Cite web|last=Raza|first=Ghalib|title=General Elections, 2021-Election Commission Of AJ&K|url=https://ec.ajk.gov.pk/election-results|access-date=2021-07-28|website=ec.ajk.gov.pk|language=en}}</ref><ref>{{Cite web|last=MASK|title=LA 44 Rawalpindi Kashmir Valley AJK Election Result 2021 Candidate Votes|url=http://www.electionpakistani.com/ajk2021/LA-44.html|access-date=2021-07-28|website=www.electionpakistani.com}}</ref>
+{{Election box begin|title=[[2021 Azad Kashmiri general election|General election 2021]]: LA-44 Kashmir Valley-V}}{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Muhammad Ahmed Raza Qadri]]|votes=2,027|percentage=44.72|change={{decrease}}2.14}}{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Mehr un Nisa|votes=1,195|percentage=26.36|change={{increase}}2.69}}{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Bashir Ahmed Khan|votes=601|percentage=13.26|change={{increase}}13.26}}{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Muhammad Rashid Islam|votes=550|percentage=12.13|change={{decrease}}7.16}}{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Naseer Ullah Khan Durrani|votes=101|percentage=2.23|change={{increase}}2.23}}{{Election box candidate|party=Others|candidate=Others (eight candidates)|votes=59|percentage=1.30|change=}}{{Election box turnout|votes=4,533|percentage=71.50|change=}}{{Election box majority|votes=832|percentage=18.35|change=}}{{Election box registered electors|reg. electors=6,340}}{{Election box hold with party link no swing|winner=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 2 August 2026. [[Muhammad Ahmed Raza Qadri]] won the election with 2,308 votes.<ref name=":42">{{Cite web |title=LA-44 Kashmir Valley-V Form 26 (2026) |url=https://archive.org/details/la-44-form-26-2026 |access-date=2026-08-02 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-44 Kashmir Valley-V}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Muhammad Ahmed Raza Qadri]]|votes=2,308|percentage=57.47|change={{increase}}12.75}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Mehr-un-Nisa|votes=740|percentage=18.43|change={{decrease}}7.93}}{{Election box candidate with party link|party=Pakistan People's Party|candidate=Muhammad Rashid Islam|votes=502|percentage=12.50|change={{increase}}0.37}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Hanif Manzoor Dar|votes=392|percentage=9.76|change=}}{{Election box candidate|party=Others|candidate=Others (four candidates)|votes=74|percentage=1.84|change=}}
+{{Election box turnout|votes=4,064|percentage=58.46|change={{decrease}}13.04}}
+{{Election box total valid|votes=4,016|percentage=98.82|change=}}
+{{Election box rejected|votes=48|percentage=1.18|change=}}
+{{Election box majority|votes=1,568|percentage=39.04|change=}}
+{{Election box registered electors|reg. electors=6,952}}
+{{Election box hold with party link no swing|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+{{reflist}}
+
+{{Constituencies of AJK Legislative Assembly}}
+
+
+{{Pakistan-gov-stub}}
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

@@ -1,0 +1,60 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| name = LA-43 Kashmir Valley-IV
+| type = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| map1 = 
+| map2 = 
+| map3 = 
+| image = LA-43 Kashmir Valley-IV.svg
+| district = [[Rawalpindi]] in [[Rawalpindi District]]
+| region_label = 
+| electorate = 2,457
+| year = 
+| abolished = 
+| elects_howmany = 
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Muhammad Yasin Lone]]
+| previous = LA-39 Kashmir Valley-IV
+| next = 
+}}
+'''LA-43 Kashmir Valley-IV''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by Muhammad Yasin Lone of [[Pakistan Muslim League – Nawaz|Pakistan Muslim League (N)]] (PML(N)). It covers the area of the city of [[Rawalpindi]]. Only refugees from the [[Kashmir Valley]] settled in Pakistan are eligible to vote in this constituency.<ref>{{Cite web|title=LA 39 Rawalpindi Kashmir Valley AJK Election Result 2016|url=https://www.electionpakistani.com/azad-kashmir/LA-39.html|access-date=2019-09-02|website=www.electionpakistani.com}}</ref>
+
+== Election 2016 ==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref> {{cite web|title=ECP - Election Commission of Pakistan|url=https://www.ecp.gov.pk/|url-status=live|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|website=www.ecp.gov.pk|accessdate=19 August 2018}} </ref>
+{{Election box begin|title=[[Azad Kashmir Election 2016|General election 2016]]: LA-39 Kashmir Valley-IV<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=Asad Aleem Shah|votes=1,026|percentage=41.17|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Azhar Hussain Gillani|votes=893|percentage=35.83|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Syed Ishtiaque|votes=416|percentage=16.69|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Raja Aurungzaib|votes=154|percentage=6.18|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Hasham Rasheed Butt|votes=3|percentage=0.12|change=}}
+{{Election box turnout|votes=2,492|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}Javed Butt of the [[Pakistan Tehreek-e-Insaf]] (PTI) won this seat by getting 782 votes.<ref>{{Cite web|last=MASK|title=LA 43 Rawalpindi Kashmir Valley AJK Election Result 2021 Candidate Votes|url=https://www.electionpakistani.com/ajk2021/LA-43.html|access-date=2021-07-28|website=www.electionpakistani.com}}</ref>
+{{Election box begin|title=[[2021 Azad Kashmiri general election|General election 2021]]: LA-43 Kashmir Valley-IV}}{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Javed Butt|votes=782|percentage=43.66|change={{increase}}26.97}}{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Naseema Khatoon Wani|votes=720|percentage=40.20|change={{decrease}}0.97}}{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Hamza Majeed Bazmi|votes=208|percentage=11.61|change={{decrease}}24.22}}{{Election box candidate|party=Others|candidate=Others (five candidates)|votes=81|percentage=4.52|change=}}{{Election box turnout|votes=1,791|percentage=72.89|change=}}{{Election box majority|votes=62|percentage=3.46|change=}}{{Election box registered electors|reg. electors=2,457}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 2 August 2026. [[Muhammad Yasin Lone]] won the election with 1,276 votes.<ref name=":41">{{Cite web |title=LA-43 Kashmir Valley-IV Form 26 (2026) |url=https://archive.org/details/la-43-form-26-2026 |access-date=2026-08-02 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-43 Kashmir Valley-IV}}
+
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Muhammad Yasin Lone]]|votes=1,276|percentage=55.99|change={{increase}}15.79}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Javed Butt|votes=563|percentage=24.70|change={{increase}}13.09}}{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Hamza Majeed Bazmi|votes=370|percentage=16.24|change=}}{{Election box candidate|party=Others|candidate=Others (nine candidates)|votes=70|percentage=3.07|change=}}
+{{Election box turnout|votes=2,319|percentage=69.22|change={{decrease}}3.67}}
+{{Election box total valid|votes=2,279|percentage=98.28|change=}}
+{{Election box rejected|votes=40|percentage=1.72|change=}}
+{{Election box majority|votes=713|percentage=31.29|change=}}
+{{Election box registered electors|reg. electors=3,350}}
+{{Election box gain with party link no swing|winner=Pakistan Muslim League (N)|loser=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== References ==
+<references />
+
+{{Constituencies of AJK Legislative Assembly}}{{Pakistan-gov-stub}}
+
+
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

@@ -1,0 +1,438 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = NA-18 Haripur
+| year = 
+| abolished = 
+| parl_name = [[National Assembly of Pakistan]]
+| party = 
+| member = ''Vacant''
+| image = NA-18 Haripur (2024).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region = [[Haripur District]]
+| elects_howmany = 
+| electorate = 724,915 <ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+| previous = NA-17 (Haripur)
+| next = 
+}}
+'''NA-18 Haripur''' ({{Nastaliq|این اے-18، ہری پور}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. It covers tho whole of district [[Haripur District|swabi.]]The constituency was formerly known as NA-19 (swabi) from 1977 to 2018. The name changed to NA-17 (swabi) after the delimitation in 2018 and to NA-18 (swabi) after the delimitation in 2022.<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=26 November 2022 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Members of Parliament==
+
+===1977–2002: NA-19 Haripur===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PNA}}" |
+|| [[1977 Pakistani general election|1977]] || Maulana Sadrushaheed
+| [[Pakistan National Alliance|PNA]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] || Maula Dad Khan
+|| [[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|JUI-F}}" |
+|| [[1988 Pakistani general election|1988]] || Maulvi Ali Akbar Khan
+|| [[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+|-
+|style="background-color: {{party color|JUI-F}}" |
+|| [[1990 Pakistani general election|1990]] || Maulvi Ali Akbar Khan || [[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1993 Pakistani general election|1993]] || Syed Abbas Shah || [[Pakistan Muslim League (N)|PML-N]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1997 Pakistani general election|1997]] || Malik Nasir Khan || [[Pakistan Muslim League (N)|PML-N]]
+|}
+
+===2002–2018: NA-19 Haripur===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Muslim League (Q)}}" |
+|| [[2002 Pakistani general election|2002]] || Omar Ayub Khan 
+| [[Pakistan Muslim League (Q)|PML (Q)]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2008 Pakistani general election|2008]] || Sardar Muhammad Mushtaq
+| [[Pakistan Muslim League (N)|PML (N)]]
+|-
+|style="background-color: {{party color|PTI}}" |
+|| [[2013 Pakistani general election|2013]] || Raja Aamer Zaman
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| 2015 By-election || Babar Nawaz Khan
+| [[Pakistan Muslim League (N)|PML (N)]]
+|}
+
+===2018–2023: NA-17 Haripur===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PTI}}" |
+|[[2018 Pakistani general election|2018]]
+| [[Omar Ayub]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+=== 2024–2025: NA-18 Haripur ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Sunni Ittehad Council}}" |
+|[[2024 Pakistani general election|2024]]
+| [[Omar Ayub]]
+| [[Sunni Ittehad Council|SIC]]
+|}
+
+== Detailed Results ==
+
+{{Election box begin |title=2025 By-election: NA-18 (Haripur)}}
+{{Election box winning candidate|
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  =[[Babar Nawaz Khan]]
+   |votes      = 163,996
+   |percentage = 52.98%
+   |change     = {{up}} 20.76
+ }}
+{{Election box candidate|
+   |party      =[[Independent politician|Independent]]
+   |candidate  = [[Shehrnaz Omar Ayub]]
+   |votes      = 120,220
+   |percentage = 38.84%
+   |change     = {{down}}15.55 
+ }}
+{{Election box candidate|
+   |party      =[[Independent politician|Independent]]
+   |candidate  = [[Asad Usman]]
+   |votes      = 12,723
+   |percentage = 4.11%
+   |change     = {{up}} 4.11 
+ }}
+{{Election box candidate|
+   |party      =[[Pakistan People's Party |PPP ]]
+   |candidate  = [[Iram Fatima]]
+   |votes      = 7,147
+   |percentage = 2.31%
+   |change     = 
+ }}
+
+{{Election box end}}
+===2002 general election===
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-19 (Haripur)<ref>{{cite web|title=Pakistan GE Results 2002|url=http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf|website=ECP.gov.pk|publisher=Election Commission of Pakistan |access-date=2016-05-16 |archive-url=https://web.archive.org/web/20151222124528/http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf |archive-date=2015-12-22 |url-status=dead }}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (Q)|PML-Q]]
+   |candidate  = '''[[Omar Ayub]]'''
+   |votes      = '''81,496'''
+   |percentage = '''40.79'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Pir Sabir Shah|Syed Muhammad Sabir Shah]]
+   |votes      = 61,359
+   |percentage = 30.71
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = Ghulam Nabi
+   |votes      = 30,514
+   |percentage = 15.28
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Sardar Abdur Raoof Khan
+   |votes      = 16,902
+   |percentage = 8.46
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (J)|PML-J]]
+   |candidate  = Muhammad Shehryar Khan
+   |votes      = 5,956
+   |percentage = 2.98
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Bandera-pat-pakistan.png|20px]] [[Pakistan Awami Tehrik|PAT]]
+   |candidate  = Abdul Hamid Khan
+   |votes      = 1,978
+   |percentage = 0.99
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Syed Waqar Hussain Shah|votes=1,582|percentage=0.79|change=}}
+{{Election box majority||votes=20,137|percentage=10.08|change=}}
+{{Election box turnout||votes=199,787|percentage=45.44|change=}}
+{{Election box gain|
+  |winner     = Pakistan Muslim League (Q)
+  |loser      = PML (N)
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''6,277''' votes were rejected.''
+
+===2008 general election===
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-19 (Haripur)<ref name="ecp.gov.pk">http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-19&type=NA {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = '''[[Sardar Muhammad Mushtaq Khan]]'''
+   |votes      = '''98,670'''
+   |percentage = '''44.35'''
+   |change     = '''+13.64'''
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=[[Raja Aamer Zaman]]|votes=71,254|percentage=32.02|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League|PML]]
+   |candidate  = [[Omar Ayub]]
+   |votes      = 50,631
+   |percentage = 22.76
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Syed Waqar Hussain Shah|votes=1,363|percentage=0.61|change=-0.18}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Dr Riaz Baig|votes=580|percentage=0.26|change=}}
+{{Election box majority||votes=27,416|percentage=12.33|change=}}
+{{Election box turnout||votes=222,498|percentage=47.10|change=+1.66}}
+{{Election box gain|
+  |winner     = Pakistan Muslim League (N)
+  |loser      = PML (Q)
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''5,757''' votes were rejected.''
+
+===2013 general election===
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-19 (Haripur)<ref name="ecp.gov.pk"/>}}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = '''[[Raja Aamer Zaman]]'''
+   |votes      = '''116,979'''
+   |percentage = '''40.61'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:PMLN 2021 Flag.png|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Omar Ayub]]
+   |votes      = 114,807
+   |percentage = 39.85
+   |change     = -4.50
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = Pir Syed Alamzeb Shah
+   |votes      = 19,860
+   |percentage = 6.89
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = [[Sardar Muhammad Mushtaq Khan]]
+   |votes      = 16,474
+   |percentage = 5.72
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Jamaat-e-Islami Pakistan|JI]]
+   |candidate  = Ghulam Nabi
+   |votes      = 5,117
+   |percentage = 1.78
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = Tehreek-e-Suba Hazara
+   |candidate  = Major Rtd Jameel Ehsan Kiyani
+   |votes      = 3,625
+   |percentage = 1.26
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Irum Fatima|votes=3,590|percentage=1.25|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Farooq Shah|votes=3,096|percentage=1.07|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Faiza Bibi Rasheed|votes=2,464|percentage=0.86|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Riaz Baig|votes=1,346|percentage=0.47|change=+0.21}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Muttahida Qaumi Movement.svg|20px]] [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Habibullah Khan
+   |votes      = 699
+   |percentage = 0.24
+   |change     = 
+ }}
+{{Election box majority||votes=2,172|percentage=0.76|change=}}
+{{Election box turnout||votes=288,057|percentage=55.55|change=+8.45}}
+{{Election box gain|
+  |winner     = PTI
+  |loser      = PML (N)
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''8,467''' votes were rejected.''
+
+===2015 By-election===
+A by-election took place on 16 August 2015.
+
+{{Election box begin |title=2015 By-election: NA-19 (Haripur)<ref name="ecp.gov.pk"/>}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = '''[[Babar Nawaz Khan]]'''
+   |votes      = '''137,227'''
+   |percentage = '''58.63'''
+   |change     = '''+18.78'''
+ }}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = [[Raja Aamer Zaman]]
+   |votes      = 90,702
+   |percentage = 38.75
+   |change     = -1.86
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = Pir Syed Aalamzeb Shah
+   |votes      = 2,473
+   |percentage = 1.06
+   |change     = -5.83
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Muhammad Tahir Qureshi
+   |votes      = 1,396
+   |percentage = 0.60
+   |change     = -5.12
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Shah Khan|votes=939|percentage=0.40|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Raja Sardar Zaman Hazarvi|votes=583|percentage=0.25|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Safeer Muhammad Gujjar Naqibi|votes=418|percentage=0.18|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Khan Ser|votes=157|percentage=0.07|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Aqeel Khan Durrani|votes=153|percentage=0.06|change=}}
+{{Election box majority||votes=46,525|percentage=19.88|change=}}
+{{Election box turnout||votes=234,048|percentage=44.00|change=-11.55}}
+{{Election box gain|
+  |winner     = Pakistan Muslim League (N)
+  |loser      = PTI
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''3,918''' votes were rejected.''
+
+=== 2018 general election ===
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018. The constituency got the third-highest total votes polled in all of Pakistan. Omar Ayub Khan of Pakistan Tehreek-e-Insaf won, getting the most votes by any candidate in all of Pakistan.<ref>{{cite web|url=https://www.geo.tv/amp/205132|title=Highest number of votes cast in Hafizabad during General Election 2018|website=www.geo.tv|date=28 July 2018|access-date=12 August 2018}}</ref>
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-17 (Haripur)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-17&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=7 August 2018}}</ref>}}
+{{Election box candidate with party link
+  |party      = Pakistan Tehreek-e-Insaf
+  |candidate  = '''[[Omar Ayub]]'''
+  |votes      = '''172,609'''
+  |percentage = '''50.27'''
+  |change     = {{increase}}'''11.52'''
+}}
+{{Election box candidate with party link
+  |party      = Pakistan Muslim League (N)
+  |candidate  = [[Babar Nawaz Khan]]
+  |votes      = 132,756
+  |percentage = 38.66
+  |change     = {{decrease}}19.97
+}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (eleven candidates)
+|votes      = 29,014
+|percentage = 8.48
+|change     = 
+}}
+{{Election box turnout
+|votes      = 343,442
+|percentage = 52.22
+|change     = {{increase}}8.22
+}}
+{{Election box rejected
+|votes = 8,862
+|percentage = 2.59
+|change     =
+}}
+{{Election box majority
+|votes = 39,853
+|percentage = 11.61
+|change     =
+}}
+{{Election box registered electors
+|reg. electors  = 657,628
+}}
+{{Election box gain with party link no swing
+|winner     = Pakistan Tehreek-e-Insaf
+|loser      = Pakistan Muslim League (N)
+}}
+{{Election box end}}
+
+=== 2024 general election ===
+{{further|Pakistani general election, 2024}}
+General elections were held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Omar Ayub Khan]] won with 194,429 votes.<ref>{{Cite web |title=NA-18 Election Result 2024 Haripur, Candidates List |url=https://www.geo.tv/election/NA-18 |access-date=2024-10-16 |website=www.geo.tv |language=en}}</ref>{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-18 Haripur}}
+{{Election box winning candidate with party link|party=Independent politician|candidate=[[Omar Ayub]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}|votes=194,429|percentage=55.39|change={{increase}}5.12}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Babar Nawaz Khan]]|votes=113,079|percentage=32.22|change={{decrease}}6.44}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Muhammad Saleh|votes=12,382|percentage=3.53|change={{increase}}0.65}}{{Election box candidate
+|party      = Others
+|candidate  = Others (thirteen candidates)
+|votes      = 31,100
+|percentage = 8.86
+|change     = 
+}}
+{{Election box turnout|votes=362,748|percentage=50.04|change={{decrease}}2.18}}
+{{Election box rejected
+|votes = 11,758
+|percentage = 3.24
+|change     =
+}}
+{{Election box majority|votes=81,350|percentage=23.18|change={{increase}}11.57}}
+{{Election box registered electors
+|reg. electors  = 724,915
+}}
+{{Election box end}}
+
+=== 2025 By-election ===
+A by-election was held on 23 November 2025 due to the disqualification of [[Sahibzada Hamid Raza|Omar Ayub Khan]], the previous member from this seat.{{Election box begin |title=2025 By-election: NA-18 Haripur}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Babar Nawaz Khan]]|votes=163,996|percentage=52.99|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Shehnaz Umar Ayub|votes=120,220|percentage=38.84|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Asad Ashan|votes=12,723|percentage=4.11|change=}}{{Election box candidate
+|party      = Others
+|candidate  = Others (six candidates)
+|votes      = 12,577
+|percentage = 4.06
+|change     = 
+}}
+{{Election box turnout|votes=317,342|percentage=42.09|change=}}
+{{Election box rejected|votes=7,826|percentage=2.47|change=}}
+{{Election box majority|votes=43,776|percentage=14.15|change=}}
+{{Election box registered electors
+|reg. electors  = 753,944
+}}
+{{Election box end}}
+
+==See also==
+*[[NA-17 Abbottabad-II]]
+*[[NA-19 Swabi-I]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|17]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|17]]

@@ -1,0 +1,85 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-14 Bagh-I
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Jammu and Kashmir Awami Dast-o-Bazu]]
+| member = [[Sajid Iqbal Abbasi]]
+| image = LA-14 Bagh-I.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Bagh District]]
+| elects_howmany = 
+| electorate = 102,491
+| previous = LA-13 Bagh-I
+| next = 
+}}
+'''LA-14 Bagh-I''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Sajid Iqbal Abbasi]] of [[Jammu and Kashmir Awami Dast-o-Bazu]] (JKADB). It covers the area of [[Dhirkot Tehsil]] in [[Bagh District]].<ref>{{Cite web |title=LA-14 Results - AJK 2021 Results - Candidates, Party Position - geo.tv |url=https://www.geo.tv/election/ajk/LA-14 |access-date=2023-04-27 |website=www.geo.tv |language=en}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}General elections were held on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-13 Bagh-I<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=[[Attique Ahmed Khan]]|votes=23,551|percentage=42.55|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Raja Ifthikhar Ayub|votes=14,963|percentage=27.03|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Muhammad Lateef Khaliq|votes=13,047|percentage=23.57|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Raja Asif Ali Khan|votes=3,386|percentage=6.12|change=}}
+{{Election box candidate with party link|party=Jammu Kashmir Peoples Party|candidate=Ibrar Ahmed|votes=117|percentage=0.21|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Raja Ghulam Mujtaba Hussain|votes=114|percentage=0.21|change=}}
+{{Election box candidate 
+|party      = Public Rights Party
+|candidate  = Nazakat Ilyas
+|votes      = 49
+|percentage =0.09 
+|change     = 
+}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Imtiaz Ahmed Abbazi|votes=47|percentage=0.08|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Raja Ifthikhar Ahmed|votes=41|percentage=0.07|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Zafar Iqbal Khan|votes=26|percentage=0.05|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Tariq Khan|votes=7|percentage=0.01|change=}}
+{{Election box turnout|votes=55,348|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-14 Bagh-I}}
+{{Election box winning candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=[[Attique Ahmed Khan]]|votes=25,389|percentage=37.65|change={{decrease}}4.90}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Muhammad Latif Khalique|votes=17,056|percentage=25.29|change={{increase}}25.29}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Raja Faisal Azad|votes=8,564|percentage=12.70|change={{decrease}}14.33}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Khalid Mehmood Khan|votes=6,322|percentage=9.37|change={{decrease}}14.20}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Imtiaz Ahmad Abbasi|votes=3,488|percentage=5.17|change={{increase}}5.09}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Muhammad Khawar Khan|votes=2,140|percentage=3.17|change={{decrease}}2.95}}
+{{Election box candidate with party link|party=Independent politician|candidate=Zafar Iqbal Khan|votes=2,124|percentage=3.15|change={{increase}}3.10}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Muhammad Usman Abbasi|votes=1,585|percentage=2.35|change={{increase}}2.35}}
+{{Election box candidate|party=Others|candidate=Others (twelve candidates)|votes=769|percentage=1.14|change=}}
+{{Election box turnout|votes=67,437|percentage=65.80|change=}}{{Election box majority|votes=8,333|percentage=12.36|change=}}{{Election box registered electors|reg. electors=102,491}}{{Election box hold with party link no swing|winner=All Jammu and Kashmir Muslim Conference}}
+{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 10 August 2026. [[Sajid Iqbal Abbasi]] won the election with 2,308 votes.<ref name=":44">{{Citation |title=LA-14 Bagh-I Form 26 (2026) |date=2026-08-11 |url=http://archive.org/details/la-14-form-26-2026 |access-date=2026-08-11}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-14 Bagh-I}}
+{{Election box winning candidate with party link|party=Jammu and Kashmir Awami Dast-o-Bazu|candidate=[[Sajid Iqbal Abbasi]]|votes=40,522|percentage=60.41|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=[[Attique Ahmed Khan]]|votes=19,637|percentage=29.28|change={{decrease}}8.37}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Raja Faisal Azad|votes=3,031|percentage=4.52|change={{decrease}}8.18}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Raja Mubashir Ijaz|votes=2,748|percentage=4.10|change={{increase}}0.93}}
+{{Election box candidate|party=Others|candidate=Others (seventeen candidates)|votes=1,136|percentage=1.69|change=}}
+{{Election box turnout|votes=68,094|percentage=56.18|change={{decrease}}9.62}}
+{{Election box total valid|votes=67,074|percentage=98.50|change=}}
+{{Election box rejected|votes=1,020|percentage=1.50|change=}}
+{{Election box majority|votes=20,885|percentage=31.14|change=}}
+{{Election box registered electors|reg. electors=121,199}}
+{{Election box gain with party link no swing|winner=Jammu and Kashmir Awami Dast-o-Bazu|loser=All Jammu and Kashmir Muslim Conference}}
+{{Election box end}}
+
+== References ==
+<references />
+{{Constituencies of AJK Legislative Assembly}}
+
+[[Category:Bagh District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+
+{{Pakistan-gov-stub}}
+{{Pakistan-constituency-stub}}

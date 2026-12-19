@@ -1,0 +1,263 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Use dmy dates|date=September 2016}}
+{{Use Pakistani English|date=September 2016}}
+{{Infobox constituency
+| type = 
+| name = GBA-6 Hunza
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Naik Nam Karim]]
+| image = File:GBA-6 Hunza Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region = [[Hunza District]]
+| elects_howmany = 
+| seats = 
+| electorate = 
+| previous = 
+| next = 
+}}
+
+'''GBA-6 Hunza''' is a constituency in [[Hunza District]] for [[Gilgit Baltistan Assembly]] which is represented by [[Naik Nam Karim]] of [[Pakistan People's Party]].
+
+== History ==
+
+=== Constituency ===
+Before 2015, the constituency was in the [[Hunza-Nagar District]]. In 2015, when Hunza was made a separate district, GBA-6 was made its constituency.
+
+=== Candidates ===
+[[Mir Ghazanfar Ali Khan]] of [[Pakistan Muslim League N]] for the session 2015-20. After appointment of Mir Ghazanfar Ali Khan as Governor, the political seat of the constituency became empty.<ref>{{cite web|title=PM decides to appoint Mir Ghazanfar as governor of Gilgit-Baltistan: PML-N|url=http://arynews.tv/en/pm-sharif-decigovernor-pml-n/|access-date=2016-05-27|website=ARY NEWS|language=en-us}}</ref> His son Shah Salim Khan was elected in by elections of 2016. He was later disqualified by the honorable court being a bank defaulter in 2018. After disqualification of Shah Salim Khan the seat remained vacant till elections 2020.
+
+==Members==
+{| class="wikitable"
+! colspan="2" |Election
+!Member
+!Party
+!Votes received
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2009 Gilgit Baltistan Assembly election|2009]]
+|[[Wazir Baig]]
+|[[Pakistan Peoples Party]]
+|5,270 votes
+|-
+| style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|[[2015 Gilgit Baltistan Assembly election|2015]]
+|[[Mir Ghazanfar Ali Khan]]
+|[[Pakistan Muslim League (N)]]
+|8,245 votes
+|-
+| style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|2016
+|[[Shah Salim Khan]]
+|[[Pakistan Muslim League (N)]]
+|4,525 votes
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Abaid Ullah Baig]]
+|[[Pakistan Tehreek-e-Insaf]]
+|5,624 votes
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Naik Nam Karim]]
+|[[Pakistan People's Party]]{{Efn|Karim was elected as an independent supported by PTI, but after his election, he joined PPP.<ref name="Karim-join-PPP">{{Cite web |last=Nagri |first=Jamil |date=2026-06-19 |title=GB's Supreme Appellate Court suspends election results for candidates of 3 constituencies |url=https://www.dawn.com/news/2009242 |access-date=2026-06-20 |website=Dawn |language=en}}</ref>}}
+|6,429 votes
+|}
+
+==Election results==
+===2009===
+Wazir Baig of [[Pakistan Peoples Party|PPP]] became member of assembly by getting 5,270 votes.
+
+{{Election box begin no change |title=[[2009 Gilgit Baltistan Assembly election|2009]]: Hunza Nagar-III}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party Parliamentarians|PPPP]]
+   |candidate  = Wazir Baig
+   |votes      = 5,270
+   |percentage = 28.79
+ }}
+{{Election box candidate no change|
+   |party      = [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Kamil Jan
+   |votes      = 4,124
+   |percentage = 22.09
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Noor Muhammad
+   |votes      = 3,703
+   |percentage = 19.84
+}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Prince Sher Yar Khan
+   |votes      = 1,360
+   |percentage = 7.86
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Arif Hussain
+   |votes      = 1,098
+   |percentage = 5.89
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League (Q)|PML (Q)]]
+   |candidate  = Rehmatullah Baig
+   |votes      = 734
+   |percentage = 3.93
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Raja Shahbaz Khan
+   |votes      = 539
+   |percentage = 2.89
+ }}
+{{Election box candidate no change|
+   |party      = Others
+   |candidate  = 
+   |votes      = 746
+   |percentage = 3.99
+ }}
+{{Election box turnout||votes=18,667|percentage=55.01|change=}}
+{{Election box new seat win|
+   |winner     = Pakistan Peoples Party
+   |loser      = Muttahida Qaumi Movement
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+===2015===
+[[Mir Ghazanfar Ali Khan]] of [[Pakistan Muslim League (N)]] won this seat by getting 8,245 votes.<ref>{{Cite web |date=2015-11-22 |title=How did the people vote in LA-6, Hunza, during the last election? |url=https://pamirtimes.net/2015/11/22/how-did-the-people-vote-in-la-6-hunza-during-the-last-election/ |access-date=2026-06-16 |website=PAMIR TIMES |language=en-US}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Hunza Nagar-III}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Mir Ghazanfar Ali Khan]]
+   |votes      = 8,245
+   |percentage = 40.01
+}}
+{{Election box candidate no change|
+   |party      = [[Awami Workers Party]] (AWP)
+   |candidate  = [[Baba Jan (politician)|Baba Jan]]
+   |votes      = 4,641
+   |percentage = 22.55
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Zafar Iqbal
+   |votes      = 3,501
+   |percentage = 17.49
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Izhar Hunzai
+   |votes      = 2,291
+   |percentage = 11.13
+ }}
+{{Election box candidate no change|
+   |party      = [[Majlis-e-Wahdat-e-Muslimeen|MWM]]
+   |candidate  = Sheikh Musa Karimi
+   |votes      = 1,041
+   |percentage = 5.06
+ }}
+{{Election box candidate no change|
+   |party      = [[All Pakistan Muslim League|APML]]
+   |candidate  = Aman Ullah
+   |votes      = 254
+   |percentage = 1.23
+ }}
+{{Election box candidate no change|
+   |party      = Others
+   |candidate  = 
+   |votes      = 40
+   |percentage = 0.19
+ }}
+{{Election box turnout||votes=20,579|percentage=56.91|change=}}
+{{Election box gain with party link|
+   |winner     = Pakistan Muslim League (N)
+   |loser      = Pakistan Peoples Party
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+=== 2016 ===
+A by-election was held on 10 September 2016 due to the appointment of [[Mir Ghazanfar Ali Khan]], the previous member from this seat, to the office of [[Governor of Gilgit-Baltistan|Governor]]. [[Shah Salim Khan]] was elected with 4,525 votes.<ref>{{Cite web |title=Bye Elections |url=https://ecgb.gov.pk/pages/bye-elections |archive-url=https://web.archive.org/web/20251113194556/https://ecgb.gov.pk/pages/bye-elections |archive-date=2025-11-13 |website=[[Election Commission Gilgit-Baltistan]]}}</ref><ref>{{Cite web |date=2016-09-11 |title=Detailed result of Hunza by-election |url=https://pamirtimes.net/2016/09/11/detailed-result-of-hunza-by-election/ |access-date=2026-06-16 |website=PAMIR TIMES |language=en-US}}</ref> On 9 April 2018, he was disqualified by the [[Supreme Appellate Court Gilgit-Baltistan|Supreme Appellate Court]] for being a bank defaulter.<ref>{{Cite web |date=2018-04-10 |title=MLA Shah Salim Khan disqualified by Gilgit-Baltistan Supreme Appellate Court for being Bank Defaulter |url=https://pamirtimes.net/2018/04/10/mla-shah-salim-khan-disqualified-by-gilgit-baltistan-supreme-appellate-court-for-being-bank-defaulter/ |access-date=2026-06-16 |website=PAMIR TIMES |language=en-US}}</ref>
+
+{{Election box begin no change |title= By-Election 2016: Hunza Nagar-III|<nowiki>2016]] hunza-nagar 3</nowiki>}}
+{{election box candidate no change|
+|party      = [[Pakistan Muslim League (N)|PML-N]]
+|candidate  = [[Shah Salim Khan]]
+|votes      = 4,730
+|percentage =28.86
+}}
+{{election box candidate no change|
+|party      = [[Independent politician|Independent]]
+|candidate  = [[Abaid Ullah Baig]]
+|votes      = 4,077
+|percentage =24.88 
+}}
+{{election box candidate no change|
+|party      = [[Independent politician|Independent]]
+|candidate  = [[Naik Nam Karim]]
+|votes      = 2,587
+|percentage =15.79
+}}
+{{election box candidate no change|
+|party      = [[Pakistan Peoples Party|PPPP]]
+|candidate  = Wazir Baig
+|votes      =1,728
+|percentage =10.54 
+}}
+{{election box candidate no change|
+|party      = [[Pakistan Tehreek-e-Insaf]]
+|candidate  = Aziz Ahmed
+|votes      = 1,471
+|percentage =8.98
+}}{{election box candidate no change|
+|party      = [[Awami Workers Party]]
+|candidate  = Akhon Bai
+|votes      = 1,438
+|percentage =8.77
+}}
+
+{{Election box candidate no change|party=Others|candidate=Others (four candidates)|votes=357|percentage=2.18}}
+{{Election box total valid no change|votes=16,388|percentage=98.05}}
+{{Election box rejected no change|percentage=1.95|votes=326}}
+{{election box turnout||votes=16,714|percentage=46.43|change=}}
+{{Election box registered electors no change|reg. electors=36,000}}
+{{Election box hold with party link no change|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. [[Abaid Ullah Baig]], a candidate of [[Pakistan Tehreek-e-Insaf]] (PTI) won the election with 6,600 votes.<ref>{{Cite web |last=Nagri |first=Jamil |date=2020-11-17 |title=PTI emerges as single largest party in GB after polls |url=https://www.dawn.com/news/1590761 |access-date=2026-06-16 |website=Dawn |language=en}}</ref>
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Naik Nam Karim]], an independent candidate supported by PTI, won the election with 6,429 votes.<ref>{{Citation |title=GBA-6 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-6-form-49-2026 |access-date=2026-06-16}}</ref> He later joined [[Pakistan People's Party]] (PPP).<ref name="Karim-join-PPP" />
+{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-6 Hunza}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Naik Nam Karim]]{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}}|votes=6,429|percentage=29.35|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Imtiaz Ul Haque|votes=5,499|percentage=25.10|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Raja Nazeem Ul Amin|votes=4,872|percentage=22.24|change=}}
+{{Election box candidate with party link|party=Awami Workers Party|candidate=Asif Saeed|votes=2,904|percentage=13.26|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Shah Salim Khan]]|votes=1,914|percentage=8.74|change=}}
+{{Election box candidate|party=Others|candidate=Others (thirteen candidates)|votes=290|percentage=1.32|change=}}
+{{Election box valid no change|votes=21,908|percentage=96.82}}
+{{Election box rejected|votes=720|percentage=3.18|change=}}
+{{Election box turnout|votes=22,628|percentage=43.32|change=}}
+{{Election box majority|votes=903|percentage=4.25|change=}}
+{{Election box registered electors|reg. electors=52,237}}
+{{Election box hold with party link no swing|winner=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

@@ -1,0 +1,69 @@
+{{Short description|Constituency in Pakistan}}
+{{Infobox constituency
+| type = 
+| name = LA-39 Jammu and Others-VI
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Raja Muhammad Siddique Khan]]
+| image = LA-39 Jammu and Others-VI.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Rawalpindi Division]], [[Islamabad Capital Territory]], and [[Khyber Pakhtunkhwa]]
+| elects_howmany = 
+| electorate = 36,455
+| previous = LA-35 Jammu and Others-VI
+| next = 
+}}
+'''LA-39 Jammu and Others-VI''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Raja Muhammad Siddique Khan]] of the [[Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Rawalpindi Division]], [[Islamabad Capital Territory]], and [[Khyber Pakhtunkhwa]]. Only refugees from [[Jammu Division|Jammu]] and [[Ladakh]] settled in Pakistan are eligible to vote in this constituency.<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-35.html|title=LA 35 Jammu and Others VI Rawalpindi AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-35 Jammu & Others-VI<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Raja Muhammad Siddique Khan]]
+|votes      = 11,058
+|percentage =43.21 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Chaudhary Fakhar Zaman|votes=5,662|percentage=22.12|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Hameed Khan|votes=4,485|percentage=17.53|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Shahzad Khan|votes=1,380|percentage=5.39|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Razzaq|votes=1,184|percentage=4.63|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Yousif Naseem|votes=1,052|percentage=4.11|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Sagheer|votes=299|percentage=1.17|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Gulnar Iqbal|votes=215|percentage=0.84|change=}}
+{{Election box candidate with party link|party=Jammu Kashmir Peoples Party|candidate=Javid Aftar|votes=118|percentage=0.46|change=}}
+{{Election box candidate with party link|party=Muttahida Qaumi Movement – London|candidate=Ayaz Ahmad|votes=89|percentage=0.35|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Syed Nasir Hussain Bukhari|votes=23|percentage=0.09|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Raja Suleman Siddique|votes=16|percentage=0.06|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Mumtaz Abbasi|votes=11|percentage=0.04|change=}}
+{{Election box turnout|votes=25,592|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}Raja Muhammad Siddique of the [[Pakistan Muslim League (N)]] (PML(N)) won this seat by getting 9,557 votes.<ref>{{Cite web|last=MASK|title=LA 39 Jammu AJK Election Result 2021 Candidate Votes Kashmir|url=https://www.electionpakistani.com/ajk2021/LA-39.html|access-date=2021-07-29|website=www.electionpakistani.com}}</ref>{{Election box begin|title=[[2021 Azad Kashmiri general election|General election 2021]]: LA-39 Jammu & Others-VI}}{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Raja Muhammad Siddique Khan]]|votes=9,557|percentage=42.69|change={{decrease}}0.52}}{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Nazia Niaz|votes=7,510|percentage=33.54|change={{increase}}16.01}}{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Chaudhry Fakhar Zaman|votes=2,697|percentage=12.05|change={{decrease}}10.07}}{{Election box candidate with party link|party=Tehreek Labbaik Pakistan|candidate=Rashid Mehmood|votes=1,631|percentage=7.28|change={{increase}}7.28}}{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Nazar Abbas Shah|votes=441|percentage=1.97|change={{decrease}}2.14}}{{Election box candidate|party=Others|candidate=Others (eight candidates)|votes=553|percentage=2.42|change=}}{{Election box turnout|votes=22,389|percentage=61.42|change=}}{{Election box majority|votes=2,047|percentage=9.14|change=}}{{Election box registered electors|reg. electors=36,455}}{{Election box hold with party link no swing|winner=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 2 August 2026. [[Raja Muhammad Siddique Khan]] won the election with 13,652 votes.<ref name=":37">{{Cite web |title=LA-39 Jammu & Others-VI Form 27 (2026) |url=https://archive.org/details/la-39-form-27-2026 |access-date=2026-08-03 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-39 Jammu & Others-VI}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Raja Muhammad Siddique Khan]]|votes=10,981|percentage=58.93|change={{increase}}16.24}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Chaudhry Fakhar Zaman|votes=5,081|percentage=27.27|change={{increase}}15.22}}{{Election box candidate with party link|party=Independent politician|candidate=Khawaja Muhammad Usman Naeem|votes=1,001|percentage=5.37|change=}}{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Abdul Khateeb|votes=460|percentage=2.47|change={{increase}}0.50}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Mirza Tajamul Hussain Jaral|votes=325|percentage=1.74|change=}}{{Election box candidate|party=Others|candidate=Others (nine candidates)|votes=786|percentage=4.22|change=}}
+{{Election box turnout|votes=19,052|percentage=50.62|change={{decrease}}10.80}}
+{{Election box total valid|votes=18,634|percentage=97.81|change=}}
+{{Election box rejected|votes=418|percentage=2.19|change=}}
+{{Election box majority|votes=5,900|percentage=31.66|change=}}
+{{Election box registered electors|reg. electors=37,639}}
+{{Election box hold with party link no swing|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+<references />
+{{Pakistan-gov-stub}}{{Constituencies of AJK Legislative Assembly}}
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

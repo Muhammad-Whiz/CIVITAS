@@ -1,0 +1,303 @@
+{{Short description|District in Khyber Pakhtunkhwa, Pakistan}}
+{{Use British English|date=September 2013}}
+{{Use dmy dates|date=November 2024}}
+{{Infobox settlement
+| name                    = Mansehra District
+| official_name           = 
+| native_name             = {{lang|ur|{{nq|ضلع مانسہرہ}}}}
+| native_name_lang        = hno
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = {{Photomontage
+| photo1a = Saif ul Muluk.png
+| photo2a = A look back to Besal on the way to Mullah Ki Basti in Kaghan Valley.jpg
+| size = 250
+}}
+| image_size              = 
+| alt                     = 
+| caption                 = Top: [[Malika Parbat]] and [[Lake Saiful Muluk]]<br>Bottom: View of [[Besal, Khyber Pakhtunkhwa|Besal]]
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Mansehra District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{PAK}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Hazara Division|Hazara]]
+| seat_type               = [[Headquarters]]
+| seat                    = [[Mansehra]]
+| government_footnotes    = 
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 4579
+| population_footnotes    = <ref name="2023 census"/>
+| population_as_of        = [[2023 Pakistani census|2023]]
+| population_total        = 1797177
+| population_density_km2  = auto
+| population_urban        = 154,834 (8.62%)
+| population_rural        = 1,642,343
+| area_code               = 0997
+| demographics_type1      = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrollments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1    = Literacy rate
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| established_title       = Established
+| established_date        = 
+| government_type         = District administration
+| leader_party            = 
+| leader_title            = 
+| leader_name             = N/A
+| leader_title1           = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name1            = Bilal Shahid Rao [[Pakistan Administrative Service|(BPS-18 PAS)]]
+| leader_title2           = District Police Officer
+| leader_name2            = Zahoor Babar Afridi [[Police Service of Pakistan|(BPS-19 PSP)]]
+| website                 = {{URL|mansehra.kp.gov.pk}}
+| demographics1_info1     = {{
+bulleted list
+|'''Total:'''<br />(63.79%)
+|'''Male:'''<br />(75.33%)
+|'''Female:'''<br />(52.02%)
+}}
+| custom_label_sec1       = Number of [[Union councils of Pakistan|union councils]]
+| custom_data_sec1        = 59
+| custom_label1_sec1      = Number of [[List of tehsils of Khyber Pakhtunkhwa|tehsils]]
+| custom_data1_sec1       = 5<ref>{{Cite web|url=https://www.dawn.com/news/1353998|title=Kolai-Palas made district, Baffa-Pakhal tehsil|date=26 August 2017}}</ref>
+| subdivision_type3       = Region
+| subdivision_name3       = [[Pakhli]]
+}}
+'''Mansehra District''' ([[Urdu]], {{langx|hnd|ضلع مانسہرہ}}) is a [[Districts of Pakistan|district]] in the [[Hazara Division]], [[Khyber Pakhtunkhwa]], [[northern Pakistan|northern]] [[Pakistan]]. The city of [[Mansehra]] serves as the headquarters of the district.
+
+Mansehra was established as an independent district in 1976. It was previously a tehsil within the broader Hazara District.{{sfn|Census report of Mansehra|1998|p=1}} In 1993, a former subdivision of Mansehra, Battagram, was separated as an independent district.{{sfn|Census report of Batagram|1998|p=18}} Similarly, in 2011, another subdivision of Mansehra, Kala Dhaka, was separated which is now known as [[Torghar District]].
+
+==Demographics==
+===Population===
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |260,631
+|1961 |373,975
+|1972 |552,842
+|1981 |686,308
+|1998 |978,157
+|2017 |1,555,742
+|2023 |1,797,177
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>}}
+
+As of the [[2023 Pakistani census|2023 census]], Mansehra district has 294,052 households and a population of 1,797,177. The district has a sex ratio of 103.08 males to 100 females and a literacy rate of 63.79%: 75.33% for males and 52.02% for females. 478,985 (26.76% of the surveyed population) are under 10 years of age. 154,834 (8.62%) live in urban areas.<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+===Ethnic groups===
+[[Muslim Gurjars|Gujar]] is the largest ethnic group of the Mansehra district, forming a simple majority.<ref>{{Cite journal |last=Irfanullah |first=Sahibzada |date=2002 |title=Gujars in the Pakistani Hindu Kush-Himalayas: Conflicts and Dilemmas about Lifestyles and Forest Use |url=https://www.jstor.org/stable/43123669 |journal=Nomadic Peoples |volume=6 |issue=2 |pages=99 |issn=0822-7942 |quote=In Hilkot, as in the entire District of Mansehra, [[Muslim Gurjars|Gujars]] represent the largest ethnic group.}}</ref><ref>{{Cite book |last=Nazia |first=Dr. |title=GENETIC ANALYSES OF THE MAJOR TRIBES OF ABBOTTABAD AND MANSEHRA DISTRICTS THROUGH DENTAL MORPHOLOGY AND DNA ANALYSES |publisher=Department of Genetics [[Hazara University]], Mansehra |year=2014 |pages=15 |language= |quote=Gujar populations are spread all over the country in urban and rural areas of all the five provinces. They are found everywhere in Hazara division especially in the Mansehra, Haripur and Abbottabad districts. They once owned a tract of 84 villages in the center of Hazara including the Channai Hazara. The chief of Gujar Tribe of Hazara was the ever-mentioned Mokaddam Mir Ahmad Gujar, the jagirdar of Kot Najibulla (Watson, 1907). Gujars are in simple majority in Mansehra and Haripur Districts, especially in Kaghan Valley.}}</ref><ref name=":2">{{Cite book |url=https://www.google.com/books/edition/1998_District_Census_Report_of_Mansehra/-CMI2rXA7UwC?hl=en |title=1998 District Census Report of Mansehra |date=2000 |publisher=Population Census Organisation, Statistics Division, Government of Pakistan |pages=6 |language=en |quote=Gujar: It is an ancient tribe of Mansehra as well Hazara... Tanoli: They are second largest in number after Gujars. They are living in former state of Tanawal and Pakhal and the most of them are peasants, while some are government servants and traders.}}</ref> Other main ethnic groups of Mansehra include [[Indus Kohistani people|Kohistani]],<ref name=":0">{{Cite book |last=Nazia |first=Dr. |title=GENETIC ANALYSES OF THE MAJOR TRIBES OF ABBOTTABAD AND MANSEHRA DISTRICTS THROUGH DENTAL MORPHOLOGY AND DNA ANALYSES |publisher=Department of Genetics [[Hazara University]], Mansehra |year=2014 |pages=9 |quote=Many tribes inhabit the District Mansehra, broadly divisible into the ancient peoples like Gujars and Kohistanis and the recent migrants like Pathans of the area. Awans, Gujars, Swatis, Syeds and Tanolis are the most prominent ethnic groups of the district.}}</ref> [[Tanoli]],<ref name=":0" /><ref name=":2" /> [[Awan (tribe)|Awan]],<ref name=":0" /> [[Sayyid|Syed]],<ref name=":0" /> and [[Swati tribe|Swati]].<ref name=":0" /> A few other minor ethnic groups also inhabit Mansehra, including [[Dhund (tribe)|Dhund]],<ref name=":1">{{Cite book |last=Nazia |first=Dr. |title=GENETIC ANALYSES OF THE MAJOR TRIBES OF ABBOTTABAD AND MANSEHRA DISTRICTS THROUGH DENTAL MORPHOLOGY AND DNA ANALYSES |publisher=Department of Genetics [[Hazara University]], Mansehra |year=2014 |pages=9–10 |quote=In addition the Akhun Khels, Dhunds, Hassanzais, Mughals, Nusrat Khels, Qureshis, Rajputs, Turks and Utmanzais are commonly mentioned ethnic groups of Mansehra (Ghulam, 2003).}}</ref> [[Mughal people|Mughal]],<ref name=":1" /> [[Qureshi]],<ref name=":1" /> [[Chhachh|Akhun Khel]],<ref name=":1" /> Turk,<ref name=":1" /> and Pashtun tribes ([[Mandokhel]], [[Yusufzai|Yousafzai]], [[Utmanzai (Sarbani tribe)|Utmanzai]], Nusratkhel, [[Hassanzai]]).<ref name=":1" />
+
+===Languages===
+{{Pie chart
+|thumb = left
+|caption = Languages of Mansehra district (2023)<ref name="2023censuslanguage"/>
+|label1 = [[Hindko]] |value1 = 66.22 |color1 = lightblue
+|label2 = [[Pashto]] |value2 = 17.97 |color2 = olive
+|label3 = [[Dardic languages|Kohistani]] |value3 = 2.51 |color3 = salmon
+|label4 = [[Urdu]] |value4 = 1.16 |color4 = darkblue
+|label5 = Others |value5 = 12.14 |color5 = grey
+}}
+
+====Main languages====
+Four main languages, Hindko, Pashto, Kohistani, and Urdu spoken in the district. At the time of the 2023 census, 66.22% of the population spoke [[Hindko]], 17.97% [[Pashto]], 2.51% [[Dardic languages|Kohistani]] and 1.16% [[Urdu]] as their first language.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+
+====Other languages====
+Other minor languages are spoken by 12.14%. These languages include [[Gujari]], [[Mankiyali language|Mankiyali]] and a few others. Many of these, especially in the upper [[Kaghan Valley]], are speakers of the Kohistani dialects. There are also speakers of the widely dispersed Gujari language, particularly in the Kaghan Valley.{{sfn|Hallberg|O'Leary|1992|p=96}} The local variety is intermediate between the eastern dialects of Gujari (spoken in [[Azad Kashmir]]) and the western group (spoken in [[Chitral District|Chitral]], [[Swat District|Swat]] and [[Gilgit District|Gilgit]]).{{sfn|Hallberg|O'Leary|1992|pp = 112–13, 135|ps = The particular variety studied was from the village of Mittikot, six kilometres west of [[Balakot]].}} There is also a small community in the village of [[Danna, Khyber Pakhtunkhwa|Dana]] in [[Oghi Tehsil]] who speak the endangered Mankiyali language.{{sfn|Anjum|Rehman|2015}}
+
+===Religions===
+{| class="wikitable sortable"
+|+ Religion in contemporary Mansehra District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web|author1=India Census Commissioner |url=https://www.jstor.org/stable/saoa.crl.28215543 |jstor=saoa.crl.28215543 |access-date=23 September 2021 |title=Census of India, 1941. Vol. 10, North-West Frontier Province |year=1941 |volume=10 |pages=22}}</ref>{{rp|22}}
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Mansehra District |url=https://www.pbs.gov.pk/census-2017-district-wise/results/008 |archive-url= |archive-date= |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+|293,231
+|97.79%
+| 1,555,315
+|99.97%
+|1,785,071
+|99.75%
+|-
+| [[Hinduism in Khyber Pakhtunkhwa|Hinduism]] [[File:Om.svg|15px]]
+|5,431
+|1.81%
+|28
+|~0%
+|39
+|~0%
+|-
+| [[Sikhism in Pakistan|Sikhism]] [[File:Khanda.svg|15px]]
+|1,174
+|0.39%
+|{{N/a}}
+|{{N/a}}
+|31
+|~0%
+|-
+| [[Christianity in Pakistan|Christianity]] [[File:Christian cross.svg|15px]]
+|22
+|0.01%
+|163
+|0.01%
+|3,986
+|0.22%
+|-
+|Other
+|0
+|~0%
+|236
+|0.02%
+|497
+|0.03%
+|-
+! Total Population
+!299,858
+!100%
+! 1,555,742
+!100%
+!1,789,624{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Mansehra, [[Amb (princely state)|Amb]] and Phulra tehsils of erstwhile Hazara district, which roughly corresponds to contemporary Mansehra district. District and tehsil borders have changed since 1941.}}
+|}
+
+==Constituencies==
+The district is represented in the [[Khyber Pakhtunkhwa Assembly]] by elected MPAs who represent the following constituencies:<ref>{{Cite web |url=https://www.ecp.gov.pk/ |title=› reports |access-date=30 September 2018 |archive-date=8 August 2018 |archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/ |url-status=dead }}</ref>
+
+'''Constituency and current member :'''
+* [[Constituency PK-30 (Mansehra-I)|PK-36 (Mansehra-I)]], [[Munir Hussain (Pakistani politician)|Munir Lughmani Swati]]
+* [[Constituency PK-31 (Manshera-II)|PK-37 (Manshera-II)]], [[Babar Saleem Swati]]
+* [[PK-38 Mansehra-III|PK 38 (Mansehra III)]], [[Zahid Chanzeb|Zahid Chanzeb Swati]]
+* [[PK-39 Mansehra-IV|PK 39 (Mansehra IV)]], Ikram Ghazi Tanoli
+* [[PK-40 Mansehra-V|PK 40 (Mansehra V)]], [[Shahjahan Yousuf|Sardar Shah Jahan]]
+
+The district is represented in the [[National Assembly of Pakistan]] by two elected MNAs who represent the following constituencies:
+* [[NA-13 (Mansehra-I)|NA-14 (Mansehra-I)]]
+* [[NA-14 (Mansehra-cum-Torghar)|NA-15 (Mansehra Torghar)]], Shahzada Gustasip Khan Swati
+
+==Administrative divisions==
+[[File:Mansehra District SubDiv.svg|thumb|200px|right|Administrative subdivisions of Mansehra District plus district Kala Dhaka (Torghar)]]
+Mansehra District consists of six [[List of tehsils of Khyber Pakhtunkhwa|tehsils]], with Tanawal Tehsil separated from the other five in December 2022.<ref>{{cite news|title=Tanawal notified as sixth tehsil of Mansehra|date=2022-12-26|access-date=2022-12-31|newspaper=Dawn|url=https://www.dawn.com/news/1728287/tanawal-notified-as-sixth-tehsil-of-mansehra}}</ref> The area comprising present-day Mansehra District historically consisted of two regions: Pakhal, known as the country of the Swati tribe, and Tanawal, the territory of the Tanoli tribe.
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+!Area
+(km<sup>2</sup>)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km<sup>2</sup>)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Baffa Pakhal]]
+|({{langx|ur|{{nq|تحصیل بفہ پکھل}}}})<ref name="dawn.com">{{Cite web |date=26 August 2017 |title=Kolai-Palas made district, Baffa-Pakhal tehsil |url=https://www.dawn.com/news/1353998}}</ref>
+|640
+|460,090
+|718.89
+|60.85%
+|
+|-
+|[[Bala Kot Tehsil]]
+|({{langx|ur|{{nq|تحصیل بالاکوٹ}}}})
+|2,376
+|310,339
+|130.61
+|67.50%
+|
+|-
+|[[Darband, Mansehra|Darband]]
+|({{langx|ur|{{nq|تحصیل دربند}}}})<ref name="dawn.com"/>
+|102
+|51,702
+|506.88
+|50.47%
+|
+|-
+|[[Mansehra Tehsil]]
+|({{langx|ur|{{nq|تحصیل مانسہرہ}}}})
+|700
+|723,325
+|1,033.32
+|68.70%
+|
+|-
+|[[Oghi Tehsil]]
+|({{langx|ur|{{nq|تحصیل اوگی}}}})
+|307
+|251,721
+|819.94
+|52.85%
+|
+|-
+|[[Tanawal Tehsil]]
+|({{langx|ur|{{nq|تحصیل تناول}}}})
+|...
+|...
+|...
+|...
+|
+|}
+The Kala Dhaka tehsil was separated as [[Torghar District]] in 2011.
+
+==Politics==
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| [[Munir Hussain (Pakistani politician)|Munir Lughmani Swati]] ||[[Pakistan Tehreek-e-Insaf]] ||[[PK-36 Mansehra-I]]||2024
+|-
+| [[Babar Saleem Swati|Babar Saleem Khan Swati]]||[[Pakistan Tehreek-e-Insaf]]||[[PK-37 Mansehra-II]]|| 2024
+|-
+| [[Zahid Chanzeb|Zahid Chanzeb Swati]]||[[Pakistan Tehreek-e-Insaf]]||[[PK-38 Mansehra-III]]|| 2024
+|-
+| Ikram Ghazi Khan Tanoli ||[[Pakistan Tehreek-e-Insaf]] ||[[PK-39 Mansehra-IV]]||2024
+|-
+| [[Shahjahan Yousuf|Sardar Shah Jahan Yousaf]]||[[Pakistan Muslim League (N)]]||[[PK-40 Mansehra-V]]||2024
+|}
+
+==Notable people==
+{{main|List of people from Mansehra}}
+
+==See also==
+* [[Mansehra Shiva Temple]]
+* [[Mansehra Airport]]
+
+==References==
+{{Reflist}}
+
+{{Notelist}}
+
+==Bibliography==
+* {{Cite book| title = 1998 District census report of Batagram| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  18| date = 1999| ref = {{harvid|Census report of Batagram|1998}} }}
+* {{Cite book| title = 1981 District census report of Mansehra| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| volume = 23| date = 1983|ref = {{harvid|Census report of Mansehra|1981}} }}
+* {{Cite book| title = 1998 District census report of Mansehra| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  62| date = 2000| ref = {{harvid|Census report of Mansehra|1998}} }}
+* {{Cite journal|  last1 = Anjum| first1 = Uzma| last2 = Rehman| first2 = Khawaja| date = 2015| title = A First Look at Mankiyali Language: An Endangered Language| journal = Journal of Asian Civilizations| volume = 38| issue = 1| pages = 177–90| id = {{ProQuest|1816873650}}}}
+* {{Cite book| last1 = Hallberg| first1 = Calinda E.| last2 = O'Leary| first2 = Clare F.| editor-last1 = O'Leary| editor-first1 = Clare F.| editor-last2 = Rensch| editor-first2 = Calvin R.| editor-last3 = Hallberg| editor-first3 = Calinda E.| date = 1992| title = Hindko and Gujari| chapter = Dialect Variation and Multilingualism among Gujars of Pakistan| isbn = 969-8023-13-5| publisher = National Institute of Pakistan Studies, Quaid-i-Azam University and Summer Institute of Linguistics| location = Islamabad| series = Sociolinguistic Survey of Northern Pakistan| chapter-url = https://www.sil.org/resources/archives/38598| pages = 91–196}}
+
+==External links==
+{{Commons category-inline|Mansehra District}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Mansehra-Union-Councils}}
+{{Authority control}}
+{{Coord missing|Khyber Pakhtunkhwa}}
+
+[[Category:Mansehra District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

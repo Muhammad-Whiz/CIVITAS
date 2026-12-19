@@ -1,0 +1,217 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Infobox constituency
+|type=
+|name=NA-40 North Waziristan
+|year=
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|party=[[Jamiat Ulema-e-Islam (F)]]|member=[[Misbahuddin]]
+|image=NA-40 North Wazirstan (2024).svg
+|map1=
+|map2=
+|map3=
+|region=[[North Waziristan]]
+|elects_howmany=
+|electorate=430,484<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous=NA-48 North Waziristan
+|next=
+}}
+
+'''NA-40 North Waziristan''' ({{Nastaliq|این اے-40، شمالی وزیرستان}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. The constituency comprises the entire [[North Waziristan]] in northwest [[Pakistan]], bordering [[Afghanistan]].<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=2022-11-26 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Members of Parliament==
+
+===2002–2018: NA-40 Tribal Area-V===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2002 Pakistani general election|2002]] || [[Nek Zaman|Molvi Nek Zaman]]
+| [[Independent (politician)|Independent]]
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2008 Pakistani general election|2008]] || [[Mohammad Kamran Khan]]
+| [[Independent (politician)|Independent]]
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2013 Pakistani general election|2013]] || [[Muhammad Nazeer Khan]]
+| [[Independent (politician)|Independent]]
+|}
+
+===2018–2022: NA-48 Tribal Area-IX===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2018 Pakistani general election|2018]] || [[Mohsin Dawar]]
+| [[Independent (politician)|IND]]
+|}
+
+=== 2023–present: NA-40 North Waziristan ===
+{| class="wikitable"
+|-
+! colspan="2" |Election!!Member!!Party
+|-
+| style="background-color: {{party color|Jamiat Ulema-e-Islam (F)}}" |
+|| [[2024 Pakistani general election|2024]] || [[Misbahuddin]]
+| [[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|}
+
+== Election 2002 ==
+{{further|Pakistani general election, 2002}}
+General elections were held on 10 October 2002. Molvi Nek Zaman an [[independent candidate]] won by 14,773 votes.<ref>{{cite web |url=http://election2013.geo.tv/constituency/results/40/NA-40.html |title=Election Result NA-40 Fata FATA &#124; Pakistan Election 2013 - geo.tv |access-date=2014-03-24 |url-status=dead |archive-url=https://web.archive.org/web/20140324170845/http://election2013.geo.tv/constituency/results/40/NA-40.html |archive-date=2014-03-24 }}</ref>
+
+== Election 2008 ==
+{{further|Pakistani general election, 2008}}
+The result of general election 2008 in this constituency is given below.
+
+=== Result ===
+[[Mohammad Kamran Khan]] succeeded in the election 2008 and became the member of National Assembly.<ref name=Result>{{cite web|title=Election result 2008 for NA-40|url=http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-40|publisher=[[Election Commission of Pakistan|ECP]]|access-date=October 16, 2012|archive-url=https://web.archive.org/web/20121115230724/http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-40|archive-date=2012-11-15|url-status=dead}}</ref>
+
+{{Election box begin no change |title=[[2008 Pakistani general election|General Election 2008]]: Tribal Area-V}}
+{{Election box candidate no change|
+   |party      = Independent
+   |candidate  = [[Mohammad Kamran Khan]]
+   |votes      = 5,894
+   |percentage = 23
+ }}
+{{Election box candidate no change|
+   |party      = Pakistan Citizen Movement
+   |candidate  = Abdul Qayyum
+   |votes      = 5,441
+   |percentage = 20
+ }}
+{{Election box candidate no change|
+   |party      = Independent
+   |candidate  = Aurang Zeb Khan
+   |votes      = 5,201
+   |percentage = 20
+ }}
+{{Election box candidate no change|
+   |party      = Others
+   |candidate  = Others
+   |votes      = 18,102
+   |percentage = 37
+ }}
+ {{Election box end}}
+
+== Election 2013 ==
+{{further|Pakistani general election, 2013}}
+General elections were held on 11 May 2013. Muhammad Nazir Khan an [[independent candidate]] won  by 18,055 votes and became the  member of [[National Assembly (Pakistan)|National Assembly]].<ref>{{cite web|url=http://www.na.gov.pk/en/profile.php?uid=711|title=National Assembly of Pakistan|website=www.na.gov.pk|access-date=28 June 2018|archive-url=https://web.archive.org/web/20160918112149/http://www.na.gov.pk/en/profile.php?uid=711|archive-date=2016-09-18|url-status=live}}</ref>
+
+== Election 2018==
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-48 Tribal Area-IX<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-48&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=1 September 2018}}</ref>}}
+{{Election box winning candidate with party link
+  |party      = Independent (politician)
+  |candidate  = [[Mohsin Dawar]]
+  |votes      = 16,496
+  |percentage = 26.04
+  |change     = 
+}}
+{{Election box candidate with party link|party=Muttahida Majlis-e-Amal|candidate=[[Misbahuddin]]|votes=15,352|percentage=24.24|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Aurangzeb Khan|votes=10,369|percentage=16.37|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Muhammad Iqbal Khan|votes=2,889|percentage=4.56|change=}}
+{{Election box candidate with party link|party=Jamiat Ulama-e-Islam Pakistan (S)|candidate=Qismat Khan Wazir|votes=2,436|percentage=3.85|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Malik Ghulam Khan|votes=2,313|percentage=3.65|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Ziaur Rehman|votes=2,023|percentage=3.19|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Muhammad Niaz Khan|votes=1,942|percentage=3.07|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Maulana Syed Naik Zaman Haqqani|votes=1,598|percentage=2.52|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Javed Iqbal|votes=1,279|percentage=2.02|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Naik Muhammad Khan|votes=1,266|percentage=2.00|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Pir Muhammad Iqbal Ali Shah|votes=973|percentage=1.54|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Muhammad Umar Akbar Khan|votes=885|percentage=1.40|change=}}
+{{Election box candidate with party link|party=Qaumi Watan Party|candidate=Jahanzeb Khan|votes=804|percentage=1.27|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=[[Mohammad Kamran Khan]]|votes=586|percentage=0.92|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Akbar Ali Khan|votes=494|percentage=0.77|change=}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (nineteen candidates)
+  |votes      = 1,638
+  |percentage = 2.59
+  |change     = 
+}}
+{{Election box turnout|votes=63,954|percentage=23.32|change=}}
+{{Election box total valid
+  |votes = 63,343
+  |percentage = 99.04
+  |change = 
+}}
+{{Election box rejected
+  |votes = 611
+  |percentage = 0.96
+  |change = 
+}}
+{{Election box majority|votes=1,144|percentage=1.80|change=}}
+{{Election box registered electors
+  |reg. electors = 274,205
+}}
+{{Election box gain with party link no swing
+  |winner     = Independent (politician)
+  |loser      = Independent (politician)
+}}
+{{Election box end}}
+
+== Election 2024 ==
+{{further|Pakistani general election, 2024}}
+General elections were held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Misbahuddin]] won the election with 43,400 votes.{{Election box begin |title=[[2023 Pakistani general election|General election 2024]]: NA-40 North Waziristan}}
+{{Election box winning candidate with party link
+  |party      = Jamiat Ulema-e-Islam (F)
+  |candidate  = [[Misbahuddin]]
+  |votes      = 43,400
+  |percentage = 30.50
+  |change     =N/A 
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Aurang Zeb Khan{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an independent|name=Candidate status}}|votes=33,799|percentage=23.75|change={{increase}}7.38}}
+{{Election box candidate with party link|party=National Democratic Movement (Pakistan)|candidate=[[Mohsin Dawar]]|votes=33,256|percentage=23.37|change=N/A}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (twelve candidates)
+  |votes      = 31,842
+  |percentage = 22.38
+  |change     = 
+}}
+{{Election box turnout|votes=144,312|percentage=33.52|change={{increase}}10.20}}
+{{Election box total valid
+  |votes = 142,297
+  |percentage = 98.60
+  |change = 
+}}
+{{Election box rejected
+  |votes = 2,015
+  |percentage = 1.40
+  |change = 
+}}
+{{Election box majority|votes=9,601|percentage=6.75|change=}}
+{{Election box registered electors
+  |reg. electors = 430,484
+}}
+{{Election box gain with party link no swing
+  |winner     = Jamiat Ulema-e-Islam (F)
+  |loser      = National Democratic Movement (Pakistan)
+}}
+{{Election box end}}
+
+==See also==
+*[[NA-39 Bannu]]
+*[[NA-41 Lakki Marwat]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|48]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|48]]
+
+
+{{KhyberPakhtunkhwa-constituency-stub}}

@@ -1,0 +1,962 @@
+{{Infobox settlement
+<!--See Template:Infobox Settlement for additional fields that may be available-->
+<!--See the Table at Infobox Settlement for all fields and descriptions of usage-->
+<!-- Basic info  ---------------->
+| name                    = Bajaur District
+| official_name           = 
+| other_name              = 
+| native_name             = {{lang|ur|{{nq|ضلع باجوڑ}}}}<br>{{lang|ps|{{script/Arabic|باجوړ ولسوالۍ}}}}
+| nickname                = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]]
+| total_type              = <!-- to set a non-standard label for total area and population rows -->
+| motto                   = <!-- images and maps  ----------->
+| image                   = {{Photomontage
+|size = 280
+|photo1a = Bajaur Agency.jpg
+|photo2a = Guluna.jpg
+}}
+| image_size              = 
+| caption                 = View of Bajaur<br>Bottom: View of Guluna
+| image_flag              = 
+| flag_size               = 
+| image_seal              = 
+| seal_size               = 
+| image_shield            = 
+| shield_size             = 
+| image_blank_emblem      = 
+| blank_emblem_type       = 
+| blank_emblem_size       = 
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_caption             = Bajaur District (red) in [[Khyber Pakhtunkhwa]]
+| image_map1              = 
+| map_size1               = 
+| map_caption1            = 
+| image_dot_map           = 
+| dot_mapsize             = 
+| dot_map_caption         = 
+| dot_x                   = 
+| dot_y                   = 
+| pushpin_map             = <!-- the name of a location map as per http://en.wikipedia.org/wiki/Template:Location_map -->
+| pushpin_label_position  = bottom<!-- the position of the pushpin label: left, right, top, bottom, none -->
+| pushpin_caption         = 
+| pushpin_map_size        = <!-- Location ------------------>
+| subdivision_type        = Country<!--Country-->
+| subdivision_name        = {{flag|Pakistan}}<!--the name of the country-->
+| subdivision_type1       = [[Subdivisions of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Malakand Division|Malakand]]
+<!-- Smaller parts (e.g. boroughs of a city) and seat of government -->
+| seat_type               = {{nowrap|Administration [[Headquarters|HQ]]}}
+| seat                    = [[Khar, Bajaur|Khar]]
+<!-- Politics ----------------->
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Muhammad Anwar-ul-Haq<ref>{{Cite web |last= |first= |date=2023-12-29 |title=KP Minister inaugurates IT skills training center at Qadafi |url=https://pakobserver.net/kp-minister-inaugurates-it-skills-training-center-at-qadafi/ |access-date=2024-01-10 |website=Pakistan Observer |language=en-US}}</ref>
+| leader_title1           = 
+| leader_name1            = 
+| leader_title2           = 
+| leader_name2            = 
+| established_title       = <!-- Settled -->
+| established_date        = <!-- Area    --------------------->
+| area_magnitude          = 
+| unit_pref               = <!--Enter: Imperial, to display imperial  before metric-->
+| area_footnotes          = <ref>[https://www.facebook.com/note.php?note_id=173044499385796 Historical and administrative profile of the Bajaur Agency] (.fata.gov.pk)</ref>
+| area_total_km2          = 1290<!-- ALL fields with measurements are subject to automatic unit conversion-->
+| area_land_km2           = <!--See table @ Template:Infobox Settlement for details on unit conversion-->
+| area_water_km2          = 
+| area_total_sq_mi        = 
+| area_land_sq_mi         = 
+| area_water_sq_mi        = 
+| area_water_percent      = <!-- Elevation -------------------------->
+| elevation_footnotes     = <!--for references: use <ref> tags-->
+| elevation_m             = 
+| elevation_ft            = 
+| elevation_max_m         = 
+| elevation_max_ft        = 
+| elevation_min_m         = 
+| elevation_min_ft        = <!-- Population   ----------------------->
+| population_footnotes    = <ref name="2023 census"/>
+| population_as_of        = 2023
+| population_total        = 1,287,960
+| population_density_km2  = 998.2
+| population_urban        = 0
+| population_rural        = 1,287,960
+| population_demonym      = Bajauri
+<!-- General information  --------------->
+| demographics_type1      = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1    = Literacy rate
+| time_zone               = [[Pakistan Standard Time|PST]]
+| utc_offset              = +5
+| time_zone_DST           = [[Pakistan Standard Time|PDT]]
+| utc_offset_DST          = +6
+| coor_pinpoint           = <!-- can be used to specify exactly where/what the coordinates refer to -->
+| coordinates             = {{coord|34|41|N|71|30|E|region:PK_type:adm2nd|display=inline,title}}
+<!-- Area/postal codes & others -------->
+| postal_code_type        = <!-- enter ZIP code, Postcode, Post code, Postal code... -->
+| postal_code             = 
+| area_code               = 
+| website                 = {{URL|bajaur.kp.gov.pk}}
+| footnotes               = <!-- Other info -->
+| demographics1_info1     = {{ bulleted list| '''Total:'''<br />26.26% | '''Male:'''<br />39.89% | '''Female:'''<br />12.29% }}
+| custom_label_sec1       = Main language
+| custom_data_sec1        = [[Pashto language|Pashto]]
+| custom_label1_sec1      = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1       = 7
+}}
+
+'''Bajaur District''' ({{langx|ps|باجوړ ولسوالۍ}}, {{langx|ur|{{nq|ضلع باجوڑ}}}}), formerly '''Bajaur Agency''', is a [[Districts of Pakistan|district]] in the [[Malakand Division]] of [[Khyber Pakhtunkhwa]] Province, [[Pakistan]]. Prior to 2018, Bajaur Agency was the northernmost component of the Federally Administered Tribal Areas (FATA), a semi-autonomous region along the Afghanistan–Pakistan border. In May 2018, FATA was merged into the larger Khyber Pakhtunkhwa Province (KPK) in an attempt to bring stability to the region, redesignating Bajaur Agency to Bajaur District.
+
+The district lies on [[Durand Line|Pakistan's western border]], sharing a 52&nbsp;km border with [[Afghanistan]]'s [[Kunar Province]], and lies 35&nbsp;mi (56&nbsp;km) north of the [[Torkham border crossing]] linking [[Jalalabad]] and [[Peshawar]]. 498 square kilometers in size, Bajaur occupies a small mountain basin and is into seven [[tehsil]] (subdistricts) with its district headquarters in the town of [[Khar, Bajaur|Khar]], in the district's center.
+
+==Geography==
+[[File:Bajaur District Tehsils.png|thumb|305x305px|Map of Bajaur District [[Administrative units of Pakistan#Tehsil|tehsils]]]]
+Before the 2018 incorporation of the Federally Administered Tribal Areas' (FATA) tribal agencies into Khyber Pakhtunkhwa Province (KPK), Bajaur Agency was both the northernmost and smallest of the seven tribal agencies, bordering the slightly larger [[Kurram District|Kurram Agency]] to its south.
+
+Bajaur is about {{convert|45|mi|km|order=flip}} long and {{convert|20|mi|km|order=flip}}  wide. It lies at a high elevation to the east of the [[Kunar Valley]] of [[Afghanistan]] from which it is separated by a continuous line of rugged frontier hills. The old road from Afghanistan's [[Kabul]] to [[Pakistan]] went through Bajaur before a new pass, [[Khyber Pass]], was constructed. To the south of Bajaur is the district of [[Mohmand District|Mohmand]]. To the east, beyond the [[Panjkora River]], are the hills of [[Swat District]]. On its east side, there is the district of Malakand, while on its northeast is an intervening watershed between Bajaur and [[Dir, Pakistan|Dir]].
+
+[[Nawagai, Bajaur|Nawagai]] is the chief town of Bajaur; the Khan of Nawagai was previously under the British protection for the purpose of safeguarding of the Chitral road.{{sfn|Holdich|1911}} {{Citation needed|date=August 2023|reason=Looks bias and needs citation}}
+
+The drainage of Bajaur flows eastwards, starting from the eastern slopes of the dividing ridge, which overlooks the [[Kunar River|Kunar]] and terminating in the [[Panjkora]] river, so that the district lies on a slope tilting gradually downwards from the Kunar ridge to the [[Panjkora]].
+
+==History==
+===Ancient period===
+The area was the site of the ancient [[Gandhara]] kingdom of [[Apraca]] from the 1st century BCE to the 1st century CE, and a stronghold of the [[Aspasioi]], a western branch of the [[Ashvaka]]s (q.v) of the Sanskrit texts who had earlier offered stubborn resistance to the Macedonian invader [[Alexander the Great]] in 326 BCE. The whole region came under [[Kushan Empire|Kushan]] control after the conquests of [[Kujula Kadphises]] during the first century CE.<ref>{{cite book|title=Through the Jade Gate - China to Rome'|edition=2nd|first=John E.|last=Hill |date=2015-03-18|volume=II|chapter=Appendix G|pages=65–75}}</ref><ref>{{cite book|first=Taishan|last=Yu|year=1998|title=A Study of Saka History|series=Sino-Platonic Papers No. 80|pages=160|publisher=Dept. of Asian and Middle Eastern Studies, [[University of Pennsylvania]]|place=Philadelphia, PA, USA}}</ref>
+
+[[Alexander the Great|Alexander]] turned south from Aornus and continued march towards the [[Indus River|Indus]], but the greatest surprise during the march came when he neared the town of [[Nysa (Alexander)|Nysa]] (former name of Bajaur). The local people and even the flora seemed strangely out of place in these mountains. The Nysains placed their dead in cedar coffin in the trees - some of which Alexander accidentally set on fire - and made wine from grapes, unlike other tribes in the area.<ref>{{Cite book|last1=Romm|first1=James S.|url=https://books.google.com/books?id=IvP_tHPTZfkC&q=nysa+alexander&pg=PA118|title=Alexander The Great: Selections from Arrian, Diodorus, Plutarch, and Quintus Curtius|last2=Mensch|first2=Pamela|date=2005-03-11|publisher=Hackett Publishing|isbn=978-1-60384-333-1|language=en}}</ref> The Acuphis, the chief man of the city, who has been sent to them along with other thirty leaders, begged him not to harm their towns as they were descendants of settlers that the god [[Dionysus]] placed their generation before. Their prolific ivy, a plant sacred to [[Dionysus]] that nowhere else in the mountain, was proof they were the people blessed by god. Then they were only commanded to give him 300 cavalry, after which he restored their freedom and allow them to live under their own laws, having made Acuphis governor of the city. Alexander took his son and grandson as hostages. He sacrificed there to [[Dionysus|Bacchus]] under this god's others name of [[Dionysus]].<ref>{{Cite book|last=Ussher|first=James|url=https://books.google.com/books?id=_bMVAqUBBUkC&q=nysa+alexander&pg=PA259|title=The Annals of the World|date=2003-10-01|publisher=New Leaf Publishing Group|isbn=978-1-61458-255-7|language=en}}</ref>
+
+The [[Bajaur casket]], also called the [[Indravarma]] [[reliquary]], year 63, or sometimes referred to as the Avaca inscription, is an ancient reliquary from the area of Bajaur in ancient [[Gandhara]], in the present-day Federally Administered Tribal Areas of Pakistan. It is dated to around 5-6 CE. It proves the involvement of the [[Scythians|Scythian]] kings of the [[Apracharajas|Apraca]], in particular King Indravarman, in Buddhism. The casket is made of schist.
+
+===Mughal period===
+{{Main|Mughal-Afghan Wars}}
+==== Bajaur massacre ====
+{{See also|Bajaur massacre}}
+In 1518, Babur had invested and conquered the fortress of Bajaur, The Gabar-Kot from Sultan Mir Haider Ali Gabari the Jahangirian Sultan and gone on to conquer [[Bhera]] on the river [[Jhelum]], a little beyond the salt ranges. [[Babur]] claimed these areas as his own, because they had been part of [[Taimur]]'s empire. Hence, "picturing as our own the countries once occupied by the [[Turkish people|Turks]]",{{sfn|Chandra|p=22}} he ordered that "there was to be no overrunning or plundering [of the countryside]".{{sfn|Chandra|p=22}} It may be noted that this applied to areas which did not offer resistance, because earlier, at Bajaur, where the [[Pashtun people|Pashtun]] tribesmen had resisted, he had ordered a general massacre, with their women and children being made captive.{{sfn|Chandra|p=22}}
+
+Babur justifies this massacre by saying, "the Bajauris were rebels and at enmity with the people of [[Islam]], and as, by heathenish and hostile customs prevailing in their midst, the very name of Islam was rooted out...".{{sfn|Chandra|p=23}}
+
+As the Bajauris were rebels and inimical to the people of Islam, the men were subjected to a general massacre and their wives and children were made captive. At a guess, more than 3,000 men met their death. We entered the fort and inspected it. On the walls, in houses, streets and alleys, the dead lay, in what numbers! Those walking around had to jump over the corpses.{{sfn|Babur|p=207}}<ref name="Holdich-1911-Gazetteers" group="lower-alpha" />
+
+==== Battle of Malandari Pass ====
+{{Main|Battle of Malandari Pass (1586)}}
+From late 1585 into 1586, forces of the Mughal army led by [[Zain Khan Koka]], at the direction of the Mughal emperor [[Akbar|Akbar the Great]], waged a military campaign to subdue the Yusufzai tribes of Bajaur and Swat.<ref>{{Cite journal |last=Shukla |first=Ashish |year=2015 |title=The Pashtun Tribal Identity and Codes: At Odds with Pakistan's Post-9/11 Policies |url=https://pashtunculturalinstitute.com/wp-content/uploads/2018/02/The-Pashtun-Tribal-Identityand-Codes.pdf |journal=THAAP Journal |pages=47}}</ref> The Mughal operation, which culminated in the Battle of the Malandari Pass resulted in an Afghan victory and a military embarrassment for Akbar.
+
+===Later period===
+Jandol, one of the northern valleys of Bajaur, has ceased to be of political importance since the 19th century, when a previous chief, Umra Khan, failed to appropriate himself Bajaur, Dir and a great part of the Kunar valley. It was the active hostility between the Amir of Kabul (who claimed sovereignty of the same districts) and Umra Khan that led, firstly to the demarcation agreement of 1893 which fixed the boundary of Afghanistan in Kunar; and, secondly, to the invasion of Chitral by Umra Khan (who was no party to the boundary settlement), and the siege of the Chitral fort in 1895.{{sfn|Holdich|1911}}
+
+Bajaur was a princely state run by the Nawab of Khar. The last and most prominent Nawab was [[Abdul Subhan Khan]], who ruled until 1990.<ref>{{cite web|url= https://bajaur.kp.gov.pk/page/about_us|title= About us/district profile |publisher= Deputy Commissioner Bajaur|access-date=17 February 2024}}</ref>
+
+During the [[Soviet–Afghan War|Soviet invasion in the 1980s]], the area was a critical staging ground for Afghan and local [[mujahideen]] to organise and conduct raids. It had hosted a large population of [[Afghan refugees]] sympathetic to [[Gulbuddin Hekmatyar]], a Mujahideen leader ideologically close to the Arab militants. During the [[War in Afghanistan (2001–2021)]], the United States believed that militants based in Bajaur, frequently launched attacks on American, [[NATO]] (including the [[ISAF]] and [[Resolute Support Mission|RSM]]) and Afghan troops in Afghanistan.
+
+== Counterterrorism ==
+
+=== Airstrikes ===
+{{Main|Damadola airstrike|Chenagai airstrike}}
+
+An aerial attack, executed by the United States targeting [[Ayman al-Zawahiri]], took place in a village in Bajaur Agency on January 13, 2006, killing 18 people.<ref>{{Cite news |date=2007-02-05 |title=Pakistani elders killed in blast |url=https://news.bbc.co.uk/2/hi/south_asia/6331157.stm |access-date=2022-05-08 |work=[[BBC]] |language=en-GB}}</ref> Al-Zawahiri was not found among the dead and the incident led to severe outrage in the area.{{Citation needed|date=August 2008}}
+
+On October 30, 2006, 80 people were killed in Bajaur when Pakistani forces attacked a religious school they said was being used as a militant training camp.<ref>{{Cite news |last=Khan |first=M Ilyas |date=2006-10-30 |title='Shock and awe' on Afghan border |language=en-GB |work=[[BBC]] |url=https://news.bbc.co.uk/2/hi/south_asia/6099348.stm |access-date=2022-05-08}}</ref> There are many unconfirmed reports that the October attack was also carried out by the [[United States]] or [[NATO]] forces, but was claimed by Islamabad over fears of widespread protest similar to those after the US bombing in January 2006.<ref>{{cite web|url=http://www.cfr.org/publication/11973/tribal_areas_of_pakistan.html?breadcrumb=%2Fissue%2F135%2Fterrorism#7|archive-url=https://web.archive.org/web/20090530150100/https://www.cfr.org/publication/11973/tribal_areas_of_pakistan.html?breadcrumb=%2Fissue%2F135%2Fterrorism|archive-date=2009-05-30|date=2007-10-26|title=Pakistan's Tribal Areas|publisher=[[Council on Foreign Relations]]|place=New York, NY, USA|access-date=2018-04-09}}</ref> Maulana Liaqat, the head of the seminary, was killed in the attack.{{Citation needed|date=August 2008}} Liaqat was a senior leader of the pro-[[Taliban]] movement [[Tanzim Nifaz Shariat Mohammadi]] (TNSM), that spearheaded a violent Islamic movement in Bajaur and the neighbouring Malakand areas in 1994. The TNSM had led some 5,000 men from the Pakistani areas of [[Dir, Pakistan|Dir]], [[Swat, Pakistan|Swat]] and Bajaur across the [[Mamund Tehsil|Mamund]] border into Afghanistan in October 2001, to fight US-led troops.{{Citation needed|date=August 2008}} In what is thought to be a reprisal for the October strike in Bajaur, in November, a suicide bomber killed dozens in an attack on an army training school in Khyber-Pakhtunkhwa.<ref>{{Cite news |date=2006-11-17 |title=Suicide bomber attacks policemen |language=en-GB |work=[[BBC]] |url=https://news.bbc.co.uk/2/hi/south_asia/6157408.stm |access-date=2022-05-08}}</ref>
+
+=== Bajaur offensive ===
+{{main|Bajaur offensive}}
+
+{{Section rewrite|date=February 2024}}
+Loi sum is on a strategic location, road come from four sides, ([[Khar, Bajaur|khar]], [[Nawagai, Bajaur|Nawagi]], Tangai and Inzari), so approach was easy from Charmang and Ambar. That was the reason that this area was affected mostly. A military offensive by the military of Pakistan (FC and Leaves) was launched in early 8 August 2008 to retake the border crossing near the town of Loi-Sum, 12&nbsp;km from [[Khar Bajaur Subdivision|khar]]<ref>{{cite news|author=Khan, Hasbanullah ([[Agence France-Presse|AFP]]) |title=Bajaur battle kills 10 troops, 25 militants |url=http://www.dailytimes.com.pk/default.asp?page=2008\story_8-8-2008_pg1_12 |place=Lahore, Pakistan|work=[[Daily Times (Pakistan)|Daily Times]] |date=August 8, 2008 |access-date=2008-08-24 |url-status=dead |archive-url=https://web.archive.org/web/20081007065647/http://www.dailytimes.com.pk/default.asp?page=2008%5C08%5C08%5Cstory_8-8-2008_pg1_12 |archive-date=2008-10-07 }}</ref> from militants loyal to [[Tehrik-e-Taliban]], the so-called Pakistani Taliban.<ref name="wsws">{{cite news |first=James |last=Cogan |title=Military offensive displaces 300,000 in north-west Pakistan |url=http://www.wsws.org/articles/2008/aug2008/paki-a23.shtml |publisher=[[World Socialist Web Site]]|place=Oak Park, MI, USA|date=August 23, 2008 |access-date=2008-08-24}}</ref> In the two weeks following [[Battle of Bajaur|the initial battle]], government forces pulled back to [[Khar Bajaur Subdivision|Khar]] and initiated aerial bombing and artillery barrages on presumed militant positions, which reportedly has all but depopulated Bajaur and parts of neighbouring [[Mohmand Agency]], with an estimated 300,000 fleeing their homes.<ref name="wsws" /> The estimate of casualties ran into the hundreds.<ref name="wsws" /> The offensive was launched in the wake of Prime Minister [[Yousuf Raza Gilani]]'s visit to Washington in late July, and is believed by some to be in response to U.S. demands that Pakistan prevent the FATA being used as a safe haven by insurgents fighting American and NATO troops in Afghanistan.<ref name="wsws" /> However, the offensive was decided by the military, not the civilian government.<ref>{{cite news|url=https://www.csmonitor.com/2008/0924/p01s03-wosc.html|title=U.S. and Pakistan: different wars on terror|first=Mark|last=Sappenfield|newspaper=[[The Christian Science Monitor]]|date=2008-09-24|place=Boston, MA, USA}}</ref> The bloody [[2008 Wah bombing|bombing of Pakistan Ordnance Factories in Wah]] on August 21, 2008, came according to [[Maulvi Omar]], a spokesman for the [[Pakistani Taliban]], as a response to the Bajaur offensive.<ref name="reuters">{{cite news|url=https://www.reuters.com/article/newsOne/idUSISL7137320080821|title=Blasts near Pakistan arms plant kill 59|last=Anthony|first=Augustine |date=2008-08-21|publisher=[[Reuters]]|place=London, UK|access-date=2008-08-21}}</ref><ref name="CNN">{{cite news|url=http://edition.cnn.com/2008/WORLD/asiapcf/08/21/pakistan.blast/index.html |title=Pakistan: 100 die in 'Taliban' suicide bombings|date=2008-08-21|publisher=[[CNN International]]|access-date=2008-08-21}}</ref> after a few weeks, the Pak army came to battlefield. In an initial way toward the Loi sum Taliban did not resist and let them to come to middle position, when they reach to Rashakai, (3–4&nbsp;km from Loi sum)  Taliban started to attack them but the Army was far stronger than their expectation. For several weeks they stayed in Rashakai, then 1st attempt Army come to loi sum, stay for whole day and come back to Rashakai, In 2nd attempt was the same, and 3rd attempt they come to loi sum and took the control of the area. Army continues there journey, control the main road of Bajaur from Khar to Nawagi, and the peripheral areas were still in the hold of Taliban. After nine months of vigorous clashes between government security forces and Taliban, military forces have finally claimed to have forced militants out of Bajaur Agency, and advanced towards strongholds of Taliban in the region. According to figures provided by the Government of Pakistan, 1,600 militants were killed and more than 2,000 injured, while some 150 civilians also died and about 2,000 were injured in the fighting. The military operation forced more than 300,000 people to flee their homes and take shelter in IDP camps in settled districts of the province. To date, more than 180,000 IDPs have returned to their homes in Bajaur Agency, facing widespread destruction to their lives, livelihoods and massive unemployment.
+In August, 2012, the Pakistani Army de-listed Bajaur as conflict zone.<ref>{{cite news |newspaper=[[Dawn (newspaper)|Dawn]]|publisher=[[Pakistan Herald Publications]]|place=Karachi, Pakistan|title=South Waziristan operation: Only Sararogha cleared in three years |url=https://www.dawn.com/news/740145/south-waziristan-operation-only-sararogha-cleared-in-3-years|last=Ali|first=Zulfiqar|date=2012-08-06}}</ref>
+
+=== Media coverage ===
+From 2008 through 2010, [[Al Jazeera English]] produced multiple features of the ongoing conflict between Pakistani military forces and Taliban militants in the agency.<ref>{{Cite youtube |url=https://www.youtube.com/watch?v=CILJ2rVK9i8&ab_channel=AlJazeeraEnglish |title=Strategic town of Bajaur is in Pakistan hands - 26 Oct 08 |date=26 October 2008 |publisher=Al Jazeera English}}</ref><ref>{{Cite youtube |url=https://www.youtube.com/watch?v=yGnFR7SVlsQ&ab_channel=AlJazeeraEnglish |title=Pakistan 'takes over' Taliban base in Bajaur |date=3 March 2010 |type= |publisher=Al Jazeera English}}</ref><ref>{{Cite youtube |url=https://www.youtube.com/watch?v=_kudTKQ8RaU&ab_channel=AlJazeeraEnglish |title=Battle for Bajaur tests Pakistan - 29 Sept 2008 |date=29 September 2008 |publisher=Al Jazeera English}}</ref>
+
+In early 2013, [[Vice News|VICE News]] founder [[Shane Smith (journalist)|Shane Smith]] accompanied and documented a raid on suspected Taliban fighters by the Pakistani [[Frontier Corps]]' [[Bajaur Scouts]] in Bajaur Agency.<ref>{{Cite youtube |url=https://www.youtube.com/watch?v=J87J4Se1Wcc&ab_channel=VICE |title=World's Most Dangerous Border: Bajaur Raid (VICE on HBO Ep. #2 Extended) |date=19 April 2013 |last=Smith |first=Shane |type=Television production}}</ref>
+
+=== Islamic State ===
+As of March 2024, the [[Islamic State – Khorasan Province|Islamic State's Khorasan Province]] (ISIS-K) maintains an operational presence in Bajaur, conducting 4 attacks in 2021, 21 attacks in 2022, and 18 in 2023. The majority of ISIS-K attacks in Bajaur occur in Mamond tehsil, followed by Inayat Kali, Salarzo, and Khar tehsils.<ref>Islamic State an-Naba Newsletter; Issues #305–#432</ref> On 29 July 2025, Pakistan security forces had launched a [[Operation Sarbakaf|military operation in Bajaur]] against the [[Pakistani Taliban]] and [[Islamic State]]'s [[Khorasan Province (Militant Group)|Khorasan Province]].
+
+==Administrative divisions==
+Bajaur District is currently subdivided into seven [[tehsil]]s (sub-districts).<ref>{{Cite web |date=2018-03-26 |title=DISTRICT AND TEHSIL LEVEL POPULATION SUMMARY WITH REGION BREAKUP |url=http://www.pbscensus.gov.pk/sites/default/files/bwpsr/fata/BAJAUR_SUMMARY.pdf |archive-url=https://web.archive.org/web/20180326141456/http://www.pbscensus.gov.pk/sites/default/files/bwpsr/fata/BAJAUR_SUMMARY.pdf |archive-date=2018-03-26 |access-date=2020-10-15 |website=pbscensus.gov}}</ref>
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+!Location
+|-
+|[[Bar Chamarkand Tehsil]]
+|13
+|3,574
+|104.41
+|23.81%
+|
+|Western tip
+|-
+|[[Barang Tehsil]]
+|159
+|90,082
+|100.27
+|23.39%
+|
+|Southeast
+|-
+|[[Khar Bajaur Tehsil]]
+|238
+|301,778
+|102.81
+|33.28%
+|
+|Central and south-central
+|-
+|[[Mamund Tehsil]]
+|250
+|358,190
+|103.29
+|24.48%
+|
+|Northwest
+|-
+|[[Nawagai Tehsil]]
+|216
+|93,850
+|103.2
+|27.39%
+|
+|West
+|-
+|[[Salarzai Tehsil]]
+|220
+|316,767
+|101.01
+|19.90%
+|
+|North-central
+|-
+|[[Utman Khel Tehsil]]
+|194
+|123,719
+|100.66
+|31.50%
+|
+|East
+|}
+
+== Demographics ==
+
+=== Population ===
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |320,985
+|1961 |280,200
+|1972 |364,050
+|1981 |289,206
+|1998 |595,227
+|2017 |1,090,987
+|2023 |1,287,960
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref><ref name="2023 census"/>}}
+
+As of the [[2023 Pakistani census|2023 census]], Bajaur district has 181,699 households and a population of 1,287,960. The district has a sex ratio of 102.14 males to 100 females and a literacy rate of 26.26%: 39.89% for males and 12.29% for females. 466,054 (36.32% of the surveyed population) are under 10 years of age. The entire population lives in rural areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+=== Population ===
+{| class="wikitable"
+!Overall District
+!Area
+!1998 Population
+!2017 Population
+!2023 Population
+!Population Density
+!Mean Annual Growth
+|-
+|Bajaur District
+|1,290&nbsp;km<sup>2</sup>
+|595,227
+|1,090,987
+|1,287,960
+|998.4 per km2
+|{{Up}} 2.80%
+|-
+!Tehsil
+!Area
+!1998 Population
+!2017 Population
+!2023 Population
+!Population Density
+!Mean Annual Growth
+|-
+|[[Mamund Tehsil]]
+|250&nbsp;km<sup>2</sup>
+|168,283
+|311,373
+|358,190
+|1432.76 per km<sup>2</sup>
+|{{Up}} 2.37%
+|-
+|[[Salarzai Tehsil]]
+|220&nbsp;km<sup>2</sup>
+|141,750
+|267,636
+|316,767
+|1,439.85 per km<sup>2</sup>
+|{{Up}} 2.86%
+|-
+|[[Khar Bajaur Tehsil]]
+|238&nbsp;km<sup>2</sup>
+|116,196
+|246,875
+|301,778
+|1,267.97 per km<sup>2</sup>
+|{{Up}} 3.41%
+|-
+|[[Utmankhel Subdivision|Utman Khel Tehsil]]
+|194&nbsp;km<sup>2</sup>
+|58,348
+|107,248
+|123,719
+|637.73 per km<sup>2</sup>
+|{{Up}} 2.42%
+|-
+|[[Nawagai Subdivision|Nawagai Tehsil]]
+|216&nbsp;km<sup>2</sup>
+|57,264
+|78,494
+|93,850
+|434.49 per km<sup>2</sup>
+|{{Up}} 3.03%
+|-
+|[[Barang Tehsil]]
+|159&nbsp;km<sup>2</sup>
+|50,139
+|76,493
+|90,082
+|566.55 per km<sup>2</sup>
+|{{Up}}2.77%
+|-
+|[[Bar Chamer Kand Tehsil]]
+|13&nbsp;km<sup>2</sup>
+|3,247
+|2,868
+|3,574
+|274.92 per km<sup>2</sup>
+|{{Up}}&nbsp;3.75%
+|-
+| colspan="7" |<small>Source: Pakistani Bureau of Statistics ([[2017 Pakistani census|2017 Pakistan Census]])([[2023 Pakistani census|2023 Pakistan Census]])</small>
+|}
+
+=== Nationality ===
+Bajaur District is 99.91% Pakistani with a relatively small population of inhabitants identifying as of a non-Pakistani nationality.
+{| class="wikitable"
+|+
+!Gender
+![[Pakistanis|Pakistani]]
+![[Pakistanis|Pakistani]] (%)
+!Other
+!Other (%)
+|-
+|All
+|1,281,941
+|99.91%
+|1,172
+|0.09%
+|-
+|[[Male]]
+|647,930
+|99.92%
+|543
+|0.08%
+|-
+|[[Female]]
+|633,996
+|99.9%
+|629
+|0.1%
+|-
+|[[Transgender]]
+|15
+|100%
+|0
+|0%
+|-
+| colspan="5" |<small>Source: Pakistani Bureau of Statistics ([[2023 Pakistani census|2023 Pakistan Census]])</small>
+|}
+
+=== Language ===
+The [[First language|mother tongue]] of the majority of Bajauris are expectedly 99.85% [[Pashto]], reflective of the indigenous Pashtun (also 'Pakthtun') population that inhabits much of Khyber Pakhtunkhwa (KPK, for which the province derives its name) and eastern Afghanistan. Other residents are [[First language|first-language]] [[Urdu]] speakers, the national language of Pakistan, while relatively small numbers are native [[Balochi language|Balochi]], [[Sindhi language|Sindhi]], [[Kashmiri language|Kashmiri]], [[Saraiki language|Saraiki]], [[Brahui language|Brahvi]] (Brahui), and [[Punjabi language|Punjabi]] speakers.<ref>{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+{| class="wikitable"
+!Overall District
+![[Urdu]]
+![[Punjabi language|Punjabi]]
+![[Sindhi language|Sindhi]]
+![[Pashto]]
+![[Balochi language|Balochi]]
+![[Kashmiri language|Kashmiri]]
+![[Saraiki language|Saraiki]]
+![[Hindko]]
+![[Brahui language|Brahvi]]
+!Others
+|-
+|Bajaur District
+|372
+|145
+|86
+|1,281,221
+|1,059
+|15
+|12
+|21
+|1
+|181
+|-
+!Tehsil
+![[Urdu]]
+![[Punjabi language|Punjabi]]
+![[Sindhi language|Sindhi]]
+![[Pashto]]
+![[Balochi language|Balochi]]
+![[Kashmiri language|Kashmiri]]
+![[Saraiki language|Saraiki]]
+![[Hindko]]
+![[Brahui language|Brahvi]]
+!Others
+|-
+|[[Mamund Tehsil]]
+|84
+|4
+|22
+|356,609
+|383
+|1
+| -
+|1
+| -
+|31
+|-
+|[[Salarzai Tehsil]]
+|67
+|10
+|19
+|315,350
+|257
+|6
+|1
+| -
+| -
+|35
+|-
+|[[Khar Bajaur Tehsil]]
+|159
+|126
+|31
+|298,846
+|182
+|3
+|7
+|19
+| -
+|12
+|-
+|[[Utmankhel Subdivision|Utman Khel Tehsil]]
+|22
+|3
+|5
+|123,417
+|88
+|1
+| -
+| -
+| -
+|51
+|-
+|[[Nawagai Subdivision|Nawagai Tehsil]]
+|20
+| -
+|2
+|93,591
+|78
+|2
+|4
+|1
+|1
+|7
+|-
+|[[Barang Tehsil]]
+|20
+|2
+|6
+|89,837
+|69
+|2
+| -
+| -
+| -
+|45
+|-
+|[[Bar Chamer Kand Tehsil]]
+| -
+| -
+|1
+|3,571
+|2
+| -
+| -
+| -
+| -
+|45
+|-
+| colspan="11" |<small>Source: Pakistani Bureau of Statistics ([[2023 Pakistani census|2023 Pakistan Census]]); Mother tongues only</small>
+|}
+
+=== Religion ===
+Bajaur District is nearly entirely Muslim.<ref>{{Cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+{| class="wikitable"
+!Overall District
+![[Muslims|Muslim]]
+![[Muslims|Muslim]] (%)
+![[Christians|Christian]]
+![[Christians|Christian]] (%)
+![[Hindus|Hindu]]
+![[Hindus|Hindu]] (%)
+![[Ahmadiyya|Ahmadi]]
+![[Ahmadiyya|Ahmadi]] (%)
+!Other
+!Other (%)
+|-
+|Bajaur District
+|1,279,889
+|99.75%
+|3,068
+|0.24%
+|50
+|~0%
+|21
+|~0%
+|85
+|0.01%
+|-
+!Tehsil
+![[Muslims|Muslim]]
+![[Muslims|Muslim]] (%)
+![[Christians|Christian]]
+![[Christians|Christian]] (%)
+![[Hindus|Hindu]]
+![[Hindus|Hindu]] (%)
+![[Ahmadiyya|Ahmadi]]
+![[Ahmadiyya|Ahmadi]] (%)
+!Other
+!Other (%)
+|-
+|[[Mamund Tehsil]]
+|355,762
+|99.62%
+|1,329
+|0.37%
+|15
+|~0%
+|11
+|~0%
+|18
+|0.01%
+|-
+|[[Salarzai Tehsil]]
+|314,978
+|99.76%
+|716
+|0.23%
+|23
+|0.01%
+|4
+|~0%
+|24
+|0.01%
+|-
+|[[Khar Bajaur Tehsil]]
+|298,872
+|99.83%
+|479
+|0.16%
+|7
+|~0%
+|1
+|~0%
+|26
+|0.01%
+|-
+|[[Utmankhel Subdivision|Utman Khel Tehsil]]
+|123,365
+|99.82%
+|216
+|0.17%
+|1
+|~0%
+|2
+|~0%
+|3
+|~0%
+|-
+|[[Nawagai Subdivision|Nawagai Tehsil]]
+|93,466
+|99.74%
+|224
+|0.24%
+|2
+|~0%
+|0
+|0%
+|14
+|0.01%
+|-
+|[[Barang Tehsil]]
+|89,873
+|99.88%
+|103
+|0.11%
+|2
+|~0%
+|3
+|~0%
+|0
+|0%
+|-
+|[[Bar Chamer Kand Tehsil]]
+|3,573
+|99.97%
+|1
+|0.03%
+|0
+|0%
+|0
+|0%
+|0
+|0%
+|-
+| colspan="11" |<small>Source: Pakistani Bureau of Statistics ([[2023 Pakistani census|2023 Pakistan Census]])</small>
+|}
+
+==Governance and politics==
+Constituents of Bajaur District are politically represented locally through elected union councils, town governments, and tehsil governments. The district government includes a deputy commissioner, additional deputy commissioner, two assistant commissioners, tehsildars (heads of tehsil), district agricultural officer, district educational officer, medical superintendent, district coordination officer, assistant director for local government, and district population welfare officer.<ref>{{Cite web |title=Bajaur: Information Directory |url=https://bajaur.kp.gov.pk/#abtkp |website=Deputy Commissioner Bajaur}}</ref>
+
+=== Provincial Assembly Members ===
+At the provincial level, constituents are represented by the [[Provincial Assembly of Khyber Pakhtunkhwa]], an elected unicameral legislature of 145 seats in the provincial capital of Peshawar, with 115 general seats, 26 reserved for women, and 4 reserved for non-Muslims.
+
+==== 12th Provincial Assembly ====
+The 8 February [[2024 Khyber Pakhtunkhwa provincial election]], based on the results of a [[2023 Pakistani census|2023 digital census]], granted Bajaur District a fourth seat in the Provincial Assembly.
+
+A PTI candidate for the new PK-22 Bajaur-IV constituency election, Rehan Zeb Khan, was shot and killed by an [[Islamic State – Khorasan Province|ISIS-K]] attacker while in his car in a market in Bajaur District, leading to the postponement of that constituency's election, as well as in NA-8.<ref name=":0">{{Cite news |last=Saifi |first=Sophia |date=1 February 2024 |title=Pakistan election candidate shot dead as violence escalates ahead of nationwide vote |url=https://www.cnn.com/2024/02/01/asia/pakistan-election-candidate-killed-intl-hnk/index.html |work=[[CNN]]}}</ref>
+{| class="wikitable sortable"
+|-
+! Constituency
+! Elected Member !! Party affiliation !! Votes
+!Contender
+!Contender Party Affiliation
+!Votes
+|-
+|[[PK-19 Bajaur-I]]
+| [[Hamid Ur Rehman|Hamid Ur-Rehman]]  || [[Independent politician|Independent]]*||23,044
+|Khalid Khan
+| [[Independent politician|Independent]]*
+|13,571
+|-
+|[[PK-20 Bajaur-II]]
+| [[Wahid Gul]] ||{{Flagicon image|Jamaat-e-Islami Pakistan Flag.svg}} [[Jamaat-e-Islami Pakistan]]|| 13,039
+|Anwar Zeb Khan
+| [[Independent politician|Independent]]*
+|12,903
+|-
+|PK-21 Bajaur-III
+| [[Sardar Khan (Jamaat-e-Islami politician)|Sardar Khan]]||{{Flagicon image|Jamaat-e-Islami Pakistan Flag.svg}} [[Jamaat-e-Islami Pakistan]]|| 16,844
+|Ajmal Khan
+| [[Independent politician|Independent]]*
+|15,713
+|-
+|[[PK-22 Bajaur-IV]]
+| colspan="6" |''Election postponed due to ISIS-K assassination of an independent candidate Rehan Zeb Khan (member of PTI but not given ticket.)''<ref name=":0" />
+|}
+
+==== 11th Provincial Assembly ====
+{| class="wikitable sortable"
+|-
+! Constituency
+! Member
+!Age
+!Date of birth
+!Religion
+!Education
+!Profession!! Party affiliation !! Term start
+!Term end
+|-
+|PK-100 Bajaur-I
+|  Anwar Zeb Khan
+|{{Age|1970|4|3}}
+|3 April 1970
+|[[Islam]]
+|''Unknown''
+|Landlord||{{Flagicon image|Flag of the Pakistan Tehreek-e-Insaf.svg}} [[Pakistan Tehreek-e-Insaf]]||27 August 2019
+|18 January 2023
+|-
+|PK-101 Bajaur-II
+| Ajmal Khan
+|{{Age|1970|1|15}}
+|15 January 1970
+|[[Islam]]
+|[[Bachelor of Science|B.S.]] [[Civil engineering|Civil Engineering]]
+|Business||{{Flagicon image|Flag of the Pakistan Tehreek-e-Insaf.svg}} [[Pakistan Tehreek-e-Insaf]]|| 27 August 2019
+|18 January 2023
+|-
+|PK-102 Bajaur-III
+| Siraj Uddin
+|{{Age|1961|6|6}}
+|6 June 1961
+|[[Islam]]
+|[[Bachelor of Arts|B.A.]] ''Unknown Major''
+|''Unknown''||{{Flagicon image|Jamaat-e-Islami Pakistan Flag.svg}} [[Jamaat-e-Islami Pakistan]]|| 27 August 2019
+|18 January 2023
+|}
+
+===National Assembly Members===
+A PTI candidate for the NA-8 constituency election, Rehan Zeb Khan, was shot and killed by an [[Islamic State – Khorasan Province|ISIS-K]] attacker while in his car in a market in Bajaur District, leading to the postponement of that constituency's election, as well as in NA-8.<ref name=":0" />
+{| class="wikitable"
+|+
+! colspan="5" |15th National Assembly (2018–2023)
+|-
+!Constituency
+!Elected Member
+!Party affiliation
+!Term start
+!Term end
+|-
+|[[NA-40 (Bajaur-I)|NA-40 Tribal Area-I]]
+|[[Gul Dad Khan]]
+|{{Flagicon image|Flag of the Pakistan Tehreek-e-Insaf.svg}} [[Pakistan Tehreek-e-Insaf]]
+|13 August 2018
+|9 August 2023
+|-
+|[[NA-8 Bajaur|NA-41 Tribal Area-II]]
+|[[Gul Zafar Khan]]
+|{{Flagicon image|Flag of the Pakistan Tehreek-e-Insaf.svg}} [[Pakistan Tehreek-e-Insaf]]
+|13 August 2018
+|9 August 2023
+|-
+! colspan="5" |14th National Assembly (2013–2018)
+|-
+|NA-43 Bajaur
+|[[Bismillah Khan (politician)|Bismillah Khan]]
+|Independent
+|1 June 2013
+|31 May 2018
+|-
+|NA-44 Bajaur
+|[[Shahab Uddin Khan|Shahabuddin Khan]]
+|{{Flagicon image|PMLN 2021 Flag.png}} [[Pakistan Muslim League (N)]]
+|1 June 2013
+|31 May 2018
+|-
+! colspan="5" |13th National Assembly (2008–2013)
+|-
+|NA-43 Bajaur
+|[[Shaukatullah Khan]]
+|Independent
+|17 March 2008
+|8 April 2013
+|-
+|NA-44 Bajaur
+|[[Akhunzada Chattan|Akhundzada Chitan]]
+|Independent
+|17 March 2008
+|16 March 2013
+|-
+! colspan="5" |12th National Assembly (2002–2007)
+|-
+|NA-43 Bajaur
+|Sheikh Alhadees Maulana Muhammad Sadiq
+|Independent
+|16 November 2002
+|15 November 2007
+|-
+|NA-44 Bajaur
+|Sahibzada Haroon ur-Rashid
+|Independent
+|16 November 2002
+|15 November 2007
+|-
+! colspan="5" |11th National Assembly (1997–1999)
+|-
+|NA-32 Tribal Area VI
+|Haji Lal Karim
+|Independent
+|15 February 1997
+|14 October 1999
+|-
+! colspan="5" |10th National Assembly (1993–1996)
+|-
+|NA-32 Tribal Area VI
+|Bismillah Khan
+|Independent
+|15 October 1993
+|5 November 1996
+|-
+! colspan="5" |9th National Assembly (1990–1993)
+|-
+|NA-32 Tribal Area VI
+|Haji Lal Karim
+|Independent
+|3 November 1990
+|18 July 1993
+|-
+! colspan="5" |8th National Assembly (1988–1990)
+|-
+|NA-32 Tribal Area VI
+|Bismallah Khan
+|Independent
+|30 November 1988
+|6 August 1990
+|-
+! colspan="5" |7th National Assembly (1985–1988)
+|-
+|NA-32 Tribal Area VI
+|Abdul Subhan Khan
+|Independent
+|20 March 1985
+|29 May 1988
+|-
+! colspan="5" |6th National Assembly (1977–1977)
+|-
+|NA-32 Tribal Area VI
+|Abdul Subhan Khan
+|Independent
+|28 March 1977
+|5 July 1977
+|-
+! colspan="5" |5th National Assembly (1972–1977)
+|-
+|NW-25 Tribal Area VII
+|Abdul Subhan Khan
+|Independent
+|14 April 1972
+|10 January 1977
+|-
+| colspan="5" |<small>Notes: NW denotes West Pakistan before Bangladeshi (East Pakistan) independence</small>
+|}
+
+==Education==
+In Bajaur, the total number of SSC-level schools registered with Malakand Board are 150 (61 government-run, 89 private-run). The number of HSSC-level colleges are 56 (18 government-run, 38 private-run).<ref>{{Cite web |title=BISE Malakand - Registered Institutions |url=https://bisemalakand.edu.pk/institution-corner/institution-corner |access-date=2022-05-08 |website=bisemalakand.edu.pk}}</ref>
+
+===Education rank===
+In district school education rank of Pakistan, the position of is going downward, according to the Alif Ailaan ranking, the rank of Bajaur in 2014,<ref>{{Cite news |last=Saeed Memon |first=Asif |last2=Saman Naz |first2=SDPI |last3=Alif Ailaan |year=2015 |title=ALIF AILAAN PAKISTAN DISTRICT EDUCATION RANKINGS 2015 |url=http://aserpakistan.org/document/learning_resources/2015/Alif_Ailaan_District_Ranking_Report/DIstrict_Ranking_Report_2015.pdf |archive-url=https://web.archive.org/web/20221128173340/http://aserpakistan.org/document/learning_resources/2015/Alif_Ailaan_District_Ranking_Report/DIstrict_Ranking_Report_2015.pdf |archive-date=28 November 2022 |access-date=25 January 2024 |work=PDF}}</ref> 2015<ref>{{Cite news |last=Alif Ailaan |year=2014 |title=Pakistan District Education Rankings |url=http://aserpakistan.org/document/learning_resources/2014/Alif%20Ailaan%20District%20Ranking%20Report/AlifAilaan%20District%20Education%20Ranking%202014%20-%20Draft%20Report.pdf |archive-url=https://web.archive.org/web/20220618031612/http://aserpakistan.org/document/learning_resources/2014/Alif%20Ailaan%20District%20Ranking%20Report/AlifAilaan%20District%20Education%20Ranking%202014%20-%20Draft%20Report.pdf |archive-date=18 June 2022 |work=PDF}}</ref> and 2016<ref>{{Cite news |last=Saman Naz |last2=Saeed Memon |first2=Asif |last3=Minhaj ul Haque |last4=Umar Nadeem |last5=Ghamae Jama |last6=Aleena Khan |year=2016 |title=PAKISTAN DISTRICT EDUCATION RANKINGS 2016 |url=https://d3n8a8pro7vhmx.cloudfront.net/alifailaan/pages/537/attachments/original/1474368820/Pakistan_District_Education_Rankings_2016_Full_Report.pdf?1474368820 |archive-url=https://web.archive.org/web/20221128173328/https://d3n8a8pro7vhmx.cloudfront.net/alifailaan/pages/537/attachments/original/1474368820/Pakistan_District_Education_Rankings_2016_Full_Report.pdf?1474368820 |archive-date=28 November 2022 |work=PDF}}</ref> is the following
+{| class="wikitable sortable mw-collapsible"
+!Rank/Position
+!District/Agency
+!Province/Territory
+!Education Score
+!Enrolment score
+!Learning score
+!Retention score
+!Gender Parity score
+|-
+|'''47(2014)'''
+|[[Bajaur]]
+|[[Khyber Pakhtunkhwa]]
+|'''74.10'''
+|75.00
+|94.77
+|80.57
+|46.08
+|-
+|'''99(2015)'''
+|[[Bajaur]]
+|[[Khyber Pakhtunkhwa]]
+|'''57.43'''
+|59.59
+|34.32
+|63.25
+|72.56
+|-
+|'''131(2016)'''
+|[[Bajaur]]
+|[[Khyber Pakhtunkhwa]]
+|'''42.42'''
+|52.80
+|36.57
+|20.00
+|60.32
+|}
+
+==Tourism==
+Bajaur is located near [[Swat District|swat]] and District [[Dir, Pakistan|Dir]], so the climates of these districts are comparatively same.
+
+===Koh-i-Mor===
+Koh-i-Mor is the highest peak in Bajaur. It is also called three peak mountain. Its top is covered with snow in winter and clouds are touching its peak. Its history is found 2000 year back, here at the foot of the Koh-i-Mor mountain, that [[Alexander the Great]] founded the ancient city of Nysa and the Nysaean colony, traditionally said to have been founded by [[Dionysus]]. The Koh-i-Mor has been identified as the Meros of Arrian's history — the three-peaked mountain from which the god issued.
+
+===Chenarran (platane Orientalis)===
+At the base of Koh-i-Mor a lot of chenar trees along with spring. Locals people are coming here and enjoy the nature, making their own cooking, some have load speakers, music, etc. majority people come along with their families.
+
+===Gabar Chenna===
+It is situated in Tehsil [[Salarzai Subdivision|Salarzai]], it has snowy water, 
+It was  historically spring, when once here was a undefeated king rested.
+
+===Charmang Hill===
+The Charmang hills in Bajaur are covered with pine trees and also the roads is made up to top of hill.{{citation needed|date=October 2022}} The road goes on top of hill from bottom to top.  In winter, the whole mountain is covered with snow for months.{{citation needed|date=October 2022}}
+
+===Raghagan DAM===
+Raghagan Dam is situated in Tehsil Salarzai. It a tourist spot nowadays. Boats are present here for tourists.
+
+==Economy==
+{{more citations needed|section|date=October 2022}}
+
+===Agriculture===
+Bajaur is a semi-independent in agriculture field, The soil is fertile but the no proper irrigation system.
+Harvest Crops;
+People grow wheat, maze and rices in some areas. All the crops is mainly dependent on rain.
+Vegetable and Fruits;
+The different types of vegetables are growing in Bajaur. Potato, tomato, onion, lady fingers, spinach, and orange parsimon, etc
+
+===Rare earth minerals===
+[[Marble]]s are found in various regions, mainly in Inzari and [[Nawagai, Bajaur|Nawagai]]. There are different types of [[marble]] supper white, Badle etc. In the local areas are marble factories, cut to into different sizes of the base of demand, and supply to all over the country and even abroad main found in the areas of Shaikh kali and Umary. The supply to the factories of marble mainly from the local mountains and they also bring the marble from ambar and Zairat. These different types and variety of marble then supply all over the country.
+
+[[Nephrite]] ([[jade]]) is the precious stone, found in Inzari and some area in Utmankhail tehsil. It exports mainly to [[China]], The [[Chinese people|Chinese]] thought so too, and for thousands of years, nephrite articles had a special value and signature and skilled artisans carved increasingly intricate designs.
+
+=== Olives and olive oil ===
+The [[Government of Khyber Pakhtunkhwa]] has started olive production projects in the Bajaur district. Previously, many wild olive trees are present in the area having no such importance. They use agricultural techniques to convert these wild trees into more farmer friendly and productive plants. With new projects of planting olive trees on more than 150000 acres of land, the Bajaur district will be the olive hub of Pakistan.<ref>{{cite web | url=https://thelogicalworld.com/from-terrorists-hub-to-the-olive-oil-producing-hub-a-story-of-bajaur-tribal-district-of-kpk-pakistan/ | archive-url=https://web.archive.org/web/20201101100223/https://thelogicalworld.com/from-terrorists-hub-to-the-olive-oil-producing-hub-a-story-of-bajaur-tribal-district-of-kpk-pakistan/ | url-status=usurped | archive-date=2020-11-01 | title=From Terrorists Hub to the Olive Oil Producing Hub, A Story of Bajaur | date=31 October 2020 }}</ref>
+
+== Gallery ==
+{{Gallery|File:Bajaur agency.jpg|Basin plain|File:Bajaur agency FATA.jpg|Basin overlook|File:Kaga raod side.jpg|Mountains and drainage|File:Bajaur Agency.jpg|Mountain valley|||File:Unknown wild flowers.jpg|Wildflowers on mountainside|File:Bajaur.jpg|Valley settlement|File:Wheat crops dancing.jpg|Wheat field|title=Select Photos of Bajaur District|align=center|captionstyle=}}
+
+== See also ==
+* [[Bajaur Campaign]]
+* [[1961 Pakistani Bombing of Batmalai]]
+* [[Damadola airstrike]] of January 13, 2006
+* [[Chenagai airstrike]] of October 30, 2006
+* [[Bajaur offensive]]
+* [[Kakazai]]
+* [[Salarzai]]
+
+== Notes ==
+{{Reflist|group=lower-alpha|refs=
+
+<ref name=Holdich-1911-Gazetteers>Thomas Holdich writing in 1911 in [[EB1911|Encyclopædia Britannica (11th ed.)]] stated that "The Gazetteers and Reports of the Indian government contain nearly all the modern information available about Bajour. The autobiography of Baber (by Leyden and Erskine) gives interesting details about the country in the 16th century. For the connexion between the Kafirs and the ancient Nysaeans of Swat, see R. G. S. Journal, vol. vii., 1896" {{harv|Holdich|1911}}.</ref>
+}}
+
+== References ==
+{{Reflist|2}}
+
+==References==
+* {{Citation |last=Babur |first=Zahir Uddin Muhammad  |title=Babur-Nama: Journal of Emperor Babur |publisher=Penguin}}
+* {{Citation|last=Chandra |first=Satish |title=Medieval India (Part two)|pages=22–23}}
+* [http://www.jamestown.org/programs/gta/single/?tx_ttnews%5Btt_news%5D=891&tx_ttnews%5BbackPid%5D=181&no_cache=1 Profiles of Pakistan's Seven Tribal Agencies]
+* {{Cite book| title = 1998 Census report of Bajaur Agency| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  137| date = 2001| ref = {{harvid|PCO|1998}} }}
+
+;Attribution
+* {{EB1911|first=Thomas Hungerford|last=Holdich|author-link=Thomas Holdich|wstitle=Bajour|volume=3|page=226}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+
+[[Category:Bajaur District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

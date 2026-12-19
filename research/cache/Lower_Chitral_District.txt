@@ -1,0 +1,217 @@
+{{Short description|District in Pakistan}}
+{{Use Pakistani English|date=November 2023}}
+{{Use dmy dates|date=November 2023}}
+{{Infobox settlement
+| name                    = Lower Chitral District
+| official_name           = 
+| native_name             = {{lang|khw|{{script/Arabic|موڑی ݯھیترارو ضلع}}}}<br />{{lang|ur|{{nq|ضلع چترالِ زیریں}}}}
+| native_name_lang        = ur
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = {{Photomontage
+|size = 250
+|photo1a = The City of Chitral and Tirich Mir.jpg
+|photo2a = Bumburait River - 2015.jpg
+}}
+| image_size              = 
+| alt                     = 
+| caption                 = Top: [[Chitral]] city with [[Tirich Mir]] in the background<br />Bottom: [[Bumburet]], one of the [[Kalasha Valleys]]
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Lower Chitral District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = Pakistan
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = [[Khyber Pakhtunkhwa]]
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Malakand Division|Malakand]]
+| established_title       = Established
+| established_date        = 2018
+| seat_type               = Headquarters
+| seat                    = [[Chitral|Chitral town]]
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Muhammad Ali Khan (BPS-20 PCS)
+| leader_title1           = District Police Officer
+| leader_name1            = Iftikhar Shah [[Police Service of Pakistan|(PSP)]]<ref>{{Cite web | title=Archived copy | url=https://chitralpolice.gov.pk/ | archive-url=https://web.archive.org/web/20230120171153/http://chitralpolice.gov.pk/ | archive-date=2023-01-20}}</ref>
+| leader_title2           = District Health Officer
+| leader_name2            = Doctor Muhammad Shamim
+| area_total_km2          = 6,458
+| population_footnotes    = <ref name="2023 census"/>
+| population_as_of        = [[2023 Census of Pakistan|2023]]
+| population_total        = 320407
+| population_rural        = 
+| population_urban        = 
+| population_density_km2  = auto
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{ bulleted list| '''Total:'''<br />66.10% | '''Male:'''<br />76.81% | '''Female:'''<br />54.77% }}
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| custom_label_sec1       = 
+| custom_data_sec1        = 
+| custom_label1_sec1      = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1       = 2
+| demographics1_title1    = Main language(s)
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_info1     = [[Urdu]], [[Pakistani English|English]], [[Pashto language|Pashto]]<br /> [[Khowar language|Khowar]] and [[Kalasha-mun|Kalash]]
+| website                 = {{URL|lowerchitral.kp.gov.pk}}
+}}
+
+'''Lower Chitral District''' ({{langx|khw|موڑی ݯھیترارو ضلع}}; {{langx|ur|{{nq|ضلع چترال زیریں}}}}) is a [[Districts of Pakistan|district]] in [[Malakand Division]] of [[Khyber Pakhtunkhwa]] province in Pakistan. [[Kho people]] are the dominant ethnic group in the district, and almost 90% of the population speaks [[Khowar]] as their mother tongue.
+
+== Demographics ==
+
+{{Historical populations
+|align=left
+|percentages=pagr
+|1961 |54,844
+|1972 |87,617
+|1981 |121,641
+|1998 |184,874
+|2017 |278,328
+|2023 |320,407
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>
+}}
+
+As of the [[2023 Pakistani census|2023 census]], Lower Chitral district has 46,028 households and a population of 320,407. The district has a sex ratio of 104.31 males to 100 females and a literacy rate of 66.10%: 76.81% for males and 54.77% for females. 87,378 (27.46% of the surveyed population) are under 10 years of age. 57,157 (17.84%) live in urban areas.<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+
+{{Pie chart
+|thumb = left
+|caption = Languages of Lower Chitral District (2023)
+|label1 = <small>(mainly [[Khowar]])</small> |value1 = 87.76 |color1 = pink
+|label2 = [[Pashto]] |value2 = 9.36 |color2 = olive
+|label3 = [[Kalasha language|Kalasha]] |value3 = 1.59 |color3 = orchid
+|label4 = Others |value4 = 1.29 |color4 = grey
+}}
+
+87.76% of the population speaks languages classified as 'Others', namely [[Khowar language|Khowar]] (or Chitrali), the dominant language of Chitral as a whole. [[Pashto]] is spoken in the southeast of the district by 9.36% of the population, while [[Kalasha language|Kalasha]] is spoken by 1.59% of the population.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>  There are some speakers of the [[Madaklashti dialect|Madaklasht dialect]], a [[Persian language|Persian dialect]] which is considered a mix of [[Dari]] and [[Tajik language|Tajik]].<ref>{{cite web | url=https://ismailimail.blog/2014/06/09/madaklasht-village-of-ismaili-muslims-sets-an-example-of-communal-tolerance-harmony/ | title=Madaklasht village of Ismaili Muslims sets an example of communal tolerance, harmony | date=9 June 2014 }}</ref>
+===Ethnic groups===
+The main ethnic groups in the district are:
+*[[Kho people]]<ref name="dawn">{{cite news|url=https://www.dawn.com/news/1446854|publisher=dawn.com|title=Upper Chitral gets status of separate district|date=21 November 2018|access-date=15 August 2020}}</ref><ref name=":0">{{Cite web |title=About |url=http://lowerchitral.kp.gov.pk/page/about |archive-url=https://web.archive.org/web/20250523233107/http://lowerchitral.kp.gov.pk/page/about |archive-date=23 May 2025 |access-date=2025-07-19 |website=www.lowerchitral.kp.gov.pk |url-status=live }}</ref>
+*[[Muslim Gujjars|Gujjar]]<ref>{{Cite book |last=Khan |first=Mohammad Afzal |url=https://books.google.com/books?id=-JscAAAAMAAJ |title=Chitral and Kafiristan: A Personal Study |date=1975 |publisher=Ferozsons |pages=86 |language=en |quote=The Gujars who are found in Golen and Shishikuh valley in lower Chitral.}}</ref><ref>{{Cite web |title=Introduction |url=http://lowerchitral.kp.gov.pk/page/about |archive-url=https://web.archive.org/web/20250523233107/http://lowerchitral.kp.gov.pk/page/about |archive-date=23 May 2025 |access-date=2025-07-19 |website=lowerchitral.kp.gov.pk |quote=[[Muslim Gujjars|Gujars:]] This is a nomad tribe that came from Dir, Swat, Hazara, Kohistan and Afghanistan during Katur rule and settled in the southern valleys of Chitral. |url-status=live }}</ref>
+*[[Kalash people|Kalash]]<ref name=":0" />
+
+=== Religion ===
+{| class="wikitable"
+! rowspan="2" |Religion
+! colspan="2" |1998<ref>{{Cite web |title=1998 District Census Report of Chitral |date=May 1999 |url=http://111.68.102.42:8080/xmlui/handle/123456789/14736 |accessdate=30 March 2023}}</ref>
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Lower Chitral District |url=https://www.pbs.gov.pk/census-2017-district-wise/results/020 |archive-url= |archive-date= |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+! {{abbr|Pop.|Population}}!! {{Abbr|%|percentage}}!! {{abbr|Pop.|Population}}!! {{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+|[[Islam]] [[File:Star and Crescent.svg|15px]]
+|182,169
+|98.54%
+|274,426
+|98.60%
+|313,101
+|98.39%
+|-
+|[[Kalash people#Religion|Kalash]]
+|2,602
+|1.41%
+|3,725
+|1.34%
+|4,617
+|1.45%
+|-
+|[[Christianity]] [[File:Christian cross.svg|15px]]
+|50
+|0.03%
+|165
+|0.06%
+|509
+|0.16%
+|-
+|[[Hinduism]] [[File:Om.svg|15px]]
+|2
+|0.00%
+|9
+|0.00%
+|4
+|0.00%
+|-
+|[[Ahmadiyya in Pakistan|Ahmadi]]
+|51
+|0.03%
+|3
+|0.00%
+|2
+|0.00%
+|-
+!Total
+!184,874
+!100.00%
+!278,328
+!100.00%
+!318,234
+!100.00%
+|}
+
+== Administrative Divisions ==
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Chitral Tehsil]]
+|6,127
+|211,374
+|34.5
+|70.20%
+|
+|-
+|[[Drosh Tehsil]]
+|331
+|109,033
+|329.4
+|57.38%
+|
+|}
+
+== National Assembly ==
+The district, along with Upper Chitral District, is represented by one elected MNA (Member of National Assembly) in the [[Pakistan National Assembly]]. Its constituency is [[NA-1 (Chitral)|NA-1]].
+{| class="wikitable sortable"
+!Member of National Assembly
+!Party affiliation
+!Year
+|-
+|[[Abdul Latif (Pakistani politician)|Abdul Latif]]
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|2024
+|}
+
+== Provincial Assembly ==
+The district is represented by one elected MPA (Member of Provincial Assembly) in [[Khyber Pakhtunkhwa Assembly]]. Its constituency is [[PK-2 (Lower Chitral)|PK-2]].
+{| class="wikitable sortable"
+!Member of Khyber Pakhtunkhwa Assembly
+!Party affiliation
+!Year
+|-
+|[[Fateh-ul-Mulk Ali Nasir]]
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|2024
+|}
+
+==References==
+{{Reflist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+
+[[Category:Districts of Khyber Pakhtunkhwa]]
+[[Category:Lower Chitral District]]
+{{coord missing|Pakistan}}

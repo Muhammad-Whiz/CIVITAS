@@ -1,0 +1,271 @@
+{{Redirect|Shangla|other uses|Shangla (disambiguation)}}
+{{pp-extended|small=yes}}
+{{pp-move|small=yes}}
+{{Infobox settlement
+| name                    = Shangla District
+| official_name           = 
+| native_name             = {{Lang|ur|{{nq|ضلع شانگلہ}}}}<br>{{lang|ps|{{Script/Arabic|شنګله ولسوالۍ}}}}
+| native_name_lang        = Pashto
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = {{Photomontage
+|size = 250
+|photo1a = Shangla (11).JPG
+|photo2a = PkBesham1.jpg
+}}
+| image_size              = 
+| alt                     = 
+| caption                 = Top: Shangla Top<br>Bottom: Road near [[Besham]]
+| image_map               = {{Wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Shangla District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{Flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Malakand Division|Malakand]]
+| founder                 = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Alpuri]]
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = N/A
+| leader_title1           = District Police Officer
+| leader_name1            = N/A
+| leader_title2           = District Health Officer
+| leader_name2            = N/A
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 1586
+| population_footnotes    = <ref name="2023 census"/>
+| population_as_of        = [[2023 Census of Pakistan|2023]]
+| population_total        = 891252
+| population_density_km2  = auto
+| population_urban        = 0
+| population_rural        = 891,252
+| demographics_type1      = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1    = Literacy rate
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| established_title       = Established
+| established_date        = 
+| custom_label_sec1       = District Council
+| custom_data_sec1        = 28 seats
+| custom_label_sec2       = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data_sec2        = 5
+| website                 = {{URL|shangla.kp.gov.pk}}
+| demographics1_info1     = {{ Bulleted list| '''Total:'''<br />33.74% | '''Male:'''<br />48.82% | '''Female:'''<br />17.82% }}
+}}
+
+'''Shangla District''' ({{Langx|ps|شنګله ولسوالۍ}}, {{Langx|ur|{{nq|ضلع شانگلہ}}}}) is a [[Districts of Pakistan|district]] in [[Malakand Division]] of [[Khyber Pakhtunkhwa]], Pakistan. The district's headquarters are located at [[Alpuri]].{{Sfn|PCO|1998|p=8}}  The district was established in<!--10 July--> 1995, having previously been a subdivision of [[Swat District]].{{Sfn|PCO|1998|p=1}} The total area of the district is 1,586 square kilometers.{{Sfn|PCO|1998|p=1}}
+Shangla comprises five subdivisions, [[Alpuri Tehsil|Alpuri]], [[Puran Tehsil|Puran]], [[Chakesar]], [[Martung]] and [[Besham]] tehsils.
+
+== Location ==
+The district is bounded in the north by [[Kohistan District, Pakistan|Kohistan District]], in the east by [[Battagram District]] and [[Torghar District]], in the west by [[Swat District]], and in the south by [[Buner District]].{{sfn|PCO|1998|p=1}}
+
+== Administrative divisions ==
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu) (Pashto)
+!Area
+(km<sup>2</sup>)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km<sup>2</sup>)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Alpuri Tehsil]]
+|({{langx|ur|{{nq|تحصیل الپوری}}}})({{langx|ps|{{script/Arabic|الپوري تحصیل}}}})
+|582
+|366,772
+|630.19
+|38.26%
+|
+|-
+|[[Bisham Tehsil]]
+|({{langx|ur|{{nq|تحصیل بشام}}}})({{langx|ps|{{script/Arabic|بشام تحصیل}}}})
+|184
+|121,279
+|659.13
+|34.77%
+|
+|-
+|[[Chakesar Tehsil]]
+|({{langx|ur|{{nq|تحصیل چکیسر}}}})({{langx|ps|{{script/Arabic|چکېسر تحصیل}}}})
+|335
+|128,238
+|382.8
+|26.08%
+|
+|-
+|[[Martung Tehsil]]
+|({{langx|ur|{{nq|تحصیل مارتونگ}}}})({{langx|ps|{{script/Arabic|مارتونګ تحصیل}}}})
+|188
+|103,205
+|548.96
+|24.01%
+|
+|-
+|[[Makhuzai Tehsil]]
+|
+|...
+|...
+|...
+|...
+|
+|-
+|[[Shahpur Tehsil, Khyber Pakhtunkhwa|Shahpur Tehsil]]
+|
+|...
+|...
+|...
+|...
+|
+|-
+|[[Puran Tehsil]]
+|({{langx|ur|{{nq|تحصیل پورَن}}}})({{langx|ps|{{script/Arabic|پورَن تحصیل}}}})
+|297
+|171,758
+|578.31
+|35.11%
+|
+|}
+
+== History ==
+Shangla was a sub-division of the Swat district in the Khyber Pakhtunkhwa province of Pakistan until it was granted the status of a separate district in 1995. This was primarily due to the efforts of Haji Badi uz Zaman, a political leader and community figure who was assassinated in 1994, and his son, Afsar ul Mulk. 
+
+There are relics of the ancient Greek period at Pirsar, [[Chakesar]] and Daut. It is believed that [[Alexander the Great]] camped at Pirsar for a few days.<ref>{{Cite journal |last=Zahir |first=Muhammad |date=2018-12-28 |title=Alexander the Great at Aornos (Mount Pir-Sar), District Shangla, Khyber Pakhtunkhwa Province, Pakistan: Report on Historical and Archaeological Field Investigations (2017 – 2018) |url=https://www.prdb.pk/front/alexander-the-great-at-aornos-mount-pir-sar-district-shan-8343 |language=en}}</ref><ref>{{Cite book |last1=Kunwar |first1=Ripu M. |url=https://books.google.com/books?id=hvGZEAAAQBAJ |title=Ethnobotany of the Himalayas |last2=Sher |first2=Hassan |last3=Bussmann |first3=Rainer W. |date=2021-07-29 |publisher=Springer Nature |isbn=978-3-030-57408-6 |pages=1645 |language=en}}</ref><ref>{{Cite book |url=https://books.google.com/books?id=Yu4VAQAAMAAJ |title=Pakistan Quarterly |date=1965 |publisher=Pakistan Publications |pages=62 |language=en}}</ref> There are also relics of the Hindu Shahi in Olandar-Ajmair.<ref>[http://www.tourism.gov.pk/shangla_nwfp.htm Shangla – Government of Pakistan tourism site]</ref>{{better source needed|date=March 2017}} <ref> [https://www.researchgate.net/publication/342534421_Alexander_the_Great_at_Aornos_Mount_Pir-Sar_District_Shangla_Khyber_Pakhtunkhwa_Province_Pakistan_Report_on_Historical_and_Archaeological_Field_Investigations_2017_-2018]</ref>
+
+A number of [[Gautama Buddha|Buddha]] sculptures are also found in Shangla district which indicate that Shangla was also a part of the previous Buddhist civilization.<ref>{{Cite web |date=2021-03-07 |title=Attempt to steal Shangla Buddhist sculpture fails |url=https://tribune.com.pk/story/2287995/attempt-to-steal-shangla-buddhist-sculpture-fails |access-date=2023-12-07 |website=The Express Tribune |language=en}}</ref><ref>{{Cite web |last=Bacha |first=Umar |date=2018-11-16 |title=Stone-carved Buddha defaced by Shangla people |url=https://www.dawn.com/news/1445861 |access-date=2023-12-07 |website=DAWN.COM |language=en}}</ref><ref>{{Cite book |url=https://books.google.com/books?id=kFUdAQAAMAAJ&dq=shangla+Buddha&pg=PP342 |title=Pakistan Affairs |date=1980 |publisher=Information Division, Embassy of Pakistan. |language=en}}</ref>
+
+The district was hit by the [[October 2015 Hindu Kush earthquake|2015 Hindu Kush earthquake]] in which more than 18 people were killed.<ref>{{cite web |url=http://www.samaa.tv/pakistan/2015/10/strong-tremors-jolt-parts-of-country/ |title = Earthquake death toll rises to 363 in Pakistan - SAMAA}}</ref>
+
+== Geography ==
+Shangla district consists of small valleys and is situated between the hillocks and is surrounded by high mountains full of forests comprising [[Abies pindrow|Pindrow Fir]], [[Picea smithiana|Morinda Spruce]], [[Pinus wallichiana|Blue Pine]] (Kail), [[Pinus roxburghii|Chir Pine]] and [[Cedrus deodara|Deodar Cedar]] trees. The average elevation of the district is 2000 to 3000 meters above sea level.{{sfn|PCO|1998|p=1}} The highest point (3,440 m) is near Kuz Ganrshal in the north of the district.{{sfn|PCO|1998|p=1}} Shangla District is connected to the [[Swat District]] by the [[Shangla Pass]].
+
+== Demographics ==
+
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |107,731
+|1961 |121,528
+|1972 |179,813
+|1981 |251,546
+|1998 |434,563
+|2017 |759,609
+|2023 |891,252
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>}}
+
+As of the [[2023 Pakistani census|2023 census]], Shangla district has 125,540 households and a population of 891,252. The district has a sex ratio of 106.65 males to 100 females and a literacy rate of 33.74%: 48.82% for males and 17.82% for females. 307,444 (34.51% of the surveyed population) are under 10 years of age. The entire population lives in rural areas.<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref> 2,410 (0.27%) people in the district are from religious minorities, mainly Christians.<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+{{Pie chart
+|thumb = left
+|caption = Languages of Shangla district (2023)<ref name="2023censuslanguage"/>
+|label1 = [[Pashto]] |value1 = 95.4 |color1 = olive
+|label2 = [[Dardic languages|Kohistani]] |value2 = 1.03 |color2 = salmon
+|label3 = Others |value3 = 3.57 |color3 = grey
+}}
+
+[[Pashto]] was the predominant language, spoken by 95.40% of the population. 1.03% of the population spoke [[Dardic languages|Kohistani languages]].<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+
+The main tribe of Shangla is [[Yusufzai]], that contribute more than half of the district population, the dense and well populated area of Shangla is Alpuri tehsil (Gwarband) that contributes to more than 253000+ of the district population.  Shangla is one of the unique districts of Pakistan that contains more than 80% of forest land. The youngest noble laurate [[Malala Yousafzai]]'s father, [[Ziauddin Yousafzai]], was born in Shangla, however, she herself was born in Mingora, Swat.<ref>{{cite web |url = https://malala.org/malalas-story/ |title = Malala Fund}}</ref>
+
+== Education ==
+In November 2022, the Chief Minister of [[Khyber Pakhtunkhwa]], [[Mahmood Khan]], inaugurated University of Shangla.<ref>{{Cite web |title=CM inaugurates university in Shangla |url=https://www.thenews.com.pk/print/1013098-cm-inaugurates-university-in-shangla |access-date=2022-12-22 |website=www.thenews.com.pk |language=en}}</ref> The university was earlier a campus of University of Swat.<ref>{{Cite web |title=Shangla Campus (Alpuri) – UNIVERSITY OF SWAT |url=https://uswat.edu.pk/shangla-campus-alpuri/ |access-date=2022-12-22 |language=en-US}}</ref> 
+
+== National and provincial assembly ==
+This district is represented by one elected MNA (Member of National Assembly) in [[Pakistan National Assembly]]. Its constituency is [[Constituency NA-31|NA-31]].<ref>{{cite web |url=http://ecp.gov.pk/GE.aspx |title=Election Commission of Pakistan |access-date=2015-11-06 |url-status=dead |archive-url=https://web.archive.org/web/20151110154333/http://ecp.gov.pk/GE.aspx |archive-date=2015-11-10 }}</ref>
+
+== Since 2002: NA-11 (Shangla) ==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || Engr [[Amir Muqam]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2008 Pakistani general election|2008]] || Engr [[Amir Muqam]]
+| [[Pakistan Muslim League|PML]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2013 Pakistani general election|2013]] || Dr [[Ibadullah Khan]]
+| [[Pakistan Muslim League (N)|PML (N)]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2018 Pakistani general election|2018]] || Dr [[Ibadullah Khan]]
+| [[Pakistan Muslim League (N)|PML (N)]]
+|}
+2024 Amir muqam  pakistan muslim league N
+
+== Provincial Assembly ==
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Sher Muhammad Khan||[[Pakistan People's Party]] ||PF-71 previously Swat||1977
+|-
+| Haji Badiu zaman khan ||[[Pakistan People's Party]] ||PF-73 Previously Swat||1988
+|-
+| Haji Badiu zaman khan ||[[Pakistan People's Party]] ||PF-73 Previously Swat||1993
+|-
+| Dr.Afsar ul mulk ||[[Pakistan People's Party]] ||PF-73 Previously Swat||1995
+|-
+| Engr.Hamid Iqbal ||[[Pakistan People's Party]] ||PK-87 Shangla-I||2002
+| |
+| Abdul Munim || [[Independent politician|Independent]] ||PK-88 Shangla-II||2013|-
+| [[Shaukat Ali Yousafzai]]||[[Pakistan Tehreek-e-Insaf]] ||PK-23 Shangla-I||2018
+|-
+| Faisal Zeb ||[[Awami National Party]]||PK-24 Shangla-II|| 2018
+|}
+-
+
+== Notables ==
+* [[Hafiz Alpuri]]
+* [[Amir Muqam]]
+* [[Malala Yousafzai]]
+* Hussan Jamala<ref>{{Cite web |last=Khan |first=Amina |date=2016-04-15 |title=Her stories: Empowering women through simple skills others overlook |url=https://tribune.com.pk/story/1085548/her-stories-empowering-women-through-simple-skills-others-overlook |access-date=2025-09-13 |website=The Express Tribune |language=en}}</ref><ref>{{Cite web |date=2016-03-25 |title=شانگلہ کی حسن جمالہ، ہمت کی علامت |url=https://www.bbc.com/urdu/pakistan/2016/03/160324_women_empowerment_shangla_zis |access-date=2025-09-13 |website=BBC News اردو |language=ur}}</ref>
+
+== See also ==
+
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa, Pakistan]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+** [[List of districts in Gilgit-Baltistan|Districts of Gilgit-Baltistan]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Balochistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+** [[Divisions of Punjab, Pakistan|Divisions of Punjab]]
+** [[Divisions of Sindh]]
+** [[Divisions of Azad Kashmir]]
+** [[Divisions of Gilgit-Baltistan]]
+
+== References ==
+{{Reflist}}
+
+== Bibliography  ==
+*{{Cite book| title = 1998 District Census report of Shangla| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  106| date = 2000| ref = {{harvid|PCO|1998}} }}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Shangla-Union-Councils}}
+{{Authority control}}
+
+{{Coord missing|Khyber Pakhtunkhwa}}
+
+[[Category:Shangla District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

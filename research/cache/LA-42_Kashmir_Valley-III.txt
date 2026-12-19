@@ -1,0 +1,58 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| name = LA-42 Kashmir Valley-III
+| type = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| map1 = 
+| map2 = 
+| map3 = 
+| image = LA-42 Kashmir Valley-III.svg
+| district = [[Punjab, Pakistan|Punjab]] (excluding [[Lahore Division]], [[Attock District]], and [[Rawalpindi District]])
+| region_label = 
+| electorate = 4,461
+| year = 
+| abolished = 
+| elects_howmany = 
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Syed Shaukat Ali Shah]]
+| previous = LA-38 Kashmir Valley-III
+| next = 
+}}
+'''LA-42 Kashmir Valley-III''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Syed Shaukat Ali Shah]] of [[Pakistan Muslim League – Nawaz|Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Punjab, Pakistan|Punjab]] (excluding [[Lahore Division]], [[Attock District]], and [[Rawalpindi District]]). Only refugees from the [[Kashmir Valley]] settled in Pakistan are eligible to vote in this constituency.<ref>{{Cite web|title=LA 38 Punjab Kashmir Valley AJK Election Result 2016|url=https://www.electionpakistani.com/azad-kashmir/LA-38.html|access-date=2019-09-02|website=www.electionpakistani.com}}</ref>
+
+== Election 2016 ==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref> {{cite web|title=ECP - Election Commission of Pakistan|url=https://www.ecp.gov.pk/|url-status=live|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|website=www.ecp.gov.pk|accessdate=19 August 2018}} </ref>
+{{Election box begin|title=[[Azad Kashmir Election 2016|General election 2016]]: LA-38 Kashmir Valley-III<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Syed Shaukat Ali Shah]]|votes=1,082|percentage=44.77|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Muhammad Shah|votes=657|percentage=27.18|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Asim Shareef|votes=443|percentage=18.33|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Hafeez Ahmad Butt|votes=235|percentage=9.72|change=}}
+{{Election box turnout|votes=2,417|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}Muhammad Asim Sharif of the [[Pakistan Tehreek-e-Insaf]] (PTI) won this seat by getting 1,254 votes.<ref>{{Cite web|last=MASK|title=LA 42 Kashmir Valley AJK Election Result 2021 Candidate Votes|url=https://www.electionpakistani.com/ajk2021/LA-42.html|access-date=2021-07-28|website=www.electionpakistani.com}}</ref>{{Election box begin|title=[[2021 Azad Kashmiri general election|General election 2021]]: LA-42 Kashmir Valley-III}}{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Muhammad Asim Sharif|votes=1,254|percentage=43.86|change={{increase}}16.68}}{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Syed Shaukat Ali Shah]]|votes=1,205|percentage=42.15|change={{decrease}}2.62}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Saeed Ahmed Khan|votes=159|percentage=5.56|change={{increase}}5.56}}{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Hafeez Ahmed Butt|votes=155|percentage=5.42|change={{decrease}}4.30}}{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Rana Sarfraz Ahmed|votes=40|percentage=1.40|change={{increase}}1.40}}{{Election box candidate|party=Others|candidate=Others (four candidates)|votes=46|percentage=1.61|change=}}{{Election box turnout|votes=2,859|percentage=64.09|change=}}{{Election box majority|votes=49|percentage=1.71|change=}}{{Election box registered electors|reg. electors=4,461}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 2 August 2026. [[Syed Shaukat Ali Shah]] won the election with 1,524 votes.<ref name=":40">{{Cite web |title=LA-42 Kashmir Valley-III Form 26 (2026) |url=https://archive.org/details/la-42-form-26-2026 |access-date=2026-08-03 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-42 Kashmir Valley-III}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Syed Shaukat Ali Shah]]|votes=1,524|percentage=63.32|change={{increase}}21.17}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Muhammad Asim Sharif|votes=477|percentage=19.82|change={{increase}}14.40}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Saeed Ahmed Khan|votes=203|percentage=8.43|change={{increase}}2.87}}{{Election box candidate with party link|party=Independent politician|candidate=Syed Hassan Mahmood|votes=147|percentage=6.11|change=}}{{Election box candidate|party=Others|candidate=Others (three candidates)|votes=56|percentage=2.33|change=}}
+{{Election box turnout|votes=2,451|percentage=58.82|change={{decrease}}5.27}}
+{{Election box total valid|votes=2,407|percentage=98.20|change=}}
+{{Election box rejected|votes=44|percentage=1.80|change=}}
+{{Election box majority|votes=1,047|percentage=43.50|change=}}
+{{Election box registered electors|reg. electors=4,167}}
+{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+{{reflist}}
+
+
+
+{{Constituencies of AJK Legislative Assembly}}{{Pakistan-gov-stub}}
+
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

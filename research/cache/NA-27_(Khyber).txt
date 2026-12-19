@@ -1,0 +1,216 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Infobox constituency
+|type=
+|name=NA-27 Khyber
+|year=
+|abolished=
+|image=NA-27 Khyber (2024).svg
+|party=[[Sunni Ittehad Council]]
+|member=[[Mohammed Iqbal Khan Afridi]]
+|map1=
+|map2=
+|map3=
+|region=[[Khyber District]]
+|elects_howmany=
+|electorate=637,449<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous=NA-44 (Tribal Area-V) and NA-45 (Tribal Area-VI)
+|next=
+}}
+
+'''NA-27 Khyber''' ({{Nastaliq|این اے-27، خیبر}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]] comprising all of [[Khyber District]].<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=2022-11-26 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Members of Parliament==
+
+===2002–2018: NA-46 Tribal Area-XI===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2002 Pakistani general election|2002]] || Maulana Khalilur Rehman Afridi
+| [[Independent (politician)|Independent]]
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2008 Pakistani general election|2008]] || [[Hameed Ullah Jan Afridi]]
+| [[Independent (politician)|Independent]]
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2013 Pakistani general election|2013]] || [[Nasir Khan Afridi]]
+| [[Independent (politician)|Independent]]
+|}
+
+===2018–2022: NA-44 Tribal Area-V===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2018 Pakistani general election|2018]] || [[Mohammed Iqbal Khan Afridi]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+=== 2023–present: NA-27 Khyber ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Sunni Ittehad Council}}" |
+|| [[2024 Pakistani general election|2024]] || [[Mohammed Iqbal Khan Afridi]]
+| [[Sunni Ittehad Council|SIC]]<ref>{{cite web
+|url=https://na.gov.pk/en/profile.php?uid=1642
+|title=Personal Profile: Mr. Muhammad Iqbal Khan
+|date=17 April 2024
+|website=[[National Assembly of Pakistan]]
+|access-date=17 April 2024
+}}</ref>
+|}
+
+== Election 2002 ==
+{{further|Pakistani general election, 2002}}
+General elections were held on 10 October 2002. Maulana Khalilur Rehman Afridi an [[independent candidate]] won by 5,611 votes.<ref>{{cite web |url=http://election2013.geo.tv/constituency/results/46/NA-46.html |title=Election Result NA-46 Fata FATA &#124; Pakistan Election 2013 - geo.tv |access-date=2014-03-25 |url-status=dead |archive-url=https://web.archive.org/web/20140325160709/http://election2013.geo.tv/constituency/results/46/NA-46.html |archive-date=2014-03-25 }}</ref>
+
+== Election 2008 ==
+{{further|Pakistani general election, 2008}}
+The result of general election 2008 in this constituency is given below.
+
+=== Result ===
+Hamidullah Jan Afridi succeeded in the election 2008 and became the member of National Assembly.<ref name=Result>{{cite web|title=Election result 2008 for NA-46|url=http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-46|publisher=[[Election Commission of Pakistan|ECP]]|access-date=October 17, 2012|archive-url=https://web.archive.org/web/20121115233234/http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-46|archive-date=2012-11-15|url-status=dead}}</ref>
+
+{{Election box begin no change |title=[[2008 Pakistani general election|General Election 2008]]: Tribal Area-XI}}
+{{Election box candidate no change|
+   |party      = Independent
+   |candidate  = Hamidullah Jan Afridi BQK
+   |votes      = 5,660
+   |percentage = 28
+ }}
+{{Election box candidate no change|
+   |party      = Independent
+   |candidate  = Mohammad Saeed Afridi BQK
+   |votes      = 5,035
+   |percentage = 25
+ }}
+{{Election box candidate no change|
+   |party      = Independent
+   |candidate  = Zaffarullah Khan MDK
+   |votes      = 3,558
+   |percentage = 17
+ }}
+{{Election box candidate no change|
+   |party      = Others
+   |candidate  = Others
+   |votes      = 7,995
+   |percentage = 31
+ }}
+ {{Election box end}}
+
+== Election 2013 ==
+{{further|Pakistani general election, 2013}}
+General elections were held on 11 May 2013. [[Nasir Khan Afridi]], an [[independent candidate]], won 4,135 votes and became the member of [[National Assembly (Pakistan)|National Assembly]].<ref>{{cite web|url=http://www.na.gov.pk/en/profile.php?uid=1014|title=National Assembly of Pakistan|website=www.na.gov.pk|access-date=28 August 2018|archive-url=https://web.archive.org/web/20160918112545/http://www.na.gov.pk/en/profile.php?uid=1014|archive-date=2016-09-18|url-status=live}}</ref>
+
+== Election 2018 ==
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-44 (Tribal Area-V)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-44&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=28 August 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Mohammed Iqbal Khan Afridi]]
+|votes      = 12,537
+|percentage = 18.93
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=[[Hameed Ullah Jan Afridi]]|votes=9,042|percentage=13.66|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Nawabzada Muhammad Shah|votes=6,367|percentage=9.62|change=}}
+{{Election box candidate with party link|party=Pakistan Awami Inqilabi League|candidate=Attaullah Khan|votes=4,939|percentage=7.46|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Mahroof Khan|votes=4,826|percentage=7.29|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=[[Shah Faisal Afridi]]|votes=4,703|percentage=7.10|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Shamsuddin|votes=4,484|percentage=6.77|change=}}
+{{Election box candidate with party link|party=Awami National Party|candidate=Imran Khan Afridi|votes=4,311|percentage=6.51|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Muhammad Shafique|votes=2,262|percentage=3.42|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Nasir Khan|votes=1,911|percentage=2.89|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Jahangir Khan|votes=1,808|percentage=2.73|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Dilshadullah|votes=1,693|percentage=2.56|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Sohail Ahmed|votes=1,586|percentage=2.40|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Malik Waris Khan|votes=1,251|percentage=1.89|change=}}
+{{Election box candidate with party link|party=Jamiat Ulama-e-Islam Pakistan (S)|candidate=Izzatullah|votes=1,081|percentage=1.63|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Muhammad Hussain Malik|votes=810|percentage=1.21|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (twenty-four candidates)
+|votes      = 2,604
+|percentage = 3.93
+|change     = 
+}}
+{{Election box turnout|votes=67,144|percentage=25.32|change=}}
+{{Election box total valid
+|votes = 66,215
+|percentage = 98.62
+|change = 
+}}
+{{Election box rejected
+|votes = 929
+|percentage = 1.38
+|change     =
+}}
+{{Election box majority|votes=3,495|percentage=5.27|change=}}
+{{Election box registered electors
+|reg. electors  = 265,217
+}}
+{{Election box end}}
+
+== Election 2024 ==
+{{further|Pakistani general election, 2024}}
+General elections were held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=2024-01-06 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Mohammed Iqbal Khan Afridi]] won the election with 85,647 votes.{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-27 Khyber}}
+{{Election box winning candidate with party link
+|party      = Independent (politician)
+|candidate  = [[Mohammed Iqbal Khan Afridi]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an independent|name=Candidate status}}
+|votes      = 85,647
+|percentage = 62.99
+|change     ={{increase}}44.06 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Shahjee Gul Afridi]]|votes=18,979|percentage=13.96|change=N/A}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=[[Hameed Ullah Jan Afridi]]|votes=15,164|percentage=11.15|change=N/A}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Shah Faisal Afridi|votes=7,907|percentage=5.82|change=N/A}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (ten candidates)
+|votes      = 8,268
+|percentage = 6.08
+|change     = 
+}}
+{{Election box turnout|votes=140,128|percentage=21.98|change={{decrease}}3.34}}
+{{Election box total valid
+|votes = 135,965
+|percentage = 97.03
+|change = 
+}}
+{{Election box rejected
+|votes = 4,163
+|percentage = 2.97
+|change     =
+}}
+{{Election box majority|votes=66,668|percentage=49.03|change=}}
+{{Election box registered electors
+|reg. electors  = 637,449
+}}
+{{Election box end}}
+
+==See also==
+*[[NA-26 Mohmand]]
+*[[NA-28 Peshawar-I]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|44]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|44]]
+
+
+{{KhyberPakhtunkhwa-constituency-stub}}

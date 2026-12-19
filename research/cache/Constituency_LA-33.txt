@@ -1,0 +1,112 @@
+{{Short description|Constituency in Azad Kashmir, Pakistan}}
+{{Infobox constituency
+| type = Jehlum valley hattian bala ajk
+| name = Constituency LA-33 (Hattian Bala-II) Jehlum Velly Hattian Bala
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = Ppp
+| member = <nowiki>Deewan Ali Khan Chughtai ([[Pakistan people's party])PPP)</nowiki>
+| image = File:LA-29 Azad Kashmir Assembly map.png
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| region = [[Azad Kashmir]]
+| district = [[Hattian Bala District]]
+| elects_howmany = 
+| electorate = 67,868
+| previous = 
+| next = 
+}}
+LA-33 (Muzaffarabad-VII/Hattian Bala) is a constituency of the Azad Jammu and Kashmir Legislative Assembly representing parts of Hattian Bala District and Muzaffarabad District in Azad Jammu and Kashmir, Pakistan. It is currently represented by Dewan Ali Khan Chughtai of the Pakistan Peoples Party (PPP), who was elected in the 2 August 2026 Azad Kashmir Legislative Assembly election. Dewan Ali Khan Chughtai previously won the seat as a Pakistan Tehreek-e-Insaf (PTI) candidate in the 2021 Azad Kashmir Legislative Assembly election and later joined the Pakistan Peoples Party (PPP) before contesting and winning the 2026 election.   [[Muzaffarabad District]] of [[Azad Kashmir]], [[Pakistan]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-29.html|title=LA 29 Leepa Hattian Bala AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|Azad Kashmir Election 2016}}
+elections were held in this constituency on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016]]: LA-29 (Hattian Bala-II)<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Mustafa Bashir Khan
+|votes      = 22,186
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link
+|party      = Pakistan Peoples Party
+|candidate  = Ch. Muhammad Rasheed
+|votes      = 18,776
+
+|percentage = 
+|change     = 
+}}
+{{Election box candidate
+|party      = Muslim Conference
+|candidate  = Dewan Ali Khan|Dewan Ali Khan Chugtai
+|votes      = 15,360
+|percentage = 
+|change     = 
+}}
+{{Election box candidate
+|party      = KTI
+|candidate  = Liaqat Qayyum Abbasi
+|votes      = 92
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link
+|party      = Independent politician
+|candidate  = Muneer Akhtar
+|votes      = 82
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link
+|party      = Independent politician
+|candidate  = Chaudhary Muhammad Shafi
+|votes      = 64
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link
+|party      = Independent politician
+|candidate  = Naveed Ahmad Abbasi
+|votes      = 40
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link
+|party      = Majlis Wahdat-e-Muslimeen
+|candidate  = Syed Iftikhar Hussain Shah
+|votes      = 20
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link
+|party      = Independent politician
+|candidate  = Atiq Ur Rehman Awan
+|votes      = 15
+|percentage = 
+|change     = 
+}}
+{{Election box turnout
+|votes      = 53,636
+|percentage =
+|change     = 
+}}
+{{Election box end}}
+
+== Election 2021 ==
+Further Information: [[2021 Azad Kashmiri general election|Azad Kashmir Election 2021]]
+
+Dewan Ali Khan|Deewan Ali Khan Chughtai of [[Pakistan Tehreek-e-Insaf]] own the seat by getting 26474 votes. He defeated the incumbent [[Prime Minister of Azad Kashmir|Prime Minister]] of [[Azad Kashmir]] [[Farooq Haider Khan|Raja Muhammad Farooq Haider Khan]] by a margin of 12,090 votes.<ref>{{Cite web|last=MASK|title=LA 33 Leepa Muzaffarabad AJK Election Result 2021 Candidate Votes Kashmir|url=https://www.electionpakistani.com/ajk2021/LA-33.html|access-date=2021-07-29|website=www.electionpakistani.com}}</ref>
+{{Election box begin|title=[[2021 Azad Kashmiri general election|Azad Kashmir Election 2021]]: LA-33 [[Hattian Bala]]-II}}{{Election box winning candidate with party link|candidate=Dewan Ali Khan Chughtai|votes=26474|percentage=53.6|change={{increase}}|party=Pakistan Tehreek-e-Insaf}}{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Farooq Haider Khan|Raja Muhammad Farooq Haider Khan]]|votes=14384|percentage=29.1|change={{decrease}}}}{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Muhammad Javed|votes=5739|percentage=11.6|change={{decrease}}}}{{Election box candidate with party link|party=Tehreek Labbaik Pakistan|candidate=Abdul Razaq|votes=811|percentage=1.6|change={{increase}}}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Syed Ali Imad-ul-Islam|votes=491|percentage=1|change={{decrease}}}}{{Election box candidate|colour=#f4a460|party=All Jammu and Kashmir Muslim Conference|votes=407|percentage=0.8|candidate=Ali Khan|change={{decrease}}}}{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Mukhtar Ahmed Kiani|votes=284|percentage=0.6|change={{decrease}}}}{{Election box candidate|party=others and independent|candidate=3 candidates|votes=363|percentage=0.7|change={{decrease}}}}{{Election box majority|votes=12090|percentage=24.5|change={{increase}}}}{{Election box rejected|percentage=0.9|votes=461|change={{steady}}}}{{Election box turnout|votes=49414|percentage=72.81|change={{increase}}}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}{{Election box end}}
+
+{{Constituencies of AJK Legislative Assembly}}
+<references />
+
+[[Category:Muzaffarabad District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-constituency-stub}}

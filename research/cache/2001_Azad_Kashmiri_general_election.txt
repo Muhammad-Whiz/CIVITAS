@@ -1,0 +1,53 @@
+{{Short description|none}}
+{{Infobox election
+| previous_election = 1996 Azad Kashmiri general election
+| previous_year = 1996
+| election_date = 5 July 2001
+| next_election = 2006 Azad Kashmiri general election
+| next_year = 2006
+| election_name = 2001 Azad Kashmir general election
+| type = Parliamentary
+| ongoing = No
+| party1 = All Jammu and Kashmir Muslim Conference
+| seats1 = 27
+| party2 = Pakistan Peoples Party
+| seats2 = 17
+| country = Azad Kashmir
+| title = [[Prime Minister of Azad Kashmir|Prime Minister]]
+| before_election = [[Sultan Mehmood Chaudhry]]
+| before_party = Pakistan Peoples Party
+| after_election = [[Sikandar Hayat Khan (Azad Kashmir politician)|Sikandar Hayat Khan]]
+| after_party = All Jammu and Kashmir Muslim Conference
+| leader2 = [[Sultan Mehmood Chaudhry]]
+| leader1 = [[Sikandar Hayat Khan (Azad Kashmir politician)|Sikandar Hayat Khan]]
+| leaders_seat1 = [[LA-9 Kotli-II|Kotli-II]]
+| leaders_seat2 = [[LA-3 Mirpur-III|Mirpur-III]]
+| seats_for_election = All 48 seats in the [[Azad Kashmir Legislative Assembly]]
+| majority_seats = 25
+| image1 = [[File:Flag of the All Jammu and Kashmir Muslim Conference.png|105x105px]]
+| image2 = [[File:Flag of Pakistan People's Party.svg|105x105px]]
+| last_election1 = 9
+| last_election2 = 37
+| seat_change1 = {{increase}}18
+| seat_change2 = {{decrease}}20
+}}
+{{moresources|date=August 2019}}
+{{Use dmy dates|date=August 2019}}
+General elections were held in [[Azad Kashmir]] on 5 July 2001 to elect the [[Azad Kashmir Legislative Assembly|members of seventh assembly of Azad Kashmir]].<ref>{{Cite web |url=http://ajkassembly.gok.pk/parliamentary_history.htm |title = Azad Jammu & Kashmir Legislative Assembly  |access-date=23 December 2017 |archive-date=30 December 2017 |archive-url=https://web.archive.org/web/20171230151831/http://www.ajkassembly.gok.pk/parliamentary_history.htm |url-status=dead }}</ref> The [[All Jammu and Kashmir Muslim Conference]] (AJKMC) won the election, defeating the incumbent [[Pakistan People's Party]] (PPP) government of [[Sultan Mehmood Chaudhry]], who was succeeded by [[Sikandar Hayat Khan]] as [[Prime Minister of Azad Kashmir|Prime Minister]].<ref name=":0">{{Cite journal |last=Hashmi |first=Anees Ur Rashid |last2=Gul |first2=Shabnum |last3=Khawaja |first3=Anbrin |date=2024-07-10 |title=Significant Contribution of the 7th Azad Jammu and Kashmir Legislative Assembly (2001-2006) |url=https://ojs.ahss.org.pk/journal/article/view/696 |journal=Annals of Human and Social Sciences |language=en |volume=5 |issue=2 |pages=592–603 |doi=10.35484/ahss.2024(5-II-S)56 |issn=2790-6809|doi-access=free }}</ref><ref>{{Cite book |last=Sharma |first=Surinder Kumar |title=Pakistan occupied Kashmir: politics, parties and personalities |last2=Hassan |first2=Yaqoob ul |last3=Behuria |first3=Ashok K. |date=2019 |publisher=Pentagon Press LLP |others=Institute for Defence Studies and Analyses |isbn=978-93-86618-67-2 |location=New Delhi}}</ref><ref name=":1">{{Cite web |date=2002-07-21 |title=AJK cabinet may induct woman minister |url=https://www.dawn.com/news/48910/ajk-cabinet-may-induct-woman-minister |access-date=2025-08-22 |website=DAWN.COM |language=en}}</ref>
+
+== Results ==
+On election day, the AJKMC won 21 general seats, the PPP won 15 seats, independent candidates won 3 seats, and the Pakistan Muslim League Azad Kashmir (PML-AK), led by [[Muhammad Hayat Khan (Azad Kashmiri politician)|Muhammad Hayat Khan]], won one seat. The three independents later joined the AJKMC, raising their number of seats to 24. Elections to reserved seats saw the AJKMC winning three reserved seats for women, and one seat each reserved for [[Ulama|ulema]], [[Technocracy|technocrats]], and [[Overseas constituency|overseas]], while the PPP won the other two seats reserved for women. This left the final seat tally at: 30 seats for the AJKMC, 17 seats for the PPP, and one seat for the PML-AK.<ref>{{Cite web |date=2001-07-07 |title=MC poised to form AJK govt |url=https://asianstudies.github.io/area-studies/SouthAsia/SAserials/Dawn/2001/jul0701.html#mcpo |access-date=2025-08-22 |website=DAWN WIRE SERVICE}}</ref><ref>{{Cite web |date=2001-07-16 |title=Power struggle in Muslim Conference subsides |url=https://asianstudies.github.io/area-studies/SouthAsia/SAserials/Dawn/2001/jul2101#powe |access-date=2025-08-29 |website=DAWN WIRE SERVICE}}</ref><ref name=":1" />
+
+== Aftermath ==
+The AJKMC easily formed a government, electing [[Sikandar Hayat Khan]] as the [[Prime Minister of Azad Kashmir|Prime Minister]] and [[Muhammad Anwar Khan (Azad Kashmiri politician)|Muhammad Anwar Khan]] as the [[President of Azad Kashmir|President]]. On 24 July 2001, [[Muhammad Sayab Khalid Khan]] and Sanaullah Qadri were elected as Speaker and Deputy Speaker, respectively.<ref name=":0" /><ref name="speaker">[http://www.ajkassembly.gok.pk/former_speaker.htm "Former Speakers Legislative Assembly of Azad Jammu and Kashmir"] {{Webarchive|url=https://web.archive.org/web/20160304050849/http://www.ajkassembly.gok.pk/former_speaker.htm|date=4 March 2016}}. Legislative Assembly of Azad Jammu & Kashmir website. Retrieved 21 July 2018</ref><ref>{{Cite web |date=2003-06-20 |title=AJK Dy Speaker accused of hurling threats |url=https://www.dawn.com/news/107357/ajk-dy-speaker-accused-of-hurling-threats |access-date=2025-08-29 |website=DAWN.COM |language=en}}</ref><ref>{{Cite web |title=Former Deputy Speakers Legislative Assembly of Azad Jammu and Kashmir |url=https://ajkassembly.gok.pk/former-deputy-speakers-legislative-assembly-of-azad-jammu-and-kashmir/ |access-date=2025-08-29 |website=AJK Legislative Assembly |language=en-US}}</ref>
+
+==References==
+{{reflist}}
+
+{{Azad Kashmiri elections}}
+[[Category:Elections in Azad Kashmir]]
+[[Category:2001 elections in Pakistan|Azad]]
+[[Category:July 2001 in Pakistan]]
+
+
+{{AzadKashmir-stub}}

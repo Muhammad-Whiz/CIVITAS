@@ -1,0 +1,308 @@
+{{Short description|Districts in Pakistan}}
+{{About||the city|Haripur, Pakistan|other usages|Haripur (disambiguation){{!}}Haripur}}
+
+{{Use Pakistani English|date=October 2023}}
+{{Use dmy dates|date=October 2023}}
+{{Infobox settlement
+| name                    = Haripur District
+| native_name             = {{nq|ضلع ہری پور}}
+| native_name_lang        = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = {{Photomontage
+|size = 280
+|photo1a = Khanpur Dam, KPK.jpg
+|photo2a = Badalpur Buddhist stupa and monastery (Taxila) KPK.jpg
+}}
+| image_size              = 
+| alt                     = 
+| caption                 = Top: [[Khanpur Dam]]<br>Bottom: Buddhist remains at Badalpur
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Haripur District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Hazara Division|Hazara]]
+| subdivision_type3       = 
+| subdivision_name3       = 
+| founder                 = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Haripur, Pakistan|Haripur]]
+| parts_type              = Administrative Tehsils
+| parts_style             = coll,para
+| parts                   = 03
+| p1                      = '''Ghazi Tehsil'''<br />'''Haripur Tehsil'''<br />'''Khanpur Tehsil'''
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Shauzab Abbas
+| leader_title1           = Constituensy
+| leader_name1            = [[NA-18 Haripur]]
+| leader_title2           = 
+| leader_name2            = 
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 1725
+<!-- Elevation -------------------------->
+| elevation_footnotes     = 
+| elevation_max_m         = 1711
+| elevation_min_m         = 416
+| elevation_m             = 691
+| elevation_ft            = 
+| population_footnotes    = <ref name="2023 census"/>
+| population_as_of        = 2023
+| population_total        = 1,173,056
+| population_density_km2  = auto
+| population_urban        = 147765
+| population_rural        = 1,027,018
+| population_demonym      = 
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{bulleted list|'''Total:'''<br />(74.88%) |'''Male:'''<br />(84.13%) |'''Female:'''<br />(65.61%)}}
+| time_zone1              = [[Pakistan Standard Time|PKT]]
+| utc_offset1             = +05:00
+| time_zone1_DST          = [[DST]] ''is not observed''
+| utc_offset1_DST         = 
+| postal_code_type        = ZIP Code
+| postal_code             = [[Postal codes in Pakistan|02262]]
+| area_code_type          = [[List of dialing codes in Pakistan|NWD]]  (area) code
+| area_code               = [[Telephone numbers in Pakistan|0995]]
+| iso_code                = [[ISO 3166-2:PK|PK-KP]]
+| established_title       = Established
+| established_date        = {{Start date and age|1991}}
+| established_title1      = Preceded
+| established_date1       = [[Abbottabad District]] (1976-1991)
+| custom_data2_sec1       = 1330X-XXXXXXX-X
+| custom_label2_sec1      = [[CNIC (Pakistan)|CNIC]] Code of Haripur District
+| custom_label_sec2       = 
+| custom_data_sec2        = 
+| website                 = {{URL|haripur.kp.gov.pk}}
+}}
+
+'''Haripur District''' ([[Hindko]], {{langx|ur|{{nq|ضلع ہری پور}}}}) is a [[Districts of Pakistan|district]] in the [[Hazara Division]] of [[Khyber Pakhtunkhwa]], [[Pakistan]]. Before obtaining the status of a district in 1991, Haripur was a tehsil of [[Abbottabad District]] Its headquarters are the city of [[Haripur, Pakistan|Haripur]]. According to [[2023 Pakistani census]] population of Haripur District is 1,173,056 (1.1 million).
+
+==History==
+During [[British Raj|British rule]] what now constitutes Haripur district was an administrative subdivision ([[tehsil]]) of [[Hazara District]].<ref>[https://dsal.uchicago.edu/cgi-bin/reference/gazetteer/query.py?object=84&bookid=DS405.1.I34_V13&display_type=page_display#gsc.tab=0 Hazara District]</ref>
+
+The tehsil was described by the [[Imperial Gazetteer of India]], compiled over a century ago during [[British Raj|British rule]] as follows:
+
+{{blockquote|Tahsil of Hazāra District, [[North-West Frontier Province|North-West Frontier]], lying between 33° 44′ and 34° 18′ N. and 72° 33′ and 73° 14′ E., with an area of 657 square miles. It is bounded on the north-west by the [[Indus]]. The tahsil consists of a sloping plain, from 1,500 to 3,000 feet high, through which the [[Siran Valley|Siran]] and [[Haro River|Harroh]] flow. Low hills are dotted here and there over the plain. The population in 1901 was 151,638, compared with 142,856 in 1891. It contains the town of HARIPUR (population, 5,578), the head-quarters; and 311 villages. The land revenue and [[cess]]es in 1903-4 amounted to Rs. 1,72,000".<ref>[https://dsal.uchicago.edu/reference/gazetteer/pager.html?objectid=DS405.1.I34_V13_061.gif Harīpur Tahsīl - Imperial Gazetteer of India, v. 13, p. 55.]{{source-attribution}}</ref>}}
+
+On 30 June 1976, the Pakistani government bifurcated Hazara District, Mansehra Tehsil became a district in its own right and the two remaining tehsils Abbottabad and Haripur formed the district of Abbottabad.<ref>[https://web.archive.org/web/20200823211928/http://www.irispunjab.gov.pk/StatisticalReport/Population%20Census/1998/1951-98%20Population%20of%20Administrative%20Units%20(As%20on%201st%20March,%201998).pdf CHANGES IN THE ADMINISTRATIVE UNITS BETWEEN 1981-1998 CENSUSES- N.W.F.P.]</ref>
+
+In 1991 the tehsil of Haripur was split off from Abbottabad to form Haripur District.<ref>[https://pjsr.com.pk/wp-content/uploads/2022/04/2.-Vol-4.-Issue-2-Apr-Jun-2022-Abbasi-Kalhoro-Ayaz-The-Role-of-Hazaras-in-the-Creation-of-Pakistan.pdf THE ROLE OF HAZARAS IN THE CREATION OF PAKISTAN: THE POSTINDEPENDENCE SEARCH FOR IDENTITY]</ref>
+
+==Geography==
+[[File:Haripur NWFP Small.svg|thumb|Boundaries of Haripur|left]]
+The district of Haripur borders [[Abbottabad District]] to the east, [[Mansehra District]] to the northeast, the Punjab to the southeast, [[Buner District|Buner]] to the northwest, and [[Swabi]] to the west. The federal capital of [[Islamabad Capital Territory|Islamabad]] is adjacent to the district in the south.
+
+Haripur is traversed by several significant rivers, including the Indus, Sirin, Dauor, and Haro.<ref name="KPgov">[https://kpese.gov.pk/vtwkaf/uploads/2021/01/ESMF-KPHCIP-May-8-2020.pdf  Khyber Pakhtunkhwa (KP) Human Capital Investment Project  - Page 63]</ref> 
+
+* The [[Indus River]] flows into Haripur from Darband in the northwest, flowing along the district's western boundary before exiting at Ghazi. It serves as the primary source for Tarbela Lake, a major reservoir in the region.<ref name=KPgov/>
+* The [[Sirin River]], a tributary of the Indus, enters the district at Bir and merges into Tarbela Lake nearby. Though smaller than the Indus, it plays a vital role in the local hydrology.<ref name=KPgov/>
+* The [[Dauor River]] carries less water and follows a shorter, swifter course than the Sirin. Originating from the northern end of the Daunga Gali range, it flows through Haripur's plains and joins the Sirin near the northeastern edge of the Gandger range, approximately 8 kilometres upstream from Tarbela. Despite its modest size, the Dauor irrigates a substantial portion of the district.<ref name=KPgov/>
+* The [[Haro River]] rises from the southern slopes of the Dunga Gali range and splits into two main branches: the eastern Dhund and the western Karral Haro. These converge at the head of the Khanpur tract, and the unified river flows onward to the Khanpur Panjkatha. The Haro typically provides a reliable water supply for the surrounding areas.<ref name=KPgov/>
+
+The [[Hazara Waterfalls]] were discovered in 2021.<ref>{{Cite web |date=2025-05-31 |title=One man's drone footage turn Jab Valley into Pakistan's newest tourism treasure |url=https://www.app.com.pk/domestic/one-mans-drone-footage-turn-jab-valley-into-pakistans-newest-tourism-treasure/ |access-date=2025-09-20 |language=en-US}}</ref>
+
+==Demographics==
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |252,168
+|1961 |273,507
+|1972 |417,561
+|1981 |479,031
+|1998 |692,228
+|2017 |1,001,515
+|2023 |1,174,783
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>}}
+
+As of the [[2023 Pakistani census|2023 census]], Haripur district has 192,451 households and a population of 1,174,783. The district has a sex ratio of 101.43 males to 100 females and a literacy rate of 74.88%: 84.13% for males and 65.61% for females. 282,230 (24.06% of the surveyed population) are under 10 years of age. 147,765 (12.58%) live in urban areas.<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+===Languages===
+{{Pie chart
+| thumb = right
+| caption = Languages of Haripur district (2023)<ref name="2023censuslanguage"/>
+| label1 = [[Hindko]]
+| value1 = 80.32
+| color1 = lightblue
+| label2 = [[Pashto]]
+| value2 = 14.7
+| color2 = red
+| label3 = [[Urdu]]
+| value3 = 2
+| color3 = darkgreen
+| label4 = [[Punjabi language|Punjabi]]
+| value4 = 1.01
+| color4 = gold
+| label5 = Others
+| value5 = 1.97
+| color5 = grey
+}}
+
+At the time of the 2023 census, 942,172 of the population spoke [[Hindko]], 172,471 spoke [[Pashto]], 23,423 [[Urdu]], and 11,854 [[Punjabi language|Punjabi]] and 23,136 others as their first language.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+===Ethnic groups===
+[[Muslim Gurjars|Gujjar]] is a major ethnic of the Haripur district.<ref>{{Cite book |last=Nazia |first=Dr. |title=GENETIC ANALYSES OF THE MAJOR TRIBES OF ABBOTTABAD AND MANSEHRA DISTRICTS THROUGH DENTAL MORPHOLOGY AND DNA ANALYSES |publisher=Department of Genetics [[Hazara University]], Mansehra |year=2014 |pages=15 |language= |quote=Gujar populations are spread all over the country in urban and rural areas of all the five provinces. They are found everywhere in Hazara division especially in the Mansehra, Haripur and Abbottabad districts. They once owned a tract of 84 villages in the center of Hazara including the Channai Hazara. The chief of Gujar Tribe of Hazara was the ever-mentioned Mokaddam Mir Ahmad Gujar, the jagirdar of Kot Najibulla (Watson, 1907). Gujars are in simple majority in Mansehra and Haripur Districts, especially in Kaghan Valley.}}</ref><ref>{{Cite book |last1=Dikshit |first1=K. R. |url=https://books.google.com/books?id=RQo-EQAAQBAJ |title=Land, People and Economy of Pakistan: A Geographic Perspective |last2=Dikshit |first2=Jutta K. |date=2025-02-18 |publisher=Taylor & Francis |isbn=978-1-040-30677-2 |pages=152 |language=en |quote=The erstwhile Hazara division, incorporating Abbottabad, Haripur, extending further into Swat have a substantial population of Gujjars a pastoral tribe.}}</ref> Other main ethnic groups of the Haripur include: [[Hindkowans|Hindkowan]] and [[Indus Kohistani people|Kohistani]].
+
+=== Religion ===
+{| class="wikitable sortable"
+|+ Religion in contemporary Haripur District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web|url=https://www.jstor.org/stable/saoa.crl.28215543 |jstor=saoa.crl.28215543 |access-date=23 September 2021 |title=Census of India, 1941. Vol. 10, North-West Frontier Province |year=1941 |pages=22}}</ref>{{rp|22}}
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Haripur District |url=https://www.pbs.gov.pk/census-2017-district-wise/results/007 |archive-url= |archive-date= |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+|178,545
+|95.04%
+| 1,000,322
+|99.88%
+|1,169,155
+|99.67%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+|7,278
+|3.87%
+| 13
+|~0%
+|50
+|0.01%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|2,011
+|1.07%
+|{{N/a}}
+|{{N/a}}
+|22
+|~0%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+|14
+|0.01%
+| 829
+|0.08%
+|3,570
+|0.30%
+|-
+|Other
+|6
+|0.01%
+|351
+|0.04%
+|259
+|0.02%
+|-
+! Total Population
+!187,854
+!100%
+! 1,001,515
+!100%
+!1,173,056{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Haripur tehsil of erstwhile Hazara district, which roughly corresponds to contemporary Haripur district. District and tehsil borders have changed since 1941.}}
+|}
+
+{{anchor|Language|Literacy rate}}
+
+==Administration==
+The district of Haripur was a [[tehsil]] (sub-division) of the Abbottabad District until 1992. After that, it received the status of an independent district.<ref name="1998census">{{Cite book| title = 1998 District Census report of Haripur| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan|series = Census publication | volume =  91| date = 2000}}</ref> Currently, Haripur District is divided into three [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]:
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+(Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Ghazi Tehsil]]
+|({{langx|ur|{{nq|تحصیل غازی}}}})<ref>{{Cite web |title=District Haripur |url=https://www.lgkp.gov.pk/districts/district-haripur/ |access-date=2023-04-30 |website=Local Government, Elections and Rural Development Department |language=en-US}}</ref><ref name="NRB">{{cite web |title=Tehsils & Unions in the District of Haripur |url=http://www.nrb.gov.pk:80/lg_election/union.asp?district=75&dn=Haripur |url-status=dead |archive-url=https://web.archive.org/web/20120209041051/http://www.nrb.gov.pk:80/lg_election/union.asp?district=75&dn=Haripur |archive-date=9 February 2012 |access-date=29 October 2023 |website=National Reconstruction Bureau (NRB), Government of Pakistan website}}</ref>
+|595
+|151,839
+|255.19
+|69.69%
+|
+|-
+|[[Haripur Tehsil]]
+|({{langx|ur|{{nq|تحصیل ہری پور}}}})<ref name="NRB" />
+|834
+|836,058
+|1,002.47
+|76.07%
+|
+|-
+|[[Khanpur Tehsil, Haripur|Khanpur Tehsil]]
+|({{langx|ur|{{nq|تحصیل خانپور}}}})
+|296
+|186,886
+|631.37
+|73.76%
+|
+|}
+There were 30 Union Councils in 1962 and in 1979, 25 UC were reconstituted.
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| [[Akbar Ayub Khan]] ||rowspan="3"| [[Pakistan Tehreek-e-Insaf]] || [[PK-46 Haripur-I]] ||rowspan="3"| 2024
+|-
+| [[Arshad Ayub Khan]] || [[PK-47 Haripur-II]]
+|-
+| [[Faisal Zaman]] || [[PK-48 Haripur-III]]
+|}
+
+==Education==
+Haripur District has two government-funded postgraduate colleges, providing higher-level education, as well as four-degree colleges for women. The [[University of Haripur|Haripur University]] was established in 2012, which was initially a Haripur campus (established in March 2008) of the [[Hazara University]]. The campus was upgraded to a full-fledged University of Haripur (UoH) in 2012 by the [[Government of Khyber Pakhtunkhwa]].<ref>{{cite news |date=23 March 2012 |title= Approval of upgrading sub-campus of the Hazara University in Haripur to university level |url=https://www.dawn.com/news/705005 |access-date=30 October 2023 |newspaper=Dawn newspaper}}</ref><ref>{{cite web |title=University of Haripur |url=https://www.uoh.edu.pk/page.php?page=about-us |website=www.uoh.edu.pk |language=en}}</ref>
+
+In addition, the project of the Pak-Austria Fachhochschule Institute of Applied Sciences and Technology has also been functioning and is providing higher education since 2017 in village Mang at the main Khanpur Road in Haripur.{{cn|date=July 2025}}
+
+==See also==
+{{Portal|Pakistan}}
+* [[Amb (princely state)|State of Amb]]
+* [[Khyber Pakhtunkhwa]]
+* [[Pharhari]]
+* [[Suba Khan Tanoli|Khan Zabardast Khan]]
+* [[Tareen|Tareen tribe]]
+
+==References==
+{{Reflist}}
+
+{{Notelist}}
+
+==Further reading==
+* Waldemar Heckel, Lawrence A. Tritle, ed (2009). Alexander the Great: A New History. Wiley-Blackwell. pp.&nbsp;47–48. {{ISBN|978-1-4051-3082-0}}.  [https://books.google.com/books?id=jbaPwpvt8ZQC&q=callisthenes%20of%20olynthus%20conspiracy&pg=PA46]
+* Tripathi (1999). History of Ancient India. Motilal Banarsidass Publ.. pp.&nbsp;118–121. {{ISBN|978-81-208-0018-2}}. [https://books.google.com/books?id=WbrcVcT-GbUC]
+* Narain, pp.&nbsp;155–165
+* Curtius in McCrindle, Op cit, p 192, J. W. McCrindle; History of Punjab, Vol I, 1997, p 229, Punajbi University, Patiala, (Editors): Fauja Singh, L. M. Joshi; Kambojas Through the Ages, 2005, p 134, Kirpal Singh.
+{{Commons category|Haripur District}}
+{{Districts of Khyber Pakhtunkhwa}}
+{{Haripur-Union-Councils}}
+{{Authority control}}
+
+{{Coord|33|44|N|72|35|E|type:city|display=title}}
+
+[[Category:Districts of Khyber Pakhtunkhwa]]
+[[Category:Haripur District| ]]

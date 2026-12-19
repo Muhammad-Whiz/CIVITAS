@@ -1,0 +1,98 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-21 Poonch & Sudhnoti-IV
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Jammu Kashmir Peoples Party]]
+| member = Hassan Ibrahim Khan
+| image = LA-21 Poonch & Sudhnoti-IV.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Poonch District, Pakistan|Poonch District]]
+| elects_howmany = 
+| electorate = 88,220
+| previous = LA-19 Poonch & Sudhnoti-III
+| next = 
+}}
+'''LA-21 Poonch & Sudhnoti-IV''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by Hassan Ibrahim Khan of the [[Jammu Kashmir Peoples Party]] (JKPP). It covers half of the area of [[Rawalakot|Rawalakot Tehsil]] in [[Poonch District, Pakistan|Poonch District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-19.html|title=LA 19 Rawalakot Poonch AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-19 Poonch & Sudhnoti-III<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link|party=Jammu Kashmir Peoples Party|candidate=[[Khalid Ibrahim Khan|Sardar Khalid Ibrahim Khan]]|votes=24,950|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Farzana Ahmad Yaqoob|votes=15,965|percentage=|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Sardar Ejaz Afzal Khan Adovoate|votes=4,789|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Sardar Nayyar Ayub Khan|votes=3,886|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Liaqat Hayyat Khan|votes=2,387|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Nawaz|votes=575|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Hanif Khan Awan Advocate|votes=269|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Dr. Muhammad Irfan Kiyani|votes=222|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Rah-e-Haq Party|candidate=Naveed Asghar|votes=210|percentage=|change=}}
+{{Election box candidate
+|party      = Jammu and Kashmir National Party
+|candidate  = Sardar Rabyaz Advocate
+|votes      = 146
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Engineer Sardar Muhamamd Ashraf Khan|votes=56|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Doctor Haleem|votes=40|percentage=|change=}}
+{{Election box candidate 
+|party      = Muttahida Kashmir Peoples National Party
+|candidate  = Sardar Aftab Khan
+|votes      = 24
+|percentage = 
+|change     = 
+}}
+{{Election box turnout|votes=53,559|percentage=|change=}}
+{{Election box end}}
+
+== By-election 2018 ==
+A by-election was held on 30 December 2018 due to the death of [[Khalid Ibrahim Khan|Sardar Khalid Ibrahim Khan]], the previous MLA from this seat.<ref>{{Cite web |last=Naqash |first=Tariq |date=2018-12-31 |title=JKPP man beats ex-PM in AJK by-election |url=https://www.dawn.com/news/1454570 |access-date=2023-04-28 |website=DAWN.COM |language=en}}</ref>{{Election box begin |title=By-election 2018: LA-19 Poonch & Sudhnoti-III}}
+{{Election box winning candidate with party link|party=Jammu Kashmir Peoples Party|candidate=Sardar Hassan Ibrahim Khan|votes=17,590|percentage=36.80|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=[[Muhammad Yaqoob Khan (politician)|Sardar Muhammad Yaqoob Khan]]|votes=16,776|percentage=35.09|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Tahir Anwar Khan|votes=10,255|percentage=21.45|change=}}
+{{Election box candidate
+|party      = Jammu and Kashmir National Awami Party
+|candidate  = Sardar Liaqat Hayyat Khan
+|votes      = 2,083
+|percentage =4.36 
+|change     = 
+}}{{Election box candidate with party link|party=Independent politician|candidate=Ajmal Afsar|votes=761|percentage=1.59|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Naveed Asghar|votes=338|percentage=0.71|change=}}
+{{Election box turnout|votes=47,803|percentage=51.72|change=}}{{Election box majority|votes=814|percentage=1.70|change=}}{{Election box registered electors|reg. electors=92,427}}
+{{Election box hold with party link no swing|winner=Jammu Kashmir Peoples Party}}{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-21 Poonch & Sudhnoti-IV}}
+{{Election box winning candidate with party link|party=Jammu Kashmir Peoples Party|candidate=Hassan Ibrahim Khan|votes=8,190|percentage=23.46|change={{decrease}}13.34}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Tahir Anwar Khan|votes=6,198|percentage=17.75|change={{decrease}}3.70}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Nayyar Ayub Khan|votes=5,502|percentage=15.76|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=[[Muhammad Yaqoob Khan (politician)|Sardar Muhammad Yaqoob Khan]]|votes=4,410|percentage=12.63|change={{decrease}}22.46}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Abid Khan|votes=2,744|percentage=7.86|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ejaz Yousaf|votes=2,353|percentage=6.74|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Azhar Hussain Khan|votes=1,526|percentage=4.37|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Sardar Qayyum Afsar Khan|votes=1,411|percentage=4.04|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (eight candidates)
+|votes      = 2,581
+|percentage =7.39 
+|change     = 
+}}
+{{Election box turnout|votes=34,915|percentage=39.58|change={{decrease}}12.14}}{{Election box majority|votes=1,992|percentage=5.71|change={{increase}}4.01}}{{Election box registered electors|reg. electors=88,220}}{{Election box hold with party link no swing|winner=Jammu Kashmir Peoples Party}}
+{{Election box end}}
+
+==References==
+<references />
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+[[Category:Poonch District, Pakistan]]
+{{Pakistan-gov-stub}}
+
+{{Constituencies of AJK Legislative Assembly}}

@@ -1,0 +1,115 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-3 Mirpur-III
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Tehreek-e-Insaf]]
+| member = Yasir Sultan Chaudhry
+| image = LA-3 Mirpur-III.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Mirpur District]]
+| elects_howmany = 
+| electorate = 59,494
+| previous = 
+| next = 
+}}
+'''LA-3 Mirpur-III''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by Yasir Sultan Chaudhry of the [[Pakistan Tehreek-e-Insaf]]. It covers the area of [[Mirpur, Pakistan|Mirpur city]] in [[Mirpur District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-3.html|title=LA 3 Mirpur AJK Election Result 2016 Information|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-3 Mirpur-III<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Muhammad Saeed
+|votes      = 19,514
+|percentage =52.66 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Sultan Mehmood Chaudhry]]|votes=16,397|percentage=44.25|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Jahanzaib Akhtar|votes=823|percentage=2.22|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Afzal Mirza|votes=125|percentage=0.34|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Chaudhry Muhammad Ashraf|votes=100|percentage=0.27|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Muhammad Ikhlaq Jazbi|votes=55|percentage=0.15|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Yasir Sultan Chaudhry|votes=43|percentage=0.12|change=}}
+{{Election box turnout|votes=37,057|percentage=|change=}}
+{{Election box end}}
+
+== By-election 2019 ==
+A by-election was held on 24 November 2019 due to the disqualification of Muhammad Saeed, the former MLA from this seat, by the [[Supreme Court of Azad Jammu and Kashmir]]. [[Sultan Mehmood Chaudhry]] of Pakistan Tehreek-e-Insaf (PTI) won the election with 17,673 votes.<ref>{{Cite web |last=Naqash |first=Tariq |date=2019-11-24 |title=PTI's Barrister Sultan Mahmood defeats PML-N candidate in Mirpur by-election |url=https://www.dawn.com/news/1518620 |access-date=2026-07-29 |website=Dawn |language=en}}</ref>
+{{Election box begin |title=By-election 2019: LA-3 Mirpur-III}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Sultan Mehmood Chaudhry]]
+|votes      = 17,673
+|percentage =50.82 
+|change     ={{increase}}6.57 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Chaudhry Sohaib Saeed|votes=14,813|percentage=42.60|change={{decrease}}10.06}}{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Muhammad Shafiq-ur-Rehman|votes=1,393|percentage=4.01|change={{increase}}4.01}}{{Election box candidate|party=Others|candidate=Others (eleven candidates)|votes=896|percentage=3.75|change=}}
+{{Election box turnout|votes=34,775|percentage=58.45|change=}}{{Election box majority|votes=2,860|percentage=8.22|change=}}{{Election box registered electors|reg. electors=59,494}}
+{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.
+
+{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-3 Mirpur-III}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Sultan Mehmood Chaudhry]]
+|votes      = 18,703
+|percentage =43.51 
+|change     ={{decrease}}7.31 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Saeed|votes=15,556|percentage=36.19|change={{decrease}}6.41}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Umair Asghar|votes=5,731|percentage=13.33|change={{increase}}9.32}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Chaudhry Muhammad Ashraf|votes=1,384|percentage=3.22|change=}}
+{{Election box candidate|party=Others|candidate=Others (nineteen candidates)|votes=1,611|percentage=3.75|change=}}
+{{Election box turnout|votes=42,985|percentage=50.03|change=}}{{Election box majority|votes=3,147|percentage=7.32|change=}}{{Election box registered electors|reg. electors=85,917}}
+{{Election box hold with party link no swing|winner=Pakistan Tehreek-e-Insaf}}{{Election box end}}
+
+== By-election 2021 ==
+A by-election was held on 10 October 2021 due to the resignation of [[Sultan Mehmood Chaudhry]], the previous MLA from this seat, as he was elected to the office of [[President of Azad Kashmir]]. [[Chaudhry Yasir Sultan]], his son, won the election with 20,142 votes.<ref>{{Cite web |last=Naqash |first=Tariq |date=2021-10-11 |title=PTI, PPP win one seat each in AJK by-polls |url=https://www.dawn.com/news/1651289 |access-date=2026-07-29 |website=Dawn |language=en}}</ref>
+{{Election box begin |title=By-election 2021: LA-3 Mirpur-III}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Chaudhry Yasir Sultan]]
+|votes      = 20,142
+|percentage =54.09 
+|change     ={{increase}}10.58 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Saeed|votes=11,608|percentage=31.17|change={{decrease}}5.02}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Umair Asghar|votes=3,843|percentage=10.32|change={{decrease}}3.01}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Chaudhry Muhammad Ashraf|votes=1,450|percentage=3.89|change={{increase}}0.67}}
+{{Election box candidate|party=Others|candidate=Others (eight candidates)|votes=195|percentage=0.52|change=}}
+{{Election box total valid|votes=37,238|percentage=99.36|change=}}{{Election box rejected|votes=238|percentage=0.64|change=}}{{Election box turnout|votes=37,476|percentage=43.61|change={{decrease}}6.42}}{{Election box majority|votes=8,534|percentage=22.92|change={{increase}}15.60}}{{Election box registered electors|reg. electors=85,925}}
+{{Election box hold with party link no swing|winner=Pakistan Tehreek-e-Insaf}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}General elections were held on 27 July 2026. [[Chaudhry Yasir Sultan]] of [[Pakistan People's Party]] (PPP) won the election with 12,590 votes.<ref>{{Citation |title=LA-3 Mirpur-III Form 27 (2026) |date=2026-07-27 |url=http://archive.org/details/la-3-form-27-2026 |access-date=2026-07-29}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-3 Mirpur-III}}
+
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Chaudhry Yasir Sultan]]|votes=12,590|percentage=41.35|change={{increase}}37.46}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Chaudhry Muhammad Saeed|votes=11,081|percentage=36.40|change={{increase}}5.23}}{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Tasleem Arif|votes=2,776|percentage=9.12|change=}}{{Election box candidate with party link|party=Independent politician|candidate=Moiz Majeed|votes=2,263|percentage=7.43|change=}}{{Election box candidate|party=Others|candidate=Others (Twenty nine candidates)|votes=1,735|percentage=5.70|change=}}
+{{Election box turnout|votes=32,008|percentage=29.98|change={{decrease}}13.63}}
+{{Election box total valid|votes=30,445|percentage=95.12|change=}}
+{{Election box rejected|votes=1,563|percentage=4.88|change=}}
+{{Election box majority|votes=1,509|percentage=4.95|change=}}
+{{Election box registered electors|reg. electors=106,757}}
+{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== References ==
+<references />
+
+[[Category:Mirpur District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}

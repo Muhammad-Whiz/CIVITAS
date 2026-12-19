@@ -1,0 +1,180 @@
+{{Infobox settlement
+| name              = Kolai-Palas Kohistan District
+| official_name      =  
+| native_name        = {{lang|ur|{{nobold|{{nq|ضلع کولئی-پالس کوہستان}}}}}}
+| native_name_lang   = 
+| type    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image      = Palas Valley1.jpg
+| image_size          = 310px
+| alt          = 
+| caption      = Palas Valley
+| image_map          = {{wikidata|property|raw|P242}}
+| map_size            = 
+| map_alt            = 
+| map_caption        = Kolar-Palas District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type   = Country
+| subdivision_name   = {{flag|Pakistan}}
+| subdivision_type1  = [[Provinces of Pakistan|Province]]
+| subdivision_name1  = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2  = [[Divisions of Pakistan|Division]]
+| subdivision_name2  = [[Hazara Division|Hazara]]
+| subdivision_type3  = 
+| subdivision_name3  = 
+| established_title  = Established
+| established_date   = 2017
+| founder            = 
+| seat_type          = [[Headquarters]]
+| seat               = 
+| government_footnotes = 
+| government_type    = District Administration
+| leader_party       = 
+| leader_title       = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name        = Noor Ul Amin
+| leader_title1      = District Police Officer
+| leader_name1       = Amjad Hussain Awan
+| leader_title2      = District Health Officer
+| leader_name2       = N/A
+| unit_pref          = Metric<!-- or US or UK -->
+| area_footnotes     = 
+| area_total_km2     = 1410
+| population_footnotes = <ref name="2023 census"/>
+| population_total   = 280,162
+| population_as_of   = 2023
+| population_density_km2 = 198.7
+| population_urban   = 0
+| population_rural   = 280,162
+| demographics1_title1 = Main language(s)
+| demographics_type2 = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics2_title1 = Literacy rate
+| demographics2_info1 = {{
+bulleted list|
+'''Total:'''<br />(18.80%) |
+'''Male:'''<br />(24.24%) |
+'''Female:'''<br />(13.14%)
+}}
+| time_zone1          = [[Time in Pakistan|PST]]
+| utc_offset1        = 
+| custom_label_sec1    = District Council
+| custom_data_sec1    = 
+| custom_label1_sec1   = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1   = 2
+| website            = {{URL|kolaipallas.kp.gov.pk}}
+| custom_label_sec2    = Main language
+| custom_data_sec2    = 
+}}
+'''Kolai-Palas Kohistan District''' ({{langx|ur|{{nobold|{{nq|ضلع کولئی-پالس کوہستان}}}}}}) is a [[Districts of Pakistan|district]] in the [[Hazara Division]] of the [[Khyber Pakhtunkhwa]] province of [[Pakistan]].<ref name=":0">{{Cite news|url=https://www.thenews.com.pk/print/226106-Kolai-Palas-notified-as-new-district|title=Kolai-Palas notified as new district|work=The News|access-date=2018-06-20|language=en}}</ref><ref>{{Cite news|url=https://tribune.com.pk/story/1353050/deal-struck-jui-fs-maulana-asmatullah-tenders-resignation/|title=Deal struck: JUI-F's Maulana Asmatullah tenders resignation {{!}} The Express Tribune|date=2017-03-12|work=The Express Tribune|access-date=2018-06-20|language=en-US}}</ref><ref>{{Cite web|url=https://www.brecorder.com/2018/01/16/393194/kp-cabinet-approves-amendments-in-civil-procedure-code/|title=KP Cabinet approves amendments in Civil Procedure Code|website=www.brecorder.com|access-date=2018-06-20}}</ref><ref>{{Cite news|url=https://www.thenews.com.pk/print/277672-kolai-palas-district-headquarters-tribesmen-defer-protest-after-admin-assurance|title=Kolai-Palas district headquarters: Tribesmen defer protest after admin assurance|work=The News|access-date=2018-06-20|language=en}}</ref> It was a sub-division of the [[Kohistan District, Pakistan|Kohistan]] district within the [[Hazara Division|Hazara division]] till it attained the status of a separate district in 2017.<ref name=":1">{{Cite web|url=http://www.pbscensus.gov.pk/sites/default/files/bwpsr/kp/KOHISTAN_SUMMARY.pdf|title=DISTRICT AND TEHSIL LEVEL POPULATION SUMMARY WITH REGION BREAKUP|website=www.pbscensus.gov.pk|archive-url=https://web.archive.org/web/20180620122416/http://www.pbscensus.gov.pk/sites/default/files/bwpsr/kp/KOHISTAN_SUMMARY.pdf|archive-date=2018-06-20|access-date=2018-06-20}}</ref><ref name=":2">{{Cite web|url=http://www.pbs.gov.pk/sites/default/files/bwpsr/kp/KOHISTAN_BLOCKWISE.pdf|title=POPULATION AND HOUSEHOLD DETAIL FROM BLOCK TO DISTRICT LEVEL|website=www.pbs.gov.pk|access-date=2018-06-20}}</ref>
+
+== History ==
+Kolai-Pallas was carved as a district out of [[Lower Kohistan District|Lower Kohistan]] District by upgrading the old Pallas sub-division in 2017.<ref>{{cite news|url=https://www.dawn.com/news/1353998|title=Kolai-Palas made district, Baffa-Pakhal tehsil|date=26 August 2017|work=[[Dawn Newspaper]]|accessdate=4 June 2018}}</ref><ref name=":0" /><ref>{{Cite news|url=https://www.thenews.com.pk/print/282462-jirga-members-held-for-declaring-two-minor-girls-vani|title=Jirga members held for declaring two minor girls vani|work=The News|access-date=2018-06-20|language=en}}</ref> On 31 May 2018, Battera Kolai was carved out of Pallas tehsil making two tehsils in total for Kolai-Pallas.<ref name=":3">{{cite web|url=https://www.dawn.com/news/1411055|title=Five tehsils created in Hazara division|date=31 May 2018|work=Dawn|accessdate=4 June 2018}}</ref><ref name=":4">{{Cite web|url=https://www.pakistantoday.com.pk/2018/01/25/provincial-cabinet-for-combined-efforts-of-govt-institutions-against-narcotics/|title=Provincial cabinet for combined efforts of govt institutions against narcotics|website=www.pakistantoday.com.pk|language=en-GB|access-date=2018-06-20}}</ref>
+
+== Demographics ==
+
+=== Population ===
+The population estimate for the district in 2021 was 275,461<ref>[https://opendata.kp.gov.pk/hu/dataset/population-in-district-kolai-pallas-2020-2021/resource/f595fee6-a770-4431-a820-523cb2768bb5 Khyber Pakhtunkhwa open data portal]</ref> and as of the [[2023 Pakistani census|2023 census]], Kolai-Palas district has 33,983 households and a population of 280,162. The district has a sex ratio of 103.65 males to 100 females and a literacy rate of 18.80%: 24.24% for males and 13.14% for females. 102,642 (43.36% of the surveyed population) are under 10 years of age. The entire population lives in rural areas,<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref> from 1981 to 2023 the population increased by approximately 227%, this is an average increase of 1.95% per annum.
+
+{{Historical populations
+|align=left
+|percentages=pagr
+|1981 |123,685
+|1998 |165,613
+|2017 |274,923
+|2023 |280,162
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>}}
+<div style="clear:both;"></div>
+
+=== Language ===
+{{Pie chart
+| thumb = right
+| caption = Languages of Kolai-Palas district (2023)<ref name="2023censuslanguage"/>
+| label1 = Kohistani (referring to [[Kohistani Shina]])
+| value1 = 85.19
+| color1 = salmon
+| label2 = [[Kohistani Shina|Shina]] (also referring to Kohistani Shina)
+| value2 = 7.75
+| color2 = darkred
+| label3 = [[Pashto]]
+| value3 = 2.81
+| color3 = olive
+| label4 = [[Urdu]]
+| value4 = 0.31
+| color4 = white
+| label5 = Others (mainly [[Bateri language|Bateri]], [[Gujari]], and [[Chilisso]])
+| value5 = 3.94
+| color5 = grey
+}}
+
+As of the 2023 census, 85.19% of the population identified their language as [[Dardic languages|Kohistani]], 7.75% [[Kohistani Shina|Shina]] and 2.81% [[Pashto]] as their first language. 4.03% of the population speaks languages classified as 'Others'.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref> However the designation Kohistani is applied equally to different unrelated languages in the region, including the [[Kohistani Shina]] (a [[Shina language|Shina]] dialect), mainly spoken in the eastern side of the [[Indus River]] which include Kolai-Palas, and [[Indus Kohistani]], mainly spoken in the western side of the Indus River. Speakers of Kohistani Shina commonly selected Kohistani as a single census option.<ref>{{Cite web |last=Torwali |first=Zubair |date=2025-02-21 |title=What is 'Kohistani'? |url=https://www.thenews.com.pk/print/1284909-what-is-kohistani |access-date=2025-12-23 |website=www.thenews.com.pk |language=en-US}}</ref><ref name=":12">{{Cite web |title=The question of 'real' Kohistani language – it's Shina or Indus? |url=https://loksujag.com/story/shina-kohistani-or-indus-kohistani-eng |access-date=2025-12-23 |website=Sujag - سجاگ}}</ref> Total 5 languages spoken in the district including Gujari. As per 2023 estimates by [[Tablue Public]] in Kolai Palas District [[Gujari]] along with Kohistani is spoken by 68.50% of the population.<ref name=":5">{{Cite web |title=Language map of Pakistan: Kolai Palas District |url=https://public.tableau.com/shared/6BRRWWMDR?:display_count=n&:origin=viz_share_link |website=public.tableau.com|quote=68.50% of people in Kolai-Palas Kohistan District speak Kohistani\Gujari. That's about 563,591 people. A total of 5 languages are spoken in this area.}}</ref> Urdu is spoken by 0.31%.<ref name=":5" />
+
+=== Religion ===
+787 (0.33% of the surveyed population) people in the district are from religious minorities, mainly [[Christians]].<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+== Administrative Units ==
+The district currently has two [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]:<ref name=":3" /><ref name=":4" />
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+|-
+|[[Kolai|Bataira / Kolai]]
+|({{langx|ur|{{nq|تحصیل بٹیرا کولئی}}}})
+|170
+|142,660
+|839.18
+|15.93%
+|-
+|[[Palas]]
+|({{langx|ur|{{nq|تحصیل پالس}}}})
+|1,240
+|137,502
+|110.89
+|23.08%
+|}
+The district is divided into 13 Wards (previously known as Union Councils), and 52 village councils.
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Sardar Mohammad Riaz ||Independent ||[[PK-33 Kolai Palas]]||[[2024 Pakistani general election|2024]]
+|}
+
+==See also==
+{{portal|Pakistan}}
+* [[Kohistan District, Pakistan|Kohistan District]]
+* [[Kohistan region, Pakistan|Kohistan region]]
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+** [[List of districts in Gilgit-Baltistan|Districts of Gilgit-Baltistan]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Balochistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+** [[Divisions of Punjab, Pakistan]]
+** [[Divisions of Sindh]]
+** [[Divisions of Azad Kashmir]]
+** [[Divisions of Gilgit-Baltistan]]
+
+== References ==
+{{reflist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{coord missing|Khyber Pakhtunkhwa}}
+
+[[Category:Districts of Khyber Pakhtunkhwa]]
+[[Category:Kolai-Palas Kohistan District| ]]

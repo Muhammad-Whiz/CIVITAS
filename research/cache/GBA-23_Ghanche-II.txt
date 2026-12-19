@@ -1,0 +1,185 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-23 Ghanche-II
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Istehkam-e-Pakistan Party]]
+| member = [[Anwar Ali (Pakistani politician)|Anwar Ali]]
+| image = File:GBA-23 Ghanche-II Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Ghanche District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 23,286
+| previous = 
+| next = 
+}}
+
+'''GBA-23 Ghanche-II''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by [[Anwar Ali (Pakistani politician)|Anwar Ali]] of [[Istehkam-e-Pakistan Party]].
+
+==Members==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+!Votes received
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2009 Gilgit Baltistan Assembly election|2009]] ||Mufti Muhammad Abdullah|| [[Pakistan Muslim League (N)]]
+|4,240 votes
+|-
+| style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|2013
+|Sultan Ali Khan
+|[[Pakistan Muslim League (N)]]
+|3,764 votes
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[2015 Gilgit Baltistan Assembly election|2015]] || Ghulam Hussain || [[Pakistan Muslim League (N)]]
+|6,657 votes
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Abdul Hameed (Pakistani politician)|Abdul Hameed]]
+|[[Pakistan Tehreek-e-Insaf]]{{Efn|Abdul Hameed was elected as an independent, but later joined PTI.<ref name=Hameed-join-PTI>{{Cite web |last=Nagri |first=Jamil |date=2020-11-20 |title=Bilawal hits out at govt as five GB independents join PTI |url=https://www.dawn.com/news/1591360 |access-date=2026-06-17 |website=Dawn |language=en}}</ref>}}
+|3,774 votes
+|-
+| style="background-color: {{party color|Istehkam-e-Pakistan Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Anwar Ali (Pakistani politician)|Anwar Ali]]
+|[[Istehkam-e-Pakistan Party]]{{Efn|Anwar Ali was elected as an independent, but later joined IPP.<ref name="Anwar-join-IPP">{{Cite web |last=Nagri |first=Jamil |date=2026-06-16 |title=Four independents join Aleem Khan's Istehkam-i-Pakistan Party in Gilgit-Baltistan |url=https://www.dawn.com/news/2008336 |access-date=2026-06-16 |website=Dawn |language=en}}</ref>}}
+|13,161 votes
+|}
+
+==Election results==
+===2009===
+Mufti Muhammad Abdullah of [[Pakistan Muslim League (N)]] (PML(N)) became member of assembly by getting 4,240 votes.<ref>{{Cite web|title = Gilgit Baltistan Election Results 2009|url = https://sadani.wordpress.com/2009/11/13/gilgit-baltistan-election-results-2009/|website = Welcome To Adeel Danish's Weblog|access-date = 2016-02-18}}</ref>
+
+=== 2013 by-election ===
+A by-election was held on 6 October 2013 due to the death of Mufti Muhammad Abdullah, the previous member from this seat. Sultan Ali Khan, a candidate of PML(N)), won the election with 4,207 votes, defeating Ghulam Hussain, a candidate of [[Pakistan People's Party]] (PPP), who received 3,764 votes.<ref>{{Cite web |title=Taking over: PML-N sweeps by-polls in Baltistan – The Express Tribune|url=http://tribune.com.pk:80/story/614905/taking-over-pml-n-sweeps-by-polls-in-baltistan/|archive-url=https://web.archive.org/web/20131009074214/http://tribune.com.pk:80/story/614905/taking-over-pml-n-sweeps-by-polls-in-baltistan/|archive-date=2013-10-09|access-date=2026-07-12|website=tribune.com.pk|language=en-US}}</ref>
+
+===2015===
+Ghulam Hussain of PML(N) won this seat again by getting 6,657 votes.<ref>{{Cite web|title = ELECTION COMMISSION GB|url = http://ecgb.gov.pk/GBLA-21.htm|website = ecgb.gov.pk|access-date = 2016-02-20|archive-url = https://web.archive.org/web/20160302142359/http://ecgb.gov.pk/GBLA-21.htm|archive-date = 2016-03-02|url-status = dead}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Ghanche-II}}
+{{Election box candidate no change| 
+   |party      = [[Pakistan Muslim League (N)|PML(N)]]
+   |candidate  = Ghulam Hussain
+   |votes      = 6,657
+   |percentage = 50.91
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Amina Bibi Ansari
+   |votes      = 5,710
+   |percentage = 43.67
+ }}
+{{Election box candidate no change|
+   |party      = [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Zuhair Ahmad Khan
+   |votes      = 227
+   |percentage = 1.74
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPP]]
+   |candidate  = Shereen Fatima
+   |votes      = 182
+   |percentage = 1.39
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Awami Tehrik|PAT]]
+   |candidate  = Khadim Hussain
+   |votes      = 140
+   |percentage = 1.07
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independents]]
+   |candidate  = 
+   |votes      = 119
+   |percentage = 0.91
+ }}
+{{Election box turnout|
+   |votes      = 13,035
+   |percentage = 55.98
+   |change     = 
+ }}
+{{Election box hold with party link|
+   |winner     = Pakistan Muslim League (N)
+   |loser      = 
+   |swing      = 
+ }} 
+{{Election box end}}
+
+===2020===
+
+[[Abdul Hameed (Pakistani politician)|Abdul Hameed]], an [[Independent (politician)|Independent]] candidate, won this seat by getting 3,657 votes.<ref>{{Cite web|title = ELECTION COMMISSION GB|url = http://ecgb.gov.pk/GBLA-23.htm|website = ecgb.gov.pk|access-date = 2016-02-20|archive-url = https://web.archive.org/web/20160302142359/http://ecgb.gov.pk/GBLA-23.htm|archive-date = 2016-03-02|url-status = dead}}</ref> He later joined [[Pakistan Tehreek-e-Insaf]] (PTI).<ref name=Hameed-join-PTI />
+
+{{Election box begin no change |title=[[2020 Gilgit Baltistan Assembly election|2020]]: Ghanche-II}}
+{{Election box candidate no change| 
+   |party      = [[Independent politician|Independent]]
+   |candidate  = [[Abdul Hameed (Pakistani politician)|Abdul Hameed]]
+   |votes      = 3,657
+   |percentage = 28.15
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Amina Bibi Ansari
+   |votes      = 3,210
+   |percentage = 24.05
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent politician|Independent]]
+   |candidate  = Asif Advocate
+   |votes      = 2527
+   |percentage = 20.74
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPP]]
+   |candidate  = Ghulam Ali Haideri
+   |votes      = 2182
+   |percentage = 17.03
+ }}
+{{Election box candidate no change|
+   |party      = Others
+   |candidate  = Others
+   |votes      = 2320
+   |percentage = 18.71
+ }}
+{{Election box turnout||votes=13,635|percentage=53.76|change=}}
+{{Election box gain with party link|
+   |winner     = Independent politician
+   |loser      = Pakistan Muslim League (N)
+   |swing      = 
+ }}
+{{Election box end}}
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Anwar Ali (Pakistani politician)|Anwar Ali]], an independent candidate, won the election with 13,161 votes.<ref>{{Citation |title=GBA-23 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-23-form-49-2026 |access-date=2026-06-18}}</ref> He later joined [[Istehkam-e-Pakistan Party]] (IPP).<ref name="Anwar-join-IPP"/>
+{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-23 Ghanche-II}}
+{{Election box winning candidate with party link|party=Independent politician|candidate=[[Anwar Ali (Pakistani politician)|Anwar Ali]]|votes=13,161|percentage=67.20|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=[[Abdul Hameed (Pakistani politician)|Abdul Hameed]]|votes=4,148|percentage=21.18|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami Pakistan|candidate=Rehmatullah|votes=991|percentage=5.06|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Abdur Rahim{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}}|votes=838|percentage=4.28|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Amina Bibi Ansari|votes=342|percentage=1.75|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mumtaz Ali|votes=95|percentage=0.49|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Tahir Ali|votes=11|percentage=0.06|change=}}
+{{Election box valid no change|votes=19,586|percentage=100.00}}
+{{Election box rejected|votes=0|percentage=0.00|change=}}
+{{Election box turnout|votes=19,586|percentage=54.52|change=}}
+{{Election box majority|votes=9,013|percentage=46.02|change=}}
+{{Election box registered electors|reg. electors=35,924}}
+{{Election box gain with party link no swing|winner=Independent politician|loser=Independent politician}}
+{{Election box end}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

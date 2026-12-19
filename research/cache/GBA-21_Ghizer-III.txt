@@ -1,0 +1,149 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-21 Ghizer-III
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Istehkam-e-Pakistan Party]]
+| member = [[Aman Ali (Pakistani politician)|Aman Ali]]
+| image = File:GBA-21 Ghizer-III Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Gupis-Yasin District|Gupis-Yasin]] and [[Ghizer District (2019-)|Ghizer]]
+| region = [[Ghizer District (1974-2019)|Ghizer]]
+| elects_howmany = 
+| seats = 
+| electorate = 27,577
+| previous = 
+| next = 
+}}
+
+'''GBA-21 Ghizer-III''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by [[Aman Ali (Pakistani politician)|Aman Ali]] of [[Istehkam-e-Pakistan Party]].
+
+==Members==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+!Votes received
+|-
+|style="background-color: {{party color|Pakistan People's Party}}" |
+|| [[2009 Gilgit Baltistan Assembly election|2009]] || [[Muhammad Ayub Shah]]|| [[Pakistan People's Party]]{{Efn|Muhammad Ayub Shah was elected as an independent, but later joined PPP.<ref name=Ayub-join-PPP>{{Cite web |date=2013-04-21 |title=“Yasin in a Battle of Racial Politics” |url=https://pamirtimes.net/2013/04/21/yasin-in-a-battle-of-racial-politics/ |access-date=2026-06-18 |website=PAMIR TIMES |language=en-US}}</ref>}}
+|3,206 votes
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2015 Gilgit Baltistan Assembly election|2015]] || Raja Jahanzaib || [[Pakistan Tehreek-e-Insaf]]
+|7,252 votes
+|-
+| style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Ghulam Muhammad (Gilgit-Baltistan politician)|Ghulam Muhammad]]
+|[[Pakistan Muslim League (N)]]
+|4,609 votes
+|-
+| style="background-color: {{party color|Istehkam-e-Pakistan Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Aman Ali (Pakistani politician)|Aman Ali]]
+|[[Istehkam-e-Pakistan Party]]{{Efn|Aman Ali was elected as an independent, but later joined IPP.<ref name="Aman-join-IPP">{{Cite web |last=Nagri |first=Jamil |date=2026-06-16 |title=Four independents join Aleem Khan’s Istehkam-i-Pakistan Party in Gilgit-Baltistan |url=https://www.dawn.com/news/2008336 |access-date=2026-06-16 |website=Dawn |language=en}}</ref>}}
+|9,978 votes
+|}
+
+==Election results==
+===2009===
+[[Muhammad Ayub Shah]], an [[Independent (politician)|Independent]] politician, became a member of the Assembly by getting 3,206 votes.<ref>{{Cite web|title = Gilgit Baltistan Election Results 2009|url = https://sadani.wordpress.com/2009/11/13/gilgit-baltistan-election-results-2009/|website = Welcome To Adeel Danish's Weblog|access-date = 2016-02-18}}</ref> He later joined [[Pakistan People's Party]] (PPP).<ref name=Ayub-join-PPP />
+
+===2015===
+Raja Jahanzaib of [[Pakistan tehreek insaf|PTI]] won this seat by getting 7,252 votes.<ref>{{Cite web|title = ELECTION COMMISSION GB|url = http://ecgb.gov.pk/GBLA-21.htm|website = ecgb.gov.pk|access-date = 2016-02-20|archive-url = https://web.archive.org/web/20160302142359/http://ecgb.gov.pk/GBLA-21.htm|archive-date = 2016-03-02|url-status = dead}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Ghizer-III}}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = Raja Jahanzaib
+   |votes      = 7,252
+   |percentage = 39.17
+ }}
+{{Election box candidate no change| 
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = [[Ghulam Muhammad (Gilgit-Baltistan politician)|Ghulam Muhammad]]
+   |votes      = 5,602
+   |percentage = 30.26
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPP]]
+   |candidate  = [[Muhammad Ayub Shah]]
+   |votes      = 4,081
+   |percentage = 22.04
+ }}
+{{Election box candidate no change|
+   |party      = [[All Pakistan Muslim League|APML]]
+   |candidate  = Jamsheed khan
+   |votes      = 887
+   |percentage = 4.79
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Awami Tehrik|PAT]]
+   |candidate  = Nadir Khan
+   |votes      = 304
+   |percentage = 1.64
+ }}
+{{Election box candidate no change|
+   |party      = [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Abdul Khaliq
+   |votes      = 150
+   |percentage = 0.81
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independents]] & Others
+   |candidate  = 
+   |votes      = 231
+   |percentage = 1.25
+ }}
+{{Election box candidate no change|
+   |party      = [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = Muhammad Aziz
+   |votes      = 06
+   |percentage = 0.03
+ }}
+{{Election box turnout||votes=18,513|percentage=67.13|change=}}
+{{Election box gain with party link|
+   |winner     = Pakistan Tehreek-e-Insaf
+   |loser      = Independent politician
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November 2020. [[Ghulam Muhammad (Gilgit-Baltistan politician)|Ghulam Muhammad]], a candidate of [[Pakistan Muslim League (N)]] (PML(N)), won the election with 4,334 votes.<ref>{{Cite web |title=Gilgit-Baltistan Legislative Assembly Election 2020 Results- dunyanews.tv |url=https://dunyanews.tv/gbla2020/ |access-date=2026-06-18 |website=Dunya News |language=en}}</ref>
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Aman Ali (Pakistani politician)|Aman Ali]], an independent candidate, won the election with 9,978 votes.<ref>{{Citation |title=GBA-21 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-21-form-49-2026 |access-date=2026-06-18}}</ref> He later joined [[Istehkam-e-Pakistan Party]] (IPP).<ref name="Aman-join-IPP" />
+
+{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-21 Ghizer-III}}
+{{Election box winning candidate with party link|party=Independent politician|candidate=[[Aman Ali (Pakistani politician)|Aman Ali]]|votes=9,978|percentage=39.48|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=[[Muhammad Ayub Shah]]|votes=6,685|percentage=26.45|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Ghulam Muhammad (Gilgit-Baltistan politician)|Ghulam Muhammad]]|votes=5,626|percentage=22.26|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Raja Jahanzaib{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}}|votes=943|percentage=3.73|change=}}
+{{Election box candidate with party link|party=Awami Workers Party|candidate=Muhammad Aslam|votes=764|percentage=3.02|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Wazir Hussain|votes=379|percentage=1.50|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Gohar Shah|votes=298|percentage=1.18|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Piyar Ali|votes=178|percentage=0.70|change=}}
+{{Election box candidate with party link|party=Muttahida Qaumi Movement – Pakistan|candidate=Shah Riaz|votes=117|percentage=0.46|change=}}
+{{Election box candidate|party=Others|candidate=Others (eleven candidates)|votes=303|percentage=1.20|change=}}
+{{Election box valid no change|votes=25,271|percentage=99.20}}
+{{Election box rejected|votes=205|percentage=0.80|change=}}
+{{Election box turnout|votes=25,476|percentage=59.14|change=}}
+{{Election box majority|votes=3,293|percentage=13.03|change=}}
+{{Election box registered electors|reg. electors=43,075}}
+{{Election box gain with party link no swing|winner=Independent politician|loser=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== Notes ==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

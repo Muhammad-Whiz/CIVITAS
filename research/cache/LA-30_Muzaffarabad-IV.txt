@@ -1,0 +1,54 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| name = LA-30 Muzaffarabad-IV
+| type = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| map1 = 
+| map2 = 
+| map3 = 
+| image = LA-30 Muzaffarabad-IV.svg
+| district = [[Muzaffarabad District]]<br />[[Hattian Bala District]]
+| region_label = 
+| electorate = 57,030
+| year = 
+| abolished = 
+| elects_howmany = 
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Mustafa Bashir Abbasi]]
+| previous = LA-26 Muzaffarabad-III<br />LA-28 Muzaffarabad-V<br />LA-29 Muzaffarabad-VI
+| next = 
+}}'''LA-30 Muzaffarabad-IV''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which, as of 2023, was represented by [[Mustafa Bashir Abbasi]] of the [[Pakistan Muslim League – Nawaz|Pakistan Muslim League (N)]] (PML(N)).<ref>{{Cite web |title=Muhammad Rasheed |url=https://ajkassembly.gok.pk/members-page/?id=86 |access-date=2023-05-01 |website=AJK Legislative Assembly |language=en-US}}</ref> It covers some areas of [[Muzaffarabad|Muzaffarabad Tehsil]] in Muzaffarabad District and some areas on [[Hattian Bala|Hattian Tehsil]] in Hattian Bala District.<ref>{{Cite web |title=DELIMITATION COMMISSION AZAD JAMMU AND KASHMIR |url=https://ec.ajk.gov.pk/wp-content/uploads/2022/09/Delimitation-of-Constituencies-Final-Notification-2020.pdf |access-date=27 April 2023 |website=Election Commission of Azad Jammu and Kashmir}}</ref>
+
+== 2021 Election ==
+{{Further|2021 Azad Kashmiri general election}}General elections were held on 25 July 2021.<ref>{{Cite web |title=LA-30 Results - AJK 2021 Results - Candidates, Party Position - geo.tv |url=https://www.geo.tv/election/ajk/LA-30 |access-date=2023-05-01 |website=www.geo.tv |language=en}}</ref>{{Election box begin|title=[[Azad Kashmir Election 2021|General election 2021]]: LA-30 Muzafarabad-IV}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Chaudhry Muhammad Rasheed|votes=18,119|percentage=44.31|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Mustafa Bashir Abbasi]]|votes=10,490|percentage=25.65|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Mubashir Muneer Awan|votes=10,003|percentage=24.46|change=}}
+{{Election box candidate|party=Others|candidate=Others (four candidates)|votes=2,278|percentage=5.57|change=}}
+{{Election box turnout|votes=40,890|percentage=71.70|change=}}
+{{Election box majority|votes=7,629|percentage=18.66|change=}}{{Election box registered electors|reg. electors=57,030}}{{Election box new seat win|winner=Pakistan Tehreek-e-Insaf}}{{Election box end}}
+
+== 2026 Election ==
+{{Further|2026 Azad Kashmiri general election}}
+Elections were held on 2 August 2026. [[Mustafa Bashir Abbasi]] won the election with 17,895 votes.<ref name=":28">{{Citation |title=LA-30 Muzaffarabad-IV Form 26 (2026) |date=2026-08-02 |url=http://archive.org/details/la-30-form-26-2026 |access-date=2026-08-03}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-30 Muzafarabad-IV}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Mustafa Bashir Abbasi]]|votes=17,895|percentage=45.54|change={{increase}}19.91}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Mubasher Munir Awan Advocate|votes=12,323|percentage=31.36|change={{increase}}6.90}}{{Election box candidate with party link|party=Independent politician|candidate=Shujaat Ali Shah|votes=2,157|percentage=5.49|change=}}{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Maqbool|votes=2,030|percentage=5.17|change=}}{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Manzor|votes=1,947|percentage=4.96|change=}}{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Abdul Jabbar Mughal|votes=1,507|percentage=3.84|change=}}{{Election box candidate|party=Others|candidate=Others|votes=1,434|percentage=3.65|change=}}
+{{Election box turnout|votes=40,229|percentage=58.97|change={{decrease}}12.73}}
+{{Election box total valid|votes=39,293|percentage=97.67|change=}}
+{{Election box rejected|votes=936|percentage=2.33|change=}}
+{{Election box majority|votes=5,572|percentage=14.18|change=}}
+{{Election box registered electors|reg. electors=68,225}}
+{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+<references />
+
+{{Constituencies of AJK Legislative Assembly}}
+
+[[Category:Hattian Bala District]]
+[[Category:Muzaffarabad District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+
+{{Pakistan-gov-stub}}

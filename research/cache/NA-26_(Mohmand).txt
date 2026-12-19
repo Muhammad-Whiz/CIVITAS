@@ -1,0 +1,210 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Lead too short|date=August 2024}}
+{{Infobox constituency
+|type=
+|name=NA-26 Mohmand
+|year=
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|party=[[Sunni Ittehad Council]]
+|member=[[Sajid Khan Mohmand]]
+|image=NA-26 Mohmand (2024).svg
+|map1=
+|map2=
+|map3=
+|region=[[Mohmand District]]
+|elects_howmany=
+|electorate=359,045<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous=NA-43 (Tribal Area-IV)
+|next=
+}}
+'''NA-26 Mohmand''' ({{Nastaliq|این اے-26، مہمند}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]] comprising [[Mohmand District]] of [[Khyber Pakhtunkhwa]] province. It was renumbered from NA-36 to NA-43 in the 2018 to NA-26 in the 2022 delimitations.<ref>{{Cite book|url=https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|title=Final List of National Assembly Constituencies|publisher=Election Commission of Pakistan|year=2018|pages=10|access-date=2018-05-09|archive-url=https://web.archive.org/web/20180510050630/https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|archive-date=2018-05-10|url-status=live}}</ref><ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=26 November 2022 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Members of Parliament==
+
+===2002–2018: NA-36 Tribal Area I===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2002 Pakistani general election|2002]] || [[Ghulam Mohammad Sadiq]]
+| [[Independent (politician)|Independent]]
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2008 Pakistani general election|2008]] || [[Bilal Rehman]]
+| [[Independent (politician)|Independent]]
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2013 Pakistani general election|2013]] || [[Bilal Rehman]]
+| [[Independent (politician)|Independent]]
+|}
+
+===2018–2023: NA-43 Tribal Area-IV===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2018 Pakistani general election|2018]] || [[Sajid Khan Mohmand]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+===2023–present: NA-26 Mohmand===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Sunni Ittehad Council}}" |
+|| [[2024 Pakistani general election|2024]] || [[Sajid Khan Mohmand]]
+| [[Sunni Ittehad Council|SIC]]<ref>{{cite web
+|url=https://na.gov.pk/en/profile.php?uid=1641
+|title=Personal Profile: Mr. Sajid Khan
+|date=17 April 2024
+|website=[[National Assembly of Pakistan]]
+|access-date=17 April 2024
+}}</ref>
+|}
+
+== Election 2002 ==
+{{further|Pakistani general election, 2002}}
+General elections were held on 10 October 2002. Maulana Ghulam Muhammad Sadiq an [[independent candidate]] won by 16,358 votes.<ref>{{cite web |url=http://election2013.geo.tv/constituency/results/36/NA-36.html |title=Election Result NA-36 Fata FATA &#124; Pakistan Election 2013 - geo.tv |access-date=2014-03-24 |url-status=dead |archive-url=https://web.archive.org/web/20140324094109/http://election2013.geo.tv/constituency/results/36/NA-36.html |archive-date=2014-03-24 }}</ref>
+
+== Election 2008 ==
+{{further|Pakistani general election, 2008}}
+The result of general election 2008 in this constituency is given below.
+
+=== Result ===
+Bilal Rehman succeeded in the election 2008 and became the member of National Assembly.<ref name=Result>{{cite web|title=Election result 2008 for NA-36|url=http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-36|publisher=[[Election Commission of Pakistan|ECP]]|access-date=October 16, 2012|archive-url=https://web.archive.org/web/20121115232817/http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-36|archive-date=2012-11-15|url-status=dead}}</ref>
+
+{{Election box begin no change |title=[[2008 Pakistani general election|General Election 2008]]: Tribal Area-I}}
+{{Election box candidate no change|
+   |party      = Independent
+   |candidate  = [[Bilal Rehman]]
+   |votes      = 5,270
+   |percentage = 28
+ }}
+{{Election box candidate no change|
+   |party      = Independent
+   |candidate  = Shahbaz Khan Mohmand
+   |votes      = 4,229
+   |percentage = 22
+ }}
+{{Election box candidate no change|
+   |party      = Independent
+   |candidate  = Maulana Ghulam Mohammad Sadiq
+   |votes      = 3,483
+   |percentage = 19
+ }}
+{{Election box candidate no change|
+   |party      = Others
+   |candidate  = Others
+   |votes      = 9,891
+   |percentage = 31
+ }}
+ {{Election box end}}
+
+== Election 2013 ==
+{{further|Pakistani general election, 2013}}
+General elections were held on 11 May 2013. [[Bilal Rehman]] an [[independent candidate]] won by 9,005 votes and became the  member of [[National Assembly (Pakistan)|National Assembly]].<ref>{{cite web|url=http://www.na.gov.pk/en/profile.php?uid=709|title=National Assembly of Pakistan|website=www.na.gov.pk|access-date=30 August 2018|archive-url=https://web.archive.org/web/20160918113914/http://www.na.gov.pk/en/profile.php?uid=709|archive-date=2016-09-18|url-status=live}}</ref>
+
+== Election 2018 ==
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-43 (Tribal Area-V)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-42&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=30 August 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party = Pakistan Tehreek-e-Insaf
+|candidate = [[Sajid Khan Mohmand]]
+|votes = 22,717
+|percentage = 24.87
+|change =
+}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=[[Bilal Rehman]]|votes=21,076|percentage=23.07|change=}}
+{{Election box candidate with party link|party=Awami National Party|candidate=[[Nisar Mohmand]]|votes=13,778|percentage=15.08|change=}}
+{{Election box candidate with party link|party=Muttahida Majlis-e-Amal|candidate=[[Ghulam Mohammad Sadiq]]|votes=10,109|percentage=11.07|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Muhammad Saeed|votes=8,182|percentage=8.96|change=}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Abdur Rehman|votes=4,942|percentage=5.41|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Israeel|votes=3,642|percentage=3.99|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Zar Khan|votes=3,367|percentage=3.68|change=}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (ten candidates)
+  |votes      = 3,546
+  |percentage = 3.87
+  |change     = 
+}}
+{{Election box turnout|votes=92,855|percentage=36.04|change=}}
+{{Election box total valid
+  |votes = 91,359
+  |percentage = 98.39
+  |change = 
+}}
+{{Election box rejected
+  |votes = 1,496
+  |percentage = 1.61
+  |change = 
+}}
+{{Election box majority|votes=1,641|percentage=1.80|change=}}
+{{Election box registered electors
+  |reg. electors = 257,652
+}}
+{{Election box gain with party link no swing
+  |winner     = Pakistan Tehreek-e-Insaf
+  |loser      = Independent (politician)
+}}
+{{Election box end}}
+
+== Election 2024 ==
+{{further|Pakistani general election, 2024}}
+General elections were held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Sajid Khan Mohmand]] won the election with 41,502 votes.{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-26 Mohmand}}
+{{Election box winning candidate with party link
+|party = Independent (politician)
+|candidate = [[Sajid Khan Mohmand]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an independent|name=Candidate status}}
+|votes = 41,502
+|percentage = 44.20
+|change ={{increase}}19.33
+}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Muhammad Arif|votes=19,985|percentage=21.29|change=N/A}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=[[Bilal Rehman]]|votes=16,371|percentage=17.44|change={{decrease}}5.73}}{{Election box candidate with party link|party=Awami National Party|candidate=[[Nisar Mohmand]]|votes=7,798|percentage=8.31|change={{decrease}}6.77}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (eight candidates)
+  |votes      = 8,233
+  |percentage = 8.77
+  |change     = 
+}}
+{{Election box turnout|votes=98,029|percentage=27.30|change={{decrease}}8.74}}
+{{Election box total valid
+  |votes = 93,889
+  |percentage = 95.78
+  |change = 
+}}
+{{Election box rejected
+  |votes = 4,140
+  |percentage = 4.22
+  |change = 
+}}
+{{Election box majority|votes=21,517|percentage=22.92|change=}}
+{{Election box registered electors
+  |reg. electors = 359,045
+}}
+{{Election box end}}
+
+==See also==
+*[[NA-25 Charsadda-II]]
+*[[NA-27 Khyber]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+[[Category:National Assembly Constituencies of Pakistan|42]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|42]]
+{{KhyberPakhtunkhwa-constituency-stub}}

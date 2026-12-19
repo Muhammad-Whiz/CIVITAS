@@ -1,0 +1,319 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+|type=
+|name=NA-13 Battagram
+|year=
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|party=[[Sunni Ittehad Council]]
+|member=[[Muhammad Nawaz Khan Allai]]
+|image=NA-13 Battagram (2024).svg
+|map1=
+|map2=
+|map3=
+|region=[[Battagram District]]
+|elects_howmany=
+|electorate=328,902 <ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous=NA-17 (Mansehra Kohistan) 1977-1988 <br>
+NA-16 (Mansehra III) 1988-2002 <br>
+NA-22 (Battagram) 2002-2018 <br>
+NA-12 (Battagram) 2018-2023
+|next=NA-13 (Battagram) 2023 onwards
+}}
+'''NA-13 Battagram''' ({{Nastaliq|این اے-13، بٹگرام}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. It covers the whole of district [[Battagram District|Battagram]]. The constituency was formerly known as NA-22 (Battagram) from 1977 to 2018. The name changed to NA-12 (Battagram) after the delimitation in 2018 and to NA-13 (Battagram) after the delimitation in 2022.<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=26 November 2022 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Members of Parliament==
+
+===1977–2002:  (Mansehra III : Now Battagram)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PNA}}" |
+|| [[1977 Pakistani general election|1977]] ||Haji Faqir Muhammad Khan Swati 
+| [[Pakistan National Alliance|PNA]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] 
+|Nawab Muhammad Ayub Khan Swati (Nawab of Allai)|| [[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|IJI}}" |
+|| [[1988 Pakistani general election|1988]] 
+|Nawab Muhammad Ayub Khan Swati || [[Islami Jamhoori Ittehad|IJI]]
+|-
+|style="background-color: {{party color|ANP}}" |
+|| [[1990 Pakistani general election|1990]] || Alam Zeb Khan Swati (Khan of Thakot) || JUI-F
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1993 Pakistani general election|1993]] || Nawab Muhammad Ayub Khan Swati || PML-N
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1997 Pakistani general election|1997]] || Prince Muhammad Nawaz Khan Swati (Prince of Allai) || [[Pakistan Muslim League (N)|PML-N]]
+|}
+
+===2002–2018: NA-22 (Battagram)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || [[Qari Muhammad Yousuf|Qari Muhammad Yousuf Swati]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color| Pakistan Muslim League (N)}}" |
+|| [[2008 Pakistani general election|2008]] || [[Muhammad Nawaz Khan Allai|Prince Nawaz Khan Swati]] 
+| [[Pakistan Muslim League (Q)|PML (Q)]]
+|-
+|style="background-color: {{party color|JUI-F}}" |
+|| [[2013 Pakistani general election|2013]] || [[Qari Muhammad Yousuf|Qari Muhammad Yousuf Swati]] 
+| [[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+|}
+
+===2018–2023: NA-12 (Battagram)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2018 Pakistani general election|2018]] || [[Muhammad Nawaz Khan Allai]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+===Since 2024: NA-13 (Battagram)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Sunni Ittehad Council}}" |
+|| [[2024 Pakistani general election|2024]]|| [[Muhammad Nawaz Khan Allai]]
+| [[Sunni Ittehad Council|SIC]]
+|}
+
+==Detailed Results ==
+===2002 general election===
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-22 (Battagram)<ref>{{cite web|title=Pakistan GE Results 2002|url=http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf|website=ECP.gov.pk|publisher=Election Commission of Pakistan |access-date=2016-12-25 |archive-url=https://web.archive.org/web/20151222124528/http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf |archive-date=2015-12-22 |url-status=dead }}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''[[Qari Muhammad Yousuf]]'''
+   |votes      = '''24,092'''
+   |percentage = '''52.61'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (Q)|PML-Q]]
+   |candidate  = [[Muhammad Nawaz Khan Allai]]
+   |votes      = 10,875
+   |percentage = 23.75
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Bakht Nawaz Khan|votes=9,609|percentage=20.98|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Inayatullah Khan|votes=1,216|percentage=2.66|change=}}
+{{Election box majority||votes=13,217|percentage=28.86|change=}}
+{{Election box turnout||votes=45,792|percentage=33.77|change=}}
+{{Election box gain|
+  |winner     = MMA
+  |loser      = PML (N)
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''1,422''' votes were rejected.''
+
+===2008 general election===
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-22 (Battagram)<ref name="ecp.gov.pk">http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-22&type=NA {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League|PML]]
+   |candidate  = '''[[Muhammad Nawaz Khan Allai]]'''
+   |votes      = '''22,316'''
+   |percentage = '''40.54'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = [[Qari Muhammad Yousuf]]
+   |votes      = 20,036
+   |percentage = 36.40
+   |change     = -16.21
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Ihsanullah Khan|votes=5,155|percentage=9.37|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Niaz Muhammad Khan
+   |votes      = 4,881
+   |percentage = 8.87
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Imran Khan|votes=1,591|percentage=2.89|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Muhammad Israr ul Haq Haqqani|votes=575|percentage=1.04|change=}}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Ajmal Khan
+   |votes      = 489
+   |percentage = 0.89
+   |change     = 
+ }}
+{{Election box majority||votes=2,280|percentage=4.14|change=}}
+{{Election box turnout||votes=55,043|percentage=36.69|change=+2.92}}
+{{Election box gain|
+  |winner     = PML
+  |loser      = MMA
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''1,027''' votes were rejected.''
+
+===2013 general election===
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-22 (Battagram)<ref name="ecp.gov.pk"/>}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = '''[[Muhammad Yousuf (politician)|Muhammad Yousuf]]'''
+   |votes      = '''18,572'''
+   |percentage = '''26.07'''
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=[[Muhammad Nawaz Khan Allai]]|votes=13,092|percentage=18.38|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Alamzeb Khan
+   |votes      = 12,214
+   |percentage = 17.15
+   |change     = +8.28
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Attaullah Khan Trand|votes=10,698|percentage=15.02|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Sardar Malik Jan|votes=9,120|percentage=12.80|change=}}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = Niaz Mohammad Khan
+   |votes      = 2,370
+   |percentage = 3.33
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Sabir Hussain Shah|votes=1,924|percentage=2.70|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Baber Khan|votes=1,012|percentage=1.42|change=}}
+{{Election box candidate|
+   |party      = [[Image:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Jamaat-e-Islami Pakistan|JI]]
+   |candidate  = Nisar Ahmad
+   |votes      = 679
+   |percentage = 0.95
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Mohammad Saleem Malik|votes=421|percentage=0.59|change=}}
+{{Election box candidate|
+   |party      = [[Mutahida Deeni Mahaz|MDM]]
+   |candidate  = Qari Faqir Mohammad Hazarvi
+   |votes      = 344
+   |percentage = 0.48
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Musbah Allah Baber|votes=252|percentage=0.35|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Nosherwan Khan|votes=185|percentage=0.26|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of Afghanistan (1929).svg|20px]] [[Qaumi Watan Party|QWP (S)]]
+   |candidate  = Fida Mohammad
+   |votes      = 168
+   |percentage = 0.24
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      =  [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Akhtar Javid Khan
+   |votes      = 105
+   |percentage = 0.15
+   |change     = -0.74
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Naeemullah Khan Trand|votes=53|percentage=0.07|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Muttahida Qaumi Movement.svg|20px]] [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = Maulana Abdul Baqi Torkhel
+   |votes      = 27
+   |percentage = 0.04
+   |change     = 
+ }}
+{{Election box majority||votes=5,480|percentage=7.69|change=}}
+{{Election box turnout||votes=71,236|percentage=35.78|change=-0.91}}
+{{Election box gain|
+  |winner     = JUI (F)
+  |loser      = PML
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''3,400''' votes were rejected.''
+
+=== 2018 general election ===
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-12 (Battagram)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-12&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=16 August 2018}}</ref>}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate='''[[Muhammad Nawaz Khan Allai]]'''|votes='''34,270'''|percentage='''37.40'''|change={{increase}}'''34.07'''}}
+{{Election box candidate with party link|party=Muttahida Majlis-e-Amal|candidate=[[Muhammad Yousuf (politician)|Muhammad Yousuf]]|votes=23,881|percentage=26.06|change={{decrease}}1.44<sup>†</sup>}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Sardar Malik Jan|votes=12,427|percentage=13.56|change={{increase}}13.41}}
+{{Election box candidate with party link|party=Independent (politician)|candidate=Rasheed Ahmed|votes=11,791|percentage=12.87|change={{increase}}12.87}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (four candidates)
+|votes      = 5,819 
+|percentage = 6.35
+|change     = 
+}}
+{{Election box turnout|votes=91,643|percentage=35.50|change={{decrease}}0.28}}
+{{Election box rejected
+|votes = 3,455
+|percentage = 3.77
+|change     =
+}}
+{{Election box majority|votes=10,389|percentage=11.34|change=}}
+{{Election box registered electors
+|reg. electors  = 258,155
+}}
+{{Election box gain with party link no swing
+|winner     = Pakistan Tehreek-e-Insaf
+|loser      = Jamiat Ulema-e-Islam (F)
+}}
+{{Election box end}}
+<sup>†</sup><small>''Change from combined vote of JUI-F, JI, and MDM in 2013''</small>
+
+=== 2024 general election ===
+{{further|Pakistani general election, 2024}}
+General elections were held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Muhammad Nawaz Khan Allai]] won the election with 32,647 votes.<ref>{{Cite web |title=NA-13 Election Result 2024 Battagram, Candidates List |url=https://www.geo.tv/election/NA-13 |access-date=2024-10-16 |website=www.geo.tv |language=en}}</ref>{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-13 Battagram}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|votes=32,647|candidate=[[Muhammad Nawaz Khan Allai]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}|percentage=35.66|change={{decrease}}1.74}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=[[Muhammad Yousuf (politician)|Muhanmad Yousuf]]|votes=21,542|percentage=23.53|change=N/A}}
+{{Election box candidate with party link|party=Pakistan Rah-e-Haq Party|candidate=Atta Muhammad|votes=18,082|percentage=19.75|change=N/A}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (eight candidates)
+|votes      = 19,273 
+|percentage = 21.05
+|change     = 
+}}
+{{Election box turnout|votes=94,999|percentage=28.88|change={{decrease}}6.62}}
+{{Election box rejected
+|votes = 3,455
+|percentage = 3.64
+|change     =
+}}
+{{Election box majority|votes=11,105|percentage=12.13|change={{increase}}0.79}}
+{{Election box registered electors
+|reg. electors  = 328,902
+}}
+{{Election box end}}
+
+==See also==
+*[[NA-12 Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan]]
+*[[NA-14 Mansehra]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+*[https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|12]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|12]]

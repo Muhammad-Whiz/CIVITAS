@@ -1,0 +1,53 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| name = LA-45 Kashmir Valley-VI
+| type = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| map1 = 
+| map2 = 
+| map3 = 
+| image = LA-45 Kashmir Valley-VI.svg
+| district = [[Khyber Pakhtunkhwa]]
+| region_label = 
+| electorate = 6,951
+| year = 
+| abolished = 
+| elects_howmany = 
+| party = [[Pakistan People's Party]]
+| member = [[Abdul Majid Khan (Pakistani politician)|Abdul Majid Khan]]
+| previous = LA-41 Kashmir Valley-VI
+| next = 
+}}
+'''LA-45 Kashmir Valley-VI''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Abdul Majid Khan (Pakistani politician)|Abdul Majid Khan]] of [[Pakistan People's Party]] (PPP). It covers the area of [[Khyber Pakhtunkhwa]]. Only refugees from the [[Kashmir Valley]] settled in Pakistan are eligible to vote in this constituency.<ref>{{Cite web|title=LA 41 KPK Kashmir Valley AJK Election Result 2016|url=https://www.electionpakistani.com/azad-kashmir/LA-41.html|access-date=2019-09-02|website=www.electionpakistani.com}}</ref>
+
+== Election 2016 ==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref> {{cite web|title=ECP - Election Commission of Pakistan|url=https://www.ecp.gov.pk/|url-status=live|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|website=www.ecp.gov.pk|accessdate=19 August 2018}} </ref>
+{{Election box begin|title=[[Azad Kashmir Election 2016|General election 2016]]: LA-41 Kashmir Valley-VI<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Abdul Majid Khan (Pakistani politician)|Abdul Majid Khan]]|votes=2,687|percentage=63.10|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Noor Ul Bari|votes=980|percentage=23.02|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Abdur Rehman Sulharia|votes=515|percentage=12.09|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Muhammad Fayyaz Sulhariya|votes=76|percentage=1.78|change=}}
+{{Election box turnout|votes=4,258|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}[[Abdul Majid Khan (Pakistani politician)|Abdul Majid Khan]] of the [[Pakistan Tehreek-e-Insaf]] (PTI) won the seat by obtaining 3,138 votes''.<ref>{{Cite web|last=Raza|first=Ghalib|title=General Elections, 2021-Election Commission Of AJ&K|url=https://ec.ajk.gov.pk/election-results|access-date=2021-07-28|website=ec.ajk.gov.pk|language=en}}</ref>''{{Election box begin|title=[[2021 Azad Kashmiri general election|General election 2021]]: LA-45 Kashmir Valley-VI}}{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Abdul Majid Khan (Pakistani politician)|Abdul Majid Khan]]|votes=3,138|percentage=57.10|change={{decrease}}6.00}}{{Election box candidate with party link|party=Independent politician|candidate=Abdul Nasir Khan|votes=2,063|percentage=37.54|change={{increase}}37.54}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Noor Ul Bari|votes=292|percentage=5.31|change={{decrease}}17.71}}{{Election box candidate with party link|party=Independent politician|candidate=Ahmad Mushahid Mushtaq|votes=3|percentage=0.05|change=}}{{Election box turnout|votes=5,496|percentage=79.07|change=}}{{Election box majority|votes=1,075|percentage=19.56|change=}}{{Election box registered electors|reg. electors=6,951}}{{Election box hold with party link no swing|winner=Pakistan Tehreek-e-Insaf}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 2 August 2026. [[Abdul Majid Khan (Pakistani politician)|Abdul Majid Khan]] won the election with 2,308 votes.<ref name=":42">{{Cite web |title=LA-44 Kashmir Valley-V Form 26 (2026) |url=https://archive.org/details/la-44-form-26-2026 |access-date=2026-08-02 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-45 Kashmir Valley-VI}}
+{{Election box winning candidate with party link|party=Pakistan Peoples Party|candidate=[[Abdul Majid Khan (Pakistani politician)|Abdul Majid Khan]]|votes=3,448|percentage=74.55|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Khawaja Muhammad Dilawar|votes=823|percentage=17.79|change=}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Abdul Hameed Butt|votes=242|percentage=5.23|change={{decrease}}0.08}}{{Election box candidate|party=Others|candidate=Others (four candidates)|votes=112|percentage=2.42|change=}}
+{{Election box turnout|votes=4,675|percentage=61.07|change={{decrease}}18.02}}
+{{Election box total valid|votes=4,625|percentage=98.93|change=}}
+{{Election box rejected|votes=50|percentage=1.07|change=}}
+{{Election box majority|votes=2,625|percentage=56.76|change=}}
+{{Election box registered electors|reg. electors=7,655}}
+{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== References ==
+{{Reflist}}{{Constituencies of AJK Legislative Assembly}}{{Pakistan-gov-stub}}
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

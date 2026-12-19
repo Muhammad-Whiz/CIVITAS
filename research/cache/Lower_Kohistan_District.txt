@@ -1,0 +1,165 @@
+{{Infobox settlement
+| name = Lower Kohistan District
+| official_name = 
+| native_name = {{lang|ur|{{nq|ضلع  کوہستان زیریں}}}}
+| native_name_lang = 
+| type = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image = Baanw.jpg
+| image_size = 350px
+| alt = 
+| caption = View of Dubair Valley
+| image_map = {{wikidata|property|raw|P242}}
+| map_size = 
+| map_alt = 
+| map_caption = Lower Kohistan District (red) in [[Khyber Pakhtunkhwa]]
+| custom_label_sec2 = Number of [[Union councils of Pakistan|Union Councils]]
+| custom_data_sec2 = 
+| subdivision_type = Country
+| subdivision_name = {{flag|Pakistan}}
+| subdivision_type1 = [[Provinces of Pakistan|Province]]
+| subdivision_name1 = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2 = [[Divisions of Pakistan|Division]]
+| subdivision_name2 = [[Hazara Division|Hazara]]
+| founder = 
+| seat_type = [[Headquarters]]
+| seat = [[Pattan, Khyber Pakhtunkhwa|Pattan]]
+| government_footnotes = 
+| government_type = District Administration
+| leader_party = 
+| leader_title = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name = N/A
+| leader_title1 = District Police Officer
+| leader_name1 = N/A
+| leader_title2 = District Health Officer
+| leader_name2 = N/A
+| unit_pref = Metric<!-- or US or UK -->
+| area_footnotes = 
+| area_total_km2 = 642
+| population_footnotes = <ref name="2023 census"/>
+| population_as_of = [[2023 Pakistani census|2023]]
+| population_note = 
+| demographics_type1 = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1 = Literacy rate
+| population_total = 340,017
+| population_density_km2 = auto
+| population_urban = 0
+| population_rural = 340,017
+| time_zone1 = [[Time in Pakistan|PST]]
+| utc_offset1 = +5
+| established_title = Established
+| established_date = 2014
+| custom_label_sec1 = District Council
+| custom_data_sec1 = 
+| custom_label1_sec1 = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1 = 2
+| custom_label1_sec2 = languages
+| custom_data1_sec2 = [[Kohistani language|Kohistani]], [[Hindko]] & [[Urdu]]
+| website = {{URL|lowerkohistan.kp.gov.pk}}
+| demographics1_info1 = {{
+bulleted list|
+'''Total:'''<br />(22.05%) |
+'''Male:'''<br />(33.32%) |
+'''Female:'''<br />(10.32%)
+}}
+}}
+
+'''Lower Kohistan District''' ({{langx|ur|{{nq|ضلع کوہستان زیریں}}}}) is a [[Districts of Pakistan|district]] in the [[Hazara Division]] of the [[Khyber Pakhtunkhwa]] province, [[Pakistan]].<ref>{{Cite web|url=https://www.pakistantoday.com.pk/2018/05/29/kp-government-notifies-three-new-tehsils-one-subdivision/|title=KP govt notifies three new tehsils, one subdivision in Kohistan|website=www.pakistantoday.com.pk|language=en-GB|access-date=2018-06-20}}</ref><ref>{{Cite news|url=https://nation.com.pk/12-Jun-2018/ppp-awards-tickets-in-sindh-kp|title=PPP awards tickets in Sindh, KP|date=2018-06-12|work=The Nation|access-date=2018-06-20|language=en-US}}</ref><ref>{{Cite news|url=http://dunyanews.tv/en/Pakistan/307806-Khyber-Pakhtunkhwa-govt-releases-Rs7251-million-fo|title=Khyber Pakhtunkhwa govt releases Rs7251 million for quake-hit districts - Pakistan - Dunya News|work=dunyanews.tv|access-date=2018-06-21}}</ref><ref>{{Cite web|url=https://www.pakistantoday.com.pk/2018/05/29/kp-government-notifies-three-new-tehsils-one-subdivision/|title=KP govt notifies three new tehsils, one subdivision in Kohistan|website=www.pakistantoday.com.pk|language=en-GB|access-date=2018-06-21}}</ref> [[Pattan, Khyber Pakhtunkhwa|Pattan]] is the district headquarters of Lower Kohistan.<ref>{{Cite news|url=https://www.dawn.com/news/1386161|title=Palas as headquarters of new district opposed|date=2018-01-30|work=DAWN.COM|access-date=2018-06-21|archive-url=https://web.archive.org/web/20180621113757/https://www.dawn.com/news/1386161|archive-date=2018-06-21|language=en-US}}</ref>
+
+== History ==
+Until 2014, this district was part of the larger [[Kohistan District, Pakistan|Kohistan District]]. In 2014, the provincial government of Khyber Pakhtunkhwa bifurcated Kohistan District into the [[Upper Kohistan District|Upper Kohistan]] and Lower Kohistan districts. At that time, Lower Kohistan comprised two tehsils: [[Palas, Khyber Pakhtunkhwa|Palas]] and [[Pattan Tehsil|Pattan]].<ref>{{Cite news|url=https://tribune.com.pk/story/659240/lines-of-division-k-p-govt-carves-kohistan-into-two-districts/|archive-url=https://web.archive.org/web/20140117021012/http://tribune.com.pk/story/659240/lines-of-division-k-p-govt-carves-kohistan-into-two-districts/|url-status=dead|archive-date=January 17, 2014|title=Lines of division: K-P govt carves Kohistan into two districts {{!}} The Express Tribune|date=2014-01-16|work=The Express Tribune|access-date=2018-06-21|language=en-US}}</ref> However, the tehsil of [[Palas Valley|Palas]] was separated from the district of Lower Kohistan as another district. It was named as [[Kolai-Palas District|Kolai-Palas]].<ref>{{cite news |last=Iqbal |first=Javed |url=http://nation.com.pk/24-Nov-2017/4-new-tehsils-in-punjab-on-the-cards |title=4 new tehsils in Punjab on the cards |newspaper=[[The Nation (Pakistan)|The Nation]] |date=24 November 2017 |access-date=2 December 2017}}</ref> On 31 May 2018, Ranovali Pinkhad, previously part of Pattan tehsil, was made a separate tehsil.<ref name=":0">{{cite web|url=https://www.dawn.com/news/1411055|title=Five tehsils created in Hazara division|date=31 May 2018|website=dawn.com|access-date=4 June 2018}}</ref> [[File:Pattan,Kohistan,KPK,Pakistan.jpg|thumb|right|[[Pattan Tehsil|Pattan]] in lower Kohistan]]
+
+== Demographics ==
+===Population===
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |...
+|1961 |...
+|1972 |...
+|1981 |161,428
+|1998 |122,211
+|2017 |202,502
+|2023 |340,017
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>
+}}
+
+As of the [[2023 Pakistani census|2023 census]], Lower Kohistan district has 47,347 households and a population of 340,017. The district has a sex ratio of 104.39 males to 100 females and a literacy rate of 22.05%: 33.32% for males and 10.32% for females. 135,723 (44.75% of the surveyed population) are under 10 years of age. The entire population lives in rural areas.<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+===Social groups===
+[[Indus Kohistanis|Kohistani people]] form majority in the district.<ref name="2023censuslanguage"/>
+
+===Language===
+{{Pie chart
+| thumb = right
+| caption = Languages of Lower Kohistan district (2023)<ref name="2023censuslanguage"/>
+| label1 = [[Dardic languages|Kohistani]]
+| value1 = 92.26
+| color1 = salmon
+| label2 = [[Pashto]]
+| value2 = 5.67
+| color2 = olive
+| label3 = Others
+| value3 = 2.07
+| color3 = grey
+}}
+
+92.26% of the surveyed population speak one of the many [[Kohistani languages|Kohistani]] languages as their first language. 5.67% are [[Pashto]] speakers.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+
+===Religion===
+According to 2023 census of Pakistan, 945 (0.31% of the surveyed population) people in the district are from religious minorities, mainly [[Christians]].<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+
+== Administrative Units ==
+Lower Kohistan comprises two [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]:<ref name=":0" />
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+!Area
+(km<sup>2</sup>)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km<sup>2</sup>)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+|-
+|[[Bankad Tehsil]]
+|({{langx|ur|{{nq|تحصیل رنولیہ-بانخاد}}}})
+|331
+|205,851
+|621.91
+|20.14%
+|-
+|[[Pattan Tehsil]]
+|({{langx|ur|{{nq|تحصیل پٹن}}}})
+|311
+|134,166
+|431.4
+|24.61%
+|}
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Abdul Ghafar ||[[Pakistan Tehreek-e-Insaf]] ||PK-26 Kohistan Lower||2018
+|}
+
+== See also ==
+* [[Kohistan District, Pakistan|Kohistan District]]
+* [[Kohistan region, Pakistan|Kohistan region]]
+* [[Districts of Khyber Pakhtunkhwa]]
+
+==References==
+{{Reflist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Lower-Kohistan-Union-Councils}}
+
+[[Category:Lower Kohistan District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]
+[[Category:Hindu Kush]]

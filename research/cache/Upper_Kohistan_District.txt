@@ -1,0 +1,198 @@
+{{Infobox settlement
+| name               = Upper Kohistan District
+| official_name      = 
+| native_name        = {{lang|ur|{{nq|ضلع  کوہستان بالا}}}}
+| native_name_lang   = 
+| type    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image      = Sun Rising at Karakoram Highway - panoramio.jpg
+| image_size          = 350px
+| alt          = 
+| caption      = [[Karakoram Highway]] in Upper Kohistan
+| image_map          = {{wikidata|property|raw|P242}}
+| map_size            = 
+| map_alt            = 
+| map_caption        = Upper Kohistan District (red) in [[Khyber Pakhtunkhwa]]
+| custom_label_sec2    = Number of [[Union councils of Pakistan|Union Councils]]
+| custom_data_sec2    = 
+| subdivision_type   = Country
+| subdivision_name   = {{flag|Pakistan}}
+| subdivision_type1  = [[Provinces of Pakistan|Province]]
+| subdivision_name1  = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2  = [[Divisions of Pakistan|Division]]
+| subdivision_name2  = [[Hazara Division|Hazara]]
+| founder            = 
+| established_title  = Established
+| established_date   = 
+| seat_type          = [[Headquarters]]
+| seat               = [[Dasu]]
+| government_footnotes = 
+| government_type    = District Administration
+| leader_party       = 
+| leader_title       = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name        = N/A
+| leader_title1      = District Police Officer
+| leader_name1       = N/A
+| leader_title2      = NA-12 kohistan
+| leader_name2       = Mohammad Edrees national assembly member
+| unit_pref          = Metric<!-- or US or UK -->
+| area_footnotes     = 
+| area_total_km2     = 5,440
+| population_footnotes = <ref name="2023 census"/>
+| population_as_of   = 2023
+| population_note    = 
+| population_total   = 422947
+| population_density_km2 = auto
+| population_urban   = 0
+| population_rural   = 422,947
+| demographics2_title1 = Literacy rate
+| demographics2_info1 = {{
+bulleted list|
+'''Total:'''<br />(19.05%) |
+'''Male:'''<br />(27.46%) |
+'''Female:'''<br />(10.28%)
+}}
+| time_zone1          = [[Time in Pakistan|PST]]
+| utc_offset1        = +5
+| custom_label_sec1    = District Council
+| custom_data_sec1    = 
+| custom_label1_sec1   = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1   = 2
+| demographics1_title1 = Main languages
+| demographics_type2 = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_info1 = [[Indus Kohistani|Kohistani]]
+| website            = {{URL|upperkohistan.kp.gov.pk}}
+}}
+
+'''Upper Kohistan District''' ({{langx|ur|{{nq|ضلع کوہستان بالا}}}}) is a [[Districts of Pakistan|district]] in the [[Hazara Division]] of the [[Khyber Pakhtunkhwa]] province of [[Pakistan]].<ref name=":0">{{Cite news|url=https://www.dawn.com/news/1080683|title=KP govt creates new Kohistan district|last=|first=|date=January 16, 2014|work=Dawn|access-date=June 20, 2018|archive-url=https://web.archive.org/web/20180612164051/https://www.dawn.com/news/1080683|archive-date=June 12, 2018|language=en-US}}</ref><ref>{{Cite news|url=https://tribune.com.pk/story/659240/lines-of-division-k-p-govt-carves-kohistan-into-two-districts/|title=Lines of division: K-P govt carves Kohistan into two districts {{!}} The Express Tribune|date=2014-01-16|work=The Express Tribune|access-date=2018-06-20|archive-url=https://web.archive.org/web/20140924155929/http://tribune.com.pk/story/659240/lines-of-division-k-p-govt-carves-kohistan-into-two-districts/|archive-date=2014-09-24|language=en-US}}</ref><ref>{{Cite news|url=https://nation.com.pk/12-Feb-2013/hoti-gives-assent-to-kohistan-division|title=Hoti gives assent to Kohistan division|date=2013-02-12|work=The Nation|access-date=2018-06-20|language=en-US}}</ref><ref>{{Cite news|url=https://www.geo.tv/latest/6637-10-years-after-2005-earthquake-100s-of-schools-yet-to-be-reconstructed|title=10 years after 2005 earthquake, 100s of schools yet to be reconstructed|work=Geo News|access-date=2018-06-20|language=en-US}}</ref><ref>{{Cite news|url=http://dunyanews.tv/en/Pakistan/307806-Khyber-Pakhtunkhwa-govt-releases-Rs7251-million-fo|title=Khyber Pakhtunkhwa govt releases Rs7251 million for quake-hit districts - Pakistan - Dunya News|work=dunyanews.tv|access-date=2018-06-20}}</ref>
+
+==History ==
+Before 2014, this region was part of the larger [[Kohistan District, Pakistan|Kohistan District]]. In 2014, the government bifurcated it into Upper Kohistan and [[Lower Kohistan District|Lower Kohistan]] districts.<ref name=":0" /><ref>{{Cite news|url=https://tribune.com.pk/story/659095/k-p-cm-approves-bifurcation-of-district-kohistan/|title=K-P chief minister approves bifurcation of district Kohistan {{!}} The Express Tribune|date=2014-01-15|work=The Express Tribune|access-date=2018-06-20|language=en-US}}</ref>
+
+== Demographics ==
+===Population===
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |...
+|1961 |...
+|1972 |121,529
+|1981 |180,124
+|1998 |184,746
+|2017 |305,451
+|2023 |422,947
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>
+}}
+
+As of the [[2023 Pakistani census|2023 census]], Upper Kohistan district has 63,712 households and a population of 422,947. The district has a sex ratio of 104.56 males to 100 females and a literacy rate of 19.05%: 27.46% for males and 10.28% for females. 159,357 (42.59% of the surveyed population) are under 10 years of age. The entire population lives in rural areas.<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+=== Languages ===
+{{Pie chart
+| thumb = left
+| caption = Languages of Upper Kohistan district (2023)<ref name="2023censuslanguage"/>
+| label1 = [[Kohistani languages|Kohistani]], including [[Indus Kohistani]] and [[Kohistani Shina]]
+| value1 = 87.61
+| color1 = salmon
+| label2 = [[Kohistani Shina|Shina]]
+| value2 = 11.05
+| color2 = darkred
+| label3 = Others
+| value3 = 1.34
+| color3 = grey
+}}
+
+As of the 2023 census, 87.61% of the surveyed population identified their language as [[Dardic languages|Kohistani]] and 11.05% [[Kohistani Shina|Shina]] as their first language.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref> However the designation Kohistani is applied equally to different unrelated languages in the region, including the [[Kohistani Shina]] (a [[Shina language|Shina]] dialect), mainly spoken in the eastern side of the [[Indus River]] encompassing eastern Upper Kohistan, and [[Indus Kohistani]], mainly spoken in the western side of the Indus River encompassing western Upper Kohistan. Speakers of Kohistani Shina commonly selected Kohistani as a single census option.<ref>{{Cite web |last=Torwali |first=Zubair |date=2025-02-21 |title=What is 'Kohistani'? |url=https://www.thenews.com.pk/print/1284909-what-is-kohistani |access-date=2025-12-23 |website=www.thenews.com.pk |language=en-US}}</ref><ref name=":1">{{Cite web |title=The question of 'real' Kohistani language – it's Shina or Indus? |url=https://loksujag.com/story/shina-kohistani-or-indus-kohistani-eng |access-date=2025-12-23 |website=Sujag - سجاگ}}</ref>
+
+===Religion===
+In the 2023 census, 775 (0.21% of the surveyed population) people in the district are from religious minorities, mainly Christians.<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+The literacy rate in the district is 59% and 5% for men and women respectively (2023). Source: Baseline study report, Dasu Hydropower Project.{{Citation needed|date=April 2026}}
+
+==Administrative Units==
+In 2014, Upper Kohistan District was subdivided into two [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]] while on 31 May 2018, the Kundai tehsil was upgraded into subdivision and two more tehsils were created. With that change, the district had one subdivision and three tehsils in total as shown below:<ref>{{cite web|url=https://www.dawn.com/news/1411055|title=Five tehsils created in Hazara division|first=|last=|date=31 May 2018|website=dawn.com|access-date=4 June 2018}}</ref><ref>{{Cite web|url=https://www.pakistantoday.com.pk/2018/05/29/kp-government-notifies-three-new-tehsils-one-subdivision/|title=KP govt notifies three new tehsils, one subdivision in Kohistan|website=www.pakistantoday.com.pk|language=en-GB|access-date=2018-06-20}}</ref>
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Dassu Tehsil]]
+|({{langx|ur|{{nq|تحصیل داسو}}}})
+|1,958
+|148,914
+|76.05
+|15.11%
+|
+|-
+|[[Harban Basha Tehsil]]
+|({{langx|ur|{{nq|تحصیل بھاشا ہربان}}}})
+|...
+|...
+|...
+|25.49%
+|1
+|-
+|[[Kandia Tehsil]]
+|({{langx|ur|{{nq|تحصیل کانڈیا}}}})
+|1,926
+|165,232
+|85.79
+|13.71%
+|
+|-
+|[[Seo Tehsil]]
+|({{langx|ur|{{nq|تحصیل سیو}}}})
+|258
+|59,557
+|230.84
+|38.19%
+|1
+|}
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| dedar  ||[[Pakistan Tehreek-e-Insaf]] ||PK-25 Kohistan||2018
+|}
+
+== See also ==
+* [[Kohistan region, Pakistan]]
+* [[Lower Kohistan District|Lower Kohistan]]
+* [[Kolai-Palas District]]
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+** [[List of districts in Gilgit-Baltistan|Districts of Gilgit-Baltistan]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Balochistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+** [[Divisions of Punjab, Pakistan]]
+** [[Divisions of Sindh]]
+** [[Divisions of Azad Kashmir]]
+** [[Divisions of Gilgit-Baltistan]]
+
+==References==
+{{Reflist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Upper-Kohistan-Union-Councils}}
+
+[[Category:Upper Kohistan District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]
+[[Category:Union councils of Upper Kohistan District, Pakistan]]

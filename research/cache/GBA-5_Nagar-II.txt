@@ -1,0 +1,198 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-5 Nagar-II
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Pakistan People's Party]]
+| member = 
+| image = File:GBA-5 Nagar-II Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Nagar District]]
+| elects_howmany = 
+| seats = [[Zulfiqar Ali Murad]]
+| electorate = 11,989
+| previous = GBA-5 Hunza-Nagar-I
+| next = 
+}}
+'''GBA-5 Nagar-II''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by [[Zulfiqar Ali Murad]] of [[Pakistan People's Party]].
+
+== History ==
+Before 2015, the constituency was in the [[Hunza-Nagar District]]. In 2015, when Nagar was made a separate district, GBA-5 was made its constituency.
+
+==Members==
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+!Votes received
+|-
+|style="background-color: {{party color|Pakistan Muslim League (Q)}}" |
+|| [[2009 Gilgit Baltistan Assembly election|2009]] || Mirza Hussain|| [[Pakistan Muslim League (Q)]]
+|1,890 votes
+|-
+| style="background-color: {{party color|Majlis Wahdat-e-Muslimeen}}" |
+|[[2015 Gilgit Baltistan Assembly election|2015]]
+|Rizwan Ali
+|[[Majlis Wahdat-e-Muslimeen]]
+|2,141 votes
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Javed Ali Manwa]]
+|[[Pakistan Tehreek-e-Insaf]]{{Efn|Manwa was elected as an independent, but later joined PTI.<ref name=Manwa-join-PTI>{{Cite web |last=Nagri |first=Jamil |date=2020-11-20 |title=Bilawal hits out at govt as five GB independents join PTI |url=https://www.dawn.com/news/1591360 |access-date=2026-06-17 |website=Dawn |language=en}}</ref>}}
+|2,570 votes
+|-
+| style="background-color: {{party color|Pakistan People's Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Zulfiqar Ali Murad]]
+|[[Pakistan People's Party]]
+|2,780 votes
+|}
+
+==Election results==
+===2009===
+Mirza Hussain of [[Pakistan Muslim League (Q)|PML(Q)]] became member of assembly by getting 1,890 votes.<ref>{{Cite web|title=GBLA-5 Hunza Nagar 2 Election 2009 Full Result Vote Candidate|url=http://electionpakistani.com/gilgit-baltistan-2009/GBLA-5.html|access-date=2020-12-25|website=electionpakistani.com}}</ref>
+{{Election box begin |title=[[2009 Gilgit Baltistan Assembly election|2009 election]]}}
+{{Election box candidate no change|
+  |candidate  = Mirza Hussain
+  |party      = [[Pakistan Muslim League (Q)|PML(Q)]] 	
+  |votes      = 1,890
+  |percentage = 35.60
+  |change     = +35.60
+}}
+{{Election box candidate no change|
+  |candidate  = [[Zulfiqar Ali Murad]]
+  |party      = [[Pakistan Peoples Party|PPP]]
+  |votes      = 1,739
+  |percentage = 32.76
+  |change     = +32.76
+}}
+{{Election box candidate no change|
+  |candidate  = Kalb Ali
+  |party      = [[Independent (politician)|Independent]]
+  |votes      = 794
+  |percentage = 14.96
+  |change     = +14.96
+}}
+{{Election box candidate no change|
+  |party      = [[Independent (politician)|Independent]]
+  |candidate  = Prince Barkat Ali
+  |votes      = 390	
+  |percentage = 07.35
+  |change     = +7.35
+}}
+{{Election box candidate no change|
+  |party      = [[Mutehida Qaumi Movement (Altaf Group)|MQM]]
+  |candidate  = Abdul Karim
+  |votes      = 384	
+  |percentage = 7.23
+  |change     = +7.23
+}}
+{{Election box candidate no change|
+  |party      = [[Independent (politician)|Independent]]
+  |candidate  = Sajjad Hussian
+  |votes      = 111	
+  |percentage = 2.09
+  |change     = +2.09
+}}
+{{Election box majority||votes=151|percentage=2.84|change=+2.84}}
+{{Election box turnout||votes=13,562|percentage=38.85|change=+38.85}}
+{{Election box new seat win|
+   |winner     = Pakistan Muslim League (Q)
+   |loser      = [[Pakistan Peoples Party|PPP]]
+   |swing      = 
+ }}
+{{Election box end}}
+
+===2015===
+Rizwan Ali of [[Majlis-e-Wahdat-e-Muslimeen]] won this seat by getting 2,141 votes.<ref>{{Cite web|title = GBLA-5 Hunza Nagar II Detail Election Result 2015|url = http://electionpakistani.com/gilgit-baltistan-2015/GBLA-5.html#|website = electionpakistani.com|access-date = 2016-02-15}}</ref>
+{{Election box begin |title=[[2015 Gilgit Baltistan Assembly election|2015 election]]}}
+{{Election box candidate no change|
+  |candidate  = Doctor Rizwan Ali
+  |party      = [[Majlis-e-Wahdat-e-Muslimeen|MWM]] 	
+  |votes      = 2,141
+  |percentage = 29.03
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Prince Qasim Ali Khan
+  |party      = [[Independent (politician)|Independent]]
+  |votes      = 1,546
+  |percentage = 20.97
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Haji Qalab Ali
+  |party      = [[Pakistan Muslim League N|PML-N]]
+  |votes      = 1,376
+  |percentage = 18.66
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Pakistan Peoples Party|PPP]]
+  |candidate  = [[Zulfiqar Ali Murad]]
+  |votes      = 1,304	
+  |percentage = 17.68
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Pakistan Tehreek-e-Insaf|PTI]]
+  |candidate  = Mirza Hussain
+  |votes      = 1,001	
+  |percentage = 13.57
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Tehrik-e-Jafaria|ITP]]
+  |candidate  = Sheikh Mirza Ali
+  |votes      = 5	
+  |percentage = 0.67
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[All Pakistan Muslim League|APML]]
+  |candidate  = Muhammad Issa
+  |votes      = 1	
+  |percentage = 0.01
+  |change     = 
+}}
+{{Election box majority||votes=948|percentage=6.99|change=}}
+{{Election box turnout||votes=7,374|percentage=61.51|change=}}
+{{Election box gain with party link|
+   |winner     = Majlis Wahdat-e-Muslimeen
+   |loser      = Pakistan Muslim League (Q)
+   |swing      = 
+ }}
+{{Election box end}}
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+[[Javed Ali Manwa]] won his seat in the [[Gilgit Baltistan Assembly]] by securing 2,562 votes.<ref>{{cite web |title=Gilgit-Baltistan Legislative Assembly Election 2020 |url=https://dunyanews.tv/gbla2020/ |accessdate=2020-11-17 |website=dunyanews.tv}}</ref> He later joined [[Pakistan Tehreek-e-Insaf]] (PTI).<ref name=Manwa-join-PTI />
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}General elections were held on 7 June 2026. [[Zulfiqar Ali Murad]], a candidate of PPP, won the election with 2,780 votes.<ref>{{Citation |title=GBA-5 Form 49 (2026) |date=2026-06-09 |url=http://archive.org/details/gba-5-form-49-2026 |access-date=2026-06-17}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-5 Nagar-II}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Zulfiqar Ali Murad]]|votes=2,780|percentage=25.50|change=}}
+{{Election box candidate with party link|party=Majlis Wahdat-e-Muslimeen|candidate=Riaz Akbar|votes=2,562|percentage=23.50|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Jahangir Shah|votes=2,359|percentage=21.64|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Javed Ali Manwa]]|votes=1,987|percentage=18.22|change=}}
+{{Election box candidate with party link|party=Islami Tehreek Pakistan|candidate=Prince Qasim Ali|votes=572|percentage=5.25|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Safdar Hussain Manwa|votes=494|percentage=4.53|change=}}
+{{Election box candidate|party=Others|candidate=Others (seventeen candidates)|votes=149|percentage=1.37|change=}}
+{{Election box valid no change|votes=10,903|percentage=97.23}}
+{{Election box rejected|votes=311|percentage=2.77|change=}}
+{{Election box turnout|votes=11,214|percentage=61.28|change=}}
+{{Election box majority|votes=218|percentage=2.00|change=}}
+{{Election box registered electors|reg. electors=18,300}}
+{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Independent politician}}
+{{Election box end}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

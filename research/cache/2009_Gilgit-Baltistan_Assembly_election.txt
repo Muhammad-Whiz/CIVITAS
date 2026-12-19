@@ -1,0 +1,371 @@
+{{Short description|Election in Gilgit-Baltistan}}
+{{Infobox election
+| election_name = 2009 Gilgit-Baltistan Assembly election
+| country = Gilgit-Baltistan
+| type = parliamentary
+| ongoing = No
+| previous_election = 
+| previous_year = 2004
+| next_election = 2015 Gilgit-Baltistan Assembly election
+| next_year = 2015
+| seats_for_election = All 33 seats in the [[Gilgit-Baltistan Legislative Assembly]]
+| majority_seats = 17
+| election_date = 12 November 2009
+| turnout = 60.70%
+| image1 = [[File:Flag of Pakistan People's Party.svg|105x105px]]
+| leader1 = '''[[Syed Mehdi Shah]]'''
+| party1 = Pakistan Peoples Party
+| leaders_seat1 = [[GBA-7 (Skardu-I)|Skardu-I]]''(won)''
+| seats1 = '''18'''
+| popular_vote1 = '''72,851'''
+| percentage1 = '''33.08%'''
+| posttitle = Elected [[Chief Minister of Gilgit-Baltistan|Chief Minister]]
+| after_election = [[Syed Mehdi Shah]]
+| after_party = [[Pakistan People's Party|PPP]]
+| elected_mps = [[List of members of 1st Assembly of Gilgit Baltistan|Members elected]]
+| image3 = [[File:Flag of Muslim League.svg|105x105px]]
+| leader3 = Bashir Ahmad
+| party3 = Pakistan Muslim League (Q)
+| leaders_seat3 = [[GBA-15 (Diamer-I)|Diamer-I]] ''(won)''
+| seats3 = 3
+| popular_vote3 = -
+| percentage3 = 9.97%
+| image2 = [[File:Flag of the Jamiat Ulema-e Islam.svg|100x100px]]
+| leader2 = [[Rehmat Khaliq]]
+| party2 = Jamiat Ulema-e-Islam (F)
+| leaders_seat2 = [[GBA-18 (Darel-I)|Diamer-IV]] ''(won)''
+| seats2 = 4
+| popular_vote2 = -
+| percentage2 = 15.26%
+<!-- bottom -->| title = Deputy Chief Executive
+| before_election = [[Mir Ghazanfar Ali Khan]]
+| before_party = [[Pakistan Muslim League (Q)|PML(Q)]]
+| map = 
+| map_alt = 
+| map_caption = Map of Gilgit-Baltistan showing Assembly Constituencies and winning parties
+| map_image = File:2009 Gilgit Baltistan Assembly election results map.svg
+| map_size = 
+}}
+
+Elections were held on 12 November 2009 in Gilgit-Baltistan to elect the first Gilgit-Baltistan Assembly.<ref>{{Cite news|url=http://fafen.org/gilgit-baltistan-legislative-assembly-elections-fafen-recommendations-for-rule-based-voting/|title=Gilgit-Baltistan Legislative Assembly Elections FAFEN Recommendations for Rule-Based Voting|date=2009-11-12|work=Free and Fair Election Network|access-date=2018-10-18|language=en-US}}</ref>
+
+== Background ==
+The region of [[Gilgit-Baltistan]] was formerly known as Northern Areas. The Northern Areas were formed by joining [[Gilgit Agency]] and [[Baltistan]] regions in 1970 but the Northern Areas were ruled directly from [[Islamabad]]. In 2009 the [[Government of Pakistan]] passed an Autonomy Order known as Gilgit-Baltistan Empowerment and Self-governance Order, 2009 which was signed by the [[President of Pakistan]] [[Asif Ali Zardari]] in September 2009.<ref>{{Cite news|url=https://www.dawn.com/news/856300|title=Autonomy order for Gilgit, Baltistan signed|date=2009-09-08|work=DAWN.COM|access-date=2018-10-19|language=en-US}}</ref>
+
+== Parties and candidates ==
+264 candidates out of which 99 from 10 different political parties and 165 independent candidates contested for 24 seats across Gilgit-Baltistan.<ref>{{Cite news|url=http://fafen.org/gilgit-baltistan-legislative-assembly-elections-fafen-recommendations-for-rule-based-voting/#_ftn1|title=Gilgit-Baltistan Legislative Assembly Elections FAFEN Recommendations for Rule-Based Voting|date=2009-11-12|work=Free and Fair Election Network|access-date=2018-10-19|language=en-US}}</ref>
+{| class="wikitable"
+|+
+! colspan="2" |Party
+!Seats Contested
+|-
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|23
+|-
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – London|MQM-L]]
+|20
+|-
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML-N]]
+|15
+|-
+| bgcolor="{{party color|Pakistan Muslim League (Q)}}" |
+|[[Pakistan Muslim League (Q)|PML-Q]]
+|14
+|-
+| bgcolor="#368a7c" |
+|GBDA
+|10
+|-
+| bgcolor="{{party color|Jamiat Ulema-e-Islam (F)}}" |
+|[[Jamiat Ulema-e-Islam (F)|JUI-F]]
+|6
+|-
+| bgcolor="#8b2257" |
+|[[Balawaristan National Front|BNF]]
+|4
+|-
+| bgcolor="{{party color|Awami National Party}}" |
+|[[Awami National Party|ANP]]
+|3
+|-
+| bgcolor="#0080ff" |
+|[[Jamaat-e-Islami (Pakistan)|JI]]
+|2
+|-
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|2
+|-
+| bgcolor="#a6caf0" |
+|[[Independent politician|IND]]
+|165
+|}
+
+== Campaign and polling ==
+Voting took place on 12 November 2009 on Morning 9 AM to 4 PM without any break. 1022 polling stations were set up across Gilgit-Baltistan out of which 200 polling stations were considered sensitive. 5000 law enforcement personnel was hired for security.<ref>{{Cite news|url=https://gbtimes.wordpress.com/2009/11/12/news-polling-is-in-progress-in-gilgit-baltistan/|title=[News] Polling is in Progress in Gilgit-Baltistan|date=2009-11-12|work=Gilgit-Baltistan Times|access-date=2018-10-19|language=en-US}}</ref><ref>{{Cite news|url=https://pakistaniat.com/2009/11/12/gilgit-baltistan-election/|title=Gilgit-Baltistan Goes to Vote {{!}} ALL THINGS PAKISTAN|date=2009-11-12|work=ALL THINGS PAKISTAN|access-date=2018-10-20|language=en-US}}</ref>
+
+==Result==
+The two tables below show the results of the elections. The first table shows the results for the elections across all 24 constituencies, and shows each political party's standing after independents joining different parties and the allotment of reserved seats. The second table shows the winner of each of the 24 constituencies, 6 reserved seats for women, and 3 reserved seats for technocrats.<ref name=":1" /><ref name=":3">{{Cite web |date=2009-12-08 |title=EC notifies technocrats and women legislators of GBLA |url=https://pamirtimes.net/2009/12/08/ec-notifies-technocrats-and-women-legislators-of-gbla/ |access-date=2026-06-21 |website=PAMIR TIMES |language=en-US}}</ref>
+{| class="wikitable sortable"
+! colspan="2" rowspan="2" |Party
+! colspan="5" |Seats
+|-
+!General
+!Women
+!Technocrats
+!Independents joined
+!Total
+|-
+! style="background:{{party color|Pakistan Peoples Party}};" |
+|[[Pakistan People's Party|PPP]]
+|12
+|4
+|2
+|3<ref name="Rizvi-join-PPP">{{Cite news |date=2013-03-13 |title=G-B Assembly: Legislators demand arrest of escaped prisoners - The Express Tribune |url=http://tribune.com.pk/story/519921/g-b-assembly-legislators-demand-arrest-of-escaped-prisoners/ |archive-url=https://web.archive.org/web/20160316112750/http://tribune.com.pk/story/519921/g-b-assembly-legislators-demand-arrest-of-escaped-prisoners/ |archive-date=2016-03-16 |access-date=2026-06-19 |work=The Express Tribune |language=en-US}}</ref><ref name="Hameed-join-PPP">{{Cite web |date=2009-11-15 |title=PPP hints at coalition govt in Gilgit-Baltistan |url=https://www.dawn.com/2009/11/15/ppp-hints-at-coalition-govt-in-gilgit-baltistan/ |access-date=2026-06-21 |website=Dawn |language=en}}</ref><ref name="Ayub-join-PPP">{{Cite web |date=2013-04-21 |title=“Yasin in a Battle of Racial Politics” |url=https://pamirtimes.net/2013/04/21/yasin-in-a-battle-of-racial-politics/ |access-date=2026-06-18 |website=PAMIR TIMES |language=en-US}}</ref>
+|21
+|-
+! style="background:{{party color|Jamiat Ulema-e-Islam (F)}};" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|2
+|1
+|1
+|0
+|4
+|-
+! style="background:{{party color|Pakistan Muslim League (Q)}};" |
+|[[Pakistan Muslim League (Q)|PML(Q)]]
+|2
+|1
+|0
+|0
+|3
+|-
+! style="background:{{party color|Pakistan Muslim League (N)}};" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|2
+|0
+|0
+|0
+|2
+|-
+! style="background:{{party color|Muttahida Qaumi Movement}};" |
+|[[Muttahida Qaumi Movement – London|MQM]]
+|1
+|0
+|0
+|1
+|1
+|-
+! style="background:#550000;" |
+|[[Islami Tehreek Pakistan|ITP]]
+|0
+|0
+|0
+|1<ref name="Deedar-join-ITP">{{Cite web |date=2015-02-21 |title=Gilgit-Baltistan in a constitutional quagmire |url=https://pamirtimes.net/2015/02/21/gilgit-baltistan-in-a-constitutional-quagmire/ |access-date=2026-06-19 |website=PAMIR TIMES |language=en-US}}</ref>
+|1
+|-
+! style="background:{{party color|Independent politician}};" |
+|[[Independent politician|IND]]
+|4
+|0
+|0
+| -4<ref name="Rizvi-join-PPP" /><ref name="Hameed-join-PPP" /><ref name="Ayub-join-PPP" /><ref name="Deedar-join-ITP" />
+|0
+|- class="sortbottom"
+| colspan="2" |Total seats
+|23{{Efn|The Assembly contains 24 general seats, but elections were postponed on [[GBA-19 Ghizer-I]].<ref name=":1">{{Cite web |date=2009-11-14 |title=PPP gets mandate to rule Gilgit-Baltistan |url=http://beta.dawn.com/news/849868/ppp-gets-mandate-to-rule-gilgit-baltistan |access-date=2026-06-21 |website=Dawn |language=en}}</ref>}}
+|6
+|3
+|0
+|32
+|}
+
+=== By constituency ===
+{| class="wikitable sortable"
+! colspan="2" |Constituency
+! colspan="2" |Winner
+! rowspan="2" |Source
+|-
+!District
+!Name
+!Candidate
+!Party
+|-
+! rowspan="6" |'''[[Gilgit District|Gilgit]]'''
+![[GBA-1 Gilgit-I|GBA-1]]
+|Raziuddin Rizvi
+| style="background:{{party color|Independent politician}};" |'''[[Independent politician|<span style="color:black">IND</span>]]'''{{Efn|Raziuddin Rizvi was elected as an independent, but later joined PPP.<ref name=Rizvi-join-PPP />}}
+|<ref name=":1" />
+|-
+![[GBA-2 Gilgit-II|GBA-2]]
+|Deedar Ali
+| style="background:{{party color|Independent politician}};" |'''[[Independent politician|<span style="color:black">IND</span>]]'''{{Efn|Deedar Ali was elected as an independent, but later joined [[Islami Tehreek Pakistan]] (ITP).<ref name=Deedar-join-ITP />}}
+|<ref name=":1" />
+|-
+![[GBA-3 Gilgit-III|GBA-3]]
+|Aftab Haider
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref>{{Cite web |date=2009-11-18 |title=[PT Election Cell] Re-polling held in LA - 3, despite boycott by contenders |url=https://pamirtimes.net/2009/11/18/pt-election-cell-re-polling-held-in-la-3-despite-boycott-by-contenders/ |access-date=2026-06-21 |website=PAMIR TIMES |language=en-US}}</ref>
+|-
+![[GBA-4 Nagar-I|GBA-4]]
+|[[Muhammad Ali Akhtar]]
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":1" />
+|-
+![[GBA-5 Nagar-II|GBA-5]]
+|Mirza Hussain
+| style = "background:{{party color|Pakistan Muslim League (Q)}};" |'''[[Pakistan Muslim League (Q)|<span style="color:black">PML(Q)</span>]]'''
+|<ref name=":1" />
+|-
+![[GBA-6 Hunza|GBA-6]]
+|[[Wazir Baig]]
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":1" />
+|-
+! rowspan="6" |[[Skardu District|Skardu]]
+![[GBA-7 Skardu-I|GBA-7]]
+|[[Syed Mehdi Shah]]
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":1" />
+|-
+![[GBA-8 Skardu-II|GBA-8]]
+|Sheikh Nisar Hussain Sarbaz
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":1" />
+|-
+![[GBA-9 Skardu-III|GBA-9]]
+|Wazir Shakeel Ahmed
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":1" />
+|-
+![[GBA-10 Skardu-IV|GBA-10]]
+|Wazir Hassan
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":1" />
+|-
+![[GBA-11 Kharmang|GBA-11]]
+|Syed Mohammad Ali Shah
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":1" />
+|-
+![[GBA-12 Shigar|GBA-12]]
+|[[Raja Azam Khan Amacha]]
+| style = "background:{{party color|Muttahida Qaumi Movement}};" |'''[[Muttahida Qaumi Movement – London|<span style="color:white">MQM</span>]]'''
+|<ref name=":1" />
+|-
+! rowspan="2" |[[Astore District|Astore]]
+![[GBA-13 Astore-I|GBA-13]]
+|Abdul Hameed Khan
+| style="background:{{party color|Independent politician}};" |'''[[Independent politician|<span style="color:black">IND</span>]]'''{{Efn|Abdul Hameed Khan was elected as an independent, but later joined PPP.<ref name=Hameed-join-PPP />}}
+|<ref name=":1" />
+|-
+![[GBA-14 Astore-II|GBA-14]]
+|Mohammad Naseer
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":1" />
+|-
+! rowspan="4" |'''[[Diamer District|Diamer]]'''
+![[GBA-15 Diamer-I|GBA-15]]
+|Bashir Ahmed
+| style = "background:{{party color|Pakistan Muslim League (Q)}};" |'''[[Pakistan Muslim League (Q)|<span style="color:black">PML(Q)</span>]]'''
+|<ref name=":2">{{Cite web |date=2009-11-16 |title=EC notifies official results of GB polls |url=http://www.brecorder.com/news/3701056 |access-date=2026-06-21 |website=Brecorder |language=en}}</ref>
+|-
+![[GBA-16 Diamer-II|GBA-16]]
+|Janbaz Khan
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|<ref name=":2" />
+|-
+![[GBA-17 Diamer-III|GBA-17]]
+|[[Rehmat Khaliq]]
+| style = "background:{{party color|Jamiat Ulema-e-Islam (F)}};" |'''[[Jamiat Ulema-e-Islam (F)|<span style="color:white">JUI(F)</span>]]'''
+|<ref>{{Cite web |date=2010-03-20 |title=CEC induction: GBLA passes first law |url=http://beta.dawn.com/news/950773/cec-induction-gbla-passes-first-law |access-date=2026-06-21 |website=Dawn |language=en}}</ref>
+|-
+![[GBA-18 Diamer-IV|GBA-18]]
+|[[Gulbar Khan]]
+| style = "background:{{party color|Jamiat Ulema-e-Islam (F)}};" |'''[[Jamiat Ulema-e-Islam (F)|<span style="color:white">JUI(F)</span>]]'''
+|<ref name=":2" />
+|-
+! rowspan="3" |[[Ghizer District|Ghizer]]
+![[GBA-19 Ghizer-I|GBA-19]]
+| colspan="2" |''Elections postponed due to death of MQM candidate''
+|<ref name=":1" />
+|-
+![[GBA-20 Ghizer-II|GBA-20]]
+|Ali Madad Sher
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":1" />
+|-
+![[GBA-21 Ghizer-III|GBA-21]]
+|[[Muhammad Ayub Shah]]
+| style="background:{{party color|Independent politician}};" |'''[[Independent politician|<span style="color:black">IND</span>]]'''{{Efn|Muhammad Ayub Shah was elected as an independent, but later joined PPP.<ref name=Ayub-join-PPP />}}
+|<ref name=":2" />
+|-
+! rowspan="3" |[[Ghanche District|Ghanche]]
+![[GBA-22 Ghanche-I|GBA-22]]
+|Mohammad Jaffer
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":1" />
+|-
+![[GBA-23 Ghanche-II|GBA-23]]
+|Maulana Mohammad Abdullah
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|<ref name=":1" />
+|-
+![[GBA-24 Ghanche-III|GBA-24]]
+|[[Muhammad Ismail (Pakistani politician)|Mohammad Ismail]]
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":1" />
+|-
+! colspan="2" rowspan="6" |Reserved seats<br/>for women
+|[[Sadia Danish]]
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":3" />
+|-
+|Gul Meera
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":3" />
+|-
+|Shireen Fatima
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":3" />
+|-
+|Yasmin Nazar
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":3" />
+|-
+|Mehnaz Wali
+| style = "background:{{party color|Jamiat Ulema-e-Islam (F)}};" |'''[[Jamiat Ulema-e-Islam (F)|<span style="color:white">JUI(F)</span>]]'''
+|<ref name=":3" />
+|-
+|Amina Ansari
+| style = "background:{{party color|Pakistan Muslim League (Q)}};" |'''[[Pakistan Muslim League (Q)|<span style="color:black">PML(Q)</span>]]'''
+|<ref name=":3" />
+|-
+! colspan="2" rowspan="3" |Reserved seats<br/>for technocrats
+|Mutabiat Shah
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":3" />
+|-
+|[[Jamil Ahmad (Gilgit-Baltistan politician)|Jamil Ahmad]]
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|<ref name=":3" />
+|-
+|Maulana Sarwar Shah
+| style = "background:{{party color|Jamiat Ulema-e-Islam (F)}};" |'''[[Jamiat Ulema-e-Islam (F)|<span style="color:white">JUI(F)</span>]]'''
+|<ref name=":3" />
+|}
+
+== Aftermath ==
+The assembly members took oath on 10 December 2009 and [[Syed Mehdi Shah]] of PPP became the 1st [[Chief Minister of Gilgit-Baltistan]] unopposed. Moreover, [[Wazir Baig]] and [[Jamil Ahmad (Gilgit-Baltistan politician)|Jamil Ahmad]], both of PPP, were elected as Speaker and Deputy Speaker, respectively.<ref>{{Cite web |date=2009-12-11 |title=Syed Mehdi Shah elected Gilgit-Baltistan CM |url=https://nation.com.pk/11-Dec-2009/Syed-Mehdi-Shah-elected-GilgitBaltistan-CM |access-date=2026-06-21 |website=The Nation |language=en-US}}</ref>
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{Reflist}}{{Gilgit-Baltistan elections}}
+
+[[Category:Elections in Gilgit-Baltistan]]
+[[Category:2009 elections in Pakistan]]

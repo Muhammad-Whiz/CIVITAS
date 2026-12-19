@@ -1,0 +1,4857 @@
+{
+ "NA-1.txt": {
+  "file": "NA-1.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-10_Buner.txt": {
+  "file": "NA-10_Buner.txt",
+  "seats": [
+   {
+    "oldName": "NA-28 Buner",
+    "rows": {
+     "2002": {
+      "member": "Sher Akbar Khan",
+      "party": "PPP (S)"
+     },
+     "2008": {
+      "member": "Istiqbal Khan",
+      "party": "ANP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-28 (Buner)",
+    "cands": [
+     {
+      "n": "Sher Akbar Khan",
+      "p": "PPP (S)",
+      "v": "34224",
+      "pct": "46.42",
+      "w": true
+     },
+     {
+      "n": "Abdul Matin Khan",
+      "p": "ANP",
+      "v": "19638",
+      "pct": "26.63",
+      "w": false
+     },
+     {
+      "n": "Said Raheem Advocate",
+      "p": "Independent (politician)",
+      "v": "12473",
+      "pct": "16.92",
+      "w": false
+     },
+     {
+      "n": "Usman Shah",
+      "p": "PPPP",
+      "v": "4362",
+      "pct": "5.92",
+      "w": false
+     },
+     {
+      "n": "Ali Sher Khan",
+      "p": "PML-N",
+      "v": "3034",
+      "pct": "4.11",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-28 (Buner)",
+    "cands": [
+     {
+      "n": "Abdul Matin Khan",
+      "p": "ANP",
+      "v": "21801",
+      "pct": "29.15",
+      "w": true
+     },
+     {
+      "n": "Gohar Ali Khan",
+      "p": "PPP",
+      "v": "18456",
+      "pct": "24.68",
+      "w": false
+     },
+     {
+      "n": "Sher Akbar Khan",
+      "p": "PPP-S",
+      "v": "17241",
+      "pct": "23.05",
+      "w": false
+     },
+     {
+      "n": "Fanoos Gujjar",
+      "p": "PAP",
+      "v": "13396",
+      "pct": "17.91",
+      "w": false
+     },
+     {
+      "n": "Ali Sher Khan Advocate",
+      "p": "PML-N",
+      "v": "1994",
+      "pct": "2.67",
+      "w": false
+     },
+     {
+      "n": "Irshad Alam",
+      "p": "PML",
+      "v": "1904",
+      "pct": "2.55",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-11_Shangla.txt": {
+  "file": "NA-11_Shangla.txt",
+  "seats": [
+   {
+    "oldName": "NA-31 Shangla",
+    "rows": {
+     "2002": {
+      "member": "Amir Muqam",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Amir Muqam",
+      "party": "PML"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-31 (Shangla)",
+    "cands": [
+     {
+      "n": "Amir Muqam",
+      "p": "MMA",
+      "v": "25960",
+      "pct": "43.21",
+      "w": true
+     },
+     {
+      "n": "Safeer Khan",
+      "p": "ANP",
+      "v": "18676",
+      "pct": "31.08",
+      "w": false
+     },
+     {
+      "n": "Afsar-ul-Mulk",
+      "p": "PPPP",
+      "v": "11769",
+      "pct": "19.59",
+      "w": false
+     },
+     {
+      "n": "Jamal Zeb Khan",
+      "p": "PML-N",
+      "v": "2743",
+      "pct": "4.56",
+      "w": false
+     },
+     {
+      "n": "Muhammad Saleem Khan",
+      "p": "Independent (politician)",
+      "v": "531",
+      "pct": "0.88",
+      "w": false
+     },
+     {
+      "n": "Ibadullah",
+      "p": "Independent (politician)",
+      "v": "406",
+      "pct": "0.68",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-31 (Shangla)",
+    "cands": [
+     {
+      "n": "Amir Muqam",
+      "p": "PML",
+      "v": "26928",
+      "pct": "42.40",
+      "w": true
+     },
+     {
+      "n": "Sadid ur Rehman",
+      "p": "ANP",
+      "v": "15740",
+      "pct": "24.78",
+      "w": false
+     },
+     {
+      "n": "Dr Afsar ul Mulk Khan",
+      "p": "PPPP",
+      "v": "12999",
+      "pct": "20.47",
+      "w": false
+     },
+     {
+      "n": "Rahat Hussain",
+      "p": "MMA",
+      "v": "6477",
+      "pct": "10.20",
+      "w": false
+     },
+     {
+      "n": "Safeer Khan",
+      "p": "Independent (politician)",
+      "v": "1171",
+      "pct": "1.85",
+      "w": false
+     },
+     {
+      "n": "Muhammad Saleem",
+      "p": "Independent (politician)",
+      "v": "193",
+      "pct": "0.30",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Palas_Kohistan.txt": {
+  "file": "NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Palas_Kohistan.txt",
+  "seats": [
+   {
+    "oldName": "NA-23 Kohistan",
+    "rows": {
+     "2002": {
+      "member": "Molvi Abdul Haleem",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Mehboobullah",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-23 (Kohistan)",
+    "cands": [
+     {
+      "n": "Abdul Halim Khan",
+      "p": "MMA",
+      "v": "15603",
+      "pct": "39.41",
+      "w": true
+     },
+     {
+      "n": "Mehboob Ullah Jan",
+      "p": "PML-Q",
+      "v": "10630",
+      "pct": "26.85",
+      "w": false
+     },
+     {
+      "n": "Abbas Sarfaraz Khan",
+      "p": "Independent (politician)",
+      "v": "7915",
+      "pct": "19.99",
+      "w": false
+     },
+     {
+      "n": "Muhammad Aslam",
+      "p": "Independent (politician)",
+      "v": "3143",
+      "pct": "7.94",
+      "w": false
+     },
+     {
+      "n": "Saif-ur-Rehman",
+      "p": "Independent (politician)",
+      "v": "1696",
+      "pct": "4.28",
+      "w": false
+     },
+     {
+      "n": "Afzal Khan",
+      "p": "PPPP",
+      "v": "436",
+      "pct": "1.10",
+      "w": false
+     },
+     {
+      "n": "Muhammad Anwar",
+      "p": "Independent (politician)",
+      "v": "169",
+      "pct": "0.43",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-23 (Kohistan)",
+    "cands": [
+     {
+      "n": "Mehboob Ullah Jan",
+      "p": "Independent (politician)",
+      "v": "14100",
+      "pct": "26.56",
+      "w": true
+     },
+     {
+      "n": "Haji Misar Khan",
+      "p": "PPPP",
+      "v": "13412",
+      "pct": "25.26",
+      "w": false
+     },
+     {
+      "n": "Saranzaib Khan",
+      "p": "PML",
+      "v": "9625",
+      "pct": "18.13",
+      "w": false
+     },
+     {
+      "n": "Jehanzeb Khan",
+      "p": "PML-N",
+      "v": "6439",
+      "pct": "12.13",
+      "w": false
+     },
+     {
+      "n": "Molvi Karimdad",
+      "p": "MMA",
+      "v": "5418",
+      "pct": "10.21",
+      "w": false
+     },
+     {
+      "n": "Abdur Rehman",
+      "p": "Independent (politician)",
+      "v": "3960",
+      "pct": "7.46",
+      "w": false
+     },
+     {
+      "n": "Didar Khan",
+      "p": "Independent (politician)",
+      "v": "78",
+      "pct": "0.15",
+      "w": false
+     },
+     {
+      "n": "Abdul Sattar Khan",
+      "p": "Independent (politician)",
+      "v": "54",
+      "pct": "0.10",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-13_Battagram.txt": {
+  "file": "NA-13_Battagram.txt",
+  "seats": [
+   {
+    "oldName": "NA-22 (Battagram)",
+    "rows": {
+     "2002": {
+      "member": "Qari Muhammad Yousuf Swati",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Prince Nawaz Khan Swati",
+      "party": "PML (Q)"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-22 (Battagram)",
+    "cands": [
+     {
+      "n": "Qari Muhammad Yousuf",
+      "p": "MMA",
+      "v": "24092",
+      "pct": "52.61",
+      "w": true
+     },
+     {
+      "n": "Muhammad Nawaz Khan Allai",
+      "p": "PML-Q",
+      "v": "10875",
+      "pct": "23.75",
+      "w": false
+     },
+     {
+      "n": "Bakht Nawaz Khan",
+      "p": "Independent (politician)",
+      "v": "9609",
+      "pct": "20.98",
+      "w": false
+     },
+     {
+      "n": "Inayatullah Khan",
+      "p": "Independent (politician)",
+      "v": "1216",
+      "pct": "2.66",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-22 (Battagram)",
+    "cands": [
+     {
+      "n": "Muhammad Nawaz Khan Allai",
+      "p": "PML",
+      "v": "22316",
+      "pct": "40.54",
+      "w": true
+     },
+     {
+      "n": "Qari Muhammad Yousuf",
+      "p": "MMA",
+      "v": "20036",
+      "pct": "36.40",
+      "w": false
+     },
+     {
+      "n": "Ihsanullah Khan",
+      "p": "Independent (politician)",
+      "v": "5155",
+      "pct": "9.37",
+      "w": false
+     },
+     {
+      "n": "Niaz Muhammad Khan",
+      "p": "PML-N",
+      "v": "4881",
+      "pct": "8.87",
+      "w": false
+     },
+     {
+      "n": "Imran Khan",
+      "p": "Independent (politician)",
+      "v": "1591",
+      "pct": "2.89",
+      "w": false
+     },
+     {
+      "n": "Muhammad Israr ul Haq Haqqani",
+      "p": "Independent (politician)",
+      "v": "575",
+      "pct": "1.04",
+      "w": false
+     },
+     {
+      "n": "Ajmal Khan",
+      "p": "PPPP",
+      "v": "489",
+      "pct": "0.89",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-14_Mansehra-I.txt": {
+  "file": "NA-14_Mansehra-I.txt",
+  "seats": [],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-20 (Mansehra-I)",
+    "cands": [
+     {
+      "n": "Sardar Shah Jehan Yousuf",
+      "p": "PML-Q",
+      "v": "40853",
+      "pct": "34.80",
+      "w": true
+     },
+     {
+      "n": "Lt General Syed Salahuddin Tirmizi",
+      "p": "Independent (politician)",
+      "v": "37520",
+      "pct": "31.96",
+      "w": false
+     },
+     {
+      "n": "Al-Haj Syed Ghulam Nabi Shah",
+      "p": "MMA",
+      "v": "35576",
+      "pct": "30.30",
+      "w": false
+     },
+     {
+      "n": "Muhammad Saqib Murntaz",
+      "p": "PML-N",
+      "v": "1754",
+      "pct": "1.49",
+      "w": false
+     },
+     {
+      "n": "Sardar Wilqarul Mulk",
+      "p": "PPPP",
+      "v": "1442",
+      "pct": "1.23",
+      "w": false
+     },
+     {
+      "n": "Naveed Akhter Khan",
+      "p": "MQM",
+      "v": "250",
+      "pct": "0.22",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-20 (Mansehra-I)",
+    "cands": [
+     {
+      "n": "Sardar Shajehan Yousaf",
+      "p": "PML",
+      "v": "73644",
+      "pct": "47.48",
+      "w": true
+     },
+     {
+      "n": "Lt General Salah-ud-Din Trimzi",
+      "p": "PML-N",
+      "v": "72526",
+      "pct": "46.75",
+      "w": false
+     },
+     {
+      "n": "Ghayas-ud-din Khan",
+      "p": "PPPP",
+      "v": "8114",
+      "pct": "5.23",
+      "w": false
+     },
+     {
+      "n": "Naveed Akhter Khan",
+      "p": "MQM",
+      "v": "830",
+      "pct": "0.54",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-15_Mansehra-cum-Torghar.txt": {
+  "file": "NA-15_Mansehra-cum-Torghar.txt",
+  "seats": [
+   {
+    "oldName": "NA-21 Mansehra-II",
+    "rows": {
+     "2002": {
+      "member": "Maulana Abdul Malik",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Laiq Muhammad Khan Swati",
+      "party": "MMA"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-21 (Mansehra-II)",
+    "cands": [
+     {
+      "n": "Maulana Abdul Malik",
+      "p": "MMA",
+      "v": "46311",
+      "pct": "44.62",
+      "w": true
+     },
+     {
+      "n": "Faiz Muhammad Khan",
+      "p": "Independent (politician)",
+      "v": "25771",
+      "pct": "24.83",
+      "w": false
+     },
+     {
+      "n": "Nawabzada Salahuddin Saeed",
+      "p": "PML-Q",
+      "v": "24557",
+      "pct": "23.66",
+      "w": false
+     },
+     {
+      "n": "Tahir Ali",
+      "p": "PML-N",
+      "v": "7158",
+      "pct": "6.89",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-21 (Mansehra-II)",
+    "cands": [
+     {
+      "n": "Laiq Muhammad Khan",
+      "p": "MMA",
+      "v": "36629",
+      "pct": "26.56",
+      "w": true
+     },
+     {
+      "n": "Zar Gul Khan",
+      "p": "PML-Q",
+      "v": "31774",
+      "pct": "23.03",
+      "w": false
+     },
+     {
+      "n": "Tahir Ali",
+      "p": "PML-N",
+      "v": "29911",
+      "pct": "21.68",
+      "w": false
+     },
+     {
+      "n": "Nawabzada Sala-ud-din Saeed",
+      "p": "PPPP",
+      "v": "28234",
+      "pct": "20.47",
+      "w": false
+     },
+     {
+      "n": "Professor Dr Ali Asghar Shah",
+      "p": "Independent (politician)",
+      "v": "4500",
+      "pct": "3.26",
+      "w": false
+     },
+     {
+      "n": "Niaz Muhammad Khan",
+      "p": "Independent (politician)",
+      "v": "3482",
+      "pct": "2.53",
+      "w": false
+     },
+     {
+      "n": "Maulana Rabnawaz Tahir",
+      "p": "Independent (politician)",
+      "v": "1977",
+      "pct": "1.43",
+      "w": false
+     },
+     {
+      "n": "Baram Khan",
+      "p": "Independent (politician)",
+      "v": "635",
+      "pct": "0.46",
+      "w": false
+     },
+     {
+      "n": "Amjad Salar Khan",
+      "p": "Independent (politician)",
+      "v": "555",
+      "pct": "0.40",
+      "w": false
+     },
+     {
+      "n": "Muhammad Miskeen",
+      "p": "Independent (politician)",
+      "v": "251",
+      "pct": "0.18",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-16.txt": {
+  "file": "NA-16.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-16_Abbottabad-I.txt": {
+  "file": "NA-16_Abbottabad-I.txt",
+  "seats": [
+   {
+    "oldName": "NA-17 (Abbottabad-I)",
+    "rows": {
+     "2002": {
+      "member": "Amanullah Khan Jadoon",
+      "party": "PML (Q)"
+     },
+     "2008": {
+      "member": "Sardar Mehtab Ahmed Khan",
+      "party": "PML (N)"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-17 (Abbottabad-I)",
+    "cands": [
+     {
+      "n": "Amanullah Khan Jadoon",
+      "p": "PML-Q",
+      "v": "44716",
+      "pct": "40.92",
+      "w": true
+     },
+     {
+      "n": "Muhammad Azhar Jadoon",
+      "p": "Independent (politician)",
+      "v": "30949",
+      "pct": "28.33",
+      "w": false
+     },
+     {
+      "n": "Al-Haj Habib-ur-Rehman Abbasi",
+      "p": "MMA",
+      "v": "21383",
+      "pct": "19.57",
+      "w": false
+     },
+     {
+      "n": "Ali Asghar Khan",
+      "p": "Qaumi Jamhoori Party",
+      "v": "4687",
+      "pct": "4.29",
+      "w": false
+     },
+     {
+      "n": "Sardar Ibrar Ahmad",
+      "p": "PPPP",
+      "v": "3646",
+      "pct": "3.34",
+      "w": false
+     },
+     {
+      "n": "Asif Malik Advocate",
+      "p": "Hazara Qaumi Mahaz",
+      "v": "3384",
+      "pct": "3.10",
+      "w": false
+     },
+     {
+      "n": "Syed Ejaz Hussain Shah",
+      "p": "Independent (politician)",
+      "v": "489",
+      "pct": "0.45",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-17 (Abbottabad-I)",
+    "cands": [
+     {
+      "n": "Sardar Mehtab Ahmed Khan",
+      "p": "PML-N",
+      "v": "58041",
+      "pct": "44.07",
+      "w": true
+     },
+     {
+      "n": "Muhammad Azhar Jadoon",
+      "p": "Independent (politician)",
+      "v": "36668",
+      "pct": "27.84",
+      "w": false
+     },
+     {
+      "n": "Amanullah Khan Jadoon",
+      "p": "PML",
+      "v": "34947",
+      "pct": "26.53",
+      "w": false
+     },
+     {
+      "n": "Professor Raja Aurangzeb Khan",
+      "p": "MMA",
+      "v": "1465",
+      "pct": "1.11",
+      "w": false
+     },
+     {
+      "n": "Ghulam Mustafa Sumsam Qureshi",
+      "p": "MQM",
+      "v": "589",
+      "pct": "0.45",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-17_Abbottabad-II.txt": {
+  "file": "NA-17_Abbottabad-II.txt",
+  "seats": [
+   {
+    "oldName": "NA-18 Abbottabad-II",
+    "rows": {
+     "2002": {
+      "member": "Sardar Muhammad Yaqoob",
+      "party": "PML (Q)"
+     },
+     "2008": {
+      "member": "Murtaza Javid Abbasi",
+      "party": "PML (N)"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-18 (Abbottabad-II)",
+    "cands": [
+     {
+      "n": "Sardar Muhammad Yaqoob",
+      "p": "PML-Q",
+      "v": "36826",
+      "pct": "32.28",
+      "w": true
+     },
+     {
+      "n": "Murtaza Javed Abbasi",
+      "p": "PML-N",
+      "v": "32527",
+      "pct": "28.51",
+      "w": false
+     },
+     {
+      "n": "Nawabzada Jehangir Saeed Tanoli",
+      "p": "Independent (politician)",
+      "v": "19784",
+      "pct": "17.34",
+      "w": false
+     },
+     {
+      "n": "Qari Syed Abdul Rahim Shah",
+      "p": "MMA",
+      "v": "13017",
+      "pct": "11.41",
+      "w": false
+     },
+     {
+      "n": "Qazi Muhammad Azhar",
+      "p": "National Alliance",
+      "v": "6145",
+      "pct": "5.39",
+      "w": false
+     },
+     {
+      "n": "Muhammad Aurangzeb Choudhry",
+      "p": "PAT",
+      "v": "3516",
+      "pct": "3.08",
+      "w": false
+     },
+     {
+      "n": "Lt. Colonel Abdul Ghaffar Javid",
+      "p": "Independent (politician)",
+      "v": "2145",
+      "pct": "1.88",
+      "w": false
+     },
+     {
+      "n": "Naveed Ashraf Abbasi",
+      "p": "Independent (politician)",
+      "v": "120",
+      "pct": "0.11",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-18 (Abbottabad-II)",
+    "cands": [
+     {
+      "n": "Murtaza Javed Abbasi",
+      "p": "PML-N",
+      "v": "72586",
+      "pct": "49.32",
+      "w": true
+     },
+     {
+      "n": "Sardar Muhammad Yaqoob",
+      "p": "PML",
+      "v": "35480",
+      "pct": "24.11",
+      "w": false
+     },
+     {
+      "n": "Choudry Faisal Zulfiqar Ali",
+      "p": "Independent (politician)",
+      "v": "18146",
+      "pct": "12.33",
+      "w": false
+     },
+     {
+      "n": "Sardar Muhammad Riaz Khan",
+      "p": "Independent (politician)",
+      "v": "8209",
+      "pct": "5.58",
+      "w": false
+     },
+     {
+      "n": "Sardar Mushtaq Ahmed",
+      "p": "PPPP",
+      "v": "5992",
+      "pct": "4.07",
+      "w": false
+     },
+     {
+      "n": "Qari Syed Abdul Rahim Shah",
+      "p": "MMA",
+      "v": "2373",
+      "pct": "1.61",
+      "w": false
+     },
+     {
+      "n": "Raja Khan",
+      "p": "Independent (politician)",
+      "v": "1566",
+      "pct": "1.06",
+      "w": false
+     },
+     {
+      "n": "Sakandar Azam",
+      "p": "Independent (politician)",
+      "v": "1217",
+      "pct": "0.83",
+      "w": false
+     },
+     {
+      "n": "Lt. Colonel Abdul Ghaffar Javid",
+      "p": "Independent (politician)",
+      "v": "728",
+      "pct": "0.49",
+      "w": false
+     },
+     {
+      "n": "Muhammad Javed Abbasi",
+      "p": "Independent (politician)",
+      "v": "399",
+      "pct": "0.27",
+      "w": false
+     },
+     {
+      "n": "Aurangzeb Nalota",
+      "p": "Independent (politician)",
+      "v": "335",
+      "pct": "0.23",
+      "w": false
+     },
+     {
+      "n": "Nisar Ahmed Sultan Tanoli",
+      "p": "MQM",
+      "v": "154",
+      "pct": "0.10",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-18_Haripur.txt": {
+  "file": "NA-18_Haripur.txt",
+  "seats": [
+   {
+    "oldName": "NA-19 Haripur",
+    "rows": {
+     "2002": {
+      "member": "Omar Ayub Khan",
+      "party": "PML (Q)"
+     },
+     "2008": {
+      "member": "Sardar Muhammad Mushtaq",
+      "party": "PML (N)"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-19 (Haripur)",
+    "cands": [
+     {
+      "n": "Omar Ayub",
+      "p": "PML-Q",
+      "v": "81496",
+      "pct": "40.79",
+      "w": true
+     },
+     {
+      "n": "Syed Muhammad Sabir Shah",
+      "p": "PML-N",
+      "v": "61359",
+      "pct": "30.71",
+      "w": false
+     },
+     {
+      "n": "Ghulam Nabi",
+      "p": "MMA",
+      "v": "30514",
+      "pct": "15.28",
+      "w": false
+     },
+     {
+      "n": "Sardar Abdur Raoof Khan",
+      "p": "PPPP",
+      "v": "16902",
+      "pct": "8.46",
+      "w": false
+     },
+     {
+      "n": "Muhammad Shehryar Khan",
+      "p": "PML-J",
+      "v": "5956",
+      "pct": "2.98",
+      "w": false
+     },
+     {
+      "n": "Abdul Hamid Khan",
+      "p": "PAT",
+      "v": "1978",
+      "pct": "0.99",
+      "w": false
+     },
+     {
+      "n": "Syed Waqar Hussain Shah",
+      "p": "Independent (politician)",
+      "v": "1582",
+      "pct": "0.79",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-19 (Haripur)",
+    "cands": [
+     {
+      "n": "Sardar Muhammad Mushtaq Khan",
+      "p": "PML-N",
+      "v": "98670",
+      "pct": "44.35",
+      "w": true
+     },
+     {
+      "n": "Raja Aamer Zaman",
+      "p": "Independent (politician)",
+      "v": "71254",
+      "pct": "32.02",
+      "w": false
+     },
+     {
+      "n": "Omar Ayub",
+      "p": "PML",
+      "v": "50631",
+      "pct": "22.76",
+      "w": false
+     },
+     {
+      "n": "Syed Waqar Hussain Shah",
+      "p": "Independent (politician)",
+      "v": "1363",
+      "pct": "0.61",
+      "w": false
+     },
+     {
+      "n": "Dr Riaz Baig",
+      "p": "Independent (politician)",
+      "v": "580",
+      "pct": "0.26",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-19_Swabi-I.txt": {
+  "file": "NA-19_Swabi-I.txt",
+  "seats": [
+   {
+    "oldName": "NA-12 Swabi-I",
+    "rows": {
+     "2002": {
+      "member": "Muhammad Usman",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Engineer Usman Khan Tarkai",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-12 (Swabi-I)",
+    "cands": [
+     {
+      "n": "Muhammad Usman",
+      "p": "MMA",
+      "v": "53825",
+      "pct": "61.99",
+      "w": true
+     },
+     {
+      "n": "Shehryar Khan",
+      "p": "ANP",
+      "v": "32038",
+      "pct": "36.90",
+      "w": false
+     },
+     {
+      "n": "Khalid Jehangir",
+      "p": "PML-Z",
+      "v": "967",
+      "pct": "1.11",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-12 (Swabi-I)",
+    "cands": [
+     {
+      "n": "Engineer Usman Khan Tarkai",
+      "p": "Independent (politician)",
+      "v": "49872",
+      "pct": "45.82",
+      "w": true
+     },
+     {
+      "n": "Asfandyar Wali Khan",
+      "p": "ANP",
+      "v": "49574",
+      "pct": "45.55",
+      "w": false
+     },
+     {
+      "n": "Umar Farooq Khan Shawa",
+      "p": "PPPP",
+      "v": "7163",
+      "pct": "6.58",
+      "w": false
+     },
+     {
+      "n": "Said Mukhtar Ahmed",
+      "p": "MMA",
+      "v": "1462",
+      "pct": "1.34",
+      "w": false
+     },
+     {
+      "n": "Raziq Dad",
+      "p": "Pakistan Awami",
+      "v": "775",
+      "pct": "0.71",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-1_Upper_Chitral-cum-Lower_Chitral.txt": {
+  "file": "NA-1_Upper_Chitral-cum-Lower_Chitral.txt",
+  "seats": [
+   {
+    "oldName": "NA-32 Chitral",
+    "rows": {
+     "2002": {
+      "member": "Abdul Akbar Chitrali",
+      "party": "Muttahida Majlis-e-Amal"
+     },
+     "2008": {
+      "member": "Shahzada Mohiuddin",
+      "party": "Pakistan Muslim League (Q)"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2008",
+    "title": "General Election 2008: NA-32 Chitral",
+    "cands": [
+     {
+      "n": "Shahzada Mohiuddin",
+      "p": "Pakistan Muslim League (Q)",
+      "v": "33278",
+      "pct": "38.53",
+      "w": true
+     },
+     {
+      "n": "Sardar Muhammad Khan",
+      "p": "Independent (politician)",
+      "v": "31120",
+      "pct": "36.03",
+      "w": false
+     },
+     {
+      "n": "Ghulam Muhyuddin",
+      "p": "Pakistan Peoples Party",
+      "v": "18516",
+      "pct": "21.44",
+      "w": false
+     },
+     {
+      "n": "Molvi Muhammad Jehangir Khan",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "2759",
+      "pct": "3.19",
+      "w": false
+     },
+     {
+      "n": "Nadir Khawaja",
+      "p": "Independent (politician)",
+      "v": "695",
+      "pct": "0.80",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2002",
+    "title": "General Election 2002: NA-32 Chitral",
+    "cands": [
+     {
+      "n": "Abdul Akbar Chitrali",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "36130",
+      "pct": "44.38",
+      "w": true
+     },
+     {
+      "n": "Shahzada Iftikhar Uddin",
+      "p": "Pakistan Muslim League (Q)",
+      "v": "23907",
+      "pct": "29.37",
+      "w": false
+     },
+     {
+      "n": "Sardar Ali S. Aman",
+      "p": "Pakistan Peoples Party",
+      "v": "20862",
+      "pct": "25.62",
+      "w": false
+     },
+     {
+      "n": "Abdul Latif",
+      "p": "Pakistan Tehreek-e-Insaf",
+      "v": "516",
+      "pct": "0.63",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-20_Swabi-II.txt": {
+  "file": "NA-20_Swabi-II.txt",
+  "seats": [
+   {
+    "oldName": "NA-13 Swabi-II",
+    "rows": {
+     "2002": {
+      "member": "Maulana Khalil Ahmad",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Pervaiz Khan",
+      "party": "ANP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-13 (Swabi-II)",
+    "cands": [
+     {
+      "n": "Maulana Khalil Ahmad",
+      "p": "MMA",
+      "v": "50096",
+      "pct": "56.33",
+      "w": true
+     },
+     {
+      "n": "Muhammad Sadiq Khan",
+      "p": "ANP",
+      "v": "19471",
+      "pct": "21.90",
+      "w": false
+     },
+     {
+      "n": "Iftikhar Khan",
+      "p": "PML-N",
+      "v": "16749",
+      "pct": "18.83",
+      "w": false
+     },
+     {
+      "n": "Professor Munawar Khan",
+      "p": "National Alliance",
+      "v": "1853",
+      "pct": "2.08",
+      "w": false
+     },
+     {
+      "n": "Asad Qaiser",
+      "p": "PTI",
+      "v": "766",
+      "pct": "0.86",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-13 (Swabi-II)",
+    "cands": [
+     {
+      "n": "Perviz Khan Advocate",
+      "p": "ANP",
+      "v": "26603",
+      "pct": "25.90",
+      "w": true
+     },
+     {
+      "n": "Muhammad Naeem",
+      "p": "PPPP",
+      "v": "19418",
+      "pct": "18.90",
+      "w": false
+     },
+     {
+      "n": "Liaqat Ahmed Khan",
+      "p": "PML-N",
+      "v": "14649",
+      "pct": "14.26",
+      "w": false
+     },
+     {
+      "n": "Maulana Atta-ul-Haq",
+      "p": "MMA",
+      "v": "12359",
+      "pct": "12.03",
+      "w": false
+     },
+     {
+      "n": "Fazal Wadood",
+      "p": "PPP (S)",
+      "v": "10695",
+      "pct": "10.41",
+      "w": false
+     },
+     {
+      "n": "Khalil Ahmed",
+      "p": "Independent (politician)",
+      "v": "9754",
+      "pct": "9.50",
+      "w": false
+     },
+     {
+      "n": "Muhammad Asad",
+      "p": "Independent (politician)",
+      "v": "7833",
+      "pct": "7.63",
+      "w": false
+     },
+     {
+      "n": "Ishaq Ahmed Advocate",
+      "p": "Independent (politician)",
+      "v": "949",
+      "pct": "0.92",
+      "w": false
+     },
+     {
+      "n": "Raziq Dad",
+      "p": "Pakistan Awami Party",
+      "v": "460",
+      "pct": "0.45",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-21_Mardan-I.txt": {
+  "file": "NA-21_Mardan-I.txt",
+  "seats": [
+   {
+    "oldName": "NA-11 Mardan-III",
+    "rows": {
+     "2002": {
+      "member": "|Maulana Dr. Ataur Rehman",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Khanzada Khan",
+      "party": "PPPP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-11 (Mardan-III)",
+    "cands": [
+     {
+      "n": "Maulana Dr. Ataur Rehman",
+      "p": "MMA",
+      "v": "51918",
+      "pct": "71.81",
+      "w": true
+     },
+     {
+      "n": "Habib Ullah Khan",
+      "p": "ANP",
+      "v": "14462",
+      "pct": "20.00",
+      "w": false
+     },
+     {
+      "n": "Dr Muhammad Afzal Khan",
+      "p": "PTI",
+      "v": "5923",
+      "pct": "8.19",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-11 (Mardan-III)",
+    "cands": [
+     {
+      "n": "Khanzada Khan",
+      "p": "PPPP",
+      "v": "20896",
+      "pct": "52.32",
+      "w": true
+     },
+     {
+      "n": "Maulana Taj-ul-Amin Jabal",
+      "p": "MMA",
+      "v": "18155",
+      "pct": "45.46",
+      "w": false
+     },
+     {
+      "n": "Muhammad Waqar",
+      "p": "Independent (politician)",
+      "v": "193",
+      "pct": "0.48",
+      "w": false
+     },
+     {
+      "n": "Bakhtiar Ali",
+      "p": "Independent (politician)",
+      "v": "186",
+      "pct": "0.47",
+      "w": false
+     },
+     {
+      "n": "Murad Ali Shah",
+      "p": "Independent (politician)",
+      "v": "153",
+      "pct": "0.38",
+      "w": false
+     },
+     {
+      "n": "Shah Hassan",
+      "p": "Independent (politician)",
+      "v": "110",
+      "pct": "0.28",
+      "w": false
+     },
+     {
+      "n": "Syed Naveed Ali Shah",
+      "p": "Independent (politician)",
+      "v": "105",
+      "pct": "0.26",
+      "w": false
+     },
+     {
+      "n": "Mumtaz Ali Khan",
+      "p": "Independent (politician)",
+      "v": "58",
+      "pct": "0.14",
+      "w": false
+     },
+     {
+      "n": "Asif Nawaz",
+      "p": "QWP",
+      "v": "37",
+      "pct": "0.09",
+      "w": false
+     },
+     {
+      "n": "Amresh Khan",
+      "p": "PML",
+      "v": "29",
+      "pct": "0.07",
+      "w": false
+     },
+     {
+      "n": "Muhammad Atiqur Rehman",
+      "p": "Independent (politician)",
+      "v": "19",
+      "pct": "0.05",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-22_Mardan-II.txt": {
+  "file": "NA-22_Mardan-II.txt",
+  "seats": [
+   {
+    "oldName": "NA-9 Mardan-I",
+    "rows": {
+     "2002": {
+      "member": "Shuja ul Mulk",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Himayat Ullah Mayar",
+      "party": "ANP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-9 (Mardan-I)",
+    "cands": [
+     {
+      "n": "Shajaul Mulk",
+      "p": "MMA",
+      "v": "54479",
+      "pct": "70.14",
+      "w": true
+     },
+     {
+      "n": "Abbas Sarfaraz Khan",
+      "p": "Independent (politician)",
+      "v": "15376",
+      "pct": "19.80",
+      "w": false
+     },
+     {
+      "n": "Murad Khan",
+      "p": "PPPP",
+      "v": "5077",
+      "pct": "6.54",
+      "w": false
+     },
+     {
+      "n": "Sarfaraz Khan",
+      "p": "Independent (politician)",
+      "v": "1417",
+      "pct": "1.82",
+      "w": false
+     },
+     {
+      "n": "Yousaf Shah",
+      "p": "PTI",
+      "v": "1049",
+      "pct": "1.35",
+      "w": false
+     },
+     {
+      "n": "Iqbal Khan",
+      "p": "Independent (politician)",
+      "v": "270",
+      "pct": "0.35",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-9 (Mardan-I)",
+    "cands": [
+     {
+      "n": "Himayat Ullah Mayar",
+      "p": "ANP",
+      "v": "30770",
+      "pct": "53.93",
+      "w": true
+     },
+     {
+      "n": "Moulana Shuja ul Mulk",
+      "p": "Jamiat Ulama-e-Islam Nazryati",
+      "v": "24621",
+      "pct": "43.16",
+      "w": false
+     },
+     {
+      "n": "Muhammad Sarfraz Khan",
+      "p": "Independent (politician)",
+      "v": "519",
+      "pct": "0.91",
+      "w": false
+     },
+     {
+      "n": "Syed Umer alias Member",
+      "p": "Independent (politician)",
+      "v": "373",
+      "pct": "0.65",
+      "w": false
+     },
+     {
+      "n": "Zulqurnain",
+      "p": "Independent (politician)",
+      "v": "282",
+      "pct": "0.49",
+      "w": false
+     },
+     {
+      "n": "Muhammad Nawab alias Chona",
+      "p": "Independent (politician)",
+      "v": "193",
+      "pct": "0.34",
+      "w": false
+     },
+     {
+      "n": "Yasir Ali",
+      "p": "Independent (politician)",
+      "v": "111",
+      "pct": "0.20",
+      "w": false
+     },
+     {
+      "n": "Abid Khan",
+      "p": "Independent (politician)",
+      "v": "93",
+      "pct": "0.16",
+      "w": false
+     },
+     {
+      "n": "Asia Naz Awan",
+      "p": "Independent (politician)",
+      "v": "92",
+      "pct": "0.16",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-23_Mardan-III.txt": {
+  "file": "NA-23_Mardan-III.txt",
+  "seats": [
+   {
+    "oldName": "NA-9 Mardan-II",
+    "rows": {
+     "2002": {
+      "member": "Maulana Muhammad Qasim",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Maulana Muhammad Qasim",
+      "party": "MMA"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-10 (Mardan-II)",
+    "cands": [
+     {
+      "n": "Maulana Muhammad Qasim",
+      "p": "MMA",
+      "v": "69726",
+      "pct": "79.51",
+      "w": true
+     },
+     {
+      "n": "Rahim Dad Khan",
+      "p": "PPPP",
+      "v": "14541",
+      "pct": "16.58",
+      "w": false
+     },
+     {
+      "n": "Sher Muhammad Khan",
+      "p": "PML-Q",
+      "v": "2858",
+      "pct": "3.26",
+      "w": false
+     },
+     {
+      "n": "Jehanzeb Salik",
+      "p": "Independent (politician)",
+      "v": "566",
+      "pct": "0.65",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-10 (Mardan-II)",
+    "cands": [
+     {
+      "n": "Maulana Mohammad Qasim",
+      "p": "MMA",
+      "v": "29279",
+      "pct": "31.17",
+      "w": true
+     },
+     {
+      "n": "Nawabzada Abdul Qadir Khan",
+      "p": "PPPP",
+      "v": "23138",
+      "pct": "24.63",
+      "w": false
+     },
+     {
+      "n": "Mohammed Farooq Khan",
+      "p": "ANP",
+      "v": "21115",
+      "pct": "22.48",
+      "w": false
+     },
+     {
+      "n": "Naseem Muhammad Khan",
+      "p": "PML",
+      "v": "6774",
+      "pct": "7.21",
+      "w": false
+     },
+     {
+      "n": "Jalal Khan Khattak",
+      "p": "PPP (S)",
+      "v": "6012",
+      "pct": "6.40",
+      "w": false
+     },
+     {
+      "n": "Muhammad Shoaib Khan",
+      "p": "PML-N",
+      "v": "3782",
+      "pct": "4.03",
+      "w": false
+     },
+     {
+      "n": "Atta Ullah",
+      "p": "Independent (politician)",
+      "v": "1898",
+      "pct": "2.02",
+      "w": false
+     },
+     {
+      "n": "Tahir Iqbal",
+      "p": "Awami Himayat Tehreek",
+      "v": "1732",
+      "pct": "1.84",
+      "w": false
+     },
+     {
+      "n": "Zair Ullah Khan",
+      "p": "MQM",
+      "v": "201",
+      "pct": "0.22",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-24_Charsadda-I.txt": {
+  "file": "NA-24_Charsadda-I.txt",
+  "seats": [
+   {
+    "oldName": "NA-8 Charsadda-II",
+    "rows": {
+     "2002": {
+      "member": "Aftab Ahmad Khan Sherpao",
+      "party": "PPP-S"
+     },
+     "2008": {
+      "member": "Aftab Ahmad Khan Sherpao",
+      "party": "PPP-S"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-8 (Charsadda-II)",
+    "cands": [
+     {
+      "n": "Aftab Ahmad Khan Sherpao",
+      "p": "PPP (S)",
+      "v": "42326",
+      "pct": "67.47",
+      "w": true
+     },
+     {
+      "n": "Iftikhar Khan Matta",
+      "p": "ANP",
+      "v": "18346",
+      "pct": "29.24",
+      "w": false
+     },
+     {
+      "n": "Haji Sharifullah Khan",
+      "p": "Independent (politician)",
+      "v": "1105",
+      "pct": "1.76",
+      "w": false
+     },
+     {
+      "n": "Shamas Khan",
+      "p": "Communist Mazdoor Kissan Party",
+      "v": "962",
+      "pct": "1.53",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-8 (Charsadda-II)",
+    "cands": [
+     {
+      "n": "Aftab Ahmad Khan Sherpao",
+      "p": "QWP",
+      "v": "30626",
+      "pct": "39.23",
+      "w": false
+     },
+     {
+      "n": "Bashir Khan Umerzai",
+      "p": "ANP",
+      "v": "29951",
+      "pct": "38.37",
+      "w": false
+     },
+     {
+      "n": "Anwar ul Habib",
+      "p": "MMA",
+      "v": "12239",
+      "pct": "15.68",
+      "w": false
+     },
+     {
+      "n": "Sajjad Ali",
+      "p": "PML-N",
+      "v": "3940",
+      "pct": "5.05",
+      "w": false
+     },
+     {
+      "n": "Syed Zakir Shah Bacha",
+      "p": "Independent (politician)",
+      "v": "1306",
+      "pct": "1.67",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-25.txt": {
+  "file": "NA-25.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-25_(Dera_Ismail_Khan-cum-Tank).txt": {
+  "file": "NA-25_(Dera_Ismail_Khan-cum-Tank).txt",
+  "seats": [
+   {
+    "oldName": "NA-25 (D.I.Khan-cum-Tank)",
+    "rows": {
+     "2002": {
+      "member": "Maulana Fazal-ur-Rehman",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Atta ur Rehman",
+      "party": "MMA"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-25 (D.I. Khan-cum-Tank)",
+    "cands": [
+     {
+      "n": "Fazal-ur-Rehman",
+      "p": "MMA",
+      "v": "59102",
+      "pct": "50.23",
+      "w": true
+     },
+     {
+      "n": "Dawar Khan Kundi",
+      "p": "PPPP",
+      "v": "31976",
+      "pct": "27.18",
+      "w": false
+     },
+     {
+      "n": "Al-haj Sardar Umar Farooq Khan Miankhel",
+      "p": "PML-Q",
+      "v": "18882",
+      "pct": "16.05",
+      "w": false
+     },
+     {
+      "n": "Al-haj Sanaullah Khan Miankhel",
+      "p": "Independent (politician)",
+      "v": "3529",
+      "pct": "3.00",
+      "w": false
+     },
+     {
+      "n": "Maulana Atta-ur-Rehman",
+      "p": "Independent (politician)",
+      "v": "1501",
+      "pct": "1.28",
+      "w": false
+     },
+     {
+      "n": "Farooq Khan",
+      "p": "National Alliance",
+      "v": "1415",
+      "pct": "1.20",
+      "w": false
+     },
+     {
+      "n": "Abdul Waheed",
+      "p": "Independent (politician)",
+      "v": "1246",
+      "pct": "1.06",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-25 (D.I. Khan-cum-Tank)",
+    "cands": [
+     {
+      "n": "Atta-ur-Rehman",
+      "p": "MMA",
+      "v": "44673",
+      "pct": "33.63",
+      "w": true
+     },
+     {
+      "n": "Habibullah Khan Kundi",
+      "p": "PML",
+      "v": "42831",
+      "pct": "32.24",
+      "w": false
+     },
+     {
+      "n": "Dawar Khan Kundi",
+      "p": "PPPP",
+      "v": "39450",
+      "pct": "29.70",
+      "w": false
+     },
+     {
+      "n": "Abdur Rahim Khan Kundi",
+      "p": "Independent (politician)",
+      "v": "1607",
+      "pct": "1.21",
+      "w": false
+     },
+     {
+      "n": "Umar Amin Khan",
+      "p": "Independent (politician)",
+      "v": "1289",
+      "pct": "0.97",
+      "w": false
+     },
+     {
+      "n": "Al-Haj Sardar Umar Farooq Miankhel",
+      "p": "Independent (politician)",
+      "v": "1069",
+      "pct": "0.80",
+      "w": false
+     },
+     {
+      "n": "Nawabzada Mohammad Saifullah Khan",
+      "p": "Independent (politician)",
+      "v": "556",
+      "pct": "0.42",
+      "w": false
+     },
+     {
+      "n": "Huzbullah Gandapur",
+      "p": "PML-N",
+      "v": "497",
+      "pct": "0.38",
+      "w": false
+     },
+     {
+      "n": "Fahimullah Gandapur",
+      "p": "Independent (politician)",
+      "v": "400",
+      "pct": "0.30",
+      "w": false
+     },
+     {
+      "n": "Irfanullah Khan Kundi",
+      "p": "Independent (politician)",
+      "v": "324",
+      "pct": "0.25",
+      "w": false
+     },
+     {
+      "n": "Tariq Rahim Kundi",
+      "p": "Independent (politician)",
+      "v": "134",
+      "pct": "0.10",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-25_Charsadda-II.txt": {
+  "file": "NA-25_Charsadda-II.txt",
+  "seats": [
+   {
+    "oldName": "NA-7 Charsadda-I",
+    "rows": {
+     "2002": {
+      "member": "Maulana Muhammad Gohar Shah",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Asfandiyar Wali Khan",
+      "party": "ANP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-7 (Charsadda-I)",
+    "cands": [
+     {
+      "n": "Maulana Muhammad Gohar Shah",
+      "p": "MMA",
+      "v": "55917",
+      "pct": "64.07",
+      "w": true
+     },
+     {
+      "n": "Asfandyar Wali Khan",
+      "p": "ANP",
+      "v": "31364",
+      "pct": "35.93",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-7 (Charsadda-I)",
+    "cands": [
+     {
+      "n": "Asfandyar Wali Khan",
+      "p": "ANP",
+      "v": "57234",
+      "pct": "65.34",
+      "w": true
+     },
+     {
+      "n": "Naseer Mohammed Khan",
+      "p": "PPPP",
+      "v": "17883",
+      "pct": "20.42",
+      "w": false
+     },
+     {
+      "n": "Alamzaib Umerzai",
+      "p": "PPP (S)",
+      "v": "8882",
+      "pct": "10.14",
+      "w": false
+     },
+     {
+      "n": "Kalim Akbar",
+      "p": "PML-N",
+      "v": "3588",
+      "pct": "4.10",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-26_Mohmand.txt": {
+  "file": "NA-26_Mohmand.txt",
+  "seats": [
+   {
+    "oldName": "NA-36 Tribal Area I",
+    "rows": {
+     "2002": {
+      "member": "Ghulam Mohammad Sadiq",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "Bilal Rehman",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2008",
+    "title": "General Election 2008: Tribal Area-I",
+    "cands": [
+     {
+      "n": "Bilal Rehman",
+      "p": "Independent",
+      "v": "5270",
+      "pct": "28",
+      "w": false
+     },
+     {
+      "n": "Shahbaz Khan Mohmand",
+      "p": "Independent",
+      "v": "4229",
+      "pct": "22",
+      "w": false
+     },
+     {
+      "n": "Maulana Ghulam Mohammad Sadiq",
+      "p": "Independent",
+      "v": "3483",
+      "pct": "19",
+      "w": false
+     },
+     {
+      "n": "Others",
+      "p": "Others",
+      "v": "9891",
+      "pct": "31",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-27_Khyber.txt": {
+  "file": "NA-27_Khyber.txt",
+  "seats": [
+   {
+    "oldName": "NA-46 Tribal Area-XI",
+    "rows": {
+     "2002": {
+      "member": "Maulana Khalilur Rehman Afridi",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "Hameed Ullah Jan Afridi",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2008",
+    "title": "General Election 2008: Tribal Area-XI",
+    "cands": [
+     {
+      "n": "Hamidullah Jan Afridi BQK",
+      "p": "Independent",
+      "v": "5660",
+      "pct": "28",
+      "w": false
+     },
+     {
+      "n": "Mohammad Saeed Afridi BQK",
+      "p": "Independent",
+      "v": "5035",
+      "pct": "25",
+      "w": false
+     },
+     {
+      "n": "Zaffarullah Khan MDK",
+      "p": "Independent",
+      "v": "3558",
+      "pct": "17",
+      "w": false
+     },
+     {
+      "n": "Others",
+      "p": "Others",
+      "v": "7995",
+      "pct": "31",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-28_Peshawar-I.txt": {
+  "file": "NA-28_Peshawar-I.txt",
+  "seats": [
+   {
+    "oldName": "NA-3 Peshawar-III",
+    "rows": {
+     "2002": {
+      "member": "Qari Fayyaz-ur-Rehman Alvi",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Noor Alam Khan",
+      "party": "PPPP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-3 (Peshawar-III)",
+    "cands": [
+     {
+      "n": "Qari Fayyaz-ur-Rehman Alvi",
+      "p": "MMA",
+      "v": "33567",
+      "pct": "49.84",
+      "w": true
+     },
+     {
+      "n": "Kiramat Ullah Khan",
+      "p": "PPPP",
+      "v": "14662",
+      "pct": "21.77",
+      "w": false
+     },
+     {
+      "n": "Arbab Muhammad Ayub Jan",
+      "p": "National Alliance",
+      "v": "8838",
+      "pct": "13.12",
+      "w": false
+     },
+     {
+      "n": "Iqbal Zafar Jhagra",
+      "p": "PML-N",
+      "v": "5956",
+      "pct": "8.84",
+      "w": false
+     },
+     {
+      "n": "Hidayatullah Khan",
+      "p": "PPP (S)",
+      "v": "3403",
+      "pct": "5.05",
+      "w": false
+     },
+     {
+      "n": "Saleem Akbar Khan",
+      "p": "PAT",
+      "v": "748",
+      "pct": "1.11",
+      "w": false
+     },
+     {
+      "n": "Akhtar Ali Khan Nahaqi",
+      "p": "Independent (politician)",
+      "v": "183",
+      "pct": "0.27",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-3 (Peshawar-III)",
+    "cands": [
+     {
+      "n": "Noor Alam Khan",
+      "p": "PPPP",
+      "v": "27038",
+      "pct": "29.75",
+      "w": true
+     },
+     {
+      "n": "Muhammad Hasham Babar",
+      "p": "ANP",
+      "v": "26201",
+      "pct": "28.82",
+      "w": false
+     },
+     {
+      "n": "Aziz ud Din",
+      "p": "MMA",
+      "v": "17383",
+      "pct": "19.12",
+      "w": false
+     },
+     {
+      "n": "Iqbal Zafar Jhagra",
+      "p": "PML-N",
+      "v": "12096",
+      "pct": "13.31",
+      "w": false
+     },
+     {
+      "n": "Muhammad Intikhab Khan",
+      "p": "PML",
+      "v": "5679",
+      "pct": "6.25",
+      "w": false
+     },
+     {
+      "n": "Taimoor Khan",
+      "p": "Independent (politician)",
+      "v": "2071",
+      "pct": "2.28",
+      "w": false
+     },
+     {
+      "n": "Arbab Roohullah Khan",
+      "p": "Independent (politician)",
+      "v": "342",
+      "pct": "0.38",
+      "w": false
+     },
+     {
+      "n": "Ajmal Khan Afridi",
+      "p": "Independent (politician)",
+      "v": "85",
+      "pct": "0.09",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-29_Peshawar-II.txt": {
+  "file": "NA-29_Peshawar-II.txt",
+  "seats": [
+   {
+    "oldName": "NA-4 Peshawar-IV",
+    "rows": {
+     "2002": {
+      "member": "Sabir Hussain Awan",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Arbab Muhammad Zahir",
+      "party": "ANP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-4 (Peshawar-IV)",
+    "cands": [
+     {
+      "n": "Sabir Hussain Awan",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "28728",
+      "pct": "45.17",
+      "w": true
+     },
+     {
+      "n": "Arbab Muhammad Zahir",
+      "p": "Awami National Party",
+      "v": "16660",
+      "pct": "26.20",
+      "w": false
+     },
+     {
+      "n": "Arbab Shabeer Ahmad Advocate",
+      "p": "Pakistan Muslim League (Q)",
+      "v": "6266",
+      "pct": "9.85",
+      "w": false
+     },
+     {
+      "n": "Haji Abdur Raziq",
+      "p": "Pakistan Muslim League (N)",
+      "v": "4887",
+      "pct": "7.68",
+      "w": false
+     },
+     {
+      "n": "Haji Javed Iqbal Barki",
+      "p": "Pakistan Tehreek-e-Insaf",
+      "v": "4500",
+      "pct": "7.08",
+      "w": false
+     },
+     {
+      "n": "Muhammad Initkhab Khan",
+      "p": "Pakistan Muslim League (Z)",
+      "v": "2556",
+      "pct": "4.02",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-4 (Peshawar-IV)",
+    "cands": [
+     {
+      "n": "Arbab Muhammad Zahir",
+      "p": "Awami National Party",
+      "v": "31598",
+      "pct": "39.10",
+      "w": true
+     },
+     {
+      "n": "Muhammad Azam Afridi",
+      "p": "Pakistan Peoples Party",
+      "v": "18702",
+      "pct": "23.14",
+      "w": false
+     },
+     {
+      "n": "Amir Muqam",
+      "p": "Pakistan Muslim League (Q)",
+      "v": "18583",
+      "pct": "23.00",
+      "w": false
+     },
+     {
+      "n": "Maulana Nisar Khan",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "9452",
+      "pct": "11.70",
+      "w": false
+     },
+     {
+      "n": "Arbab Muhammad Nawaz Khan",
+      "p": "Independent (politician)",
+      "v": "1000",
+      "pct": "1.24",
+      "w": false
+     },
+     {
+      "n": "Others",
+      "p": "Others",
+      "v": "1471",
+      "pct": "1.82",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-2_Swat-I.txt": {
+  "file": "NA-2_Swat-I.txt",
+  "seats": [
+   {
+    "oldName": "NA-30 (Swat-II)",
+    "rows": {
+     "2002": {
+      "member": "Fazal-e-Subhan",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Syed Allauddin",
+      "party": "PPP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "General Election 2002: NA-30 (Swat-II)",
+    "cands": [
+     {
+      "n": "Fazal-e-Subhan",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "67085",
+      "pct": "67.65",
+      "w": true
+     },
+     {
+      "n": "Shujaat Ali Khan",
+      "p": "Pakistan Muslim League (Q)",
+      "v": "15680",
+      "pct": "15.81",
+      "w": false
+     },
+     {
+      "n": "Salim Rehman",
+      "p": "Pakistan Peoples Party",
+      "v": "10867",
+      "pct": "10.96",
+      "w": false
+     },
+     {
+      "n": "Shaukat Ali",
+      "p": "Pakistan Awami Party",
+      "v": "2592",
+      "pct": "2.61",
+      "w": false
+     },
+     {
+      "n": "Muhammad Mukhtar",
+      "p": "Pashtunkhwa Milli Awami Party",
+      "v": "2134",
+      "pct": "2.15",
+      "w": false
+     },
+     {
+      "n": "Liaqat Ali Khan",
+      "p": "Pakistan Tehreek-e-Insaf",
+      "v": "811",
+      "pct": "0.82",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "General Election 2008: NA-30 (Swat-II)",
+    "cands": [
+     {
+      "n": "Syed Allauddin",
+      "p": "Pakistan Peoples Party",
+      "v": "24063",
+      "pct": "34.72",
+      "w": true
+     },
+     {
+      "n": "Shujaat Ali Khan",
+      "p": "Pakistan Muslim League (Q)",
+      "v": "16337",
+      "pct": "23.57",
+      "w": false
+     },
+     {
+      "n": "Sher Bahader",
+      "p": "Independent (politician)",
+      "v": "7894",
+      "pct": "11.39",
+      "w": false
+     },
+     {
+      "n": "Mohammad Hafiz-ur-Rehman",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "7363",
+      "pct": "10.62",
+      "w": false
+     },
+     {
+      "n": "Mohammad Ayub Khan",
+      "p": "Awami National Party",
+      "v": "3804",
+      "pct": "5.49",
+      "w": false
+     },
+     {
+      "n": "Mohammad Riyaz",
+      "p": "Pakistan Muslim League (N)",
+      "v": "3014",
+      "pct": "4.35",
+      "w": false
+     },
+     {
+      "n": "Mufti Hussain Ahmad",
+      "p": "Independent (politician)",
+      "v": "1639",
+      "pct": "2.36",
+      "w": false
+     },
+     {
+      "n": "Moulana Altafullah",
+      "p": "Independent (politician)",
+      "v": "1031",
+      "pct": "1.49",
+      "w": false
+     },
+     {
+      "n": "Shakirullah",
+      "p": "Independent (politician)",
+      "v": "490",
+      "pct": "0.71",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-30_Peshawar-III.txt": {
+  "file": "NA-30_Peshawar-III.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-31_Peshawar-IV.txt": {
+  "file": "NA-31_Peshawar-IV.txt",
+  "seats": [
+   {
+    "oldName": "NA-2 Peshawar-II",
+    "rows": {
+     "2002": {
+      "member": "Mulana Rehmat Ullah",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Arbab Alamgir Khan Khalil",
+      "party": "PPPP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-2 (Peshawar-II)",
+    "cands": [
+     {
+      "n": "Maulana Rehmat Ullah",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "37728",
+      "pct": "67.37",
+      "w": true
+     },
+     {
+      "n": "Arbab Alamgir Khan",
+      "p": "Pakistan Peoples Party",
+      "v": "15771",
+      "pct": "28.16",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-2 (Peshawar-II)",
+    "cands": [
+     {
+      "n": "Dr. Arbab Alamgir Khan Khalil",
+      "p": "PPPP",
+      "v": "34443",
+      "pct": "45.15",
+      "w": false
+     },
+     {
+      "n": "Arbab Najeeb Ullah Khan Khalil",
+      "p": "ANP",
+      "v": "23992",
+      "pct": "31.45",
+      "w": false
+     },
+     {
+      "n": "Maulana Rehmat Ullah*",
+      "p": "MMA",
+      "v": "7346",
+      "pct": "9.63",
+      "w": false
+     },
+     {
+      "n": "Asif Ullah Qasmi",
+      "p": "Independent (politician)",
+      "v": "5326",
+      "pct": "6.98",
+      "w": false
+     },
+     {
+      "n": "Syed Zahoor Shah",
+      "p": "PML-N",
+      "v": "3103",
+      "pct": "4.07",
+      "w": false
+     },
+     {
+      "n": "Malik Najab Gul Khalil Advocate",
+      "p": "PML",
+      "v": "1560",
+      "pct": "2.04",
+      "w": false
+     },
+     {
+      "n": "Dr Taj Muhammad Khan",
+      "p": "Independent (politician)",
+      "v": "210",
+      "pct": "0.27",
+      "w": false
+     },
+     {
+      "n": "Muhammad Atteq ur Rehman",
+      "p": "Independent (politician)",
+      "v": "174",
+      "pct": "0.23",
+      "w": false
+     },
+     {
+      "n": "Haji Aftab Muhammad",
+      "p": "Independent (politician)",
+      "v": "139",
+      "pct": "0.18",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-32_Peshawar-V.txt": {
+  "file": "NA-32_Peshawar-V.txt",
+  "seats": [
+   {
+    "oldName": "NA-1 Peshawar-I",
+    "rows": {
+     "2002": {
+      "member": "Shabir Ahmad Khan",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Ghulam Ahmad Bilour",
+      "party": "ANP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-1 (Peshawar-I)",
+    "cands": [
+     {
+      "n": "Shabir Ahmad",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "37179",
+      "pct": "56.64",
+      "w": true
+     },
+     {
+      "n": "Usman Bashir Bilour",
+      "p": "Awami National Party",
+      "v": "35675",
+      "pct": "54.53",
+      "w": false
+     },
+     {
+      "n": "Sajid Abdullah",
+      "p": "Pakistan Tehreek-e-Insaf",
+      "v": "2029",
+      "pct": "3.09",
+      "w": false
+     },
+     {
+      "n": "Muhammad Khurshid Khan Advocate",
+      "p": "Independent (politician)",
+      "v": "1537",
+      "pct": "2.34",
+      "w": false
+     },
+     {
+      "n": "Muhammed Muazzam Butt",
+      "p": "Pakistan Muslim League (Q)",
+      "v": "1417",
+      "pct": "2.16",
+      "w": false
+     },
+     {
+      "n": "Rabia Mufti Advocate",
+      "p": "PWP",
+      "v": "478",
+      "pct": "0.73",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-1 (Peshawar-I)",
+    "cands": [
+     {
+      "n": "Ghulam Ahmad Bilour",
+      "p": "Awami National Party",
+      "v": "44210",
+      "pct": "50.05",
+      "w": true
+     },
+     {
+      "n": "Ayub Shah",
+      "p": "Pakistan Peoples Party",
+      "v": "37682",
+      "pct": "42.66",
+      "w": false
+     },
+     {
+      "n": "Haji Abdul Jalil Jan",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "4103",
+      "pct": "4.65",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-33_Nowshera-I.txt": {
+  "file": "NA-33_Nowshera-I.txt",
+  "seats": [
+   {
+    "oldName": "NA-6 Nowshera-II",
+    "rows": {
+     "2002": {
+      "member": "Maulana Hamid-ul-Haq Haqani",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Masood Abbas Khattak",
+      "party": "ANP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-6 (Nowshera-II)",
+    "cands": [
+     {
+      "n": "Hamid Ul Haq Haqqani",
+      "p": "MMA",
+      "v": "33242",
+      "pct": "50.37",
+      "w": true
+     },
+     {
+      "n": "Naseerullah Babar",
+      "p": "PPPP",
+      "v": "16655",
+      "pct": "25.24",
+      "w": false
+     },
+     {
+      "n": "Haji Sher Zada Khan",
+      "p": "ANP",
+      "v": "9355",
+      "pct": "14.18",
+      "w": false
+     },
+     {
+      "n": "Mian Muzaffar Shah",
+      "p": "PPP (S)",
+      "v": "5810",
+      "pct": "8.80",
+      "w": false
+     },
+     {
+      "n": "Afsar Shah",
+      "p": "National Alliance",
+      "v": "931",
+      "pct": "1.41",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-6 (Nowshera-II)",
+    "cands": [
+     {
+      "n": "Masood Abbas Khattak",
+      "p": "ANP",
+      "v": "36835",
+      "pct": "43.26",
+      "w": true
+     },
+     {
+      "n": "Mian Jamshed-ud-Din",
+      "p": "PPP (S)",
+      "v": "27951",
+      "pct": "32.83",
+      "w": false
+     },
+     {
+      "n": "Mian Muzaffar Shah",
+      "p": "PPPP",
+      "v": "20358",
+      "pct": "23.91",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-34.txt": {
+  "file": "NA-34.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-34_(Lower_Dir).txt": {
+  "file": "NA-34_(Lower_Dir).txt",
+  "seats": [
+   {
+    "oldName": "NA-25 Dir",
+    "rows": {
+     "2002": {
+      "member": "Qazi Hussain Ahmad",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Malak Azmat Khan",
+      "party": "PPPP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-34 (Lower Dir)",
+    "cands": [
+     {
+      "n": "Qazi Hussain Ahmad",
+      "p": "MMA",
+      "v": "53799",
+      "pct": "59.33",
+      "w": true
+     },
+     {
+      "n": "Muhammad Ayub Khan",
+      "p": "ANP",
+      "v": "34078",
+      "pct": "37.58",
+      "w": false
+     },
+     {
+      "n": "Muhammad Bashir Khan",
+      "p": "PTI",
+      "v": "1136",
+      "pct": "1.25",
+      "w": false
+     },
+     {
+      "n": "Sardar Abul Hakeem Tajak Advocate",
+      "p": "PML-Q",
+      "v": "1123",
+      "pct": "1.24",
+      "w": false
+     },
+     {
+      "n": "Aurangzeb Khan",
+      "p": "Independent (politician)",
+      "v": "313",
+      "pct": "0.35",
+      "w": false
+     },
+     {
+      "n": "Muhammad Rashid Khan Advocate",
+      "p": "PML-N",
+      "v": "224",
+      "pct": "0.25",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-34 (Lower Dir)",
+    "cands": [
+     {
+      "n": "Malak Azmat Khan",
+      "p": "PPP",
+      "v": "38068",
+      "pct": "48.34",
+      "w": true
+     },
+     {
+      "n": "Muhammad Ayoub Khan",
+      "p": "ANP",
+      "v": "24480",
+      "pct": "31.09",
+      "w": false
+     },
+     {
+      "n": "Qazi Fazal Ullah",
+      "p": "MMA",
+      "v": "11449",
+      "pct": "14.54",
+      "w": false
+     },
+     {
+      "n": "Javed Iqbal",
+      "p": "PML",
+      "v": "3366",
+      "pct": "4.27",
+      "w": false
+     },
+     {
+      "n": "Shamsul Qamar Khan",
+      "p": "Independent (politician)",
+      "v": "761",
+      "pct": "0.97",
+      "w": false
+     },
+     {
+      "n": "Dr Bahramand Khan",
+      "p": "Independent (politician)",
+      "v": "625",
+      "pct": "0.79",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-34_Nowshera-II.txt": {
+  "file": "NA-34_Nowshera-II.txt",
+  "seats": [
+   {
+    "oldName": "NA-5 Nowshera-I",
+    "rows": {
+     "2002": {
+      "member": "Qazi Hussain Ahmed",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Muhammad Tariq Khattak",
+      "party": "PPPP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-5 (Nowshera-I)",
+    "cands": [
+     {
+      "n": "Qazi Hussain Ahmad",
+      "p": "MMA",
+      "v": "40879",
+      "pct": "54.50",
+      "w": true
+     },
+     {
+      "n": "Naseer Ullah Khan Babar",
+      "p": "PPPP",
+      "v": "22189",
+      "pct": "29.58",
+      "w": false
+     },
+     {
+      "n": "Mian Rashid Ali Shah",
+      "p": "ANP",
+      "v": "11944",
+      "pct": "15.92",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-5 (Nowshera-I)",
+    "cands": [
+     {
+      "n": "Engineer Muhammad Tariq Khattak",
+      "p": "PPPP",
+      "v": "31907",
+      "pct": "33.74",
+      "w": true
+     },
+     {
+      "n": "Tariq Hameed Khattak",
+      "p": "ANP",
+      "v": "29572",
+      "pct": "31.27",
+      "w": false
+     },
+     {
+      "n": "Mian Yahya Shah Kaka Khel",
+      "p": "PML",
+      "v": "17397",
+      "pct": "18.40",
+      "w": false
+     },
+     {
+      "n": "Mufti Muhammad Sajjad",
+      "p": "MMA",
+      "v": "9192",
+      "pct": "9.72",
+      "w": false
+     },
+     {
+      "n": "Ishtiaq Ahmed Advocate",
+      "p": "PML-N",
+      "v": "4229",
+      "pct": "4.47",
+      "w": false
+     },
+     {
+      "n": "Sajid",
+      "p": "Independent (politician)",
+      "v": "1631",
+      "pct": "1.72",
+      "w": false
+     },
+     {
+      "n": "Astaghfir Ullah Advocate",
+      "p": "Independent (politician)",
+      "v": "642",
+      "pct": "0.68",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-35.txt": {
+  "file": "NA-35.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-35_Kohat.txt": {
+  "file": "NA-35_Kohat.txt",
+  "seats": [
+   {
+    "oldName": "NA-14 Kohat",
+    "rows": {
+     "2002": {
+      "member": "Mufti Ibrar Sultan",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Dilawar Shah",
+      "party": "ANP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-14 Kohat",
+    "cands": [
+     {
+      "n": "Mufti Ibrar Sultan",
+      "p": "MMA",
+      "v": "46130",
+      "pct": "48.14",
+      "w": true
+     },
+     {
+      "n": "Syed Iftikhar Hussain Gillani",
+      "p": "PML-Q",
+      "v": "14277",
+      "pct": "14.90",
+      "w": false
+     },
+     {
+      "n": "Shehryar Khan Afridi",
+      "p": "Independent (politician)",
+      "v": "12083",
+      "pct": "12.61",
+      "w": false
+     },
+     {
+      "n": "Fazal Rahim Khattak",
+      "p": "ANP",
+      "v": "11299",
+      "pct": "11.79",
+      "w": false
+     },
+     {
+      "n": "Saifullah Khan Khattak Advocate",
+      "p": "PPPP",
+      "v": "7205",
+      "pct": "7.52",
+      "w": false
+     },
+     {
+      "n": "Javed Ibrahim Paracha",
+      "p": "PML-N",
+      "v": "3712",
+      "pct": "2.83",
+      "w": false
+     },
+     {
+      "n": "Shah Baz Gul Shinwari",
+      "p": "National Alliance",
+      "v": "1520",
+      "pct": "1.59",
+      "w": false
+     },
+     {
+      "n": "Syed Mazher Ali Shah",
+      "p": "Pak Watan Party",
+      "v": "599",
+      "pct": "0.62",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-14 Kohat",
+    "cands": [
+     {
+      "n": "Dilawar Shah",
+      "p": "ANP",
+      "v": "30681",
+      "pct": "31.11",
+      "w": true
+     },
+     {
+      "n": "Malak Mohammad Asad Khan",
+      "p": "Independent (politician)",
+      "v": "23030",
+      "pct": "23.35",
+      "w": false
+     },
+     {
+      "n": "Syed Iftikhar Hussain Gillani",
+      "p": "Independent (politician)",
+      "v": "17466",
+      "pct": "17.71",
+      "w": false
+     },
+     {
+      "n": "Molana Abdul Hai",
+      "p": "MMA",
+      "v": "10573",
+      "pct": "10.72",
+      "w": false
+     },
+     {
+      "n": "Abdul Rauf Advocate",
+      "p": "PPPP",
+      "v": "8421",
+      "pct": "8.54",
+      "w": false
+     },
+     {
+      "n": "Qari Ubaidullah Haidri",
+      "p": "Independent (politician)",
+      "v": "6774",
+      "pct": "6.87",
+      "w": false
+     },
+     {
+      "n": "Javaid Ibrahim Paracha",
+      "p": "PML-N",
+      "v": "1292",
+      "pct": "1.31",
+      "w": false
+     },
+     {
+      "n": "Pir Hafiz Khurshid Ali Khan",
+      "p": "Independent (politician)",
+      "v": "215",
+      "pct": "0.22",
+      "w": false
+     },
+     {
+      "n": "Shahid Khan Advocate",
+      "p": "MQM",
+      "v": "166",
+      "pct": "0.17",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-36.txt": {
+  "file": "NA-36.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-36_Hangu-cum-Orakzai.txt": {
+  "file": "NA-36_Hangu-cum-Orakzai.txt",
+  "seats": [
+   {
+    "oldName": "NA-16 Hangu",
+    "rows": {
+     "2002": {
+      "member": "Akhunzada Muhammad Sadiq",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Syed Haider Ali Shah",
+      "party": "ANP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-16 Hangu",
+    "cands": [
+     {
+      "n": "Akhunzada Muhammad Sadiq",
+      "p": "MMA",
+      "v": "25252",
+      "pct": "56.15",
+      "w": true
+     },
+     {
+      "n": "Hassan Ahmed Khan",
+      "p": "ANP",
+      "v": "5234",
+      "pct": "11.64",
+      "w": false
+     },
+     {
+      "n": "Shaharyar Khan Bangash",
+      "p": "PML-Q",
+      "v": "4189",
+      "pct": "9.31",
+      "w": false
+     },
+     {
+      "n": "Muhammad Idress Niazi",
+      "p": "PPP (S)",
+      "v": "4035",
+      "pct": "8.97",
+      "w": false
+     },
+     {
+      "n": "Zaman Noor Bangash",
+      "p": "PTI",
+      "v": "3137",
+      "pct": "6.97",
+      "w": false
+     },
+     {
+      "n": "Kishwar Sultana",
+      "p": "PAT",
+      "v": "1503",
+      "pct": "3.34",
+      "w": false
+     },
+     {
+      "n": "Muhammad Aslam Khan",
+      "p": "Independent (politician)",
+      "v": "758",
+      "pct": "1.69",
+      "w": false
+     },
+     {
+      "n": "Hafiz Khursheed Ali Khan",
+      "p": "Independent (politician)",
+      "v": "447",
+      "pct": "0.99",
+      "w": false
+     },
+     {
+      "n": "Javed Ibrahim Paracha",
+      "p": "PML-N",
+      "v": "421",
+      "pct": "0.94",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-16 Hangu",
+    "cands": [
+     {
+      "n": "Syed Haider Ali Shah",
+      "p": "ANP",
+      "v": "22180",
+      "pct": "37.93",
+      "w": true
+     },
+     {
+      "n": "Maulana Mian Hussain Jalali",
+      "p": "MMA",
+      "v": "19513",
+      "pct": "33.37",
+      "w": false
+     },
+     {
+      "n": "Dr Syed Ghazi Gulab Jamal",
+      "p": "Independent (politician)",
+      "v": "16404",
+      "pct": "28.05",
+      "w": false
+     },
+     {
+      "n": "Abdul Wakeel",
+      "p": "Independent (politician)",
+      "v": "224",
+      "pct": "0.38",
+      "w": false
+     },
+     {
+      "n": "Azmat Ali Khan Bangash",
+      "p": "Independent (politician)",
+      "v": "155",
+      "pct": "0.27",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-37.txt": {
+  "file": "NA-37.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-37_Kurram.txt": {
+  "file": "NA-37_Kurram.txt",
+  "seats": [
+   {
+    "oldName": "NA-37 Tribal Area-II",
+    "rows": {
+     "2002": {
+      "member": "Doctor Sayed Javaid Hussain Mian",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "Sajid Hussain Turi",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2008",
+    "title": "General Election 2008: Tribal Area-II",
+    "cands": [
+     {
+      "n": "Sajid Hussain Turi",
+      "p": "Independent",
+      "v": "26287",
+      "pct": "30",
+      "w": false
+     },
+     {
+      "n": "Doctor Syed Riaz Hussain",
+      "p": "Independent",
+      "v": "20793",
+      "pct": "24",
+      "w": false
+     },
+     {
+      "n": "Syed Sajjad Hussain",
+      "p": "Independent",
+      "v": "20267",
+      "pct": "23",
+      "w": false
+     },
+     {
+      "n": "Others",
+      "p": "Others",
+      "v": "19743",
+      "pct": "23",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-38_Karak.txt": {
+  "file": "NA-38_Karak.txt",
+  "seats": [
+   {
+    "oldName": "NA-15 Karak",
+    "rows": {
+     "2002": {
+      "member": "Shah Abdul Aziz",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Mufti Ajmal Khan",
+      "party": "MMA"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-15 Karak",
+    "cands": [
+     {
+      "n": "Shah Abdul Aziz",
+      "p": "MMA",
+      "v": "31325",
+      "pct": "32.75",
+      "w": true
+     },
+     {
+      "n": "Masood Sharif Khattak",
+      "p": "PPPP",
+      "v": "17712",
+      "pct": "18.52",
+      "w": false
+     },
+     {
+      "n": "Rehmat Salam",
+      "p": "PML-N",
+      "v": "13381",
+      "pct": "13.99",
+      "w": false
+     },
+     {
+      "n": "Imran Khan",
+      "p": "PTI",
+      "v": "9972",
+      "pct": "10.43",
+      "w": false
+     },
+     {
+      "n": "Mufti Ajmal Khan",
+      "p": "Independent (politician)",
+      "v": "9443",
+      "pct": "9.87",
+      "w": false
+     },
+     {
+      "n": "Muhammad Amin Khattak",
+      "p": "ANP",
+      "v": "9110",
+      "pct": "9.52",
+      "w": false
+     },
+     {
+      "n": "Said Ullah Shah",
+      "p": "PPP (S)",
+      "v": "3237",
+      "pct": "3.38",
+      "w": false
+     },
+     {
+      "n": "Zakim Khan",
+      "p": "Independent (politician)",
+      "v": "1113",
+      "pct": "1.17",
+      "w": false
+     },
+     {
+      "n": "Badshah Jan",
+      "p": "PkMAP",
+      "v": "193",
+      "pct": "0.20",
+      "w": false
+     },
+     {
+      "n": "Farzana Masood",
+      "p": "Independent (politician)",
+      "v": "83",
+      "pct": "0.09",
+      "w": false
+     },
+     {
+      "n": "Muhammad Iqbal",
+      "p": "Independent (politician)",
+      "v": "75",
+      "pct": "0.08",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-15 Karak",
+    "cands": [
+     {
+      "n": "Mufti Ajmal Khan",
+      "p": "MMA",
+      "v": "28665",
+      "pct": "25.92",
+      "w": true
+     },
+     {
+      "n": "Shams ur Rehman Khattak",
+      "p": "PML-N",
+      "v": "22053",
+      "pct": "19.94",
+      "w": false
+     },
+     {
+      "n": "Muhammad Ayub Khan Khattak",
+      "p": "PML",
+      "v": "21497",
+      "pct": "19.44",
+      "w": false
+     },
+     {
+      "n": "Nawabzada Mohsin Ali Khan",
+      "p": "Independent (politician)",
+      "v": "21002",
+      "pct": "18.99",
+      "w": false
+     },
+     {
+      "n": "Sher Nawaz Khattak",
+      "p": "ANP",
+      "v": "14808",
+      "pct": "13.39",
+      "w": false
+     },
+     {
+      "n": "Sher Qanoos Advocate",
+      "p": "PPPP",
+      "v": "2313",
+      "pct": "2.09",
+      "w": false
+     },
+     {
+      "n": "Shahinshah Khuddar",
+      "p": "MQM",
+      "v": "178",
+      "pct": "0.16",
+      "w": false
+     },
+     {
+      "n": "Gul Taz Ali Khattak",
+      "p": "Independent (politician)",
+      "v": "72",
+      "pct": "0.07",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-39_Bannu.txt": {
+  "file": "NA-39_Bannu.txt",
+  "seats": [
+   {
+    "oldName": "NA-26 Bannu",
+    "rows": {
+     "2002": {
+      "member": "Maulana Nasib Ali Shah",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Maulana Fazal ur Rehman",
+      "party": "MMA"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-26 Bannu",
+    "cands": [
+     {
+      "n": "Syed Nasib Ali Shah",
+      "p": "MMA",
+      "v": "78886",
+      "pct": "70.12",
+      "w": true
+     },
+     {
+      "n": "Muhammad Mustafa Khan",
+      "p": "Independent (politician)",
+      "v": "31867",
+      "pct": "28.33",
+      "w": false
+     },
+     {
+      "n": "Saifur Rehman",
+      "p": "National Alliance",
+      "v": "1140",
+      "pct": "1.01",
+      "w": false
+     },
+     {
+      "n": "Muhammad Roshan",
+      "p": "MQM",
+      "v": "603",
+      "pct": "0.54",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-26 Bannu",
+    "cands": [
+     {
+      "n": "Fazal-ur-Rehman",
+      "p": "MMA",
+      "v": "91484",
+      "pct": "55.62",
+      "w": true
+     },
+     {
+      "n": "Malik Nasir Khan",
+      "p": "Independent (politician)",
+      "v": "56546",
+      "pct": "34.38",
+      "w": false
+     },
+     {
+      "n": "Lt. Colonel Alhaj Inamullah Wazir",
+      "p": "Independent (politician)",
+      "v": "11588",
+      "pct": "7.05",
+      "w": false
+     },
+     {
+      "n": "Muhammad Mustafa Khan",
+      "p": "Independent (politician)",
+      "v": "3633",
+      "pct": "2.21",
+      "w": false
+     },
+     {
+      "n": "Abdul Hafeez",
+      "p": "Independent (politician)",
+      "v": "626",
+      "pct": "0.38",
+      "w": false
+     },
+     {
+      "n": "Muhammad Roshan Khan",
+      "p": "MQM",
+      "v": "586",
+      "pct": "0.36",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-3_Swat-II.txt": {
+  "file": "NA-3_Swat-II.txt",
+  "seats": [
+   {
+    "oldName": "NA-29 (Swat-I)",
+    "rows": {
+     "2002": {
+      "member": "Qari Abdul Baees Saddiqui",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Muzafer-ul-Mulk",
+      "party": "ANP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "General Election 2002: NA-29 (Swat-I)",
+    "cands": [
+     {
+      "n": "Qari Abdul Baees Siddiqui",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "65808",
+      "pct": "67.16",
+      "w": true
+     },
+     {
+      "n": "Adnan Aurang Zeb",
+      "p": "Pakistan Muslim League (Q)",
+      "v": "18265",
+      "pct": "18.64",
+      "w": false
+     },
+     {
+      "n": "Imran Khan",
+      "p": "Pakistan Tehreek-e-Insaf",
+      "v": "6060",
+      "pct": "6.19",
+      "w": false
+     },
+     {
+      "n": "Shamsher Ali Khan",
+      "p": "Pakistan Peoples Party",
+      "v": "5921",
+      "pct": "6.04",
+      "w": false
+     },
+     {
+      "n": "Azeem Khan Advocate",
+      "p": "NA",
+      "v": "1932",
+      "pct": "1.97",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "General Election 2008: NA-29 (Swat-I)",
+    "cands": [
+     {
+      "n": "Muzafer-ul-Mulk",
+      "p": "Awami National Party",
+      "v": "19860",
+      "pct": "31.22",
+      "w": true
+     },
+     {
+      "n": "Mian Gul Adnan Aurangzeb",
+      "p": "Independent (politician)",
+      "v": "17253",
+      "pct": "27.12",
+      "w": false
+     },
+     {
+      "n": "Salim Rehman",
+      "p": "Pakistan Peoples Party",
+      "v": "12774",
+      "pct": "20.08",
+      "w": false
+     },
+     {
+      "n": "Maulana Sadiq Ahmad",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "8592",
+      "pct": "13.51",
+      "w": false
+     },
+     {
+      "n": "Riaz Ahmad Khan",
+      "p": "Pakistan Muslim League (N)",
+      "v": "4575",
+      "pct": "7.19",
+      "w": false
+     },
+     {
+      "n": "Maryam Bibi",
+      "p": "Muttahida Qaumi Movement – London",
+      "v": "345",
+      "pct": "0.54",
+      "w": false
+     },
+     {
+      "n": "Rizwana Latif",
+      "p": "Independent (politician)",
+      "v": "212",
+      "pct": "0.34",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-40_(Bajaur-I).txt": {
+  "file": "NA-40_(Bajaur-I).txt",
+  "seats": [
+   {
+    "oldName": "NA-43 (Tribal Area-VIII)",
+    "rows": {
+     "2002": {
+      "member": "Maulvi Muhammad Sadiq",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "Shaukatullah Khan",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2008",
+    "title": "General Election 2008: Tribal Area-VIII",
+    "cands": [
+     {
+      "n": "Shaukatullah Khan",
+      "p": "Independent",
+      "v": "7428",
+      "pct": "50",
+      "w": false
+     },
+     {
+      "n": "Sheikh Jehanzada",
+      "p": "Independent",
+      "v": "3079",
+      "pct": "21",
+      "w": false
+     },
+     {
+      "n": "Bashir Mohammad",
+      "p": "Independent",
+      "v": "3009",
+      "pct": "21",
+      "w": false
+     },
+     {
+      "n": "Others",
+      "p": "Others",
+      "v": "1394",
+      "pct": "8",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-40_North_Waziristan.txt": {
+  "file": "NA-40_North_Waziristan.txt",
+  "seats": [
+   {
+    "oldName": "NA-40 Tribal Area-V",
+    "rows": {
+     "2002": {
+      "member": "Molvi Nek Zaman",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "Mohammad Kamran Khan",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2008",
+    "title": "General Election 2008: Tribal Area-V",
+    "cands": [
+     {
+      "n": "Mohammad Kamran Khan",
+      "p": "Independent",
+      "v": "5894",
+      "pct": "23",
+      "w": false
+     },
+     {
+      "n": "Abdul Qayyum",
+      "p": "Pakistan Citizen Movement",
+      "v": "5441",
+      "pct": "20",
+      "w": false
+     },
+     {
+      "n": "Aurang Zeb Khan",
+      "p": "Independent",
+      "v": "5201",
+      "pct": "20",
+      "w": false
+     },
+     {
+      "n": "Others",
+      "p": "Others",
+      "v": "18102",
+      "pct": "37",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-41_Lakki_Marwat.txt": {
+  "file": "NA-41_Lakki_Marwat.txt",
+  "seats": [
+   {
+    "oldName": "NA-27 Lakki Marwat",
+    "rows": {
+     "2002": {
+      "member": "Maulana Amanullah Khan",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Humayun Saifullah Khan",
+      "party": "PML"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-27 Lakki Marwat",
+    "cands": [
+     {
+      "n": "Maulana Amanullah Khan",
+      "p": "MMA",
+      "v": "65938",
+      "pct": "61.56",
+      "w": true
+     },
+     {
+      "n": "Anwar Saifullah Khan",
+      "p": "PML-Q",
+      "v": "41171",
+      "pct": "38.44",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-27 Lakki Marwat",
+    "cands": [
+     {
+      "n": "Humayun Saifullah Khan",
+      "p": "PML",
+      "v": "61303",
+      "pct": "49.62",
+      "w": true
+     },
+     {
+      "n": "Dr Muhammad Khalid Raza Pir Zakori Sharif",
+      "p": "MMA",
+      "v": "52315",
+      "pct": "42.34",
+      "w": false
+     },
+     {
+      "n": "Khan Bahader Marwah",
+      "p": "Independent (politician)",
+      "v": "5949",
+      "pct": "4.82",
+      "w": false
+     },
+     {
+      "n": "Hamidullah Khan",
+      "p": "ANP",
+      "v": "1597",
+      "pct": "1.29",
+      "w": false
+     },
+     {
+      "n": "Hidayatullah Khan",
+      "p": "Independent (politician)",
+      "v": "989",
+      "pct": "0.80",
+      "w": false
+     },
+     {
+      "n": "Nasir Muhammad Khan",
+      "p": "Independent (politician)",
+      "v": "697",
+      "pct": "0.56",
+      "w": false
+     },
+     {
+      "n": "Maulana Hidayatullah",
+      "p": "Independent (politician)",
+      "v": "164",
+      "pct": "0.13",
+      "w": false
+     },
+     {
+      "n": "Manzoor Ahmad",
+      "p": "Independent (politician)",
+      "v": "122",
+      "pct": "0.10",
+      "w": false
+     },
+     {
+      "n": "Imran Nawab",
+      "p": "Independent (politician)",
+      "v": "108",
+      "pct": "0.09",
+      "w": false
+     },
+     {
+      "n": "Munawar Khan",
+      "p": "Independent (politician)",
+      "v": "100",
+      "pct": "0.08",
+      "w": false
+     },
+     {
+      "n": "Pir Zada Muhammad Raees Khan",
+      "p": "Independent (politician)",
+      "v": "75",
+      "pct": "0.06",
+      "w": false
+     },
+     {
+      "n": "Rooh ul Amin",
+      "p": "Independent (politician)",
+      "v": "69",
+      "pct": "0.06",
+      "w": false
+     },
+     {
+      "n": "Tariq Ahmad Khan",
+      "p": "Independent (politician)",
+      "v": "59",
+      "pct": "0.05",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-42_South_Waziristan_Upper-cum-South_Waziristan_Lower.txt": {
+  "file": "NA-42_South_Waziristan_Upper-cum-South_Waziristan_Lower.txt",
+  "seats": [
+   {
+    "oldName": "NA-41 Tribal Area-VI",
+    "rows": {
+     "2002": {
+      "member": "Abdul Malik",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "Moulana Abul Malik Wazir",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": []
+ },
+ "NA-42_Tank.txt": {
+  "file": "NA-42_Tank.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-43_(Khyber-I).txt": {
+  "file": "NA-43_(Khyber-I).txt",
+  "seats": [
+   {
+    "oldName": "NA-45 (Tribal Area-X)",
+    "rows": {
+     "2002": {
+      "member": "Noor Ul Haq Qadri",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "Noor Ul Haq Qadri",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2008",
+    "title": "General Election 2008: Tribal Area-X",
+    "cands": [
+     {
+      "n": "Noor Ul Haq Qadri",
+      "p": "Independent",
+      "v": "13876",
+      "pct": "40",
+      "w": false
+     },
+     {
+      "n": "Mohammad Ibrahim Koki Khel",
+      "p": "Independent",
+      "v": "12548",
+      "pct": "36",
+      "w": false
+     },
+     {
+      "n": "Zahid Khan",
+      "p": "Independent",
+      "v": "5351",
+      "pct": "16",
+      "w": false
+     },
+     {
+      "n": "Others",
+      "p": "Others",
+      "v": "3191",
+      "pct": "8",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-44_Dera_Ismail_Khan-I.txt": {
+  "file": "NA-44_Dera_Ismail_Khan-I.txt",
+  "seats": [
+   {
+    "oldName": "NA-24 Dera Ismail Khan",
+    "rows": {
+     "2002": {
+      "member": "Maulana Fazal-ur-Rehman",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Faisal Karim Kundi",
+      "party": "PPPP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-24 D.I. Khan",
+    "cands": [
+     {
+      "n": "Fazal-ur-Rahman",
+      "p": "MMA",
+      "v": "43124",
+      "pct": "38.99",
+      "w": true
+     },
+     {
+      "n": "Faisal Karim Kundi",
+      "p": "PPPP",
+      "v": "36891",
+      "pct": "33.35",
+      "w": false
+     },
+     {
+      "n": "Al-haj Sanaullah Khan Miankhel",
+      "p": "PML-Q",
+      "v": "26860",
+      "pct": "24.29",
+      "w": false
+     },
+     {
+      "n": "Atta-ur-Rehman",
+      "p": "Independent (politician)",
+      "v": "1981",
+      "pct": "1.79",
+      "w": false
+     },
+     {
+      "n": "Javed Hassan Laghari",
+      "p": "National Alliance",
+      "v": "774",
+      "pct": "0.70",
+      "w": false
+     },
+     {
+      "n": "Abdul Aziz",
+      "p": "PAT",
+      "v": "492",
+      "pct": "0.44",
+      "w": false
+     },
+     {
+      "n": "Abid Hussain Chughtai",
+      "p": "Pak Watan",
+      "v": "486",
+      "pct": "0.44",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-24 D.I. Khan",
+    "cands": [
+     {
+      "n": "Faisal Karim Kundi",
+      "p": "PPPP",
+      "v": "83560",
+      "pct": "60.28",
+      "w": true
+     },
+     {
+      "n": "Fazal-ur-Rahman",
+      "p": "MMA",
+      "v": "45990",
+      "pct": "33.17",
+      "w": false
+     },
+     {
+      "n": "Abdul Aziz Khan",
+      "p": "Pakistan Bachao Party",
+      "v": "2744",
+      "pct": "1.98",
+      "w": false
+     },
+     {
+      "n": "Hizbullah Gandapur",
+      "p": "PML-N",
+      "v": "2155",
+      "pct": "1.55",
+      "w": false
+     },
+     {
+      "n": "Ahmad Kundi",
+      "p": "Independent (politician)",
+      "v": "1964",
+      "pct": "1.42",
+      "w": false
+     },
+     {
+      "n": "Ikramullah Gandapur",
+      "p": "Independent (politician)",
+      "v": "710",
+      "pct": "0.51",
+      "w": false
+     },
+     {
+      "n": "Mohammad Zubair Anjum",
+      "p": "MQM",
+      "v": "642",
+      "pct": "0.46",
+      "w": false
+     },
+     {
+      "n": "Sardar Umar Farooaq Khan Miankhel",
+      "p": "Independent (politician)",
+      "v": "478",
+      "pct": "0.35",
+      "w": false
+     },
+     {
+      "n": "Mati Ullah Baloch Advocate",
+      "p": "Independent (politician)",
+      "v": "388",
+      "pct": "0.28",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-45.txt": {
+  "file": "NA-45.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-45_(Kurram-I).txt": {
+  "file": "NA-45_(Kurram-I).txt",
+  "seats": [
+   {
+    "oldName": "NA-38 (Tribal Area-III)",
+    "rows": {
+     "2002": {
+      "member": "Munir Khan Orakzai",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "Munir Khan Orakzai",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2008",
+    "title": "General Election 2008: Tribal Area-III",
+    "cands": [
+     {
+      "n": "Munir Khan Orakzai",
+      "p": "Independent",
+      "v": "16525",
+      "pct": "67",
+      "w": false
+     },
+     {
+      "n": "Maulana Akhunzada Obaidullah Sharif",
+      "p": "Independent",
+      "v": "4270",
+      "pct": "17",
+      "w": false
+     },
+     {
+      "n": "Habib Malik Orakzai",
+      "p": "Independent",
+      "v": "2990",
+      "pct": "12",
+      "w": false
+     },
+     {
+      "n": "Others",
+      "p": "Others",
+      "v": "1115",
+      "pct": "4",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-45_Dera_Ismail_Khan-II.txt": {
+  "file": "NA-45_Dera_Ismail_Khan-II.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-47_(Orakzai).txt": {
+  "file": "NA-47_(Orakzai).txt",
+  "seats": [
+   {
+    "oldName": "NA-39 (Tribal Area-IV)",
+    "rows": {
+     "2002": {
+      "member": "Syed Ghazi Gulab Jamal",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "Jawad Hussain",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2008",
+    "title": "General Election 2008: Tribal Area-IV",
+    "cands": [
+     {
+      "n": "Jawad Hussain",
+      "p": "Independent",
+      "v": "21844",
+      "pct": "45",
+      "w": false
+     },
+     {
+      "n": "Dr. Gul Karim Khan",
+      "p": "Independent",
+      "v": "8247",
+      "pct": "17",
+      "w": false
+     },
+     {
+      "n": "Malik Atiq ur Rehman Orakzai",
+      "p": "Independent",
+      "v": "5618",
+      "pct": "12",
+      "w": false
+     },
+     {
+      "n": "Others",
+      "p": "Others",
+      "v": "13417",
+      "pct": "26",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-49_(South_Waziristan-I).txt": {
+  "file": "NA-49_(South_Waziristan-I).txt",
+  "seats": [
+   {
+    "oldName": "NA-42 (Tribal Area-VII)",
+    "rows": {
+     "2002": {
+      "member": "Maulana Mohammad Merajuddin",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "TBC",
+      "party": "TBC"
+     }
+    }
+   }
+  ],
+  "boxes": []
+ },
+ "NA-4_Swat-III.txt": {
+  "file": "NA-4_Swat-III.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-51_(Tribal_Area-XII).txt": {
+  "file": "NA-51_(Tribal_Area-XII).txt",
+  "seats": [
+   {
+    "oldName": "NA-47 (Tribal Area-XII)",
+    "rows": {
+     "2002": {
+      "member": "Naseem Afridi",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "Zafar Beg Bhittani",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2008",
+    "title": "General Election 2008: Tribal Area-XII",
+    "cands": [
+     {
+      "n": "Zafar Beg Bhittani",
+      "p": "Independent candidate",
+      "v": "21426",
+      "pct": "45",
+      "w": false
+     },
+     {
+      "n": "Doctor Nasim Afridi",
+      "p": "Independent candidate",
+      "v": "10468",
+      "pct": "23",
+      "w": false
+     },
+     {
+      "n": "Haji Baz Gul Afridi",
+      "p": "Independent candidate",
+      "v": "9213",
+      "pct": "20",
+      "w": false
+     },
+     {
+      "n": "Others",
+      "p": "Others",
+      "v": "6599",
+      "pct": "12",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-5_Upper_Dir.txt": {
+  "file": "NA-5_Upper_Dir.txt",
+  "seats": [
+   {
+    "oldName": "NA-33 (Upper Dir-cum-Lower Dir)",
+    "rows": {
+     "2002": {
+      "member": "Molana Asad Ullah",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Najmuddin Khan",
+      "party": "PPP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "General Election 2002: NA-33 (Upper Dir-cum-Lower-Dir)",
+    "cands": [
+     {
+      "n": "Molana Asad Ullah",
+      "p": "Muttahida Majlis-e-Amal",
+      "v": "39362",
+      "pct": "54.72",
+      "w": false
+     },
+     {
+      "n": "Muhammad Anwar Khan Advocate",
+      "p": "Pakistan Peoples Party",
+      "v": "24259",
+      "pct": "33.72",
+      "w": false
+     },
+     {
+      "n": "Barrister Muhammad Islam Khan",
+      "p": "Qaumi Watan Party",
+      "v": "4184",
+      "pct": "5.82",
+      "w": false
+     },
+     {
+      "n": "Gul Zamin Said",
+      "p": "Awami National Party",
+      "v": "3268",
+      "pct": "4.54",
+      "w": false
+     },
+     {
+      "n": "Sultan Ali Shah",
+      "p": "Pakistan Tehreek-e-Insaf",
+      "v": "861",
+      "pct": "1.20",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-33 (Upper Dir-cum-Lower-Dir)",
+    "cands": [
+     {
+      "n": "Najmuddin Khan",
+      "p": "PPPP",
+      "v": "27594",
+      "pct": "39.47",
+      "w": true
+     },
+     {
+      "n": "Sahibzada Sibghatullah",
+      "p": "Independent (politician)",
+      "v": "19910",
+      "pct": "28.48",
+      "w": false
+     },
+     {
+      "n": "Naveed Anjum Khan",
+      "p": "ANP",
+      "v": "8124",
+      "pct": "11.62",
+      "w": false
+     },
+     {
+      "n": "Mohmmad-ul-Mulk (Akhon Zada)",
+      "p": "PML-N",
+      "v": "6508",
+      "pct": "9.31",
+      "w": false
+     },
+     {
+      "n": "Farhad Ali Khan",
+      "p": "PML",
+      "v": "5606",
+      "pct": "8.02",
+      "w": false
+     },
+     {
+      "n": "Molana Fazal Azim",
+      "p": "MMA",
+      "v": "1572",
+      "pct": "2.25",
+      "w": false
+     },
+     {
+      "n": "Dr Bahramand Khan",
+      "p": "Independent (politician)",
+      "v": "395",
+      "pct": "0.56",
+      "w": false
+     },
+     {
+      "n": "Maulana Said Jalal",
+      "p": "Independent (politician)",
+      "v": "118",
+      "pct": "0.17",
+      "w": false
+     },
+     {
+      "n": "Saleem-ur-Rehman Advocate",
+      "p": "Independent (politician)",
+      "v": "84",
+      "pct": "0.12",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-6_Lower_Dir-I.txt": {
+  "file": "NA-6_Lower_Dir-I.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-7_Lower_Dir-II.txt": {
+  "file": "NA-7_Lower_Dir-II.txt",
+  "seats": [],
+  "boxes": []
+ },
+ "NA-8_Bajaur.txt": {
+  "file": "NA-8_Bajaur.txt",
+  "seats": [
+   {
+    "oldName": "NA-44 Tribal Area-IX",
+    "rows": {
+     "2002": {
+      "member": "Haroon Rashid",
+      "party": "Independent"
+     },
+     "2008": {
+      "member": "Akhunzada Chattan",
+      "party": "Independent"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2008",
+    "title": "General Election 2008: Tribal Area-IX",
+    "cands": [
+     {
+      "n": "Akhunzada Chattan",
+      "p": "Independent",
+      "v": "6257",
+      "pct": "29",
+      "w": false
+     },
+     {
+      "n": "Shahab Uddin Khan",
+      "p": "Independent",
+      "v": "5203",
+      "pct": "24",
+      "w": false
+     },
+     {
+      "n": "Gul Dad Khan",
+      "p": "Independent",
+      "v": "4648",
+      "pct": "22",
+      "w": false
+     },
+     {
+      "n": "Others",
+      "p": "Others",
+      "v": "7113",
+      "pct": "25",
+      "w": false
+     }
+    ]
+   }
+  ]
+ },
+ "NA-9_Malakand.txt": {
+  "file": "NA-9_Malakand.txt",
+  "seats": [
+   {
+    "oldName": "NA-35 (Malakand Protected Area)",
+    "rows": {
+     "2002": {
+      "member": "Maulana Muhammad Inayat-ur-Rehman",
+      "party": "MMA"
+     },
+     "2008": {
+      "member": "Lal Muhammad Khan",
+      "party": "PPPP"
+     }
+    }
+   }
+  ],
+  "boxes": [
+   {
+    "year": "2002",
+    "title": "2002 General Election: NA-35 (Malakand Protected Area)",
+    "cands": [
+     {
+      "n": "Maulana Muhammad Inayat-ur-Rehman",
+      "p": "MMA",
+      "v": "37663",
+      "pct": "54.13",
+      "w": true
+     },
+     {
+      "n": "Lal Muhammad Khan",
+      "p": "PPPP",
+      "v": "17538",
+      "pct": "25.21",
+      "w": false
+     },
+     {
+      "n": "Bahr-e-Karam",
+      "p": "ANP",
+      "v": "5167",
+      "pct": "7.43",
+      "w": false
+     },
+     {
+      "n": "Muhammad Riaz Khan",
+      "p": "PML-Q",
+      "v": "5161",
+      "pct": "7.42",
+      "w": false
+     },
+     {
+      "n": "Nowsherwan Qasir",
+      "p": "PTI",
+      "v": "2117",
+      "pct": "3.04",
+      "w": false
+     },
+     {
+      "n": "Ziaullah",
+      "p": "PML-N",
+      "v": "1930",
+      "pct": "2.77",
+      "w": false
+     }
+    ]
+   },
+   {
+    "year": "2008",
+    "title": "2008 General Election: NA-35 (Malakand Protected Area)",
+    "cands": [
+     {
+      "n": "Lal Muhammad Khan",
+      "p": "PPPP",
+      "v": "34472",
+      "pct": "61.87",
+      "w": true
+     },
+     {
+      "n": "Sahibzada Khalid Jan",
+      "p": "MMA",
+      "v": "5555",
+      "pct": "9.97",
+      "w": false
+     },
+     {
+      "n": "Muhammad Riaz",
+      "p": "PML",
+      "v": "5462",
+      "pct": "9.80",
+      "w": false
+     },
+     {
+      "n": "Ahmadullah",
+      "p": "ANP",
+      "v": "5427",
+      "pct": "9.74",
+      "w": false
+     },
+     {
+      "n": "Sajjad Ahmad",
+      "p": "PML-N",
+      "v": "4800",
+      "pct": "8.62",
+      "w": false
+     }
+    ]
+   }
+  ]
+ }
+}

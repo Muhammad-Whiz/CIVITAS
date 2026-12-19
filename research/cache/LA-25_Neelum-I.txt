@@ -1,0 +1,85 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-25 Neelum-I
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Shah Ghulam Qadir]]
+| image = LA-25 Neelum-I.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Neelum District]]
+| elects_howmany = 
+| electorate = 64,231
+| previous = LA-23 Neelum
+| next = 
+}}
+'''LA-25 Neelum-I''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Shah Ghulam Qadir]] of the [[Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Athmuqam Tehsil]] of [[Neelum District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-23.html|title=LA 23 Neelum AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-23 Neelum<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Shah Ghulam Qadir]]
+|votes      = 40,010
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Abdul Waheed|votes=18,675|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Ikhlaq Rasool|votes=4,791|percentage=|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Mansoor Ur Rehman|votes=4,712|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Qazi Ghulam Sarwar|votes=247|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mian Muhammad Asif|votes=191|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Syed Naseer Kazmi|votes=74|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Altaf Shah|votes=62|percentage=|change=}}
+{{Election box turnout|votes=68,792|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-25 Neelum-I}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Shah Ghulam Qadir]]
+|votes      = 14,341
+|percentage =33.24 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=[[Mian Abdul Waheed]]|votes=12,400|percentage=28.74|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Sardar Gul Khandan|votes=11,807|percentage=27.37|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Shafiq ur Rehman|votes=1,352|percentage=3.13|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Muhammad Altaf Kashmiri|votes=1,178|percentage=2.73|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Muhammad Ayub Sheikh|votes=1,076|percentage=2.49|change=}}
+{{Election box candidate|party=Others|candidate=Others (fourteen candidates)|votes=989|change=|percentage=2.29}}
+{{Election box turnout|votes=43,143|percentage=67.17|change=}}
+{{Election box majority|votes=1,941|percentage=4.50|change=}}{{Election box registered electors|reg. electors=64,231}}{{Election box hold with party link no swing|winner=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+Elections were held on 2 August 2026. [[Shah Ghulam Qadir]] won the election with 19,201 votes.<ref name=":24">{{Citation |title=LA-25 Neelum-I Form 26 (2026) |date=2026-08-02 |url=http://archive.org/details/la-25-form-26-2026 |access-date=2026-08-03}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-25 Neelum-I}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Shah Ghulam Qadir]]|votes=19,201|percentage=46.33|change={{increase}}13.09}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=[[Mian Abdul Waheed]]|votes=13,836|percentage=33.38|change={{increase}}4.64}}{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=[[Tanveer Ilyas Khan]]|votes=3,348|percentage=8.08|change=}}{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Abid Afzal|votes=2,604|percentage=6.28|change={{increase}}3.15}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Habibullah Butt|votes=923|percentage=2.23|change={{decrease}}0.50}}{{Election box candidate|party=Others|candidate=Others|votes=1,532|percentage=3.70|change=}}
+{{Election box turnout|votes=42,312|percentage=52.73|change={{decrease}}14.44}}
+{{Election box total valid|votes=41,444|percentage=97.95|change=}}
+{{Election box rejected|votes=868|percentage=2.05|change=}}
+{{Election box majority|votes=5,365|percentage=12.95|change=}}
+{{Election box registered electors|reg. electors=80,239}}
+{{Election box hold with party link no swing|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+
+== References ==
+<references />
+
+[[Category:Neelum District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}

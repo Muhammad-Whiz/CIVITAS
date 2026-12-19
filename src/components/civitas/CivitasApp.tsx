@@ -33,6 +33,7 @@ import ElectionsModule from "./modules/ElectionsModule";
 import CompareModule from "./modules/CompareModule";
 import GodEyeTab from "./GodEyeTab";
 import MapTab from "./MapTab";
+import IntelMapTab from "./IntelMapTab";
 import AnalystTab from "./AnalystTab";
 import ResearchTab from "./ResearchTab";
 import DocumentsTab from "./DocumentsTab";
@@ -403,12 +404,27 @@ function IntelEyeWrapped() {
 }
 
 function MapModuleWrapped() {
+  const [mode, setMode] = useState<"flagship" | "classic">("flagship");
   return (
     <div>
-      <p className="mb-3 text-[11.5px] text-[var(--cv-ink-soft)]">
-        Unified geographic intelligence surface — political, census, infrastructure and settlement layers over verified district boundaries.
-      </p>
-      <MapTab />
+      <div className="mb-3 flex flex-wrap items-center gap-2">
+        <div className="flex gap-1.5" role="tablist" aria-label="Map engine">
+          <button role="tab" aria-selected={mode === "flagship"} onClick={() => setMode("flagship")}
+            className={`rounded-[6px] border px-3 py-1.5 text-[11.5px] font-semibold ${mode === "flagship" ? "border-[var(--cv-gold)]/50 bg-[var(--cv-navy-2)] text-[var(--cv-gold)]" : "border-[var(--cv-line)] text-[var(--cv-ink-soft)] hover:text-[var(--cv-ink)]"}`}>
+            Flagship (MapLibre GL)
+          </button>
+          <button role="tab" aria-selected={mode === "classic"} onClick={() => setMode("classic")}
+            className={`rounded-[6px] border px-3 py-1.5 text-[11.5px] font-semibold ${mode === "classic" ? "border-[var(--cv-gold)]/50 bg-[var(--cv-navy-2)] text-[var(--cv-gold)]" : "border-[var(--cv-line)] text-[var(--cv-ink-soft)] hover:text-[var(--cv-ink)]"}`}>
+            Classic Layers (Leaflet)
+          </button>
+        </div>
+        <p className="text-[11.5px] text-[var(--cv-ink-soft)]">
+          {mode === "flagship"
+            ? "Six-area command surface — geography tree, tenure timeline, drill-down tehsils, MNA/MPA register and spatial analysis."
+            : "Unified geographic intelligence surface — political, census, infrastructure and settlement layers over verified district boundaries."}
+        </p>
+      </div>
+      {mode === "flagship" ? <IntelMapTab /> : <MapTab />}
     </div>
   );
 }

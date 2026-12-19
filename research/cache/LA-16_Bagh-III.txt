@@ -1,0 +1,93 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-16 Bagh-III
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Mir Akbar Khan]]
+| image = LA-16 Bagh-III.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = State
+| district = [[Bagh District]]
+| elects_howmany = 
+| electorate = 87,814
+| previous = 
+| next = 
+}}
+'''LA-16 Bagh-III''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Mir Akbar Khan]] of the [[Pakistan Muslim League – Nawaz|Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Bagh, Azad Kashmir|Bagh Tehsil]] in [[Bagh District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-16.html|title=LA 16 Bagh Sharqi AJK Election Result 2016 Information|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-15 Bagh-III<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Mir Akbar Khan]]
+|votes      = 25,461
+|percentage =55.86 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=[[Ziaul Qamar]]|votes=16,439|percentage=36.06|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Sardar Manzoor Hussain Khan|votes=2,609|percentage=5.72|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Syed Ishfaq Hussain Shah|votes=633|percentage=1.39|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Taimor Khan|votes=226|percentage=0.50|change=}}
+{{Election box candidate
+|party      = Muttahida Kashmir Peoples National Party
+|candidate  = Syeda Salma Fatimah
+|votes      = 214
+|percentage =0.47 
+|change     = 
+}}
+{{Election box turnout|votes=45,582|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-16 Bagh-III}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Mir Akbar Khan]]
+|votes      = 23,563
+|percentage =41.46 
+|change     ={{increase}}41.46 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Qamar uz Zaman Khan|votes=23,267|percentage=40.94|change={{increase}}4.88}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Ijaz Ahmad|votes=3,536|percentage=6.22|change={{decrease}}49.64}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Javed Khalid Abbasi|votes=3,258|percentage=5.73|change={{increase}}0.01}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (thirteen candidates)
+|votes      = 3,204
+|percentage =5.64 
+|change     = 
+}}
+{{Election box turnout|votes=56,828|percentage=64.71|change=}}{{Election box majority|votes=296|percentage=0.52|change=}}
+{{Election box registered electors|reg. electors=87,814}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 10 August 2026. [[Mir Akbar Khan]] won the election with 20,793 votes.<ref name=":46">{{Cite web |title=LA-16 Bagh-III Form 27 (2026) |url=https://archive.org/details/la-16-form-27-2026 |access-date=2026-08-20 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-16 Bagh-III}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Mir Akbar Khan]]|votes=20,793|percentage=50.81|change={{increase}}44.59}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Qamar uz Zaman Khan|votes=16,964|percentage=41.45|change={{increase}}0.51}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Ijaz Ahmed|votes=1,012|percentage=2.47|change=}}
+{{Election box candidate|party=Others|candidate=Others (seventeen candidates)|votes=2,158|percentage=5.27|change=}}
+{{Election box turnout|votes=42,017|percentage=39.37|change={{decrease}}25.34}}
+{{Election box total valid|votes=40,927|percentage=97.41|change=}}
+{{Election box rejected|votes=1,090|percentage=2.59|change=}}
+{{Election box majority|votes=3,829|percentage=9.36|change=}}
+{{Election box registered electors|reg. electors=106,721}}
+{{Election box gain with party link no swing|winner=Pakistan Muslim League (N)|loser=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== References ==
+<references />{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}
+[[Category:Bagh District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

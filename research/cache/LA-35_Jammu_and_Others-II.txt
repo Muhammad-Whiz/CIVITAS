@@ -1,0 +1,99 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-35 Jammu and Others-II
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Chaudhry Muhammad Ismail Gujjar]]
+| image = LA-35 Jammu and Others-II.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Hafizabad District]], [[Gujranwala District]], and [[Sialkot District]] (excluding [[Sialkot Tehsil]])
+| elects_howmany = 
+| electorate = 82,547
+| previous = LA-31 Jammu and Others-II
+| next = 
+}}
+'''LA-35 Jammu and Others-II''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Chaudhry Muhammad Ismail Gujjar]] of [[Pakistan Muslim League – Nawaz|Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Hafizabad District]], [[Gujranwala District]], and [[Sialkot District]] (excluding [[Sialkot Tehsil]]). Only refugees from [[Jammu Division|Jammu]] and [[Ladakh]] settled in Pakistan are eligible to vote in this constituency.<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-31.html|title=LA 31 Jammu and Others II AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-31 Jammu and Others-II<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Chaudhry Muhammad Ismail Gujjar]]
+|votes      = 15,848
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Maqbool Ahmed Gujjar|votes=8,290|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mirza Oman Baig|votes=3,019|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Malik Muhammad Waris|votes=1,447|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Chaudhary Khadim Hussain|votes=1,293|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Najeeb Akbar Khan|votes=839|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Abdur Rehman Khan|votes=631|percentage=|change=}}
+{{Election box candidate
+|party      = KTI
+|candidate  = Iftikhar Ahmad
+|votes      = 227
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Arif Baig|votes=176|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Rehmat Ali Aaitmad|votes=119|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Rasheed Ahmad Sulharia|votes=34|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Arif|votes=33|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Abdul Qadeer|votes=30|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Iqbal|votes=22|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Owais Ghulam Nabi|votes=19|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Tariq Ismail|votes=7|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Samar Subhani|votes=5|percentage=|change=}}
+{{Election box turnout|votes=32,039|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2016 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-35 Jammu and Others-II}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = Maqbool Ahmed Gujjar
+|votes      = 18,934
+|percentage =41.38 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Chaudhry Muhammad Ismail Gujjar]]|votes=16,855|percentage=36.84|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Muhammad Arif|votes=4,913|percentage=10.74|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Sardar Muhammad Gias|votes=3,144|percentage=6.87|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (nine candidates)
+|votes      = 1,910
+|percentage =4.17 
+|change     = 
+}}
+{{Election box turnout|votes=45,756|percentage=55.43|change=}}
+{{Election box majority|votes=2,079|percentage=4.54|change=}}{{Election box registered electors|reg. electors=85,247}}{{Election box gain with party link no swing|loser=Pakistan Muslim League (N)|winner=Pakistan Tehreek-e-Insaf}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 2 August 2026. [[Chaudhry Muhammad Ismail Gujjar]] won the election with 24,318 votes.<ref name=":33">{{Cite web |title=LA-35 Jammu & Others-II Form 26 (2026) |url=https://archive.org/details/la-35-form-26-2026 |access-date=2026-08-03 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-35 Jammu and Others-II}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Chaudhry Muhammad Ismail Gujjar]]|votes=24,318|percentage=67.35|change={{increase}}30.51}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sardar Muhammad Ghias|votes=5,965|percentage=16.52|change=}}{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Abdul Qadeer|votes=2,757|percentage=7.64|change=}}{{Election box candidate with party link|party=Jammu Kashmir United Movement|candidate=Waseem Sadiq|votes=762|percentage=2.11|change=}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Sardar Sajid ur Rehman|votes=650|percentage=1.80|change=}}{{Election box candidate with party link|party=Pakistan People's Party|candidate=Muhammad Asif|votes=620|percentage=1.72|change=}}{{Election box candidate|party=Others|candidate=Others (ten candidates)|votes=1,033|percentage=2.86|change=|colour={{party color|Jammu Kashmir United Movement}}}}
+{{Election box turnout|votes=36,646|percentage=41.99|change={{decrease}}13.44}}
+{{Election box total valid|votes=36,105|percentage=98.52|change=}}
+{{Election box rejected|votes=541|percentage=1.48|change=}}
+{{Election box majority|votes=18,353|percentage=50.83|change=}}
+{{Election box registered electors|reg. electors=87,274}}
+{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+<references />
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

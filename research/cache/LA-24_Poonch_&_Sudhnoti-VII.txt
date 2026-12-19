@@ -1,0 +1,83 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-24 Poonch & Sudhnoti-VII
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Tehreek-e-Insaf]]
+| member = Sardar Faheem Akhtar Rabbani
+| image = LA-24 Poonch & Sudhnoti-VII.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Sudhnoti District|Sudhanoti District]]
+| elects_howmany = 
+| electorate = 98,359
+| previous = 
+| next = 
+}}
+'''LA-24 Poonch & Sudhnoti-VII''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by Sardar Faheem Akhtar Rqabbani of the [[Pakistan Tehreek-e-Insaf]] (PTI). It covers the areas of [[Balouch Tehsil]] and [[Tarar Khel Tehsil]] in [[Sudhnoti District|Sudhanoti District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-22.html|title=LA 22 Baloch Sudhanoti AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-22 Poonch & Sudhnoti-VI<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Sardar Farooq Ahmed Tahir]]
+|votes      = 26,270
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Sardar Faheem Akhtar|votes=19,406|percentage=|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Sajjad Hussain Sajid|votes=3,224|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Raja Ibrar ul Haq Minhas|votes=1,742|percentage=|change=}}
+{{Election box candidate 
+|party      = Sunni Ittehad Council
+|candidate  = Muhammad Abbas
+|votes      = 335
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Jabir Karim|votes=254|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mumtaz Afzal|votes=138|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Abid Hussain|votes=64|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Farooq Arshad Khan|votes=46|percentage=|change=}}
+{{Election box turnout|votes=51,479|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-24 Poonch & Sudhnoti-VII}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = Sardar Faheem Akhtar
+|votes      = 30,787
+|percentage =47.26 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Sardar Farooq Ahmed Tahir]]|votes=24,363|percentage=37.40|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Zulfiqar Ali|votes=4,472|percentage=6.86|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Innyat Ullah|votes=1,710|percentage=2.62|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Abrar ul Haq Minhas|votes=1,660|percentage=2.55|change=}}
+{{Election box candidate 
+|party      = Others
+|candidate  = Others (fifteen candidates)
+|votes      = 2,155
+|percentage =3.31 
+|change     = 
+}}
+{{Election box turnout|votes=65,147|percentage=66.11|change=}}
+{{Election box majority|votes=6,404|percentage=9.83|change=}}{{Election box registered electors|reg. electors=98,539}}{{Election box gain with party link no swing|loser=Pakistan Muslim League (N)|winner=Pakistan Tehreek-e-Insaf}}{{Election box end}}
+
+== References ==
+<references />
+
+[[Category:Sudhanoti District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}

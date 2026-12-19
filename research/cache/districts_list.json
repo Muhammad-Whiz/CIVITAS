@@ -1,0 +1,248 @@
+[
+ {
+  "district": "Abbottabad",
+  "hq": "Abbottabad",
+  "division": "Hazara",
+  "rowspanDiv": true
+ },
+ {
+  "district": "Allai",
+  "hq": "Allai Valley",
+  "division": "Hazara",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Battagram",
+  "hq": "Battagram",
+  "division": "Hazara",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Haripur",
+  "hq": "Haripur",
+  "division": "Hazara",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Kolai Palas",
+  "hq": "Kolai",
+  "division": "Hazara",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Torghar",
+  "hq": "Judba",
+  "division": "Hazara",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Upper Kohistan",
+  "hq": "Dasu",
+  "division": "Hazara",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Lower Kohistan",
+  "hq": "Pattan",
+  "division": "Hazara",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Mansehra",
+  "hq": "Mansehra",
+  "division": "Hazara",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Hangu",
+  "hq": "Hangu",
+  "division": "Kohat",
+  "rowspanDiv": true
+ },
+ {
+  "district": "Karak",
+  "hq": "Karak",
+  "division": "Kohat",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Kohat",
+  "hq": "Kohat",
+  "division": "Kohat",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Kurram",
+  "hq": "Parachinar",
+  "division": "Kohat",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Orakzai",
+  "hq": "Kalaya",
+  "division": "Kohat",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Bannu",
+  "hq": "Bannu",
+  "division": "Bannu",
+  "rowspanDiv": true
+ },
+ {
+  "district": "Lakki Marwat",
+  "hq": "Lakki Marwat",
+  "division": "Bannu",
+  "rowspanDiv": false
+ },
+ {
+  "district": "North Waziristan",
+  "hq": "Miranshah",
+  "division": "Bannu",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Khyber",
+  "hq": "Landi Kotal",
+  "division": "Peshawar",
+  "rowspanDiv": true
+ },
+ {
+  "district": "Mohmand",
+  "hq": "Ghalanai",
+  "division": "Peshawar",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Nowshera",
+  "hq": "Nowshera",
+  "division": "Peshawar",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Peshawar",
+  "hq": "Peshawar",
+  "division": "Peshawar",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Charsadda",
+  "hq": "Charsadda",
+  "division": "Peshawar",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Dera Ismail Khan",
+  "hq": "Dera Ismail Khan",
+  "division": "Dera Ismail Khan",
+  "rowspanDiv": true
+ },
+ {
+  "district": "Upper South Waziristan",
+  "hq": "Spinkai",
+  "division": "Dera Ismail Khan",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Lower South Waziristan",
+  "hq": "Wana",
+  "division": "Dera Ismail Khan",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Tank",
+  "hq": "Tank",
+  "division": "Dera Ismail Khan",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Paharpur",
+  "hq": "Paharpur",
+  "division": "Dera Ismail Khan",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Mardan",
+  "hq": "Mardan",
+  "division": "Mardan",
+  "rowspanDiv": true
+ },
+ {
+  "district": "Swabi",
+  "hq": "Swabi",
+  "division": "Mardan",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Upper Chitral",
+  "hq": "Booni",
+  "division": "Malakand",
+  "rowspanDiv": true
+ },
+ {
+  "district": "Upper Dir",
+  "hq": "Dir",
+  "division": "Malakand",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Lower Chitral",
+  "hq": "Chitral",
+  "division": "Malakand",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Lower Dir",
+  "hq": "Timergara",
+  "division": "Malakand",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Malakand",
+  "hq": "Batkhela",
+  "division": "Malakand",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Shangla",
+  "hq": "Alpuri",
+  "division": "Malakand",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Swat",
+  "hq": "Saidu Sharif",
+  "division": "Malakand",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Upper Swat",
+  "hq": "Matta",
+  "division": "Malakand",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Bajaur",
+  "hq": "Khar",
+  "division": "Malakand",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Buner",
+  "hq": "Daggar",
+  "division": "Malakand",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Central Dir",
+  "hq": "Wari",
+  "division": "Malakand",
+  "rowspanDiv": false
+ },
+ {
+  "district": "Central Dir",
+  "hq": "Wari",
+  "division": "Malakand",
+  "rowspanDiv": false
+ }
+]

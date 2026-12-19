@@ -61,3 +61,4 @@ db/*.db
 /upload
 db/
 backups/
+download/

@@ -1,0 +1,120 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-2 Mirpur-II
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Chaudhry Qasim Majeed]]
+| image = LA-2 Mirpur-II.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Mirpur District]]
+| elects_howmany = 
+| electorate = 84,985
+| previous = 
+| next = 
+}}
+'''LA-2 Mirpur-II''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Chaudhry Qasim Majeed]] of the [[Pakistan People's Party]] (PPP). It covers the area of [[Chakswari]] in [[Mirpur District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-2.html|title=LA 2 Mirpur AJK Election Result 2016 Information Chaksawari|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref>{{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}}</ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-2 Mirpur-II<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Peoples Party
+|candidate  = [[Chaudhry Abdul Majid]]
+|votes      = 12,143
+|percentage =38.21 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Nazir|votes=11,315|percentage=35.61|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Zafar Anwar|votes=4,749|percentage=14.94|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Zulfiqar Ali|votes=2,056|percentage=6.47|change=}}
+{{Election box candidate 
+|party      = Pakistan Tehreek-e-Insaf Nazariati
+|candidate  = Abdul Rehman Chaudry
+|votes      = 555
+|percentage =1.75 
+|change     = 
+}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Saood Iqbal|votes=386|percentage=1.21|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mehboob Asghar|votes=226|percentage=0.71|change=}}
+{{Election box candidate
+|party      = Sunni Ittehad Council
+|candidate  = Sikander Hayyar
+|votes      = 115
+|percentage =0.36 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Khalil|votes=54|percentage=0.17|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Zulfiqar Ali|votes=49|percentage=0.15|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Nadeem Hussain|votes=47|percentage=0.15|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Maroof|votes=26|percentage=0.08|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Zahid ur Rehman|votes=17|percentage=0.05|change=}}
+{{Election box candidate 
+|party      = Tehreek Nizam-e-Mustafa
+|candidate  = Aftab Ahmed
+|votes      = 16
+|percentage =0.05 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=[[Chaudhry Qasim Majeed]]|votes=16|percentage=0.05|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Shahid Anwar|votes=8|percentage=0.03|change=}}
+{{Election box turnout|votes=31,778|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.
+
+{{Election box begin |title=[[2021 Azad Kashmiri general election|General election 2021]]: LA-2 Mirpur-II}}
+{{Election box winning candidate with party link
+|party      = Pakistan Peoples Party
+|candidate  = [[Chaudhry Qasim Majeed]]
+|votes      = 10,377
+|percentage =28.63 
+|change     ={{decrease}}9.58 
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Zafar Anwar|votes=9,110|percentage=25.13|change={{increase}}10.19}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Nazir|votes=5,384|percentage=14.85|change={{decrease}}20.76}}
+{{Election box candidate with party link|party=Independent politician|candidate=Azeem Bakash Chaudhry|votes=4,611|percentage=12.72|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Abu Al Hasnat|votes=2,748|percentage=7.58|change={{increase}}7.58}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Zulfiqar Ali|votes=1,961|percentage=5.41|change={{increase}}5.41}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sohail Sarfaraz|votes=1,659|percentage=4.58|change=}}
+{{Election box candidate 
+|party      = Others
+|candidate  = Others (eleven candidates)
+|votes      = 400
+|percentage =1.10 
+|change     = 
+}}
+{{Election box turnout|votes=36,250|percentage=42.65|change=}}{{Election box majority|votes=1,267|percentage=3.50|change=}}{{Election box registered electors|reg. electors=84,985}}{{Election box hold with party link no swing|winner=Pakistan Peoples Party}}
+{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 27 July 2026. [[Chaudhry Qasim Majeed]] of [[Pakistan People's Party]] (PPP) won the election with 13,376 votes.<ref>{{Citation |title=LA-2 Mirpur-II Form 27 (2026) |date=2026-07-28 |url=http://archive.org/details/la-2-form-27-2026 |access-date=2026-07-29}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-2 Mirpur-II}}
+{{Election box winning candidate with party link|party=Pakistan Peoples Party|candidate=[[Chaudhry Qasim Majeed]]|votes=13,378|percentage=45.82|change={{increase}}17.19}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Azeem Bakhsh Chaudhry|votes=8,499|percentage=29.11|change={{increase}}14.26}}{{Election box candidate with party link|party=Independent politician|candidate=Zafar Anwar|votes=4,815|percentage=16.49|change=}}{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Muhammad Maroof|votes=1,050|percentage=3.60|change=}}{{Election box candidate|party=Others|candidate=Others (twenty candidates)|votes=1,454|percentage=4.98|change=}}
+{{Election box turnout|votes=30,709|percentage=30.84|change={{decrease}}11.81}}
+{{Election box total valid|votes=29,196|percentage=95.07|change=}}
+{{Election box rejected|votes=1,513|percentage=4.93|change=}}
+{{Election box majority|votes=4,879|percentage=16.71|change={{increase}}13.21}}
+{{Election box registered electors|reg. electors=99,585}}{{Election box hold with party link no swing|winner=Pakistan People's Party}}
+
+{{Election box end}}
+
+== References ==
+<references />
+
+[[Category:Mirpur District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}

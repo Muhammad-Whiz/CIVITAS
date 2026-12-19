@@ -1,0 +1,316 @@
+{{Short description|Former constituency of the National Assembly of Pakistan}}
+{{Infobox constituency
+|type=
+|name=NA-34 (Lower Dir)
+|year=1977
+|abolished=2018
+|parl_name=[[National Assembly of Pakistan]]
+|member=
+|image=
+|map1=
+|map2=
+|map3=
+|region=[[Lower Dir District]]
+|elects_howmany=
+|electorate=
+|previous=
+|next=[[NA-6 (Lower Dir-I)]]<br />[[NA-7 (Lower Dir-II)]]
+}}
+
+'''NA-34 (Lower Dir)''' ({{langx|ur|این اے-۳۴، لور دیر}}) was a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. It was split into [[NA-6 (Lower Dir-I)]] and [[NA-7 (Lower Dir-II)]] in 2018.<ref>{{Cite book|url=https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|title=Final List of National Assembly Constituencies|last=|first=|publisher=Election Commission of Pakistan|year=2018|isbn=|location=|pages=2|archive-date=2018-05-10|access-date=2018-05-19|archive-url=https://web.archive.org/web/20180510050630/https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|url-status=dead}}</ref>
+
+==Members of Parliament==
+
+=== 1970—1977 NW-15 Chitral-cum-Dir ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+| style="background-color: {{party color|Pakistan Muslim League}}" |
+|| [[1970 Pakistani general election|1970]]|| Jafir Ali Shah
+|[[Pakistan Muslim League (Qayyum)|PML(Qayyum)]]
+|}
+
+=== 1977—1988: NA-25 Malakand-cum-Dir ===
+{| class="wikitable"
+|-
+! colspan="2" |Election!!Member!!Party
+|-
+| style="background-color: {{party color|Pakistan National Alliance}}" |
+|| [[1977 Pakistani general election|1977]] || Gauhar Rehman
+|[[Pakistan National Alliance|PNA]]
+|-
+| style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] ||Maulana Muhammad Inayat-ur-Rehman
+|[[Independent politician|Independent]]
+|}
+
+===1988—2002: NA-25 Dir===
+{| class="wikitable"
+|-
+! colspan="2" |Election!!Member!!Party
+|-
+| style="background-color: {{party color|Islami Jamhoori Ittehad}}" |
+|| [[1988 Pakistani general election|1988]] || Sahibzada Fathullah
+|[[Islami Jamhoori Ittehad|IJI]]
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[1990 Pakistani general election|1990]] ||[[Najmuddin Khan]]
+|[[Pakistan Democratic Alliance|PDA]]
+|-
+| style="background-color: {{party color|Jamaat-e-Islami Pakistan}}" |
+|| [[1993 Pakistani general election|1993]] 
+|Sahibzada Fathullah
+|[[Jamaat-e-Islami (Pakistan)|PIF]]
+|-
+| style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1997 Pakistani general election|1997]] || Inayat Khan
+|[[Pakistan Muslim League (N)|PML(N)]]
+|}
+
+===Since 2002: NA-34 Lower Dir===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || [[Qazi Hussain Ahmad]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|PPPP}}" |
+|| [[2008 Pakistani general election|2008]] || [[Malak Azmat Khan]]
+| [[Pakistan Peoples Party|PPPP]]
+|-
+|style="background-color: {{party color|Jamaat-e-Islami}}" |
+|| [[2013 Pakistani general election|2013]] || [[Sahibzada Muhammad Yaqoob]]
+| [[Jamaat-e-Islami Pakistan|JI]]
+|}
+
+==Elections since 2002==
+===2002 General Election===
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-34 (Lower Dir) <ref>{{cite web|title=Pakistan GE Results 2002|url=http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf|website=ECP.gov.pk|publisher=Election Commission of Pakistan |access-date=2018-05-19 |archive-url=https://web.archive.org/web/20151222124528/http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf |archive-date=2015-12-22 |url-status=dead }}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''[[Qazi Hussain Ahmad]]'''
+   |votes      = '''53,799'''
+   |percentage = '''59.33'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Muhammad Ayub Khan
+   |votes      = 34,078
+   |percentage = 37.58
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = [[Muhammad Bashir Khan]]
+   |votes      = 1,136
+   |percentage = 1.25
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League (Q).svg|20px]] [[Pakistan Muslim League (Q)|PML-Q]]
+   |candidate  = Sardar Abul Hakeem Tajak Advocate
+   |votes      = 1,123
+   |percentage = 1.24
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Aurangzeb Khan|votes=313|percentage=0.35|change=}}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League (Q).svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Muhammad Rashid Khan Advocate
+   |votes      = 224
+   |percentage = 0.25
+   |change     = 
+ }}
+{{Election box majority||votes=19,721|percentage=21.75|change=}}
+{{Election box turnout||votes=90,673|percentage=28.28|change=}}
+{{Election box gain|
+  |winner     = MMA
+  |loser      = Independent (politician)
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''2,072''' votes were rejected.''
+
+===2003 By-election===
+
+[[Qazi Hussain Ahmad]] won the general election in 2002 but he decided to take up the seat that he won in his native constituency, and thus vacated the seat. Therefore, in January 2003 bye-elections were held.<ref>{{cite web|url=https://www.dawn.com/news/77869/pml-q-mma-leading-in-polls-ppp-boycotts-on-most-seats-five-killed-in-sindh-violence|title=PML-Q, MMA leading in polls: PPP boycotts on most seats; five killed in Sindh violence|first=Raja|last=Asghar|date=16 January 2003|website=dawn.com}}</ref> The results are shown in the following table.
+
+{{Election box begin |title=2003 By-election: NA-34 (Lower Dir) <ref>[https://www.dawn.com/news/77869/pml-q-mma-leading-in-polls-ppp-boycotts-on-most-seats-five-killed-in-sindh-violence dawn.com] PML-Q, MMA leading in polls: PPP boycotts on most seats; five killed in Sindh violence</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''Abdul Ghafoor Ghawas'''
+   |votes      = '''45,815'''
+   |percentage = '''59.48'''
+   |change     = '''+0.15'''
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Qaumi Watan Party|PPP (S)]]
+   |candidate  = Ahmad Hassan Khan
+   |votes      = 29,581
+   |percentage = 38.40
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPP]]
+   |candidate  = Aurangzeb Khan
+   |votes      = 1,632
+   |percentage = 2.12
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 16,234
+  |percentage = 21.08
+  |change     =
+}}
+{{Election box hold|
+  |winner     = MMA
+  |loser      = 
+  |swing      = 
+}}
+{{Election box end}}
+
+===2008 General Election===
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-34 (Lower Dir) <ref name="ecp.gov.pk">http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-34&type=NA {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPP]]
+   |candidate  = '''[[Malak Azmat Khan]]'''
+   |votes      = '''38,068'''
+   |percentage = '''48.34'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Muhammad Ayoub Khan
+   |votes      = 24,480
+   |percentage = 31.09
+   |change     = -6.49
+ }}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = Qazi Fazal Ullah
+   |votes      = 11,449
+   |percentage = 14.54
+   |change     = -44.79
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League (Q).svg|20px]] [[Pakistan Muslim League|PML]]
+   |candidate  = Javed Iqbal
+   |votes      = 3,366
+   |percentage = 4.27
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Shamsul Qamar Khan|votes=761|percentage=0.97|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Dr Bahramand Khan|votes=625|percentage=0.79|change=}}
+{{Election box majority||votes=13,588|percentage=17.25|change=}}
+{{Election box turnout||votes=78,749|percentage=24.20|change=-4.08}}
+{{Election box gain|
+  |winner     = PPP
+  |loser      = MMA
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''2,746''' votes were rejected.''
+
+===2013 General Election===
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-34 (Lower Dir) <ref name="ecp.gov.pk"/>}}
+{{Election box candidate|
+   |party      = [[Image:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Jamaat-e-Islami Pakistan|JI]]
+   |candidate  = '''[[Sahibzada Muhammad Yaqoob]]'''
+   |votes      = '''49,475'''
+   |percentage = '''33.13'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = [[Muhammad Bashir Khan]]
+   |votes      = 45,066
+   |percentage = 30.18
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = Fazlullah
+   |votes      = 22,552
+   |percentage = 15.10
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Muhammad Azam Khan
+   |votes      = 8,959
+   |percentage = 6.00
+   |change     = -25.09
+ }}
+{{Election box candidate|
+   |party      = Tehreek-e-Pasmanada Awam Pakistan
+   |candidate  = Haji Muhammad Umar
+   |votes      = 7,206
+   |percentage = 4.83
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPP]]
+   |candidate  = [[Malak Azmat Khan]]
+   |votes      = 6,275
+   |percentage = 4.20
+   |change     = -44.14
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League (Q).svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Farid Khan Yousafzai
+   |votes      = 5,818
+   |percentage = 3.90
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Alam Khan|votes=2,218|percentage=1.49|change=}}
+{{Election box candidate|
+   |party      =  [[Tehreek-e-Tahaffuz-e-Pakistan|TTP]]
+   |candidate  = Rahimullah Khan
+   |votes      = 810
+   |percentage = 0.54
+   |change     = 
+ }}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Mst Nasrat Begum|votes=187|percentage=0.13|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Malak Rahmatullah|votes=185|percentage=0.12|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Syed Nasar Shah|votes=181|percentage=0.12|change=}}
+{{Election box candidate with party link||party=Independent (politician)|candidate=Hayatullah Khan Sadat|votes=163|percentage=0.11|change=}}
+{{Election box candidate|
+   |party      =[[All Pakistan Muslim League|APML]]
+   |candidate  = Shafiur Rahman
+   |votes      = 159
+   |percentage = 0.10
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Mutahida Deeni Mahaz|MDM]]
+   |candidate  = Abdul Hanan
+   |votes      = 77
+   |percentage = 0.05
+   |change     = 
+ }}
+{{Election box majority||votes=4,409|percentage=2.95|change=}}
+{{Election box turnout||votes=149,331|percentage=30.15|change=+5.95}}
+{{Election box gain|
+  |winner     = JI
+  |loser      = PPP
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''5,364''' votes were rejected.''
+
+== References ==
+{{Reflist|2}}
+
+== External links ==
+*[https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:Constituencies of Khyber Pakhtunkhwa]]

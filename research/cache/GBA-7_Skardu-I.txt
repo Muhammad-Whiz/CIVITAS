@@ -1,0 +1,187 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-7 Skardu-I
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Syed Tauqeer Mehdi]]
+| image = File:GBA-7 Skardu-I Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Skardu District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 16,484
+| previous = 
+| next = 
+}}
+
+'''GBA-7 Skardu-I''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently being held by [[Syed Tauqeer Mehdi]] of [[Pakistan People's Party]].
+
+== History ==
+In 2009, [[Syed Mehdi Shah]] won the constituency and became the first [[Chief Minister of Gilgit-Baltistan|Gilgit Baltistan Chief Minister]].
+
+==Members==
+{| class="wikitable"
+! colspan="2" |Election
+!Member
+!Party
+!Votes received
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2009 Gilgit Baltistan Assembly election|2009]]
+|[[Syed Mehdi Shah]]
+|[[Pakistan Peoples Party]]
+|6,997 votes
+|-
+| style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|[[2015 Gilgit Baltistan Assembly election|2015]]
+|Akbar Khan Taban
+|[[Pakistan Muslim League (N)]]
+|3,311 votes
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2020 Gilgit-Baltistan Assembly election|2020]]
+|[[Raja Zakaria Khan Maqpoon|Raja Zakarya Maqoon]]
+|[[Pakistan Tehreek-e-Insaf]]
+|5,290 votes
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Syed Tauqeer Mehdi]]
+|[[Pakistan People's Party]]
+|4,622 votes
+|}
+
+==Election results==
+===2009===
+[[Syed Mehdi Shah]] of [[Pakistan Peoples Party|PPP]] became member of assembly by getting 6,997 votes.<ref>{{Cite web|title=GBLA-7 Skardu 1 Election 2009 Full Result Vote Candidate|url=https://www.electionpakistani.com/gilgit-baltistan-2009/GBLA-7.html|access-date=2020-12-17|website=www.electionpakistani.com}}</ref>
+
+{{Election box begin no change |title=[[2009 Gilgit Baltistan Assembly election|2009]]: Skardu-I}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party Parliamentarians|PPPP]]
+   |candidate  = [[Syed Mehdi Shah]] 
+   |votes      = 6,997
+   |percentage = 62.98
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League (Q)|PML-Q]]
+   |candidate  = Prince Sher Yar Khan
+   |votes      = 1,360
+   |percentage = 12.24
+ }}
+{{Election box candidate no change|
+   |party      = [[Muttahida Qaumi Movement – Pakistan|MQM]]
+   |candidate  = [[Raja Zakaria Khan Maqpoon]]
+   |votes      = 1,276
+   |percentage = 11.49
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = [[Fida Muhammad Nashad]]
+   |votes      = 307
+   |percentage = 2.76
+}}
+{{Election box candidate no change|
+   |party      = Others
+   |candidate  = 
+   |votes      = 1,476
+   |percentage = 13.29
+ }}
+{{Election box turnout||votes=11,108|percentage=39.90|change=}}
+{{Election box new seat win|
+   |winner     = Pakistan Peoples Party
+   |loser      = [[Pakistan Muslim League (Q)|PML-Q]]
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+===2015===
+Akbar Khan Taban of [[Pakistan Muslim League (N)]] won this seat by getting 3,331 votes.<ref>{{Cite web|title = Result GBLA 7 – SKARDU 1|url = http://www.gbvotes.pk/english/result-gbla-7-skardu-1/|website = GBVotes|access-date = 2016-02-16|language = en-US|archive-date = 2019-08-12|archive-url = https://web.archive.org/web/20190812033806/http://www.gbvotes.pk/english/result-gbla-7-skardu-1/|url-status = dead}}</ref>
+
+{{Election box begin no change |title=[[2015 Gilgit Baltistan Assembly election|2015]]: Skardu-I}}
+{{Election box candidate no change|
+   |party      = [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = M. Akbar Khan
+   |votes      = 3,331
+   |percentage = 28.48
+}}
+{{Election box candidate no change|
+   |party      = [[Pakistan tehreek insaf|PTI]]
+   |candidate  = [[Raja Jalal Hussain Maqpoon]]
+   |votes      = 3,330
+   |percentage = 28.47
+ }}
+{{Election box candidate no change|
+   |party      = [[Pakistan Peoples Party|PPPP]]
+   |candidate  = [[Syed Mehdi Shah]]
+   |votes      = 2,693
+   |percentage = 23.02
+ }}
+{{Election box candidate no change|
+   |party      = [[Tehreek-Jaafria Pakistan|ITP]]
+   |candidate  = Gh, Shehzad Agha
+   |votes      = 925
+   |percentage = 7.91
+ }}
+{{Election box candidate no change|
+   |party      = [[Majlis-e-Wahdat-e-Muslimeen|MWM]]
+   |candidate  = Zahid Hussain
+   |votes      = 713
+   |percentage = 6.09
+ }}
+{{Election box candidate no change|
+   |party      = [[Independent (politician)|Independent]]
+   |candidate  = Muzzafar Hussain
+   |votes      = 265
+   |percentage = 2.27
+ }}
+{{Election box candidate no change|
+   |party      = [[All Pakistan Muslim League|APML]]
+   |candidate  = Kamal Hussain
+   |votes      = 179
+   |percentage = 1.53
+ }}
+{{Election box turnout||votes=11,696|percentage=70.95|change=}}
+{{Election box gain with party link|
+   |winner     = Pakistan Muslim League (N)
+   |loser      = Pakistan Peoples Party
+   |swing      = 
+ }} 
+ {{Election box end}}
+
+=== 2020 ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+General elections were held on 15 November, 2020. [[Raja Zakaria Khan Maqpoon]], a candidate of [[Pakistan Tehreek-e-Insaf]] (PTI), won the election with 5,290 votes.<ref>{{Cite web |last=Nagri |first=Jamil |date=2020-11-17 |title=PTI emerges as single largest party in GB after polls |url=https://www.dawn.com/news/1590761 |access-date=2026-06-16 |website=Dawn |language=en}}</ref>
+
+=== 2026 ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+General elections were held on 7 June 2026. [[Syed Tauqeer Mehdi]], a candidate of [[Pakistan People's Party]] (PPP), won the election with 4,622 votes.<ref>{{Citation |title=GBA-7 Form 49 (2026) |date=2026-06-07 |url=http://archive.org/details/gba-7-form-49-2026 |access-date=2026-06-16}}</ref>{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-7 Skardu-I}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Syed Tauqeer Mehdi]]|votes=4,622|percentage=32.49|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=[[Raja Jalal Hussain Maqpoon]]|votes=4,134|percentage=29.06|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Akbar Khan|votes=3,424|percentage=24.07|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Wazir Hasnain Raza|votes=632|percentage=4.44|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Taqi|votes=477|percentage=3.35|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Raja Zakaria Khan Maqpoon]]{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}}|votes=379|percentage=2.66|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mubashir Hassan|votes=266|percentage=1.87|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Ilyas|votes=197|percentage=1.38|change=}}
+{{Election box candidate|party=Others|candidate=Others (six candidates)|votes=94|percentage=0.66|change=}}
+{{Election box valid no change|votes=14,225|percentage=97.80}}
+{{Election box rejected|votes=320|percentage=2.20|change=}}
+{{Election box turnout|votes=14,545|percentage=65.95|change=}}
+{{Election box majority|votes=488|percentage=3.43|change=}}
+{{Election box registered electors|reg. electors=22,056}}
+{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

@@ -1,0 +1,112 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-6 Bhimber-II
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| member = Chaudhry Muhammad Razzaq
+| party = [[Pakistan Muslim League (N)]]
+| image = LA-6 Bhimber-II.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Bhimber District]]
+| elects_howmany = 
+| electorate = 92,888
+| previous = 
+| next = 
+}}
+'''LA-6 Bhimber-II''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Chaudhry Muhammad Razzaq]] of [[Pakistan Muslim League – Nawaz|Pakistan Muslim League (N)]]. It covers the area of [[Samahni|Samahni Tehsil]] in [[Bhimber District]].<ref>https://www.electionpakistani.com/ajk2026/LA-6.html</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-6 Bhimber-II<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Independent politician
+|candidate  = Chaudry Ali Shan Soni
+|votes      = 23322
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Raja Maqsood Ahmed Khan|votes=16,285|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Chaudhry Muhammad Razzaq]]|votes=9,411|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Chaudry Waheed Akram|votes=1,036|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Chaudry Asghar Ali|votes=817|percentage=|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Muhammad Karim|votes=432|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Latif|votes=93|percentage=|change=}}
+{{Election box candidate
+|party      = Public Rights Party
+|candidate  = Raja Soail Younis
+|votes      = 79
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Nadeem Khan|votes=42|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Raja Muhammad Razzaq Khan|votes=31|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Javid Akhtar|votes=28|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ansar Zamman Mughal|votes=23|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Chaudry Javid Iqbal Gaiyan|votes=15|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Khushnood Azam Khan|votes=10|percentage=|change=}}
+{{Election box candidate
+|party      = [[Sunni Ittehad Council]]
+|candidate  = Muhammad Waseem Raza
+|votes      = 9
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Liaqat Aziz|votes=8|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Razzaq Kashmiri|votes=3|percentage=|change=}}
+{{Election box turnout|votes=50,541|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.
+
+{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-6 Bhimber-II}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = Chaudry Ali Shan Soni
+|votes      = 24,946
+|percentage =39.80 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=[[Chaudhry Muhammad Razzaq]]|votes=16,640|percentage=26.55|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Raja Maqsood Ahmed Khan|votes=13,394|percentage=21.37|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Ghulam Qadar|votes=3,325|percentage=5.30|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Raja Khushnood Azam|votes=2,824|percentage=4.51|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (ten candidates)
+|votes      = 1,552
+|percentage =2.48 
+|change     = 
+}}
+{{Election box turnout|votes=62,681|percentage=67.48|change=}}
+{{Election box majority|votes=8,306|percentage=13.25|change=}}{{Election box registered electors|reg. electors=92,888}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Independent politician}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 27 July 2026. [[Chaudhry Muhammad Razzaq]] of [[Pakistan Muslim League (N)]] (PML(N)) won the election with 32,732 votes.<ref>{{Citation |title=LA-6 Bhimber-II Form 26 (2026) |date=2026-07-27 |url=http://archive.org/details/la-6-form-26-2026 |access-date=2026-07-29}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-6 Bhimber-II}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Chaudhry Muhammad Razzaq]]|votes=32,732|percentage=53.80|change={{increase}}32.43}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Chaudhry Ali Shan Soni|votes=26,718|percentage=43.92|change=}}{{Election box candidate|party=Others|candidate=Others (fifteen candidates)|votes=1,389|percentage=2.28|change=}}
+{{Election box turnout|votes=61,971|percentage=56.87|change={{decrease}}10.61}}
+{{Election box total valid|votes=60,839|percentage=98.17|change=}}
+{{Election box rejected|votes=1,132|percentage=1.83|change=}}
+{{Election box majority|votes=6,014|percentage=9.88|change=}}
+{{Election box registered electors|reg. electors=108,976}}
+{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+<references />{{Constituencies of AJK Legislative Assembly}}
+
+{{Pakistan-gov-stub}}
+[[Category:Bhimber District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

@@ -1,0 +1,110 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-15 Bagh-II
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Ziaul Qamar]]
+| image = LA-15 Bagh-II.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Bagh District]]
+| elects_howmany = 
+| electorate = 101,145
+| previous = LA-14 Bagh-II
+| next = 
+}}
+'''LA-15 Bagh-II''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Ziaul Qamar]] of [[Pakistan People's Party]] (PPP). It covers the area of Hari Ghel Tehsil in [[Bagh District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-14.html|title=LA 14 Bagh Wasti AJK Election Result 2016 Information|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-14 Bagh-II<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Mushtaq Minhas]]
+|votes      = 25,944
+|percentage =50.93 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Khursheed Ahmed Khan|votes=13,409|percentage=26.32|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Sardar Qamar Zaman Khan|votes=9,267|percentage=18.19|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Atta Ur Rehman|votes=1,841|percentage=3.61|change=}}
+{{Election box candidate 
+|party      = Muttahida Kashmir Peoples National Party
+|candidate  = Shazia Akbar
+|votes      = 267
+|percentage =0.52 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Siyad Rafiq|votes=152|percentage=0.30|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Abid Shaheen|votes=37|percentage=0.07|change=}}
+{{Election box candidate with party link|party=Majlis Wahdat-e-Muslimeen|candidate=Muhammad Ayaz Tahir|votes=26|percentage=0.05|change=}}
+{{Election box turnout|votes=50,943|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-15 Bagh-II}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Tanveer Ilyas Khan]]
+|votes      = 19,825
+|percentage =34.03 
+|change     ={{increase}}7.78 
+}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=[[Ziaul Qamar]]|votes=14,558|percentage=24.99|change={{increase}}6.80}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Mushtaq Minhas]]|votes=11,076|percentage=19.01|change={{decrease}}31.92}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Raja Muhammad Yaseen Khan|votes=9,964|percentage=17.10|change={{increase}}17.10}}
+
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Abdul Rasheed|votes=1,210|percentage=2.08|change={{decrease}}1.53}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Masood Hayat Qadri|votes=1,000|percentage=1.72|change={{increase}}1.72}}
+{{Election box candidate 
+|party      = Others
+|candidate  = Others (eighteen candidates)
+|votes      = 624
+|percentage =1.07 
+|change     = 
+}}{{Election box turnout|votes=58,257|percentage=60.33|change=}}{{Election box majority|votes=5,267|percentage=9.04|change=}}{{Election box registered electors|reg. electors=96,561}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== By-election 2023 ==
+A by-election was held on 8 June 2023 due to the disqualification of [[Tanveer Ilyas Khan]], the previous MLA from this seat.{{Election box begin|title=By-election 2023: LA-15 Bagh-II}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Ziaul Qamar]]|votes=25,755|percentage=48.51|change={{increase}}23.52}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Mushtaq Minhas]]|votes=20,485|percentage=38.59|change={{increase}}19.58}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Raja Muhammad Zameer Khan|votes=4,942|percentage=9.31|change={{decrease}}24.72}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Attique Ahmed|votes=773|percentage=1.46|change={{decrease}}0.62}}{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Masood Hayat|votes=652|percentage=1.23|change={{decrease}}0.49}}{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Zulfiqar Ahmed Khan|votes=263|percentage=0.50|change={{decrease}}16.60}}
+
+{{Election box candidate|party=Others|candidate=Others (thirteen candidates)|votes=213|percentage=0.40|change=}}{{Election box turnout|votes=53,083|percentage=52.48|change={{decrease}}7.85}}{{Election box majority|votes=5,270|percentage=9.93|change=}}{{Election box registered electors|reg. electors=101,145}}{{Election box gain with party link no swing|winner=Pakistan People's Party|loser=Pakistan Tehreek-e-Insaf}}
+{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}General elections were held on 10 August 2026. [[Ziaul Qamar]] won the election with 17,018 votes.<ref name=":45">{{Citation |title=LA-15 Bagh-II Form 27 (2026) |date=2026-08-15 |url=http://archive.org/details/la-15-form-27-2026 |access-date=2026-08-20}}</ref>
+
+{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-15 Bagh-II}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Ziaul Qamar]]|votes=17,018|percentage=36.90|change={{decrease}}11.61}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Mushtaq Minhas]]|votes=15,127|percentage=32.80|change={{decrease}}5.79}}
+{{Election box candidate with party link|party=Jamaat-e-Islami Pakistan|candidate=Muhammad Khan|votes=12,291|percentage=26.65|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=[[Tanveer Ilyas Khan]]|votes=1,220|percentage=2.65|change=}}
+{{Election box candidate|party=Others|candidate=Others (twenty-six candidates)|votes=461|percentage=1.00|change=}}
+{{Election box turnout|votes=46,799|percentage=40.72|change={{decrease}}11.76}}
+{{Election box total valid|votes=46,117|percentage=98.54|change=}}
+{{Election box rejected|votes=682|percentage=1.46|change=}}
+{{Election box majority|votes=1,891|percentage=4.10|change=}}
+{{Election box registered electors|reg. electors=114,937}}
+{{Election box hold with party link no swing|winner=Pakistan People's Party}}
+{{Election box end}}
+
+== References ==
+<references />{{Constituencies of AJK Legislative Assembly}}
+
+{{Pakistan-gov-stub}}
+[[Category:Bagh District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

@@ -1,0 +1,86 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-8 Kotli-I
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Tehreek-e-Insaf]]
+| member = Zaffar Iqbal Malik
+| image = LA-8 Kotli-I.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Kotli District]]
+| elects_howmany = 
+| electorate = 73,121
+| previous = 
+| next = 
+}}
+'''LA-8 Kotli-I''' is a constituency of [[Azad Kashmir Legislative Assembly]] which is currently represented by Zaffar Iqbal Malik of the [[Pakistan Tehreek-e-Insaf]] (PTI). It covers half of [[Kotli|Kotli Tehsil]] in [[Kotli District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-8.html|title=LA 8 Kotli AJK Election Result 2016 Information|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+==Election 2016==
+{{Further|Azad Kashmir Election 2016}}
+General elections were held on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-8 Kotli-I<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Malik Muhammad Nawaz|votes=23,577|change=|percentage=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Malik Muhammad Yusaf|votes=22,356|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Muhammad Ilyas Chaudry|votes=7,880|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Masood Raza|votes=534|percentage=|change=}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Ibrar Mughal|votes=93|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Altaf Hussain|votes=89|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Mobushir Ali|votes=79|percentage=|change=}}
+{{Election box candidate
+|party      = Sunni Ittehad Council
+|candidate  = Abdul Rehman Khan
+|votes      = 52
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Abdul Hammed|votes=30|percentage=|change=}}
+{{Election box turnout|votes=54,690|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-8 Kotli-I}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Zafar Iqbal Malik]]|votes=17,299|percentage=36.53|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Malik Muhammad Nawaz Khan|votes=12,107|percentage=25.57|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Zulfiqar Ali|votes=7,598|percentage=16.05|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Malik Zaheer Ahmad|votes=4,181|percentage=8.83|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Muhammad Aftab Anjum|votes=2,818|percentage=5.95|change=}}
+{{Election box candidate with party link|party=Independent politician (Ireland)|candidate=Chaudhry Muhammad Zaman|votes=2,007|percentage=4.24|change=}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (seven candidates)
+|votes      = 1,341
+|percentage =2.83 
+|change     = 
+}}
+{{Election box turnout|votes=47,351|percentage=64.76|change=}}{{Election box majority|votes=5,192|percentage=10.97|change=}}{{Election box registered electors|reg. electors=73,121}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=All Jammu and Kashmir Muslim Conference}}
+{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 27 July 2026. [[Zafar Iqbal Malik]] of [[Pakistan People's Party]] (PPP) won the election with 19,994 votes.<ref>{{Citation |title=LA-8 Kotli-I Form 27 (2026) |date=2026-07-28 |url=http://archive.org/details/la-8-form-27-2026 |access-date=2026-07-29}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-8 Kotli-I}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Zafar Iqbal Malik]]|votes=19,994|percentage=52.39|change={{increase}}46.44}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Malik Muhammad Nawaz Khan|votes=12,233|percentage=32.05|change={{increase}}16.00}}{{Election box candidate with party link|party=Independent politician|candidate=Farhat Arshad|votes=2,128|percentage=5.58|change=}}{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Zulfiqar Ali|votes=1,820|percentage=4.77|change=}}{{Election box candidate|party=Others|candidate=Others (fifteen candidates)|votes=1,988|percentage=5.21|change=}}
+{{Election box turnout|votes=38,793|percentage=42.95|change={{decrease}}21.81}}
+{{Election box total valid|votes=38,163|percentage=98.38|change=}}
+{{Election box rejected|votes=630|percentage=1.62|change=}}
+{{Election box majority|votes=7,761|percentage=20.34|change=}}
+{{Election box registered electors|reg. electors=90,327}}
+{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan People's Party}}
+{{Election box end}}
+
+==References==
+<references />
+
+[[Category:Kotli District]]
+[[Category:Government of Azad Kashmir]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}

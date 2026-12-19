@@ -1,0 +1,2303 @@
+{{short description|none}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox legislative session
+| name = 16th National Assembly
+| before = [[List of members of the 15th National Assembly of Pakistan|15th National Assembly]]
+| after = 17th National Assembly
+| image_size = 
+| caption = 
+| body = [[National Assembly of Pakistan]]
+| country = [[Pakistan]]
+| state = 
+| meeting_place = Parliament House, [[Islamabad]]-44030
+| election = [[2024 Pakistani general election]]
+| government = [[Government of Pakistan]]
+| term_start = 2024
+| term_end = 2029
+| image = PK National Assembly.jpg
+| website = {{official website|https://www.na.gov.pk}}
+| chamber1 = [[National Assembly of Pakistan]]
+| membership1 = 336
+| control1 = 
+| chamber1_leader1_type = [[Speaker of the National Assembly of Pakistan]]
+| chamber1_leader1 = [[Raja Pervaiz Ashraf]]<br>[[Ayaz Sadiq]]
+| chamber1_leader2_type = [[Prime Minister of Pakistan]]
+| chamber1_leader2 = [[Shehbaz Sharif]]
+| chamber1_leader4_type = [[President of Pakistan]]
+| chamber1_leader4 = [[Asif Ali Zardari]]
+| chamber1_leader3_type = [[Leader of the Opposition (Pakistan)|Leader of the Opposition]]
+| chamber1_leader3 = [[Mahmood Khan Achakzai]]
+}}
+The '''16th National Assembly of Pakistan''' is the legislature of Pakistan following the [[2024 Pakistani general election|2024 general election]] of members of the [[National Assembly of Pakistan]], the lower house of the bicameral [[Parliament of Pakistan]]. The National Assembly is a democratically elected body which consists of 336 members during the 2024–2029 tenure, the members are referred to as Members of the National Assembly (MNAs), of which 266 are directly elected members; 60 reserved seats for women and religious minorities are allocated to the political parties according to their proportion of the total vote.<ref>{{Cite web |title=ECP decreases NA seats to 336 in preliminary delimitation of constituencies |url=https://www.geo.tv/latest/420081-ecp-decrease-na-seats-to-336-after-preliminary-delimitation |access-date=2024-08-20 |website=www.geo.tv |date=31 May 2022 |language=en}}</ref>
+
+The legislature was formed following the elections in February 2024 which resulted in [[Independent politician]]s backed by the [[Pakistan Tehreek-e-Insaf]] (PTI) being the single-largest faction in the assembly, holding 93 seats, with Independents total holding 101 seats.<ref>{{Cite news |date=2024-02-11 |title=Pakistan election: Pact may shut out Imran Khan supporters |url=https://www.bbc.com/news/world-asia-68266845 |access-date=2024-08-20 |language=en-GB}}</ref> A majority of Independent politicians backed by PTI declared the election as rigged, following this, they declared their affiliation under the [[Sunni Ittehad Council]] (SIC) as a parliamentary vehicle, as PTI was unable to officially have a presence in the assembly due to the [[Election Commission of Pakistan]].<ref>{{Cite web |last=Hussain |first=Abid |title=Imran Khan's PTI scores major win in Pakistan battle for reserved seats |url=https://www.aljazeera.com/news/2024/7/12/imran-khans-pti-scores-major-win-in-pakistan-battle-for-reserved-seats |access-date=2024-08-20 |website=Al Jazeera |language=en}}</ref> This resulted in the [[Pakistan Muslim League (N)]] (PML-N) becoming the single-largest party officially. The assembly has seen no party hold an outright majority, hence the PML-N has formed a [[coalition government]] with support from the [[Muttahida Qaumi Movement – Pakistan|MQM–P]], [[National Party (Pakistan)|NP]], [[Istehkam-e-Pakistan Party|IPP]] and [[Balochistan Awami Party|BAP]] while the 68-seat [[Pakistan People's Party]] (PPP) has declared [[Confidence and supply]] to the coalition government.
+
+The assembly saw the transfer of the 60 women and minorities reserve seats excluding PTI-backed SIC due to legal issues regarding the filing of nomination papers.<ref>{{Cite web |last=Mehboob |first=Ahmed Bilal |date=2024-05-18 |title=Saga of reserved seats |url=https://www.dawn.com/news/1834193 |access-date=2024-08-20 |website=DAWN.COM |language=en}}</ref> This decision by the Election Commission of Pakistan resulted in the ''[[Reserved seats case]]'' in which the [[Supreme Court of Pakistan]] officially suspended 24 reserved seats in the assembly, making them vacant. The Supreme Court also recognized PTI as a party holding 39 seats, undoing the Election Commission's actions.
+
+==By constituency==
+{| class="wikitable sortable" style="width: 100%;"
+! | Region 
+!  class="unsortable"  | Constituency
+!  class="unsortable" | Member 
+! colspan="2" |Political party
+! Assumed office 
+! class="unsortable"  | {{Tooltip|Ref.|References}} 
+|-
+! rowspan="45" | [[Khyber Pakhtunkhwa]]
+|[[NA-1 Upper Chitral-cum-Lower Chitral#Election 2024|NA-1 Chitral]]
+|Vacant
+|
+|
+|
+|-
+|[[NA-2 Swat-I#Election 2024|NA-2 Swat-I]]
+|[[Amjad Ali Khan (Pakistani politician)|Amjad Ali Khan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0">{{cite web|url=https://www.na.gov.pk/en/all-members.php|title=National Assembly of Pakistan: Members|date=20 October 2024|website=[[National Assembly of Pakistan]]|access-date=20 October 2024|archive-date=4 October 2024|archive-url=https://web.archive.org/web/20241004234246/https://na.gov.pk/en/all-members.php|url-status=live}}</ref>
+|29 February 2024<ref name="na/29feb24">{{cite web |title=MNAs attendance on 29 February 2024 |url=https://na.gov.pk/uploads/documents/65e1dc4f4f078_511.pdf |publisher=National Assembly of Pakistan |access-date=23 March 2024}}</ref>
+|
+|-
+|[[NA-3 Swat-II#Election 2024|NA-3 Swat-II]]
+|[[Salim Rehman]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-4 Swat-III#Election 2024|NA-4 Swat-III]]
+| [[Sohail Sultan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-5 Upper Dir#Election 2024|NA-5 Upper Dir]]
+|[[Sahibzada Sibghatullah]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-6 Lower Dir-I#2024 general election|NA-6 Lower Dir-I]]
+| [[Muhammad Bashir Khan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-7 Lower Dir-II#2024 general election|NA-7 Lower Dir-II]]
+|[[Mehboob Shah]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-8 Bajaur#2024 general election|NA-8 Bajaur]]
+|[[Mubarak Zeb Khan]]
+| bgcolor="{{party color|Awami National Party}}" |
+|[[Awami National Party|ANP]]
+|13 May 2024<ref>[https://na.gov.pk/en/profile.php?uid=1961 Profile, Mr. Mubarak Zeb] National Assembly of Pakistan.</ref>
+|
+|-
+|[[NA-9 Malakand#2024 general election|NA-9 Malakand]]
+|[[Junaid Akbar]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-10 Buner#2024 general election|NA-10 Buner]]
+| [[Gohar Ali Khan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+||[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-11 Shangla#2024 general election|NA-11 Shangla]]
+| [[Amir Muqam]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-12 Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan#2024 general election|NA-12 Kohistan]]
+| [[Malik Muhammad Idrees]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-13 Battagram#2024 general election|NA-13 Battagram]]
+| [[Muhammad Nawaz Khan Allai]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-14 Mansehra-I#2024 general election|NA-14 Mansehra]]
+| [[Sardar Muhammad Yousuf]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-15 Mansehra-cum-Torghar#2024 general election|NA-15 Mansehra-cum-Torghar]]
+| [[Shahzada Muhammad Gushtasap Khan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+| 1 March 2024<ref name="na/1mar24">{{cite web |title=MNAs who took oath on 1ST MARCH, 2024 iurl=https://na.gov.pk/en/content.php?id=241 |publisher=National Assembly of Pakistan }}</ref>
+|
+|-
+|[[NA-16 Abbottabad-I#2024 general election|NA-16 Abbottabad-I]]
+| [[Ali Asghar Khan (Pakistani politician)|Ali Asghar Khan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-17 Abbottabad-II#2024 general election|NA-17 Abbottabad-II]]
+| [[Ali Khan Jadoon]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-18 Haripur#2024 general election|NA-18 Haripur]]
+| [[Babar Nawaz Khan]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+||[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-19 Swabi-I#2024 general election|NA-19 Swabi-I]]
+| [[Asad Qaiser]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-20 Swabi-II#2024 general election|NA-20 Swabi-II]]
+| [[Shahram Khan Tarakai]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-21 Mardan-I#2024 general election|NA-21 Mardan-I]]
+|[[Mujahid Ali]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-22 Mardan-II#2024 general election|NA-22 Mardan-II]]
+|[[Atif Khan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-23 Mardan-III#2024 general election|NA-23 Mardan-III]]
+|[[Ali Muhammad Khan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-24 Charsadda-I#2024 general election|NA-24 Charsadda-I]]
+|[[Malik Anwar Taj]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-25 Charsadda-II#2024 general election|NA-25 Charsadda-II]]
+|[[Fazal Muhammad Khan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-26 Mohmand#Election 2024|NA-26 Mohmand]]
+|[[Sajid Khan Mohmand]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-27 Khyber#Election 2024|NA-27 Khyber]]
+|[[Mohammed Iqbal Khan Afridi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-28 Peshawar-I#2024 general election|NA-28 Peshawar-I]]
+|[[Noor Alam Khan]]
+| bgcolor="#003800" |
+|[[Jamiat Ulema-e Islam (F)|JUI(F)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-29 Peshawar-II#Election 2024|NA-29 Peshawar-II]]
+|[[Arbab Amir Ayub]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-30 Peshawar-III#2024 Election|NA-30 Peshawar-III]]
+| [[Shandana Gulzar]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-31 Peshawar-IV#2024 general election|NA-31 Peshawar-IV]]
+| [[Sher Ali Arbab]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-32 Peshawar-V#2024 general election|NA-32 Peshawar-V]]
+| [[Asif Khan (Peshawar politician)|Asif Khan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-33 Nowshera-I#2024 general election|NA-33 Nowshera-I]]
+| [[Pervez Khattak]]
+| bgcolor="{{party color|Pakistan Tehreek-e-Insaf Parliamentarians}}" |
+|[[Pakistan Tehreek-e-Insaf Parliamentarians|PTI-P]]
+| 31 August 2026<ref name="na/29feb24" />
+|
+|-
+|[[NA-34 Nowshera-II#2024 general election|NA-34 Nowshera-II]]
+| [[Zulfiqar Ali (Khyber Pakhtunkhwa politician)|Zulfiqar Ali]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+| [[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-35 Kohat#2024 general election|NA-35 Kohat]]
+|[[Shehryar Afridi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-36 Hangu-cum-Orakzai#2024 general election|NA-36 Hangu]]
+| [[Yousuf Khan (Pakistani politician)|Yousuf Khan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+| [[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-37 Kurram#Election 2024|NA-37 Kurram-II]]
+|[[Hameed Hussain]]
+| bgcolor="{{party color|Majlis Wahdat-e-Muslimeen}}" |
+|[[Majlis Wahdat-e-Muslimeen|MWM]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-38 Karak#2024 general election|NA-38 Karak]]
+|[[Shahid Ahmed Khattak]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-39 Bannu#2024 general election|NA-39 Bannu]]
+|[[Nasim Ali Shah]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-40 North Waziristan#Election 2024|NA-40 North Waziristan]]
+|[[Misbahuddin]]
+| bgcolor="#003800" |
+|[[Jamiat Ulema-e Islam (F)|JUI(F)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-41 Lakki Marwat#2024 general election|NA-41 Lakki Marwat]]
+|[[Sher Afzal Marwat]]
+| bgcolor="{{party color|Pakistan Peoples Party}}" |
+|[[Pakistan People’s Party|PPP]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-42 South Waziristan Upper-cum-South Waziristan Lower#Election 2024|NA-42 South Waziristan]]
+|[[Zubair Khan Wazir]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-42 Tank#2024 general election|NA-43 Tank]]
+|[[Dawar Khan Kundi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[NA-44 Dera Ismail Khan-I]]
+|[[Faisal Amin Khan Gandapur]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|26 April 2024
+|
+|-
+|[[NA-45 Dera Ismail Khan-II#2024 general election|NA-45 D I Khan-II]]
+| [[Fatehullah Khan Miankhel]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+! rowspan="3" | [[Islamabad Capital Territory]]
+|[[NA-46 Islamabad-I#Election 2024|NA-46 Islamabad-I]]
+| [[Anjum Aqeel Khan]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-47 Islamabad-II#Election 2024|NA-47 Islamabad-II]]
+| [[Tariq Fazal Chaudhry]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-48 Islamabad-III#Election 2024|NA-48 Islamabad-III]]
+| [[Khurram Shehzad Nawaz]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+| [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+! rowspan="143" | [[Punjab, Pakistan|Punjab]]
+|[[NA-49 Attock-I#Election 2024|NA-49 Attock-I]]
+| [[Sheikh Aftab Ahmed]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-50 Attock-II#Election 2024|NA-50 Attock-II]]
+| [[Saad Hussain Rizvi]]
+| bgcolor="{{party color|Tehreek-e-Labbaik Pakistan}}" |
+|[[Tehreek-e-Labbaik Pakistan|TLP]]
+| 31 August 2026<ref name="na/29feb24" />
+|
+|-
+|[[NA-51 Murree-cum-Rawalpindi#Election 2024|NA-51 Murree-cum-Rawalpindi]]
+| [[Raja Usama Sarwar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-52 Rawalpindi-I#Election 2024|NA-52 Rawalpindi-I]]
+| [[Raja Pervaiz Ashraf]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-53 Rawalpindi-II#Election 2024|NA-53 Rawalpindi-II]]
+| [[Qamar-ul-Islam Raja]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-54 Rawalpindi-III#Election 2024|NA-54 Rawalpindi-III]]
+| [[Aqeel Malik]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|<ref name="PMLN_Joiners">{{cite news|url=https://theprint.in/world/barrister-aqeel-malik-becomes-7th-independent-lawmaker-to-join-pml-n/1965251/|title=Barrister Aqeel Malik becomes 7th independent lawmaker to join PML-N|work=The Print|date=13 February 2024|access-date=2 March 2024}}</ref>
+|-
+|[[NA-55 Rawalpindi-IV#Election 2024|NA-55 Rawalpindi-IV]]
+| [[Malik Ibrar Ahmed]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-56 Rawalpindi-V#Election 2024|NA-56 Rawalpindi-V]]
+| [[Hanif Abbasi]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-57 Rawalpindi-VI#Election 2024|NA-57 Rawalpindi-VI]]
+| [[Daniyal Chaudhary]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-58 Chakwal#Election 2024|NA-58 Chakwal]]
+| [[Tahir Iqbal]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-59 Chakwal-cum-Talagang#Election 2024|NA-59 Chakwal-cum-Talagang]]
+| [[Sardar Ghulam Abbas]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-60 Jhelum-I#Election 2024|NA-60 Jhelum-I]]
+| [[Bilal Azhar Kayani]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-61 Jhelum-II#Election 2024|NA-61 Jhelum-II]]
+| [[Chaudhry Farrukh Altaf]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-62 Gujrat-I#Election 2024|NA-62 Gujrat-I]]
+| [[Muhammad Ilyas Chaudhary]]
+| bgcolor="{{party color|Pakistan Muslim League (Q)}}" |
+|[[Pakistan Muslim League (Q)|PML(Q)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-63 Gujrat-II#Election 2024|NA-63 Gujrat-II]]
+| [[Chaudhry Hussain Elahi]]
+| bgcolor="{{party color|Pakistan Muslim League (Q)}}" |
+|[[Pakistan Muslim League (Q)|PML(Q)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-64 Gujrat-III#Election 2024|NA-64 Gujrat-III]]
+| [[Chaudhry Salik Hussain]]
+| bgcolor="{{party color|Pakistan Muslim League (Q)}}" |
+|[[Pakistan Muslim League (Q)|PML(Q)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-65 Gujrat-IV#Election 2024|NA-65 Gujrat-IV]]
+| [[Chaudhary Naseer Ahmed Abbas]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-66 Wazirabad#Election 2024|NA-66 Wazirabad]]
+| [[Bilal Farooq Tarar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League N|PML(N)]]
+| 27 November 2025<ref name="na/29feb24" />
+|
+|-
+|[[NA-67 Hafizabad#Election 2024|NA-67 Hafizabad]]
+| [[Aneeqa Mehdi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-68 Mandi Bahauddin-I#Election 2024|NA-68 Mandi Bahauddin-I]]
+| [[Imtiaz Ahmed Chaudhary]]
+| bgcolor="{{party color|Jamiat Ulema-e-Islam (F)}}" |
+|[[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-69 Mandi Bahauddin-II#Election 2024|NA-69 Mandi Bahauddin-II]]
+| [[Nasir Iqbal Bosal]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-70 Sialkot-I#Election 2024|NA-70 Sialkot-I]]
+| [[Armaghan Subhani]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-71 Sialkot-II#Election 2024|NA-71 Sialkot-II]]
+| [[Khawaja Asif]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-72 Sialkot-III#Election 2024|NA-72 Sialkot-III]]
+| [[Ali Zahid]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-73 Sialkot-IV#Election 2024|NA-73 Sialkot-IV]]
+| [[Syeda Nosheen Iftikhar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-74 Sialkot-V#Election 2024|NA-74 Sialkot-V]]
+| [[Aslam Ghumman]]
+| bgcolor="{{party color|Pakistan Muslim League (Q)}}" |
+|[[Pakistan Muslim League (Q)|PML(Q)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-75 Narowal-I#Election 2024|NA-75 Narowal-I]]
+| [[Anwaarul Haq Chaudhary]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-76 Narowal-II#Election 2024|NA-76 Narowal-II]]
+| [[Ahsan Iqbal]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-77 Gujranwala-I#Election 2024|NA-77 Gujranwala-I]]
+| [[Chaudhry Mehmood Bashir]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-78 Gujranwala-II#Election 2024|NA-78 Gujranwala-II]]
+| [[Chaudhary Mubeen Arif Jutt]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-79 Gujranwala-III#Election 2024|NA-79 Gujranwala-III]]
+| [[Chaudhary Ahsaanullah Virk]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-80 Gujranwala-IV#Election 2024|NA-80 Gujranwala-IV]]
+| [[Shahid Usman Ibrahim]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| valign="center" align="left" | [[NA-81 Gujranwala-V#Election 2024|NA-81 Gujranwala-V]]
+| [[Azhar Qayyum]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-82 Sargodha-I#Election 2024|NA-82 Sargodha-I]]
+| [[Nadeem Afzal Chan]]
+| bgcolor="{{party color|Pakistan Peoples Party}}" |
+|[[Pakistan People’s Party|PPP]]
+|31 August 2026<ref name="na/29feb24" />
+|
+|-
+|[[NA-83 Sargodha-II#Election 2024|NA-83 Sargodha-II]]
+| [[Usama Ghias Mela]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-84 Sargodha-III#Election 2024|NA-84 Sargodha-III]]
+| [[Malik Shafqat Abbas Awan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-85 Sargodha-IV#Election 2024|NA-85 Sargodha-IV]]
+| [[Zulfiqar Ali Bhatti (politician)|Zulfiqar Ali Bhatti]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-86 Sargodha-V#Election 2024|NA-86 Sargodha-V]]
+| [[Miqdad Ali Khan Baloch]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-87 Khushab-I#Election 2024|NA-87 Khushab-I]]
+| [[Malik Shakir Bashir Awan]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-88 Khushab-II#Election 2024|NA-88 Khushab-II]]
+| [[Gul Asghar Khan]]
+| bgcolor="{{party color|Istehkam-e-Pakistan Party}}" |
+|[[Istehkam-e-Pakistan Party|IPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-89 Mianwali-I#Election 2024|NA-89 Mianwali-I]]
+| [[Jamal Ahsan Khan Isakhel]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-90 Mianwali-II#Election 2024|NA-90 Mianwali-II]]
+| [[Umair Khan Niazi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-91 Bhakkar-I#Election 2024|NA-91 Bhakkar-I]]
+| [[Sanaullah Khan Mastikhel]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-92 Bhakkar-II#Election 2024|NA-92 Bhakkar-II]]
+| [[Rashid Akbar Khan Nawani]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-93 Chiniot-I#Election 2024|NA-93 Chiniot-I]]
+| [[Ghulam Muhammad Lali]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-94 Chiniot-II#Election 2024|NA-94 Chiniot-II]]
+| [[Qaiser Ahmed Sheikh]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-95 Faisalabad-I#Election 2024|NA-95 Faisalabad-I]]
+| [[Ali Afzal Sahi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-96 Faisalabad-II#Election 2024|NA-96 Faisalabad-II]]
+| [[Chaudhary Muhammad Tufail]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]<ref name=":0" />
+|27 November 2025<ref name="na/29feb24" />
+|
+|-
+|[[NA-97 Faisalabad-III#Election 2024|NA-97 Faisalabad-III]]
+| [[Saadullah Khan Baloch]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-98 Faisalabad-IV#Election 2024|NA-98 Faisalabad-IV]]
+| [[Chaudhry Shehbaz Babar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-99 Faisalabad-V#Election 2024|NA-99 Faisalabad-V]]
+| [[Malik Umar Farooq Mushtaq]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-100 Faisalabad-VI#Election 2024|NA-100 Faisalabad-VI]]
+| [[Nisar Ahmad Jutt]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-101 Faisalabad-VII#Election 2024|NA-101 Faisalabad-VII]]
+| [[Rana Atif]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-102 Faisalabad-VIII#Election 2024|NA-102 Faisalabad-VIII]]
+| [[Changaiz Ahmed Khan Kakar]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-103 Faisalabad-IX#Election 2024|NA-103 Faisalabad-IX]]
+| [[Muhammad Ali Sarfraz]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-104 Faisalabad-X#Election 2024|NA-104 Faisalabad-X]]
+| [[Raja Daniyal Ahmed Khan]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|27 November 2025<ref name="na/29feb24" />
+|5 August 2025
+|-
+|[[NA-105 Toba Tek Singh-I#Election 2024|NA-105 Toba Tek Singh-I]]
+| [[Usama Hamza]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-106 Toba Tek Singh-II#Election 2024|NA-106 Toba Tek Singh-II]]
+| [[Muhammad Junaid Anwar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-107 Toba Tek Singh-III#Election 2024|NA-107 Toba Tek Singh-III]]
+| [[Riaz Fatyana]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-108 Jhang-I#Election 2024|NA-108 Jhang-I]]
+| [[Sahabzada Mehboob Sultan]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-109 Jhang-II#Election 2024|NA-109 Jhang-II]]
+| [[Muhammad Ahmed Ludhianvi]]
+| bgcolor="{{party color|Pakistan Rah-e-Haq Party}}" |
+|[[Pakistan Rah-e-Haq Party|PRHP]]
+|31 August 2026<ref name="na/29feb24" />
+|
+|-
+|[[NA-110 Jhang-III#Election 2024|NA-110 Jhang-III]]
+| [[Muhammad Ameer Sultan]]
+| bgcolor="{{party color|Istehkam-e-Pakistan Party}}" |
+|[[Istehkam-e-Pakistan Party|IPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-111 Nankana Sahib-I#Election 2024|NA-111 Nankana Sahib-I]]
+| [[Arshad Sahi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-112 Nankana Sahib-II#Election 2024|NA-112 Nankana Sahib-II]]
+| [[Shizra Mansab Ali Khan]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-113 Sheikhupura-I#Election 2024|NA-113 Sheikhupura-I]]
+| [[Rana Ahmed Ateeq Anwar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-114 Sheikhupura-II#Election 2024|NA-114 Sheikhupura-II]]
+| [[Rana Tanveer Hussain]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-115 Sheikhupura-III#Election 2024|NA-115 Sheikhupura-III]]
+| [[Khurram Shahzad Virk]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-116 Sheikhupura-IV#Election 2024|NA-116 Sheikhupura-IV]]
+| [[Khurram Munawar Manj]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-117 Lahore-I#Election 2024|NA-117 Lahore-I]]
+| [[Aleem Khan]]
+| bgcolor="{{party color|Istehkam-e-Pakistan Party}}" |
+|[[Istehkam-e-Pakistan Party|IPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-118 Lahore-II#Election 2024|NA-118 Lahore-II]]
+| [[Hamza Shahbaz]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[NA-119 Lahore-III]]
+| [[Ali Pervaiz Malik]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 April 2024
+|
+|-
+|[[NA-120 Lahore-IV#Election 2024|NA-120 Lahore-IV]]
+| [[Ayaz Sadiq]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-121 Lahore-V#Election 2024|NA-121 Lahore-V]]
+| [[Waseem Qadir]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|<ref>{{cite news|url=https://dunyanews.tv/en/Pakistan/790887-Newly-elected-PTI-backed-MNA-Waseem-Qadir-joins-PML-N|title=Newly-elected PTI-backed MNA Waseem Qadir joins PML-N|work=Dunya News|date=11 February 2024|access-date=2 March 2024}}</ref>
+|-
+|[[NA-122 Lahore-VI#Election 2024|NA-122 Lahore-VI]]
+| [[Latif Khosa]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-123 Lahore-VII#Election 2024|NA-123 Lahore-VII]]
+| [[Shehbaz Sharif]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|  29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-124 Lahore-VIII#Election 2024|NA-124 Lahore-VIII]]
+| [[Rana Mubashir Iqbal]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-125 Lahore-IX#Election 2024|NA-125 Lahore-IX]]
+| [[Afzal Khokhar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-126 Lahore-X#Election 2024|NA-126 Lahore-X]]
+| [[Malik Saif ul Malook Khokhar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-127 Lahore-XI#Election 2024|NA-127 Lahore-XI]]
+| [[Attaullah Tarar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-128 Lahore-XII#Election 2024|NA-128 Lahore-XII]]
+| [[Awn Chawdhary]]
+| bgcolor="{{party color|Istehkam-e-Pakistan Party}}" |
+|[[Istehkam-e-Pakistan Party|IPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-129 Lahore-XIII#Election 2024|NA-129 Lahore-XIII]]
+| [[Mian Muhammad Azhar]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-130 Lahore-XIV#Election 2024|NA-130 Lahore-XIV]]
+| [[Nawaz Sharif]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-131 Kasur-I#Election 2024|NA-131 Kasur-I]]
+| [[Saad Waseem Akhtar Sheikh]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[NA-132 Kasur-II]]
+| [[Malik Rasheed Ahmed Khan]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 April 2024
+|
+|-
+|[[NA-133 Kasur-III#Election 2024|NA-133 Kasur-III]]
+|[[Azeemuddin Zahid Lakhvi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-134 Kasur-IV#Election 2024|NA-134 Kasur-IV]]
+|[[Rana Muhammad Hayat]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-135 Okara-I#Election 2024|NA-135 Okara-I]]
+| [[Chaudhry Nadeem Abbas]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-136 Okara-II#Election 2024|NA-136 Okara-II]]
+| [[Riaz-ul-Haq]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-137 Okara-III#Election 2024|NA-137 Okara-III]]
+| [[Syed Raza Ali Gillani]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-138 Okara-IV#Election 2024|NA-138 Okara-IV]]
+| [[Muhammad Moeen Wattoo]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-139 Pakpattan-I#Election 2024|NA-139 Pakpattan-I]]
+| [[Ahmad Raza Maneka]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-140 Pakpattan-II#Election 2024|NA-140 Pakpattan-II]]
+| [[Rana Iradat Sharif Khan]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-141 Sahiwal-I#Election 2024|NA-141 Sahiwal-I]]
+| [[Syed Imran Ahmed Shah]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-142 Sahiwal-II#Election 2024|NA-142 Sahiwal-II]]
+| [[Chaudhary Usman Ali]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-143 Sahiwal-III#Election 2024|NA-143 Sahiwal-III]]
+| [[Muhammad Bilal Badar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]<ref name=":0" />
+| 27 November 2025<ref name="na/29feb24" />
+|
+|-
+|[[NA-144 Khanewal-I#Election 2024|NA-144 Khanewal-I]]
+| [[Raza Hayat Hiraj]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-145 Khanewal-II#Election 2024|NA-145 Khanewal-II]]
+| [[Muhammad Khan Daha]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-146 Khanewal-III#Election 2024|NA-146 Khanewal-III]]
+| [[Aslam Bodla]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|31 August 2026
+|
+|-
+|[[NA-147 Khanewal-IV#Election 2024|NA-147 Khanewal-IV]]
+| [[Chaudhry Iftikhar Nazir]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+| rowspan="2" valign="center" align="left" |[[NA-148 Multan-I#Election 2024|NA-148 Multan-I]]
+|[[Kasim Gilani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+| 7 June 2024 
+|
+|-
+|[[NA-149 Multan-II#Election 2024|NA-149 Multan-II]]
+|[[Malik Aamir Dogar]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-150 Multan-III#Election 2024|NA-150 Multan-III]]
+| [[Zain Qureshi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-151 Multan-IV#Election 2024|NA-151 Multan-IV]]
+|[[Ali Musa Gilani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-152 Multan-V#Election 2024|NA-152 Multan-V]]
+|[[Abdul Qadir Gillani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-153 Multan-VI#Election 2024|NA-153 Multan-VI]]
+| [[Rana Muhammad Qasim Noon]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+| valign="center" align="left" |[[NA-154 Lodhran-I]]
+|[[Rana Muhammad Faraz Noon]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-155 Lodhran-II#Election 2024|NA-155 Lodhran-II]]
+|[[Siddique Khan Baloch]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-156 Vehari-I#Election 2024|NA-156 Vehari-I]]
+| [[Ayesha Nazir Jutt]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-157 Vehari-II#Election 2024|NA-157 Vehari-II]]
+| [[Syed Sajid Mehdi]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-158 Vehari-III#Election 2024|NA-158 Vehari-III]]
+|[[Tehmina Daultana]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-159 Vehari-IV#Election 2024|NA-159 Vehari-IV]]
+| [[Aurangzeb Khan Khichi]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-160 Bahawalnagar-I#Election 2024|NA-160 Bahawalnagar-I]]
+| [[Abdul Ghaffar Wattoo]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-161 Bahawalnagar-II#Election 2024|NA-161 Bahawalnagar-II]]
+|[[Alam Dad Lalika]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-162 Bahawalnagar-III#Election 2024|NA-162 Bahawalnagar-III]]
+|[[Ehsan Ul Haq Bajwa]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24"/>
+|
+|-
+|[[NA-163 Bahawalnagar-IV#Election 2024|NA-163 Bahawalnagar-IV]]
+|[[Ijaz-ul-Haq]]
+| bgcolor="teal" |
+|[[Pakistan Muslim League (Z)|PML(Z)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-164 Bahawalpur-I#Election 2024|NA-164 Bahawalpur-I]]
+|[[Riaz Hussain Pirzada]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-165 Bahawalpur-II#Election 2024|NA-165 Bahawalpur-II]]
+|[[Tariq Bashir Cheema]]
+| bgcolor="{{party color|Pakistan Muslim League (Q)}}" |
+|[[Pakistan Muslim League (Q)|PML(Q)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-166 Bahawalpur-III#Election 2024|NA-166 Bahawalpur-III]]
+| [[Makhdoom Syed Sami Ul Hassan Gillani]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-167 Bahawalpur-IV#Election 2024|NA-167 Bahawalpur-IV]]
+| [[Usman Owaisi]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-168 Bahawalpur-V#Election 2024|NA-168 Bahawalpur-V]]
+|[[Malik Muhammad Iqbal Channar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-169 Rahim Yar Khan-I#Election 2024|NA-169 Rahim Yar Khan-I]]
+|[[Makhdoom Syed Murtaza Mehmood]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-170 Rahim Yar Khan-II#Election 2024|NA-170 Rahim Yar Khan-II]]
+|[[Mian Ghous Muhammad]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|rowspan="2" align="center" align="left"|[[NA-171 Rahim Yar Khan-III#Election 2024|NA-171 Rahim Yar Khan-III]]
+| [[Makhdoom Tahir Rashid ud Din]]
+| bgcolor="{{party color|Pakistan Peoples Party}}" |
+|[[Pakistan Peoples Party|PPP]]
+|12 September 2024 
+|
+|-
+|[[NA-172 Rahim Yar Khan-IV#Election 2024|NA-172 Rahim Yar Khan-IV]]
+| [[Javed Iqbal Warraich]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-173 Rahim Yar Khan-V#Election 2024|NA-173 Rahim Yar Khan-V]]
+|[[Makhdoom Syed Mustafa Mehmood]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-174 Rahim Yar Khan-VI#Election 2024|NA-174 Rahim Yar Khan-VI]]
+| [[Azhar Laghari]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-175 Muzaffargarh-I#Election 2024|NA-175 Muzaffargarh-I]]
+|[[Jamshed Dasti]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|16 July 2025
+|-
+|[[NA-176 Muzaffargarh-II#Election 2024|NA-176 Muzaffargarh-II]]
+| [[Iftikhar Ahmed Khan Babar]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-177 Muzaffargarh-III#Election 2024|NA-177 Muzaffargarh-III]]
+|[[Moazam Ali Khan Jatoi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-178 Muzaffargarh-IV#Election 2024|NA-178 Muzaffargarh-IV]]
+| [[Sardar Aamir Talal Khan Gopang]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-179 Kot Addu-I#Election 2024|NA-179 Kot Addu-I]]
+| [[Shabbir Ali Qureshi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-180 Kot Addu-II#Election 2024|NA-180 Kot Addu-II]]
+|[[Mian Fayyaz Hussain Chhajrra]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-181 Layyah-I#Election 2024|NA-181 Layyah-I]]
+| [[Anbar Majeed Khan Niazi]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-182 Layyah-II#Election 2024|NA-182 Layyah-II]]
+| [[Malik Awais Jakhar]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-183 Taunsa#Election 2024|NA-183 Taunsa]]
+|[[Khawaja Sheraz Mehmood]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-184 Dera Ghazi Khan-I#Election 2024|NA-184 Dera Ghazi Khan-I]]
+|[[Abdul Qadir Khan Khosa]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-185 Dera Ghazi Khan-II#Election 2024|NA-185 Dera Ghazi Khan-II]]
+| [[Zartaj Gul]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]<ref name=":0" />
+|29 February 2024<ref name="na/29feb24" />
+|5 August 2025
+|-
+|[[NA-186 Dera Ghazi Khan-III#Election 2024|NA-186 Dera Ghazi Khan-III]]
+|[[Awais Leghari]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-187 Rajanpur-I#Election 2024|NA-187 Rajanpur-I]]
+| [[Ammar Ahmed Khan Laghari]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-188 Rajanpur-II#Election 2024|NA-188 Rajanpur-II]]
+| [[Hafeez-ur-Rehman Dreshak]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-189 Rajanpur-III#Election 2024|NA-189 Rajanpur-III]]
+| [[Shamsher Ali Mazari]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+| <ref name="PMLN_Joiners"/>
+|-
+! rowspan="62" | [[Sindh]]
+|[[NA-190 Jacobabad#Election 2024|NA-190 Jacobabad]]
+|[[Aijaz Hussain Jakhrani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-191 Jacobabad-cum-Kashmore#Election 2024|NA-191 Jacobabad-cum-Kashmore]]
+|[[Ali Jan Mazari]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-192 Kashmore-cum-Shikarpur#Election 2024|NA-192 Kashmore-cum-Shikarpur]]
+|[[Mir Shabbir Bijarani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-193 Shikarpur#Election 2024|NA-193 Shikarpur]]
+|[[Muhammad Shaharyar Khan Mahar]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-194 Larkana-I#Election 2024|NA-194 Larkana-I]]
+|[[Bilawal Bhutto Zardari]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-195 Larkana-II#Election 2024|NA-195 Larkana-II]]
+|[[Nazeer Ahmed Baghio]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[NA-196 Qambar Shahdadkot-I]]
+|[[Khursheed Ahmed Junejo]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]] 
+|29 April 2024
+|
+|-
+|[[NA-197 Qambar Shahdadkot-II#Election 2024|NA-197 Qambar Shahdadkot-II]]
+|[[Mir Aamir Ali Khan Magsi]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-198 Ghotki-I#Election 2024|NA-198 Ghotki-I]]
+|[[Khalid Ahmed Khan Lund]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-199 Ghotki-II#Election 2024|NA-199 Ghotki-II]]
+|[[Ali Gohar Khan Mahar]]
+| bgcolor="{{party color|Pakistan People's Party}} |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-200 Sukkur-I#Election 2024|NA-200 Sukkur-I]]
+|[[Nauman Islam Shaikh]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-201 Sukkur-II#Election 2024|NA-201 Sukkur-II]]
+|[[Syed Khursheed Ahmed Shah]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-202 Khairpur-I#Election 2024|NA-202 Khairpur-I]]
+|[[Nafisa Shah]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-203 Khairpur-II#Election 2024|NA-203 Khairpur-II]]
+|[[Fazal Ali Shah]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-204 Khairpur-III#Election 2024|NA-204 Khairpur-III]]
+|[[Syed Javed Ali Shah Jillani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-205 Naushahro Feroze-I#Election 2024|NA-205 Naushahro Feroze-I]]
+|[[Sayed Abrar Ali Shah]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-206 Naushahro Feroze-II#Election 2024|NA-206 Naushahro Feroze-II]]
+|[[Zulfiqar Ali Behan]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| rowspan="2" valign="center" align="left" |[[NA-207 Nawabshah-I#Election 2024|NA-207 Nawabshah-I]]
+|[[Asif Ali Zardari]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+| 9 March 2024
+|-
+|[[Aseefa Bhutto Zardari]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|15 April 2024
+|
+|-
+|[[NA-208 Nawabshah-II#Election 2024|NA-208 Nawabshah-II]]
+|[[Syed Ghulam Mustafa Shah (Pakistani politician)|Syed Ghulam Mustafa Shah]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-209 Sanghar-I#Election 2024|NA-209 Sanghar-I]]
+|[[Shazia Marri]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-210 Sanghar-II#Election 2024|NA-210 Sanghar-II]]
+|[[Salahuddin Junejo]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-211 Mirpur Khas-I#Election 2024|NA-211 Mirpur Khas-I]]
+|[[Aftab Hussain Shah Jillani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-212 Mirpur Khas-II#Election 2024|NA-212 Mirpur Khas-II]]
+|[[Mir Munawar Ali Talpur]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-213 Umerkot#Election 2024|NA-213 Umerkot]]
+|[[Nawab Yousuf Talpur]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|18 February 2025 (died)
+|-
+|[[NA-214 Tharparkar-I#Election 2024|NA-214 Tharparkar-I]]
+|[[Pir Ameer Ali Shah Jeelani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-215 Tharparkar-II#Election 2024|NA-215 Tharparkar-II]]
+|[[Mahesh Kumar Malani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-216 Matiari#Election 2024|NA-216 Matiari]]
+|[[Makhdoom Jamiluzaman]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-217 Tando Allahyar#Election 2024|NA-217 Tando Allahyar]]
+|[[Zulfiqar Sattar Bachani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-218 Hyderabad-I#Election 2024|NA-218 Hyderabad-I]]
+|[[Syed Hussain Tariq]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-219 Hyderabad-II#Election 2024|NA-219 Hyderabad-II]]
+|[[Abdul Aleem Khanzada]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-220 Hyderabad-III#Election 2024|NA-220 Hyderabad-III]]
+|[[Syed Waseem Hussain]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-221 Tando Muhammad Khan#Election 2024|NA-221 Tando Muhammad Khan]]
+|[[Syed Naveed Qamar]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-222 Badin-I#Election 2024|NA-222 Badin-I]]
+|[[Mir Ghulam Ali Talpur]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-223 Badin-II#Election 2024|NA-223 Badin-II]]
+|[[Rasool Bakhsh Chandio]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-224 Sujawal#Election 2024|NA-224 Sujawal]]
+|[[Syed Ayaz Ali Shah Sheerazi]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-225 Thatta#Election 2024|NA-225 Thatta]]
+|[[Sadiq Ali Memon]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-226 Jamshoro#Election 2024|NA-226 Jamshoro]]
+|[[Asad Sikandar]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-227 Dadu-I#Election 2024|NA-227 Dadu-I]]
+|[[Irfan Zafar Leghari]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-228 Dadu-II#Election 2024|NA-228 Dadu-II]]
+|[[Rafiq Ahmed Jamali]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-229 Karachi Malir-I#Election 2024|NA-229 Malir-I]]
+|[[Jam Abdul Karim Bijar]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-230 Karachi Malir-II#Election 2024|NA-230 Malir-II]]
+|[[Syed Rafiullah]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-231 Karachi Malir-III#Election 2024|NA-231 Malir-III]]
+|[[Abdul Hakeem Baloch]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-232 Karachi Korangi-I#Election 2024|NA-232 Karachi Korangi-I]]
+|[[Aasia Ishaque]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-233 Karachi Korangi-II#Election 2024|NA-233 Karachi Korangi-II]]
+|[[Muhammad Javed Hanif Khan]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-234 Karachi Korangi-III#Election 2024|NA-234 Karachi Korangi-III]]
+|[[Muhammad Moin Aamir Pirzada]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-235 Karachi East-I#Election 2024|NA-235 Karachi East-I]]
+|[[Muhammad Iqbal Khan]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-236 Karachi East-II#Election 2024|NA-236 Karachi East-II]]
+|[[Hassaan Sabir]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-237 Karachi East-III#Election 2024|NA-237 Karachi East-III]]
+|[[Asad Alam Niazi]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-238 Karachi East-IV#Election 2024|NA-238 Karachi East-IV]]
+|[[Sadiq Iftikhar]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM-P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-239 Karachi South-I#Election 2024|NA-239 Karachi South-I]]
+|[[Nabil Gabol]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-240 Karachi South-II#Election 2024|NA-240 Karachi South-II]]
+|[[Arshad Abdullah Vohra]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-241 Karachi South-III#Election 2024|NA-241 Karachi South-III]]
+|[[Mirza Ikhtiar Baig]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-242 Karachi Keamari-I#Election 2024|NA-242 Karachi Keamari-I]]
+|[[Syed Mustafa Kamal]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-243 Karachi Keamari-II#Election 2024|NA-243 Karachi Keamari-II]]
+|[[Abdul Qadir Patel]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-244 Karachi West-I#Election 2024|NA-244 Karachi West-I]]
+|[[Farooq Sattar]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-245 Karachi West-II#Election 2024|NA-245 Karachi West-II]]
+|[[Syed Hafeezuddin]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-246 Karachi West-III#Election 2024|NA-246 Karachi West-III]]
+|[[Syed Aminul Haque]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-247 Karachi Central-I#Election 2024|NA-247 Karachi Central-I]]
+|[[Khawaja Izharul Hassan]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-248 Karachi Central-II#Election 2024|NA-248 Karachi Central-II]]
+|[[Khalid Maqbool Siddiqui]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-249 Karachi Central-III#Election 2024|NA-249 Karachi Central-III]]
+|[[Ahmed Salim Siddiqui]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-250 Karachi Central-IV#Election 2024|NA-250 Karachi Central-IV]]
+|[[Farhan Chishti]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+! rowspan="17" | [[Balochistan, Pakistan|Balochistan]]
+|rowspan="2" align="center" align="left"|[[NA-251 Sherani-cum-Zhob-cum-Killa Saifullah#Election 2024|NA-251 Sherani-cum-Zhob-cum-Killa Saifullah]]
+|[[Khushal Khan Kakar]]
+| bgcolor="{{party color|Pashtunkhwa National Awami Party}}" |
+|[[Pashtunkhwa National Awami Party|PNAP]]
+|27 February 2026
+|
+|-
+|-
+|[[NA-252 Musakhel-cum-Barkhan-cum-Loralai-cum-Duki#Election 2024|NA-252 Musakhel-cum-Barkhan-cum-Loralai-cum-Duki]]
+|[[Sardar Yaqoob Nasir]]
+|bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|  29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-253 Ziarat-cum-Harnai-cum-Sibbi-cum-Kohlu-cum-Dera Bugti#Election 2024|NA-253 Ziarat-cum-Harnai-cum-Sibbi-cum-Kohlu-cum-Dera Bugti]]
+|[[Mian Khan Mondrani]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+| 29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-254 Nasirabad-cum-Kachhi-cum-Jhal Magsi#Election 2024|NA-254 Nasirabad-cum-Kachhi-cum-Jhal Magsi]]
+|[[Khalid Hussain Magsi]]
+| bgcolor="{{party color|Balochistan Awami Party}}" |
+|[[Balochistan Awami Party|BAP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-255 Sohbat Pur-cum-Jaffarabad-cum-Usta Muhammad-cum-Nasirabad#Election 2024|NA-255 Sohbat Pur-cum-Jaffarabad-cum-Usta Muhammad-cum-Nasirabad]]
+|[[Mir Khan Muhammad Jamali]]
+|bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|  29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-256 Khuzdar#Election 2024|NA-256 Khuzdar]]
+|[[Akhtar Mengal]]
+| bgcolor="{{party color|Balochistan National Party (Mengal)}}" |
+|[[Balochistan National Party (Mengal)|BNP(M)]]
+|29 February 2024<ref name="na/29feb24" />
+|3 September 2024
+|-
+|[[NA-257 Hub-cum-Lasbela-cum-Awaran#Election 2024|NA-257 Hub-cum-Lasbela-cum-Awaran]]
+|[[Jam Kamal Khan]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|  3 March 2024<ref>{{cite news |author=<!-- Staff writer(s); no by-line --> |title=Jam Kamal Khan takes oath |url=https://www.app.com.pk/national/jam-kamal-khan-takes-oath/#google_vignette |access-date=23 March 2024 |date=3 March 2024}}</ref>
+|
+|-
+|[[NA-258 Panjgur-cum-Kech#Election 2024|NA-258 Panjgur-cum-Kech]]
+|[[Waja Pullain Baloch]]
+| bgcolor="{{party color|National Party (Pakistan)}}" |
+|[[National Party (Pakistan)|NP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-259 Kech-cum-Gwadar#Election 2024|NA-259 Kech-cum-Gwadar]]
+|[[Malik Shah Gorgaij]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-260 Chagai-cum-Nushki-cum-Kharan-cum-Washuk#Election 2024|NA-260 Chagai-cum-Nushki-cum-Kharan-cum-Washuk]]
+|[[Usman Badini]]
+| bgcolor="#003800" |
+|[[Jamiat Ulema-e Islam (F)|JUI(F)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-261 Surab-cum-Kalat-cum-Mastung#Election 2024|NA-261 Surab-cum-Kalat-cum-Mastung]]
+|[[Abdul Ghafoor Haideri]]
+| bgcolor="#003800" |
+|[[Jamiat Ulema-e Islam (F)|JUI(F)]]
+|29 February 2024<ref name="na/29feb24" />
+|<ref name=juirecount>{{cite news|url=https://www.dawn.com/news/1814043|title=JUI-F 'not in favour' of joining coalition govt |work=Dawn |date=14 February 2024|access-date=14 February 2024}}</ref>
+|-
+|[[NA-262 Quetta-I#Election 2024|NA-262 Quetta-I]]
+|[[Adil Khan Bazai]]
+| bgcolor="{{party color|Sunni Ittehad Council}}" |
+|[[Sunni Ittehad Council|SIC]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-263 Quetta-II#Election 2024|NA-263 Quetta-II]]
+|[[Jamal Shah Kakar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|  29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-264 Quetta-III#Election 2024|NA-264 Quetta-IIi]]
+|[[Jamal Raisani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-265 Pishin#Election 2024|NA-265 Pishin]]
+|[[Fazal-ur-Rehman (politician, born 1953)|Fazal-ur-Rehman]]
+| bgcolor="#003800" |
+|[[Jamiat Ulema-e Islam (F)|JUI(F)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[NA-266 Killa Abdullah-cum-Chaman#Election 2024|NA-266 Killa Abdullah-cum-Chaman]]
+|[[Mehmood Khan Achakzai]]
+| bgcolor="{{party color|Pashtunkhwa Milli Awami Party}}" |
+|[[Pashtunkhwa Milli Awami Party|PkMAP]]
+|  29 February 2024<ref name="na/29feb24" />
+|
+|-
+! rowspan="67" | Reserved seats
+! rowspan="55" valign="center" align="left" | Women
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1">{{Cite web |last=Khan |first=Iftikhar A. |date=2024-05-14 |title=Ruling coalition loses two-thirds majority in NA |url=https://www.dawn.com/news/1833376/ruling-coalition-loses-two-thirds-majority-in-na |access-date=2024-08-17 |website=DAWN.COM |language=en}}</ref>
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+| [[Tahira Aurangzeb]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+| [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Shaista Pervaiz]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|   [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Muneeba Iqbal]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|1 March 2024<ref name="na/1mar24" />
+|
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|  [[Bushra Anjum Butt]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|1 April 2024<ref name="thenews/2apr24">{{cite news |date=2 April 2024 |title=PMLN's 12 more MNAs sworn in amid protest |url=https://www.thenews.com.pk/print/1174842-pmln-s-12-more-mnas-sworn-in-amid-protest |access-date=2 April 2024 |work=www.thenews.com.pk |language=en}}</ref>
+|
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+| [[Sofia Saeed Shah]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|1 April 2024<ref name="thenews/2apr24" />
+|
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+| [[Nuzhat Sadiq]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Musarrat Asif Khawaja]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Seema Mohiuddin Jameeli]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Shaza Fatima Khawaja]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Romina Khurshid Alam]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Wajiha Akram]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+| [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Zeb Jaffar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+| [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Kiran Imran Dar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Anusha Rahman]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+| [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Zahra Wadood Fatemi]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+| [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Asyia Naz Tanoli]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+| [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Saba Sadiq]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Farah Naz Akbar]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+| [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Shahnaz Saleem Malik]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+| [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Hina Rabbani Khar]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Munaza Hassan]]
+| bgcolor="{{party color|Istehkam-e-Pakistan Party}}" |
+|[[Istehkam-e-Pakistan Party|IPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Farukh Khan]]
+| bgcolor="{{party color|Pakistan Muslim League (Q)}}" |
+|[[Pakistan Muslim League (Q)|PML(Q)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Sehar Kamran]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+| [[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Sharmila Faruqui]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+| [[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Shagufta Jumani]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Shahida Rehmani]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Shehla Raza]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+| [[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Mahtab Rashdi]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+||29 February 2024<ref name="na/29feb24" />
+|
+|-
+|  [[Musarat Rafique Mahesar]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Mahreen Razaque Bhutto]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Shazia Sobia]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+| [[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|[[Naz Baloch]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Nikhat Shakeel Khan]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Sabheen Ghoury]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Rana Ansar]]
+| bgcolor="{{party color|Muttahida Qaumi Movement}}" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM–P]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Shaista Khan (Pakistani politician)|Shaista Khan]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|   [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Shahida Begum]]
+| bgcolor="#003800" |
+|[[Jamiat Ulema-e Islam (F)|JUI(F)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Izbal Zehri]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Kiran Haider]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Akhtar Bibi]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Aliya Kamran]]
+| bgcolor="#003800" |
+|[[Jamiat Ulema-e Islam (F)|JUI(F)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|-
+! rowspan="38" | Minorities 
+|-
+| [[Kheal Das Kohistani]]
+|bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|   [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Darshan Punshi]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|   [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Nelson Azeem]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|   [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Isphanyar M. Bhandara]]
+| bgcolor="{{party color|Pakistan Muslim League (N)}}"|
+|   [[Pakistan Muslim League (N)|PML(N)]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Ramesh Lal]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+| [[Naveed Aamir]]
+| bgcolor="{{party color|Pakistan People's Party}}" |
+|[[Pakistan People's Party|PPP]]
+|29 February 2024<ref name="na/29feb24" />
+|
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|-
+|
+|
+| colspan="2" align="center" | Seat suspended due to [[Reserved seats case]]
+|<ref name=":1" />
+|}
+
+==References==
+{{Reflist|30em}}
+
+{{Members of the National Assembly of Pakistan}}
+{{Pakistani general election, 2024}}
+
+[[Category:2024 Pakistani general election]]
+[[Category:Lists of members of the National Assembly of Pakistan by term]]
+[[Category:Pakistani MNAs 2024–2029| ]]
+[[Category:Lists of current office-holders in Pakistan]]
+[[Category:Lists of current national legislators|Pakistan]]

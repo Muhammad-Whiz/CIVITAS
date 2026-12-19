@@ -1,0 +1,479 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Use dmy dates|date=May 2016}}
+{{Use Pakistani English|date=May 2016}}
+{{Infobox constituency
+|type=
+|name=NA-34 Nowshera-II
+|year=
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|party=[[Pakistan Tehreek-e-Insaf]]|member=[[Zulfiqar Ali (Khyber Pakhtunkhwa politician)|Zulfiqar Ali]]
+|image=NA-34 Nowshera-II (2024).svg
+|map1=
+|map2=
+|map3=
+|region=[[Cherat|Cherat Cantonment]] [[Pabbi Tehsil]] and [[Nowshera Tehsil]] (partly) of [[Nowshera District]]
+|elects_howmany=
+|electorate= 452,745 <ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous=NA-26 Nowshera-II
+|next=
+}}
+'''NA-34 Nowshera-II''' ({{Nastaliq|این اے-34، نوشہرہ-٢}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. The constituency was formerly known as NA-5 Nowshera-I from 1977 to 2018. The name changed to NA-26 (Nowshera-II) after the delimitation in 2018 and to NA-34 Nowshera-II after the delimitation in 2022.<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=26 November 2022 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+==Members of Parliament==
+===1972-1977: NA-3 Peshawar-III=== 
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|ANP}}" |
+|| 1972 || [[Khan Abdul Wali Khan]]
+| [[National Awami Party (Wali)|NAP-W]]
+|-
+|style="background-color: {{party color|Pakistan People's Party}}" |
+|| [[1977 Pakistani general election|1977]] || [[Aftab Sherpao]]
+| [[Pakistan People's Party|PPP]]
+|}
+
+===1985–2002: NA-4 Peshawar-IV===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] || [[Abdul Haq Akorwi|Maulana Abdul Haq]] || [[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|Pakistan People's Party}}" |
+|| [[1988 Pakistani general election|1988]] || Mian Muzaffar Shah || [[Pakistan People's Party|PPP]]
+|-
+|style="background-color: {{party color|ANP}}" |
+|| [[1990 Pakistani general election|1990]] || [[Ajmal Khattak]] || [[Awami National Party|ANP]]
+|-
+|style="background-color: {{party color|Pakistan People's Party}}" |
+|| [[1993 Pakistani general election|1993]] || [[Naseerullah Babar]] || [[Pakistan People's Party|PPP]]
+|-
+|style="background-color: {{party color|ANP}}" |
+|| [[1997 Pakistani general election|1997]] || Wali Muhammad Khan || [[Awami National Party|ANP]]
+|}
+
+===2002–2018: NA-5 Nowshera-I===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || [[Qazi Hussain Ahmed]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|Pakistan Peoples Party}}" |
+|| [[2008 Pakistani general election|2008]] || [[Muhammad Tariq Khattak]]|| [[Pakistan Peoples Party Parliamentarians|PPPP]]
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| [[2013 Pakistani general election|2013]] || [[Pervez Khattak]]|| [[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|| 2013 By-election || [[Imran Khattak]]|| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+===2018–2023: NA-26 Nowshera-II===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PTI}}" |
+|[[2018 Pakistani general election|2018]]
+| [[Imran Khattak]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+=== 2024-present: NA-34 Nowshera-II ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2024 Pakistani general election|2024]]
+| [[Zulfiqar Ali (Khyber Pakhtunkhwa politician)|Zulfiqar Ali]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+==Elections since 2002==
+===2002 general election===
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-5 (Nowshera-I)<ref>{{cite web|url=http://www.electionpakistani.com/ge2002/NA-5.htm|title=NA 5 Nowshera I Detail Election Result 2002|first=created by|last=MASK|website=www.electionpakistani.com|access-date=23 August 2018|archive-url=https://web.archive.org/web/20180217093709/http://www.electionpakistani.com/ge2002/NA-5.htm|archive-date=17 February 2018|url-status=live|df=dmy-all}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''Qazi Hussain Ahmad'''
+   |votes      = '''40,879'''
+   |percentage = '''54.50'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Naseer Ullah Khan Babar
+   |votes      = 22,189
+   |percentage = 29.58
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Mian Rashid Ali Shah
+   |votes      = 11,944
+   |percentage = 15.92
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 18,690
+  |percentage = 24.92
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 75,012
+  |percentage = 37.41
+  |change     = 
+}}
+{{Election box gain|
+  |winner     = MMA
+  |loser      = ANP
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''2,153''' votes were rejected.''
+
+===2008 general election===
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-5 (Nowshera-I)<ref>[http://ecp.gov.pk/electionresult2008/Search2008.aspx?constituency=NA&constituencyid=NA-5 ]{{dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = '''Engineer Muhammad Tariq Khattak'''
+   |votes      = '''31,907'''
+   |percentage = '''33.74'''
+   |change     = '''+4.16'''
+ }}
+{{Election box candidate|
+   |party      = [[File:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Tariq Hameed Khattak
+   |votes      = 29,572
+   |percentage = 31.27
+   |change     = +15.35
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League|PML]]
+   |candidate  = Mian Yahya Shah Kaka Khel
+   |votes      = 17,397
+   |percentage = 18.40
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = Mufti Muhammad Sajjad
+   |votes      = 9,192
+   |percentage = 9.72
+   |change     = -44.78
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Ishtiaq Ahmed Advocate
+   |votes      = 4,229
+   |percentage = 4.47
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Sajid
+   |votes      = 1,631
+   |percentage = 1.72
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Astaghfir Ullah Advocate
+   |votes      = 642
+   |percentage = 0.68
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 2,335
+  |percentage = 2.47
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 94,570
+  |percentage = 37.00
+  |change     = -0.41
+}}
+{{Election box gain|
+  |winner     = PPPP
+  |loser      = MMA
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''2,701''' votes were rejected.''
+
+===2013 general election===
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-5 (Nowshera-I)<ref name="ecp.gov.pk">http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-5&type=NA {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = [[Pervez Khattak]]
+   |votes      = '''70,053'''
+   |percentage = '''44.86'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Muhammad Daud Khattak
+   |votes      = 21,435
+   |percentage = 13.73
+   |change     = -17.54
+ }}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Jamaat-e-Islami Pakistan|JI]]
+   |candidate  = Asif Luqman Qazi
+   |votes      = 19,869
+   |percentage = 12.72
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = Mufti Muhammad Sajjad
+   |votes      = 14,131
+   |percentage = 9.05
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Pir Zada Nabi Amin
+   |votes      = 11,648
+   |percentage = 7.46
+   |change     = +2.99
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Engineer Muhammad Tariq Khattak
+   |votes      = 10,171
+   |percentage = 6.51
+   |change     = -27.23
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Shahzad Ali Khan
+   |votes      = 5,541
+   |percentage = 3.55
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Aziz ud Din
+   |votes      = 1,005
+   |percentage = 0.64
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Amjid Hussain
+   |votes      = 930
+   |percentage = 0.60
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      =  [[Tehreek-e-Tahaffuz-e-Pakistan|TTP]]
+   |candidate  = Gul Zali Khan
+   |votes      = 875
+   |percentage = 0.56
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = Pakistan Patriotic Movement
+   |candidate  = Iran Bacha
+   |votes      = 494
+   |percentage = 0.32
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 48,618
+  |percentage = 31.13
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 156,152
+  |percentage = 49.89
+  |change     = +12.89
+}}
+{{Election box gain|
+  |winner     = PTI
+  |loser      = PPPP
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''4,521''' votes were rejected.''
+
+===2013 By-election===
+The member elected in the 2013 General Election, Pervez Khattak, decided to vacate this seat. This resulted in a by-election being triggered, which took place on 22 August 2013.
+
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-5 (Nowshera-I)<ref>{{cite web|url=https://electionpakistan.com/constituency-profile/?assembly=5&election=7332&constituency=5&assemblyName=National%20Assembly&electionType=By%20Election%202013&constituencyName=NA-5%20Nowshera-I|title=NA-5 Nowshera-I|website=Election Pakistan|access-date=17 July 2020}}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = [[Imran Khattak]]
+   |votes      = '''48,043'''
+   |percentage = '''60.84'''
+   |change     = '''+15.98'''
+ }}
+{{Election box candidate|
+   |party      = [[File:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Muhammad Daud Khan Khattak
+   |votes      = 27,569
+   |percentage = 34.92
+   |change     = +21.19
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Sajid Khan Gammaryani
+   |votes      = 2,632
+   |percentage = 3.33
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      =  [[Tehreek-e-Tahaffuz-e-Pakistan|TTP]]
+   |candidate  = Gul Zali Khan
+   |votes      = 396
+   |percentage = 0.50
+   |change     = -0.06
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Iqbal Hussain
+   |votes      = 260
+   |percentage = 0.33
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Khan Adil Ghafar Khan Khattak
+   |votes      = 63
+   |percentage = 0.08
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 20,474
+  |percentage = 25.92
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 78,963
+  |percentage = 24.62
+  |change     = -25.27
+}}
+{{Election box hold with party link|
+  |winner     = Pakistan Tehreek-e-Insaf
+  |loser      = 
+  |swing      = 
+}}
+{{Election box end}}
+
+=== 2018 general election ===
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-26 (Nowshera-II)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-26&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=23 August 2018}}</ref>}}
+{{Election box winning candidate with party link
+  |party      = Pakistan Tehreek-e-Insaf
+  |candidate  = [[Imran Khattak]]
+  |votes      = 90,256
+  |percentage = 49.45
+  |change     = 
+}}
+{{Election box candidate with party link
+  |party      = Awami National Party
+  |candidate  = Jamal Khan Khattak
+  |votes      = 47,132
+  |percentage = 25.82
+  |change     = 
+}}
+{{Election box candidate with party link
+  |party      = Muttahida Majlis-e-Amal
+  |candidate  = Asif Luqman Qazi
+  |votes      = 22,777
+  |percentage = 12.48
+  |change     = 
+}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (six candidates)
+  |votes      = 22,358
+  |percentage = 12.25
+  |change     = 
+}}
+{{Election box turnout
+  |votes      = 188,159
+  |percentage = 49.87
+  |change     = 
+}}
+{{Election box total valid
+  |votes = 182,523
+  |percentage = 97.00
+  |change = 
+}}
+{{Election box rejected
+  |votes = 5,636
+  |percentage = 3.00
+  |change = 
+}}
+{{Election box majority
+  |votes = 43,124
+  |percentage = 23.63
+  |change = 
+}}
+{{Election box registered electors
+  |reg. electors = 377,308
+}}
+{{Election box hold with party link
+  |winner = Pakistan Tehreek-e-Insaf
+  |swing = N/A
+ }}
+{{Election box end}}
+
+=== 2024 general election ===
+{{further|Pakistani general election, 2024}}
+General elections were held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Zulfiqar Ali (Khyber Pakhtunkhwa politician)|Zulfiqar Ali]] won with 95,704 votes.{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-34 Nowshera-II}}{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Zulfiqar Ali (Khyber Pakhtunkhwa politician)|Zulfiqar Ali]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}|votes=95,704|percentage=45.98|change={{decrease}}3.46}}{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf Parliamentarians|candidate=[[Imran Khattak]]|votes=32,732|percentage=15.72|change=N/A}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=Pervaiz Khan Khattak|votes=26,058|percentage=12.52|change=N/A}}{{Election box candidate with party link|party=Awami National Party|candidate=Mian Babar Shah Kaka Khel|votes=22,481|percentage=10.80|change={{decrease}}15.02}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (fourteen candidates)
+  |votes      = 31,181
+  |percentage = 14.98
+  |change     = 
+}}
+{{Election box turnout|votes=213,429|percentage=47.14|change={{decrease}}2.73}}
+{{Election box total valid
+  |votes = 208,156
+  |percentage = 97.53
+  |change = 
+}}
+{{Election box rejected
+  |votes = 5,273
+  |percentage = 2.47
+  |change = 
+}}
+{{Election box majority|votes=62,972|percentage=30.25|change={{increase}}6.62}}
+{{Election box registered electors
+  |reg. electors = 452,745
+}}
+{{Election box end}}
+
+==See also==
+*[[NA-33 Nowshera-I]]
+*[[NA-35 Kohat]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|26]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|26]]

@@ -1,0 +1,4490 @@
+{
+  "meta": {
+    "title": "KP NA constituency winners 1997-2018 (parsed from cached Wikipedia constituency pages)",
+    "retrieved": "2026-12-19",
+    "policy": "Real winners only, parsed from Wikipedia constituency pages (Members of Parliament tables + election boxes). Missing = absent, never invented.",
+    "parsedPages": 55,
+    "districtCoverage": {
+      "mapped": 214,
+      "unmapped": 12
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/NA-10_Buner",
+      "https://en.wikipedia.org/wiki/NA-11_Shangla",
+      "https://en.wikipedia.org/wiki/NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Palas_Kohistan",
+      "https://en.wikipedia.org/wiki/NA-13_Battagram",
+      "https://en.wikipedia.org/wiki/NA-14_Mansehra",
+      "https://en.wikipedia.org/wiki/NA-15_Mansehra-cum-Torghar",
+      "https://en.wikipedia.org/wiki/NA-17_Abbottabad-II",
+      "https://en.wikipedia.org/wiki/NA-16_Abbottabad-I",
+      "https://en.wikipedia.org/wiki/NA-18_Haripur",
+      "https://en.wikipedia.org/wiki/NA-19_Swabi-I",
+      "https://en.wikipedia.org/wiki/NA-20_Swabi-II",
+      "https://en.wikipedia.org/wiki/NA-1_Upper_Chitral-cum-Lower_Chitral",
+      "https://en.wikipedia.org/wiki/NA-21_Mardan-I",
+      "https://en.wikipedia.org/wiki/NA-22_Mardan-II",
+      "https://en.wikipedia.org/wiki/NA-23_Mardan-III",
+      "https://en.wikipedia.org/wiki/NA-24_Charsadda-I",
+      "https://en.wikipedia.org/wiki/NA-25_Charsadda-II",
+      "https://en.wikipedia.org/wiki/NA-25_(Dera_Ismail_Khan-cum-Tank)",
+      "https://en.wikipedia.org/wiki/NA-33_Nowshera-I",
+      "https://en.wikipedia.org/wiki/NA-26_Mohmand",
+      "https://en.wikipedia.org/wiki/NA-34_Nowshera-II",
+      "https://en.wikipedia.org/wiki/NA-27_Khyber",
+      "https://en.wikipedia.org/wiki/NA-28_Peshawar-I",
+      "https://en.wikipedia.org/wiki/NA-29_Peshawar-II",
+      "https://en.wikipedia.org/wiki/NA-30_Peshawar-III",
+      "https://en.wikipedia.org/wiki/NA-2_Swat-I",
+      "https://en.wikipedia.org/wiki/NA-31_Peshawar-IV",
+      "https://en.wikipedia.org/wiki/NA-32_Peshawar-V",
+      "https://en.wikipedia.org/wiki/NA-35_Kohat",
+      "https://en.wikipedia.org/wiki/NA-36_Hangu-cum-Orakzai",
+      "https://en.wikipedia.org/wiki/NA-38_Karak",
+      "https://en.wikipedia.org/wiki/NA-34_(Lower_Dir)",
+      "https://en.wikipedia.org/wiki/NA-39_Bannu",
+      "https://en.wikipedia.org/wiki/NA-41_Lakki_Marwat",
+      "https://en.wikipedia.org/wiki/NA-37_Kurram",
+      "https://en.wikipedia.org/wiki/NA-43_Tank-cum-Dera_Ismail_Khan",
+      "https://en.wikipedia.org/wiki/NA-44_Dera_Ismail_Khan-I",
+      "https://en.wikipedia.org/wiki/NA-45_Dera_Ismail_Khan-II",
+      "https://en.wikipedia.org/wiki/NA-3_Swat-II",
+      "https://en.wikipedia.org/wiki/NA-40_(Tribal_Area-I)",
+      "https://en.wikipedia.org/wiki/NA-40_North_Waziristan",
+      "https://en.wikipedia.org/wiki/NA-8_Bajaur",
+      "https://en.wikipedia.org/wiki/NA-42_South_Waziristan_Upper-cum-South_Waziristan_Lower",
+      "https://en.wikipedia.org/wiki/NA-43_(Tribal_Area-IV)",
+      "https://en.wikipedia.org/wiki/NA-45_(Tribal_Area-VI)",
+      "https://en.wikipedia.org/wiki/NA-47_(Tribal_Area-VIII)",
+      "https://en.wikipedia.org/wiki/NA-49_(Tribal_Area-X)",
+      "https://en.wikipedia.org/wiki/NA-4_Swat-III",
+      "https://en.wikipedia.org/wiki/NA-51_(Tribal_Area-XII)",
+      "https://en.wikipedia.org/wiki/NA-5_Upper_Dir",
+      "https://en.wikipedia.org/wiki/NA-6_Lower_Dir-I",
+      "https://en.wikipedia.org/wiki/NA-7_Lower_Dir-II",
+      "https://en.wikipedia.org/wiki/NA-9_(Malakand)"
+    ],
+    "counts": {
+      "rows": 226,
+      "byElection": {
+        "1997": 36,
+        "2002": 47,
+        "2008": 46,
+        "2013": 46,
+        "2018": 51
+      }
+    }
+  },
+  "rows": [
+    {
+      "constituency": "NA-1 Upper Chitral-cum-Lower Chitral",
+      "historicalName": "NA-24 Chitral",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Upper Chitral"
+      ],
+      "winner": {
+        "name": "Shahzada Mohiuddin",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-1_Upper_Chitral-cum-Lower_Chitral",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-1 Upper Chitral-cum-Lower Chitral",
+      "historicalName": "NA-32 Chitral",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Upper Chitral"
+      ],
+      "winner": {
+        "name": "Abdul Akbar Chitrali",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-1_Upper_Chitral-cum-Lower_Chitral",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-1 Upper Chitral-cum-Lower Chitral",
+      "historicalName": "NA-32 Chitral",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Upper Chitral"
+      ],
+      "winner": {
+        "name": "Shahzada Mohiuddin",
+        "party": "Pakistan Muslim League (Q)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-1_Upper_Chitral-cum-Lower_Chitral",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-1 Upper Chitral-cum-Lower Chitral",
+      "historicalName": "NA-32 Chitral",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Upper Chitral"
+      ],
+      "winner": {
+        "name": "Shahzada Iftikhar Uddin",
+        "party": "All Pakistan Muslim League"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-1_Upper_Chitral-cum-Lower_Chitral",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-1 Upper Chitral-cum-Lower Chitral",
+      "historicalName": "NA-1 Chitral",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Upper Chitral"
+      ],
+      "winner": {
+        "name": "Abdul Akbar Chitrali",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": 48616,
+      "pct": 29.58,
+      "runnerUp": {
+        "name": "Abdul Latif",
+        "party": "",
+        "votes": 38481
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-1_Upper_Chitral-cum-Lower_Chitral",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-10 Buner",
+      "historicalName": "NA-28 Buner",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Buner"
+      ],
+      "winner": {
+        "name": "Haji Zarin Khan Mangal",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-10_Buner",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-10 Buner",
+      "historicalName": "NA-28 Buner",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Buner"
+      ],
+      "winner": {
+        "name": "Sher Akbar Khan",
+        "party": "PPP (Sherpao)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-10_Buner",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-10 Buner",
+      "historicalName": "NA-28 Buner",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Buner"
+      ],
+      "winner": {
+        "name": "Abdul Matin Khan",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-10_Buner",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-10 Buner",
+      "historicalName": "NA-28 Buner",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Buner"
+      ],
+      "winner": {
+        "name": "Sher Akbar Khan",
+        "party": "Jamaat-e-Islami Pakistan"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-10_Buner",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-10 Buner",
+      "historicalName": "NA-9 Buner",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Buner"
+      ],
+      "winner": {
+        "name": "Sher Akbar Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-10_Buner",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-11 Shangla",
+      "historicalName": "NA-31 Shangla",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Shangla"
+      ],
+      "winner": {
+        "name": "Maulana Noor Muhammad",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-11_Shangla",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-11 Shangla",
+      "historicalName": "NA-31 Shangla",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Shangla"
+      ],
+      "winner": {
+        "name": "Amir Muqam",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-11_Shangla",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-11 Shangla",
+      "historicalName": "NA-31 Shangla",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Shangla"
+      ],
+      "winner": {
+        "name": "Amir Muqam",
+        "party": "Pakistan Muslim League"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-11_Shangla",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-11 Shangla",
+      "historicalName": "NA-31 Shangla",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Shangla"
+      ],
+      "winner": {
+        "name": "Ibadullah Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-11_Shangla",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-11 Shangla",
+      "historicalName": "NA-10 Shangla",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Shangla"
+      ],
+      "winner": {
+        "name": "Ibadullah Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-11_Shangla",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-12 Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan",
+      "historicalName": "NA-23 Kohistan",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Lower Kohistan",
+        "Upper Kohistan"
+      ],
+      "winner": {
+        "name": "Malak Aurangzeb",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Palas_Kohistan",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-12 Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan",
+      "historicalName": "NA-23 Kohistan",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Lower Kohistan",
+        "Upper Kohistan"
+      ],
+      "winner": {
+        "name": "Molvi Abdul Haleem",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Palas_Kohistan",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-12 Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan",
+      "historicalName": "NA-23 Kohistan",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Lower Kohistan",
+        "Upper Kohistan"
+      ],
+      "winner": {
+        "name": "Mehboobullah",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Palas_Kohistan",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-12 Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan",
+      "historicalName": "NA-23 Kohistan",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Lower Kohistan",
+        "Upper Kohistan"
+      ],
+      "winner": {
+        "name": "Sarzameen",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Palas_Kohistan",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-12 Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan",
+      "historicalName": "NA-11 Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Lower Kohistan",
+        "Upper Kohistan"
+      ],
+      "winner": {
+        "name": "Afreen Khan",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Palas_Kohistan",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-13 Battagram",
+      "historicalName": "(Mansehra III : Now Battagram)",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Battagram"
+      ],
+      "winner": {
+        "name": "Prince Muhammad Nawaz Khan Swati (Prince of Allai)",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-13_Battagram",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-13 Battagram",
+      "historicalName": "NA-22 (Battagram)",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Battagram"
+      ],
+      "winner": {
+        "name": "Qari Muhammad Yousuf Swati",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-13_Battagram",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-13 Battagram",
+      "historicalName": "NA-22 (Battagram)",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Battagram"
+      ],
+      "winner": {
+        "name": "Prince Nawaz Khan Swati",
+        "party": "Pakistan Muslim League (Q)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-13_Battagram",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-13 Battagram",
+      "historicalName": "NA-22 (Battagram)",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Battagram"
+      ],
+      "winner": {
+        "name": "Qari Muhammad Yousuf Swati",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-13_Battagram",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-13 Battagram",
+      "historicalName": "NA-12 (Battagram)",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Battagram"
+      ],
+      "winner": {
+        "name": "Muhammad Nawaz Khan Allai",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-13_Battagram",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-14 Mansehra",
+      "historicalName": "Mansehra-I",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Mansehra"
+      ],
+      "winner": {
+        "name": "Sardar Muhammad Yousaf",
+        "party": null
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-14_Mansehra",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-14 Mansehra",
+      "historicalName": "Mansehra-I",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Mansehra"
+      ],
+      "winner": {
+        "name": "Sardar Shahjahan Yousuf",
+        "party": "Pakistan Muslim League (Q)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-14_Mansehra",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-14 Mansehra",
+      "historicalName": "Mansehra-I",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Mansehra"
+      ],
+      "winner": {
+        "name": "Sardar Shahjahan Yousuf",
+        "party": "Pakistan Muslim League (Q)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-14_Mansehra",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-14 Mansehra",
+      "historicalName": "Mansehra-I",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Mansehra"
+      ],
+      "winner": {
+        "name": "Sardar Muhammad Yousuf",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-14_Mansehra",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-14 Mansehra",
+      "historicalName": "Mansehra-I",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Mansehra"
+      ],
+      "winner": {
+        "name": "Saleh Muhammad Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-14_Mansehra",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-15 Mansehra-cum-Torghar",
+      "historicalName": "Mansehra-II",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Mansehra",
+        "Torghar"
+      ],
+      "winner": {
+        "name": "Nawabzada Salahuddin Saeed",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-15_Mansehra-cum-Torghar",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-15 Mansehra-cum-Torghar",
+      "historicalName": "NA-21 Mansehra-II",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Mansehra",
+        "Torghar"
+      ],
+      "winner": {
+        "name": "Maulana Abdul Malik",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-15_Mansehra-cum-Torghar",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-15 Mansehra-cum-Torghar",
+      "historicalName": "NA-21 Mansehra-II",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Mansehra",
+        "Torghar"
+      ],
+      "winner": {
+        "name": "Laiq Muhammad Khan Swati",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-15_Mansehra-cum-Torghar",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-15 Mansehra-cum-Torghar",
+      "historicalName": "NA-21 Mansehra-II",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Mansehra",
+        "Torghar"
+      ],
+      "winner": {
+        "name": "Muhammad Safdar Awan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-15_Mansehra-cum-Torghar",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-15 Mansehra-cum-Torghar",
+      "historicalName": "NA-14 Mansehra-cum-Torghar",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Mansehra",
+        "Torghar"
+      ],
+      "winner": {
+        "name": "Muhammad Sajjad Awan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-15_Mansehra-cum-Torghar",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-16 Abbottabad-I",
+      "historicalName": "NA-17 (Abbottabad-I)",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Abbottabad"
+      ],
+      "winner": {
+        "name": "Aurangzeb",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-16_Abbottabad-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-16 Abbottabad-I",
+      "historicalName": "NA-17 (Abbottabad-I)",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Abbottabad"
+      ],
+      "winner": {
+        "name": "Amanullah Khan Jadoon",
+        "party": "Pakistan Muslim League (Q)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-16_Abbottabad-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-16 Abbottabad-I",
+      "historicalName": "NA-17 (Abbottabad-I)",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Abbottabad"
+      ],
+      "winner": {
+        "name": "Sardar Mehtab Ahmed Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-16_Abbottabad-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-16 Abbottabad-I",
+      "historicalName": "NA-17 (Abbottabad-I)",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Abbottabad"
+      ],
+      "winner": {
+        "name": "Dr Muhammad Azhar Khan Jadoon",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-16_Abbottabad-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-16 Abbottabad-I",
+      "historicalName": "NA-16 Abbottabad-II",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Abbottabad"
+      ],
+      "winner": {
+        "name": "Ali Khan Jadoon",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 85203,
+      "pct": 48.62,
+      "runnerUp": {
+        "name": "Mahabat Khan",
+        "party": "",
+        "votes": 54879
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-16_Abbottabad-I",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-17 Abbottabad-II",
+      "historicalName": "NA-18 Abbottabad-II",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Abbottabad"
+      ],
+      "winner": {
+        "name": "Al-Haj Sardar Umar Farooq Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-17_Abbottabad-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-17 Abbottabad-II",
+      "historicalName": "NA-18 Abbottabad-II",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Abbottabad"
+      ],
+      "winner": {
+        "name": "Sardar Muhammad Yaqoob",
+        "party": "Pakistan Muslim League (Q)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-17_Abbottabad-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-17 Abbottabad-II",
+      "historicalName": "NA-18 Abbottabad-II",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Abbottabad"
+      ],
+      "winner": {
+        "name": "Murtaza Javid Abbasi",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-17_Abbottabad-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-17 Abbottabad-II",
+      "historicalName": "NA-18 Abbottabad-II",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Abbottabad"
+      ],
+      "winner": {
+        "name": "Murtaza Javid Abbasi",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-17_Abbottabad-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-17 Abbottabad-II",
+      "historicalName": "NA-15 Abbottabad-I",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Abbottabad"
+      ],
+      "winner": {
+        "name": "Murtaza Javed Abbasi",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 95340,
+      "pct": 39.42,
+      "runnerUp": {
+        "name": "Ali Asghar Khan",
+        "party": "",
+        "votes": 81845
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-17_Abbottabad-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-18 Haripur",
+      "historicalName": "NA-19 Haripur",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Haripur"
+      ],
+      "winner": {
+        "name": "Malik Nasir Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-18_Haripur",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-18 Haripur",
+      "historicalName": "NA-19 Haripur",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Haripur"
+      ],
+      "winner": {
+        "name": "Omar Ayub Khan",
+        "party": "Pakistan Muslim League (Q)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-18_Haripur",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-18 Haripur",
+      "historicalName": "NA-19 Haripur",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Haripur"
+      ],
+      "winner": {
+        "name": "Sardar Muhammad Mushtaq",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-18_Haripur",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-18 Haripur",
+      "historicalName": "NA-19 Haripur",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Haripur"
+      ],
+      "winner": {
+        "name": "Raja Aamer Zaman",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-18_Haripur",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-18 Haripur",
+      "historicalName": "NA-17 Haripur",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Haripur"
+      ],
+      "winner": {
+        "name": "Omar Ayub",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-18_Haripur",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-19 Swabi-I",
+      "historicalName": "NA-12 Swabi-I",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Swabi"
+      ],
+      "winner": {
+        "name": "Nawaz Sharif",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-19_Swabi-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-19 Swabi-I",
+      "historicalName": "NA-12 Swabi-I",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Swabi"
+      ],
+      "winner": {
+        "name": "Muhammad Usman",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-19_Swabi-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-19 Swabi-I",
+      "historicalName": "NA-12 Swabi-I",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Swabi"
+      ],
+      "winner": {
+        "name": "Engineer Usman Khan Tarkai",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-19_Swabi-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-19 Swabi-I",
+      "historicalName": "NA-12 Swabi-I",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Swabi"
+      ],
+      "winner": {
+        "name": "Engineer Usman Khan Tarkai",
+        "party": "AJIP"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-19_Swabi-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-19 Swabi-I",
+      "historicalName": "NA-18 Swabi-I",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Swabi"
+      ],
+      "winner": {
+        "name": "Asad Qaiser",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-19_Swabi-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-2 Swat-I",
+      "historicalName": "NA-30 (Swat-II)",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Swat"
+      ],
+      "winner": {
+        "name": "Mian Gul Aurungzaib",
+        "party": "Pakistan Muslim League"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-2_Swat-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-2 Swat-I",
+      "historicalName": "NA-30 (Swat-II)",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Swat"
+      ],
+      "winner": {
+        "name": "Fazal-e-Subhan",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-2_Swat-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-2 Swat-I",
+      "historicalName": "NA-30 (Swat-II)",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Swat"
+      ],
+      "winner": {
+        "name": "Syed Allauddin",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-2_Swat-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-2 Swat-I",
+      "historicalName": "NA-30 (Swat-II)",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Swat"
+      ],
+      "winner": {
+        "name": "Salim Rehman",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-2_Swat-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-2 Swat-I",
+      "historicalName": "NA-2 (Swat-I)",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Swat"
+      ],
+      "winner": {
+        "name": "Haider Ali Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-2_Swat-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-20 Swabi-II",
+      "historicalName": "NA-13 Swabi-II",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Swabi"
+      ],
+      "winner": {
+        "name": "Gohar Ayub Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-20_Swabi-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-20 Swabi-II",
+      "historicalName": "NA-13 Swabi-II",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Swabi"
+      ],
+      "winner": {
+        "name": "Maulana Khalil Ahmad",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-20_Swabi-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-20 Swabi-II",
+      "historicalName": "NA-13 Swabi-II",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Swabi"
+      ],
+      "winner": {
+        "name": "Pervaiz Khan",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-20_Swabi-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-20 Swabi-II",
+      "historicalName": "NA-13 Swabi-II",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Swabi"
+      ],
+      "winner": {
+        "name": "Asad Qaiser",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-20_Swabi-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-20 Swabi-II",
+      "historicalName": "NA-19 Swabi-II",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Swabi"
+      ],
+      "winner": {
+        "name": "Usman Khan Tarakai",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-20_Swabi-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-21 Mardan-I",
+      "historicalName": "NA-6 Mardan-I",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Naseem Ur Rehman",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-21_Mardan-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-21 Mardan-I",
+      "historicalName": "NA-11 Mardan-III",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Maulana Dr. Ataur Rehman",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-21_Mardan-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-21 Mardan-I",
+      "historicalName": "NA-11 Mardan-III",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Khanzada Khan",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-21_Mardan-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-21 Mardan-I",
+      "historicalName": "NA-11 Mardan-III",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Mujahid Ali",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-21_Mardan-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-21 Mardan-I",
+      "historicalName": "NA-20 Mardan-I",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Mujahid Ali",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-21_Mardan-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-22 Mardan-II",
+      "historicalName": "NA-9 Mardan-I",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Javed Ibrahim Paracha",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-22_Mardan-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-22 Mardan-II",
+      "historicalName": "NA-9 Mardan-I",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Shuja ul Mulk",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-22_Mardan-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-22 Mardan-II",
+      "historicalName": "NA-9 Mardan-I",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Himayat Ullah Mayar",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-22_Mardan-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-22 Mardan-II",
+      "historicalName": "NA-9 Mardan-I",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Amir Haider Khan",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-22_Mardan-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-22 Mardan-II",
+      "historicalName": "NA-21 Mardan-II",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Haider Khan Hoti",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-22_Mardan-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-23 Mardan-III",
+      "historicalName": "NA-10 Mardan-II",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Shams-ur-Rehamn Qasim",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-23_Mardan-III",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-23 Mardan-III",
+      "historicalName": "NA-9 Mardan-II",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Maulana Muhammad Qasim",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-23_Mardan-III",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-23 Mardan-III",
+      "historicalName": "NA-9 Mardan-II",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Maulana Muhammad Qasim",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-23_Mardan-III",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-23 Mardan-III",
+      "historicalName": "NA-9 Mardan-II",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Ali Muhammad Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-23_Mardan-III",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-23 Mardan-III",
+      "historicalName": "NA-22 Mardan-III",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Mardan"
+      ],
+      "winner": {
+        "name": "Ali Muhammad Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-23_Mardan-III",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-24 Charsadda-I",
+      "historicalName": "NA-8 Charsadda-II",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Charsadda"
+      ],
+      "winner": {
+        "name": "Haji Rehmanullah",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-24_Charsadda-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-24 Charsadda-I",
+      "historicalName": "NA-8 Charsadda-II",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Charsadda"
+      ],
+      "winner": {
+        "name": "Aftab Ahmad Khan Sherpao",
+        "party": "PPP (Sherpao)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-24_Charsadda-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-24 Charsadda-I",
+      "historicalName": "NA-8 Charsadda-II",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Charsadda"
+      ],
+      "winner": {
+        "name": "Aftab Ahmad Khan Sherpao",
+        "party": "PPP (Sherpao)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-24_Charsadda-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-24 Charsadda-I",
+      "historicalName": "NA-8 Charsadda-II",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Charsadda"
+      ],
+      "winner": {
+        "name": "Aftab Ahmad Khan Sherpao",
+        "party": "QWP"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-24_Charsadda-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-24 Charsadda-I",
+      "historicalName": "NA-23 Charsadda-I",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Charsadda"
+      ],
+      "winner": {
+        "name": "Malik Anwar Taj",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-24_Charsadda-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-25 (Dera Ismail Khan-cum-Tank)",
+      "historicalName": "NA-25 (D.I.Khan-cum-Tank)",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Dera Ismail Khan",
+        "Tank"
+      ],
+      "winner": {
+        "name": "Sardar Umar Farooq Khan Miankhel",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-25_(Dera_Ismail_Khan-cum-Tank)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-25 (Dera Ismail Khan-cum-Tank)",
+      "historicalName": "NA-25 (D.I.Khan-cum-Tank)",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Dera Ismail Khan",
+        "Tank"
+      ],
+      "winner": {
+        "name": "Maulana Fazal-ur-Rehman",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-25_(Dera_Ismail_Khan-cum-Tank)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-25 (Dera Ismail Khan-cum-Tank)",
+      "historicalName": "NA-25 (D.I.Khan-cum-Tank)",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Dera Ismail Khan",
+        "Tank"
+      ],
+      "winner": {
+        "name": "Atta ur Rehman",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-25_(Dera_Ismail_Khan-cum-Tank)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-25 (Dera Ismail Khan-cum-Tank)",
+      "historicalName": "NA-25 (D.I.Khan-cum-Tank)",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Dera Ismail Khan",
+        "Tank"
+      ],
+      "winner": {
+        "name": "Molana Fazal Rehman",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-25_(Dera_Ismail_Khan-cum-Tank)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-25 Charsadda-II",
+      "historicalName": "NA-7 Charsadda-I",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Charsadda"
+      ],
+      "winner": {
+        "name": "M. Azam Khan",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-25_Charsadda-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-25 Charsadda-II",
+      "historicalName": "NA-7 Charsadda-I",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Charsadda"
+      ],
+      "winner": {
+        "name": "Maulana Muhammad Gohar Shah",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-25_Charsadda-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-25 Charsadda-II",
+      "historicalName": "NA-7 Charsadda-I",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Charsadda"
+      ],
+      "winner": {
+        "name": "Asfandiyar Wali Khan",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-25_Charsadda-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-25 Charsadda-II",
+      "historicalName": "NA-7 Charsadda-I",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Charsadda"
+      ],
+      "winner": {
+        "name": "Maulana Muhammad Gohar Shah",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-25_Charsadda-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-25 Charsadda-II",
+      "historicalName": "NA-24 Charsadda-II",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Charsadda"
+      ],
+      "winner": {
+        "name": "Fazal Muhammad Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-25_Charsadda-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-26 Mohmand",
+      "historicalName": "NA-36 Tribal Area I",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Mohmand"
+      ],
+      "winner": {
+        "name": "Ghulam Mohammad Sadiq",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-26_Mohmand",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-26 Mohmand",
+      "historicalName": "NA-36 Tribal Area I",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Mohmand"
+      ],
+      "winner": {
+        "name": "Bilal Rehman",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-26_Mohmand",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-26 Mohmand",
+      "historicalName": "NA-36 Tribal Area I",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Mohmand"
+      ],
+      "winner": {
+        "name": "Bilal Rehman",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-26_Mohmand",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-26 Mohmand",
+      "historicalName": "NA-43 Tribal Area-IV",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Mohmand"
+      ],
+      "winner": {
+        "name": "Sajid Khan Mohmand",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 22717,
+      "pct": 24.87,
+      "runnerUp": {
+        "name": "Bilal Rehman",
+        "party": "",
+        "votes": 21076
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-26_Mohmand",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-27 Khyber",
+      "historicalName": "NA-46 Tribal Area-XI",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Khyber"
+      ],
+      "winner": {
+        "name": "Maulana Khalilur Rehman Afridi",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-27_Khyber",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-27 Khyber",
+      "historicalName": "NA-46 Tribal Area-XI",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Khyber"
+      ],
+      "winner": {
+        "name": "Hameed Ullah Jan Afridi",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-27_Khyber",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-27 Khyber",
+      "historicalName": "NA-46 Tribal Area-XI",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Khyber"
+      ],
+      "winner": {
+        "name": "Nasir Khan Afridi",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-27_Khyber",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-27 Khyber",
+      "historicalName": "NA-44 Tribal Area-V",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Khyber"
+      ],
+      "winner": {
+        "name": "Mohammed Iqbal Khan Afridi",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 12537,
+      "pct": 18.93,
+      "runnerUp": {
+        "name": "Hameed Ullah Jan Afridi",
+        "party": "",
+        "votes": 9042
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-27_Khyber",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-28 Peshawar-I",
+      "historicalName": "NA-3 Peshawar-III",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Arbab Saadullah Khan",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-28_Peshawar-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-28 Peshawar-I",
+      "historicalName": "NA-3 Peshawar-III",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Qari Fayyaz-ur-Rehman Alvi",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-28_Peshawar-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-28 Peshawar-I",
+      "historicalName": "NA-3 Peshawar-III",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Noor Alam Khan",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-28_Peshawar-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-28 Peshawar-I",
+      "historicalName": "NA-3 Peshawar-III",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Sajid Nawaz",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-28_Peshawar-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-28 Peshawar-I",
+      "historicalName": "NA-27 Peshawar-I",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Noor Alam Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-28_Peshawar-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-29 Peshawar-II",
+      "historicalName": "NA-4 Peshawar-IV",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Wali Muhammad Khan",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-29_Peshawar-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-29 Peshawar-II",
+      "historicalName": "NA-4 Peshawar-IV",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Sabir Hussain Awan",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": 28728,
+      "pct": 45.17,
+      "runnerUp": {
+        "name": "Arbab Muhammad Zahir",
+        "party": "",
+        "votes": 16660
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-29_Peshawar-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-29 Peshawar-II",
+      "historicalName": "NA-4 Peshawar-IV",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Arbab Muhammad Zahir",
+        "party": "Awami National Party"
+      },
+      "votes": 31598,
+      "pct": 39.1,
+      "runnerUp": {
+        "name": "Muhammad Azam Afridi",
+        "party": "Pakistan Peoples Party",
+        "votes": 18702
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-29_Peshawar-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-29 Peshawar-II",
+      "historicalName": "NA-4 Peshawar-IV",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Gulzar Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 55134,
+      "pct": 39.79,
+      "runnerUp": {
+        "name": "Nasir Khan Musazai",
+        "party": "Pakistan Muslim League (N)",
+        "votes": 20412
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-29_Peshawar-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-29 Peshawar-II",
+      "historicalName": "NA-28 Peshawar-II",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Arbab Amir Ayub",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 74414,
+      "pct": 51.19,
+      "runnerUp": {
+        "name": "Sabir Hussain Awan",
+        "party": "",
+        "votes": 27292
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-29_Peshawar-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-3 Swat-II",
+      "historicalName": "NA-29 (Swat-I)",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Swat"
+      ],
+      "winner": {
+        "name": "Syed Munir Sayed",
+        "party": "Pakistan Muslim League"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-3_Swat-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-3 Swat-II",
+      "historicalName": "NA-29 (Swat-I)",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Swat"
+      ],
+      "winner": {
+        "name": "Qari Abdul Baees Saddiqui",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-3_Swat-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-3 Swat-II",
+      "historicalName": "NA-29 (Swat-I)",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Swat"
+      ],
+      "winner": {
+        "name": "Muzafer-ul-Mulk",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-3_Swat-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-3 Swat-II",
+      "historicalName": "NA-29 (Swat-I)",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Swat"
+      ],
+      "winner": {
+        "name": "Murad Saeed",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-3_Swat-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-3 Swat-II",
+      "historicalName": null,
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Swat"
+      ],
+      "winner": {
+        "name": "Salim Rehman",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-3_Swat-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-30 Peshawar-III",
+      "historicalName": "NA-29 Peshawar-III",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Nasir Khan Musazai",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 49762,
+      "pct": 39.64,
+      "runnerUp": {
+        "name": "Naeem Jan",
+        "party": "",
+        "votes": 29357
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-30_Peshawar-III",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-31 Peshawar-IV",
+      "historicalName": "NA-2 Peshawar-II",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Arbab Jehangir Khan Khalil",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-31_Peshawar-IV",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-31 Peshawar-IV",
+      "historicalName": "NA-2 Peshawar-II",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Maulana Rehmat Ullah",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": 37728,
+      "pct": 67.37,
+      "runnerUp": {
+        "name": "Arbab Alamgir Khan",
+        "party": "",
+        "votes": 15771
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-31_Peshawar-IV",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-31 Peshawar-IV",
+      "historicalName": "NA-2 Peshawar-II",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Arbab Alamgir Khan Khalil",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-31_Peshawar-IV",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-31 Peshawar-IV",
+      "historicalName": "NA-2 Peshawar-II",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Hamid-ul-Haq",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-31_Peshawar-IV",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-31 Peshawar-IV",
+      "historicalName": "NA-30 Peshawar-IV",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Sher Ali Arbab",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-31_Peshawar-IV",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-32 Peshawar-V",
+      "historicalName": "NA-1 Peshawar-I",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Ghulam Ahmad Bilour",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-32_Peshawar-V",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-32 Peshawar-V",
+      "historicalName": "NA-1 Peshawar-I",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Shabir Ahmad",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": 37179,
+      "pct": 56.64,
+      "runnerUp": {
+        "name": "Usman Bashir Bilour",
+        "party": "",
+        "votes": 35675
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-32_Peshawar-V",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-32 Peshawar-V",
+      "historicalName": "NA-1 Peshawar-I",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Ghulam Ahmad Bilour",
+        "party": "Awami National Party"
+      },
+      "votes": 44210,
+      "pct": 50.05,
+      "runnerUp": {
+        "name": "Ayub Shah",
+        "party": "",
+        "votes": 37682
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-32_Peshawar-V",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-32 Peshawar-V",
+      "historicalName": "NA-1 Peshawar-I",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Imran Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 90500,
+      "pct": 61.97,
+      "runnerUp": {
+        "name": "Ghulam Ahmad Bilour",
+        "party": "",
+        "votes": 24468
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-32_Peshawar-V",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-32 Peshawar-V",
+      "historicalName": "NA-31 Peshawar-V",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Peshawar"
+      ],
+      "winner": {
+        "name": "Shaukat Ali",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-32_Peshawar-V",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-33 Nowshera-I",
+      "historicalName": "NA-4 Nowshera",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Nowshera"
+      ],
+      "winner": {
+        "name": "Wali Muhammad Khan",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-33_Nowshera-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-33 Nowshera-I",
+      "historicalName": "NA-6 Nowshera-II",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Nowshera"
+      ],
+      "winner": {
+        "name": "Maulana Hamid-ul-Haq Haqani",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-33_Nowshera-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-33 Nowshera-I",
+      "historicalName": "NA-6 Nowshera-II",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Nowshera"
+      ],
+      "winner": {
+        "name": "Masood Abbas Khattak",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-33_Nowshera-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-33 Nowshera-I",
+      "historicalName": "NA-6 Nowshera-II",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Nowshera"
+      ],
+      "winner": {
+        "name": "Siraj Muhammad Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-33_Nowshera-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-33 Nowshera-I",
+      "historicalName": "NA-25 Nowshera-I",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Nowshera"
+      ],
+      "winner": {
+        "name": "Pervez Khattak",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 82118,
+      "pct": 45.86,
+      "runnerUp": {
+        "name": "Khan Pervaiz",
+        "party": "",
+        "votes": 35658
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-33_Nowshera-I",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-34 (Lower Dir)",
+      "historicalName": "NA-25 Dir",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Lower Dir"
+      ],
+      "winner": {
+        "name": "Inayat Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-34_(Lower_Dir)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-34 (Lower Dir)",
+      "historicalName": "NA-34 Lower Dir",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Lower Dir"
+      ],
+      "winner": {
+        "name": "Qazi Hussain Ahmad",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-34_(Lower_Dir)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-34 (Lower Dir)",
+      "historicalName": "NA-34 Lower Dir",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Lower Dir"
+      ],
+      "winner": {
+        "name": "Malak Azmat Khan",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-34_(Lower_Dir)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-34 (Lower Dir)",
+      "historicalName": "NA-34 Lower Dir",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Lower Dir"
+      ],
+      "winner": {
+        "name": "Sahibzada Muhammad Yaqoob",
+        "party": "Jamaat-e-Islami Pakistan"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-34_(Lower_Dir)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-34 Nowshera-II",
+      "historicalName": "NA-4 Peshawar-IV",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Nowshera"
+      ],
+      "winner": {
+        "name": "Wali Muhammad Khan",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-34_Nowshera-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-34 Nowshera-II",
+      "historicalName": "NA-5 Nowshera-I",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Nowshera"
+      ],
+      "winner": {
+        "name": "Qazi Hussain Ahmed",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-34_Nowshera-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-34 Nowshera-II",
+      "historicalName": "NA-5 Nowshera-I",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Nowshera"
+      ],
+      "winner": {
+        "name": "Muhammad Tariq Khattak",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-34_Nowshera-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-34 Nowshera-II",
+      "historicalName": "NA-5 Nowshera-I",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Nowshera"
+      ],
+      "winner": {
+        "name": "Pervez Khattak",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-34_Nowshera-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-34 Nowshera-II",
+      "historicalName": "NA-26 Nowshera-II",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Nowshera"
+      ],
+      "winner": {
+        "name": "Imran Khattak",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 90256,
+      "pct": 49.45,
+      "runnerUp": {
+        "name": "Jamal Khan Khattak",
+        "party": "",
+        "votes": 47132
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-34_Nowshera-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-35 Kohat",
+      "historicalName": "NA-9 Kohat",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Kohat"
+      ],
+      "winner": {
+        "name": "Haji Javed Ibrahim Piracha",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-35_Kohat",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-35 Kohat",
+      "historicalName": "NA-14 Kohat",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Kohat"
+      ],
+      "winner": {
+        "name": "Mufti Ibrar Sultan",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-35_Kohat",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-35 Kohat",
+      "historicalName": "NA-14 Kohat",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Kohat"
+      ],
+      "winner": {
+        "name": "Dilawar Shah",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-35_Kohat",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-35 Kohat",
+      "historicalName": "NA-14 Kohat",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Kohat"
+      ],
+      "winner": {
+        "name": "Shehryar Afridi",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-35_Kohat",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-35 Kohat",
+      "historicalName": "NA-32 Kohat",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Kohat"
+      ],
+      "winner": {
+        "name": "Shehryar Afridi",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-35_Kohat",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-36 Hangu-cum-Orakzai",
+      "historicalName": "NA-16 (Hangu)",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Hangu",
+        "Orakzai"
+      ],
+      "winner": {
+        "name": "M. Nawaz Allai",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-36_Hangu-cum-Orakzai",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-36 Hangu-cum-Orakzai",
+      "historicalName": "NA-16 Hangu",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Hangu",
+        "Orakzai"
+      ],
+      "winner": {
+        "name": "Akhunzada Muhammad Sadiq",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-36_Hangu-cum-Orakzai",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-36 Hangu-cum-Orakzai",
+      "historicalName": "NA-16 Hangu",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Hangu",
+        "Orakzai"
+      ],
+      "winner": {
+        "name": "Syed Haider Ali Shah",
+        "party": "Awami National Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-36_Hangu-cum-Orakzai",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-36 Hangu-cum-Orakzai",
+      "historicalName": "NA-16 Hangu",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Hangu",
+        "Orakzai"
+      ],
+      "winner": {
+        "name": "Khayal Zaman Orakzai",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-36_Hangu-cum-Orakzai",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-36 Hangu-cum-Orakzai",
+      "historicalName": "NA-33 Hangu",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Hangu",
+        "Orakzai"
+      ],
+      "winner": {
+        "name": "Khayal Zaman Orakzai",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-36_Hangu-cum-Orakzai",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-37 Kurram",
+      "historicalName": "NA-37 Tribal Area-II",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Kurram"
+      ],
+      "winner": {
+        "name": "Doctor Sayed Javaid Hussain Mian",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-37_Kurram",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-37 Kurram",
+      "historicalName": "NA-37 Tribal Area-II",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Kurram"
+      ],
+      "winner": {
+        "name": "Sajid Hussain Turi",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-37_Kurram",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-37 Kurram",
+      "historicalName": "NA-37 Tribal Area-II",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Kurram"
+      ],
+      "winner": {
+        "name": "Sajid Hussain Turi",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-37_Kurram",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-37 Kurram",
+      "historicalName": "NA-46 Tribal Area-VII",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Kurram"
+      ],
+      "winner": {
+        "name": "Sajid Hussain Turi",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 21461,
+      "pct": 29.26,
+      "runnerUp": {
+        "name": "Syed Iqbal Mian",
+        "party": "",
+        "votes": 16934
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-37_Kurram",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-38 Karak",
+      "historicalName": "NA-15 Karak",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Karak"
+      ],
+      "winner": {
+        "name": "Nawabzada Salahuddin Saeed",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-38_Karak",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-38 Karak",
+      "historicalName": "NA-15 Karak",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Karak"
+      ],
+      "winner": {
+        "name": "Shah Abdul Aziz",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-38_Karak",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-38 Karak",
+      "historicalName": "NA-15 Karak",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Karak"
+      ],
+      "winner": {
+        "name": "Mufti Ajmal Khan",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-38_Karak",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-38 Karak",
+      "historicalName": "NA-15 Karak",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Karak"
+      ],
+      "winner": {
+        "name": "Nasir Khan Khattak",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-38_Karak",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-38 Karak",
+      "historicalName": "NA-34 Karak",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Karak"
+      ],
+      "winner": {
+        "name": "Shahid Ahmed Khattak",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 77270,
+      "pct": 39.63,
+      "runnerUp": {
+        "name": "Mir Zaqeem Khan",
+        "party": "",
+        "votes": 28548
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-38_Karak",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-39 Bannu",
+      "historicalName": "NA-26 Bannu",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Bannu"
+      ],
+      "winner": {
+        "name": "Muhammad Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-39_Bannu",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-39 Bannu",
+      "historicalName": null,
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Bannu"
+      ],
+      "winner": {
+        "name": "Maulana Nasib Ali Shah",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-39_Bannu",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-39 Bannu",
+      "historicalName": null,
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Bannu"
+      ],
+      "winner": {
+        "name": "Maulana Fazal ur Rehman",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-39_Bannu",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-39 Bannu",
+      "historicalName": null,
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Bannu"
+      ],
+      "winner": {
+        "name": "Akram Khan Durrani",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-39_Bannu",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-39 Bannu",
+      "historicalName": null,
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Bannu"
+      ],
+      "winner": {
+        "name": "Imran Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 113822,
+      "pct": 47.63,
+      "runnerUp": {
+        "name": "Akram Khan Durrani",
+        "party": "",
+        "votes": 106820
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-39_Bannu",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-4 Swat-III",
+      "historicalName": null,
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Swat"
+      ],
+      "winner": {
+        "name": "Murad Saeed",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 71600,
+      "pct": 44.63,
+      "runnerUp": {
+        "name": "Saleem Khan",
+        "party": "",
+        "votes": 30975
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-4_Swat-III",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-40 (Tribal Area-I)",
+      "historicalName": "NA-43 (Tribal Area-VIII)",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Bajaur"
+      ],
+      "winner": {
+        "name": "Maulvi Muhammad Sadiq",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-40_(Tribal_Area-I)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-40 (Tribal Area-I)",
+      "historicalName": "NA-43 (Tribal Area-VIII)",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Bajaur"
+      ],
+      "winner": {
+        "name": "Shaukatullah Khan",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-40_(Tribal_Area-I)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-40 (Tribal Area-I)",
+      "historicalName": "NA-43 (Tribal Area-VIII)",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Bajaur"
+      ],
+      "winner": {
+        "name": "Bismillah Khan",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-40_(Tribal_Area-I)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-40 (Tribal Area-I)",
+      "historicalName": null,
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Bajaur"
+      ],
+      "winner": {
+        "name": "Gul Dad Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 34616,
+      "pct": 33.71,
+      "runnerUp": {
+        "name": "Sardar Khan",
+        "party": "",
+        "votes": 17850
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-40_(Tribal_Area-I)",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-40 North Waziristan",
+      "historicalName": "NA-40 Tribal Area-V",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "North Waziristan"
+      ],
+      "winner": {
+        "name": "Molvi Nek Zaman",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-40_North_Waziristan",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-40 North Waziristan",
+      "historicalName": "NA-40 Tribal Area-V",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "North Waziristan"
+      ],
+      "winner": {
+        "name": "Mohammad Kamran Khan",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-40_North_Waziristan",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-40 North Waziristan",
+      "historicalName": "NA-40 Tribal Area-V",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "North Waziristan"
+      ],
+      "winner": {
+        "name": "Muhammad Nazeer Khan",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-40_North_Waziristan",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-40 North Waziristan",
+      "historicalName": "NA-48 Tribal Area-IX",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "North Waziristan"
+      ],
+      "winner": {
+        "name": "Mohsin Dawar",
+        "party": "Independent"
+      },
+      "votes": 16496,
+      "pct": 26.04,
+      "runnerUp": {
+        "name": "Misbahuddin",
+        "party": "",
+        "votes": 15352
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-40_North_Waziristan",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-41 Lakki Marwat",
+      "historicalName": "NA-27 Lakki Marwat",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Lakki Marwat"
+      ],
+      "winner": {
+        "name": "Haji Baroz Khan",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-41_Lakki_Marwat",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-41 Lakki Marwat",
+      "historicalName": "NA-27 Lakki Marwat",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Lakki Marwat"
+      ],
+      "winner": {
+        "name": "Maulana Amanullah Khan",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-41_Lakki_Marwat",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-41 Lakki Marwat",
+      "historicalName": "NA-27 Lakki Marwat",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Lakki Marwat"
+      ],
+      "winner": {
+        "name": "Humayun Saifullah Khan",
+        "party": "Pakistan Muslim League"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-41_Lakki_Marwat",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-41 Lakki Marwat",
+      "historicalName": "NA-27 Lakki Marwat",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Lakki Marwat"
+      ],
+      "winner": {
+        "name": "Fazal-ur-Rehman",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-41_Lakki_Marwat",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-41 Lakki Marwat",
+      "historicalName": "NA-36 Lakki Marwat",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Lakki Marwat"
+      ],
+      "winner": {
+        "name": "Mohammad Anwar Khan",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-41_Lakki_Marwat",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-42 South Waziristan Upper-cum-South Waziristan Lower",
+      "historicalName": "NA-41 Tribal Area-VI",
+      "election": "2002",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Abdul Malik",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-42_South_Waziristan_Upper-cum-South_Waziristan_Lower",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-42 South Waziristan Upper-cum-South Waziristan Lower",
+      "historicalName": "NA-41 Tribal Area-VI",
+      "election": "2008",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Moulana Abul Malik Wazir",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-42_South_Waziristan_Upper-cum-South_Waziristan_Lower",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-42 South Waziristan Upper-cum-South Waziristan Lower",
+      "historicalName": "NA-41 Tribal Area-VI",
+      "election": "2013",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Ghalib Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-42_South_Waziristan_Upper-cum-South_Waziristan_Lower",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-42 South Waziristan Upper-cum-South Waziristan Lower",
+      "historicalName": "NA-50 Tribal Area-XI",
+      "election": "2018",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Ali Wazir",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-42_South_Waziristan_Upper-cum-South_Waziristan_Lower",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-43 (Tribal Area-IV)",
+      "historicalName": "NA-45 (Tribal Area-X)",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Khyber"
+      ],
+      "winner": {
+        "name": "Noor Ul Haq Qadri",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-43_(Tribal_Area-IV)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-43 (Tribal Area-IV)",
+      "historicalName": "NA-45 (Tribal Area-X)",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Khyber"
+      ],
+      "winner": {
+        "name": "Noor Ul Haq Qadri",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-43_(Tribal_Area-IV)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-43 (Tribal Area-IV)",
+      "historicalName": "NA-45 (Tribal Area-X)",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Khyber"
+      ],
+      "winner": {
+        "name": "Alhaj Shah Jee Gul Afridi",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-43_(Tribal_Area-IV)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-43 (Tribal Area-IV)",
+      "historicalName": null,
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Khyber"
+      ],
+      "winner": {
+        "name": "Noor-ul-Haq Qadri",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 33243,
+      "pct": 39.42,
+      "runnerUp": {
+        "name": "Alhaj Shah Jee Gul Afridi",
+        "party": "",
+        "votes": 30151
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-43_(Tribal_Area-IV)",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-43 Tank-cum-Dera Ismail Khan",
+      "historicalName": "NA-37 Tank",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Dera Ismail Khan",
+        "Tank"
+      ],
+      "winner": {
+        "name": "Asad Mehmood",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-43_Tank-cum-Dera_Ismail_Khan",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-44 Dera Ismail Khan-I",
+      "historicalName": "NA-24 Dera Ismail Khan",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Dera Ismail Khan"
+      ],
+      "winner": {
+        "name": "Shahzada Mohiuddin",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-44_Dera_Ismail_Khan-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-44 Dera Ismail Khan-I",
+      "historicalName": "NA-24 Dera Ismail Khan",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Dera Ismail Khan"
+      ],
+      "winner": {
+        "name": "Maulana Fazal-ur-Rehman",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-44_Dera_Ismail_Khan-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-44 Dera Ismail Khan-I",
+      "historicalName": "NA-24 Dera Ismail Khan",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Dera Ismail Khan"
+      ],
+      "winner": {
+        "name": "Faisal Karim Kundi",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-44_Dera_Ismail_Khan-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-44 Dera Ismail Khan-I",
+      "historicalName": "NA-24 Dera Ismail Khan",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Dera Ismail Khan"
+      ],
+      "winner": {
+        "name": "Molana Fazal-ur-Rehman",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-44_Dera_Ismail_Khan-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-44 Dera Ismail Khan-I",
+      "historicalName": "NA-38 Dera Ismail Khan-I",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Dera Ismail Khan"
+      ],
+      "winner": {
+        "name": "Ali Amin Gandapur",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 80236,
+      "pct": 38.88,
+      "runnerUp": {
+        "name": "Fazal-ur-Rehman",
+        "party": "",
+        "votes": 45457
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-44_Dera_Ismail_Khan-I",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-45 (Tribal Area-VI)",
+      "historicalName": "NA-38 (Tribal Area-III)",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Kurram"
+      ],
+      "winner": {
+        "name": "Munir Khan Orakzai",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-45_(Tribal_Area-VI)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-45 (Tribal Area-VI)",
+      "historicalName": "NA-38 (Tribal Area-III)",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Kurram"
+      ],
+      "winner": {
+        "name": "Munir Khan Orakzai",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-45_(Tribal_Area-VI)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-45 (Tribal Area-VI)",
+      "historicalName": null,
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Kurram"
+      ],
+      "winner": {
+        "name": "Munir Khan Orakzai",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": 16353,
+      "pct": 29.02,
+      "runnerUp": {
+        "name": "Said Jamal",
+        "party": "",
+        "votes": 13601
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-45_(Tribal_Area-VI)",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-45 Dera Ismail Khan-II",
+      "historicalName": "NA-39 Dera Ismail Khan-II",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Dera Ismail Khan",
+        "Tank"
+      ],
+      "winner": {
+        "name": "Muhammad Yaqoob Sheikh",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 79334,
+      "pct": 49.63,
+      "runnerUp": {
+        "name": "Fazl-ur-Rehman",
+        "party": "",
+        "votes": 52031
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-45_Dera_Ismail_Khan-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-47 (Tribal Area-VIII)",
+      "historicalName": "NA-39 (Tribal Area-IV)",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Orakzai"
+      ],
+      "winner": {
+        "name": "Syed Ghazi Gulab Jamal",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-47_(Tribal_Area-VIII)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-47 (Tribal Area-VIII)",
+      "historicalName": "NA-39 (Tribal Area-IV)",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Orakzai"
+      ],
+      "winner": {
+        "name": "Jawad Hussain",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-47_(Tribal_Area-VIII)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-47 (Tribal Area-VIII)",
+      "historicalName": "NA-39 (Tribal Area-IV)",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Orakzai"
+      ],
+      "winner": {
+        "name": "Syed Ghazi Gulab Jamal",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-47_(Tribal_Area-VIII)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-47 (Tribal Area-VIII)",
+      "historicalName": null,
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Orakzai"
+      ],
+      "winner": {
+        "name": "Malik Jawad Hussain",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 11102,
+      "pct": 20.64,
+      "runnerUp": {
+        "name": "Qasim Gul",
+        "party": "",
+        "votes": 6898
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-47_(Tribal_Area-VIII)",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-49 (Tribal Area-X)",
+      "historicalName": "NA-42 (Tribal Area-VII)",
+      "election": "2002",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Maulana Mohammad Merajuddin",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-49_(Tribal_Area-X)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-49 (Tribal Area-X)",
+      "historicalName": "NA-42 (Tribal Area-VII)",
+      "election": "2013",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Muhammad Jamal ud Din",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-49_(Tribal_Area-X)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-49 (Tribal Area-X)",
+      "historicalName": null,
+      "election": "2018",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Muhammad Jamal ud Din",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-49_(Tribal_Area-X)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-5 Upper Dir",
+      "historicalName": "NA-25 Dir",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Upper Dir"
+      ],
+      "winner": {
+        "name": "Inayat Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-5_Upper_Dir",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-5 Upper Dir",
+      "historicalName": "NA-33 (Upper Dir-cum-Lower Dir)",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Upper Dir"
+      ],
+      "winner": {
+        "name": "Molana Asad Ullah",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-5_Upper_Dir",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-5 Upper Dir",
+      "historicalName": "NA-33 (Upper Dir-cum-Lower Dir)",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Upper Dir"
+      ],
+      "winner": {
+        "name": "Najmuddin Khan",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-5_Upper_Dir",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-5 Upper Dir",
+      "historicalName": "NA-33 (Upper Dir-cum-Lower Dir)",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Upper Dir"
+      ],
+      "winner": {
+        "name": "Sahabzada Tariq Ullah",
+        "party": "Jamaat-e-Islami Pakistan"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-5_Upper_Dir",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-5 Upper Dir",
+      "historicalName": "NA-5 (Upper Dir)",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Upper Dir"
+      ],
+      "winner": {
+        "name": "Sahibzada Sibghatullah",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-5_Upper_Dir",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-51 (Tribal Area-XII)",
+      "historicalName": "NA-34 (Tribal Area-XII)",
+      "election": "1997",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Haji Baz Gul Afridi",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-51_(Tribal_Area-XII)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-51 (Tribal Area-XII)",
+      "historicalName": "NA-47 (Tribal Area-XII)",
+      "election": "2002",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Naseem Afridi",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-51_(Tribal_Area-XII)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-51 (Tribal Area-XII)",
+      "historicalName": "NA-47 (Tribal Area-XII)",
+      "election": "2008",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Zafar Beg Bhittani",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-51_(Tribal_Area-XII)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-51 (Tribal Area-XII)",
+      "historicalName": "NA-47 (Tribal Area-XII)",
+      "election": "2013",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Qaiser Jamal",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 11328,
+      "pct": 23.53,
+      "runnerUp": {
+        "name": "Mufti Abdul Shakoor",
+        "party": "",
+        "votes": 10240
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-51_(Tribal_Area-XII)",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-51 (Tribal Area-XII)",
+      "historicalName": null,
+      "election": "2018",
+      "region": "KP",
+      "district": null,
+      "winner": {
+        "name": "Abdul Shakoor",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": 21962,
+      "pct": 31.46,
+      "runnerUp": {
+        "name": "Qaiser Jamal",
+        "party": "",
+        "votes": 18754
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-51_(Tribal_Area-XII)",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-6 Lower Dir-I",
+      "historicalName": "NA-6 (Lower Dir-I)",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Lower Dir"
+      ],
+      "winner": {
+        "name": "Mehboob Shah",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-6_Lower_Dir-I",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-7 Lower Dir-II",
+      "historicalName": null,
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Lower Dir"
+      ],
+      "winner": {
+        "name": "Muhammad Bashir Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-7_Lower_Dir-II",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-8 Bajaur",
+      "historicalName": "NA-44 Tribal Area-IX",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Bajaur"
+      ],
+      "winner": {
+        "name": "Haroon Rashid",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-8_Bajaur",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-8 Bajaur",
+      "historicalName": "NA-44 Tribal Area-IX",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Bajaur"
+      ],
+      "winner": {
+        "name": "Akhunzada Chattan",
+        "party": "Independent"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-8_Bajaur",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-8 Bajaur",
+      "historicalName": "NA-44 Tribal Area-IX",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Bajaur"
+      ],
+      "winner": {
+        "name": "Shahab Ud Din Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-8_Bajaur",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-8 Bajaur",
+      "historicalName": "NA-41 Tribal Area-II",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Bajaur"
+      ],
+      "winner": {
+        "name": "Gul Zafar Khan",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 22730,
+      "pct": 25.7,
+      "runnerUp": {
+        "name": "Abdul Majeed",
+        "party": "",
+        "votes": 14792
+      },
+      "source": "https://en.wikipedia.org/wiki/NA-8_Bajaur",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "NA-9 (Malakand)",
+      "historicalName": "NA-35 (Islamabad Capital Area)",
+      "election": "1997",
+      "region": "KP",
+      "district": [
+        "Malakand"
+      ],
+      "winner": {
+        "name": "Syed Zafar Ali Shah",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-9_(Malakand)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-9 (Malakand)",
+      "historicalName": "NA-35 (Malakand Protected Area)",
+      "election": "2002",
+      "region": "KP",
+      "district": [
+        "Malakand"
+      ],
+      "winner": {
+        "name": "Maulana Muhammad Inayat-ur-Rehman",
+        "party": "Muttahida Majlis-e-Amal"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-9_(Malakand)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-9 (Malakand)",
+      "historicalName": "NA-35 (Malakand Protected Area)",
+      "election": "2008",
+      "region": "KP",
+      "district": [
+        "Malakand"
+      ],
+      "winner": {
+        "name": "Lal Muhammad Khan",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-9_(Malakand)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-9 (Malakand)",
+      "historicalName": "NA-35 (Malakand Protected Area)",
+      "election": "2013",
+      "region": "KP",
+      "district": [
+        "Malakand"
+      ],
+      "winner": {
+        "name": "Junaid Akbar",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-9_(Malakand)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    },
+    {
+      "constituency": "NA-9 (Malakand)",
+      "historicalName": "NA-8 (Malakand Protected Area)",
+      "election": "2018",
+      "region": "KP",
+      "district": [
+        "Malakand"
+      ],
+      "winner": {
+        "name": "Junaid Akbar",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": null,
+      "pct": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/NA-9_(Malakand)",
+      "confidence": "B",
+      "note": "winner from Members of Parliament table (no detailed result box parsed)"
+    }
+  ]
+}

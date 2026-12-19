@@ -1,0 +1,51 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| name = LA-10 Kotli-III
+| type = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| map1 = 
+| map2 = 
+| map3 = 
+| image = LA-10 Kotli-III.svg
+| district = [[Kotli District]]
+| region_label = Province
+| electorate = 70,533
+| year = 
+| abolished = 
+| elects_howmany = 
+| party = [[Pakistan People's Party]]
+| member = [[Chaudhry Muhammad Yasin]]
+| previous = [[LA-8 Kotli-I]]
+| next = 
+}}
+
+'''LA-10 Kotli-III''' is a constituency of [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Chaudhry Muhammad Yasin]] of the [[Pakistan People's Party]] (PPP).<ref>{{Cite web |title=Choudhary Muhammad Yasin |url=https://ajkassembly.gok.pk/members-page/?id=66 |access-date=2023-04-27 |website=AJK Legislative Assembly |language=en-US}}</ref> It covers half of [[Kotli|Kotli Tehsil]] in [[Kotli District]].<ref>{{Cite web |title=DELIMITATION COMMISSION AZAD JAMMU AND KASHMIR |url=https://ec.ajk.gov.pk/wp-content/uploads/2022/09/Delimitation-of-Constituencies-Final-Notification-2020.pdf |access-date=27 April 2023 |website=Election Commission of Azad Jammu and Kashmir}}</ref>
+
+== Election 2021 ==
+General elections were held on 25 July 2021.<ref>{{Cite web |title=LA-10 Results - AJK 2021 Results - Candidates, Party Position - geo.tv |url=https://www.geo.tv/election/ajk/LA-10 |access-date=2023-04-27 |website=www.geo.tv |language=en}}</ref>{{Election box begin|title=[[Azad Kashmir Election 2021|General election 2021]]: LA-10 Kotli-III}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Chaudhry Muhammad Yasin]]|votes=9,696|percentage=21.70|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Malik Muhammad Yousaf|votes=9,507|percentage=21.28|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Rizwan Ahmad|votes=5,684|percentage=12.72|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Zubair Iqbal Kiani|votes=3,963|percentage=8.87|change=}}{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Muhammad Farooq Khan|votes=3,848|percentage=8.61|change=}}{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Muhammad Tasneem Azeem|votes=3,400|percentage=7.61|change=}}{{Election box candidate|party=Others|candidate=Others (twenty-one candidates)|votes=8,576|percentage=19.20|change=}}
+{{Election box turnout|votes=44,674|percentage=63.34|change=}}{{Election box majority|votes=189|percentage=0.42|change=}}{{Election box registered electors|reg. electors=70,533}}{{Election box new seat win|winner=Pakistan People's Party}}
+{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 27 July 2026. [[Chaudhry Muhammad Yasin]] of [[Pakistan People's Party]] (PPP)) won the election with 12,431 votes.<ref>{{Citation |title=LA-10 Kotli-III Form 26 (2026) |date=2026-07-28 |url=http://archive.org/details/la-10-form-26-2026 |access-date=2026-07-29}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-10 Kotli-III}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Chaudhry Muhammad Yasin]]|votes=12,431|percentage=44.02|change={{increase}}22.32}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Fateh Mahmood-ul-Hassan|votes=9,246|percentage=32.74|change={{increase}}23.87}}{{Election box candidate with party link|party=Independent politician|candidate=Rizwan Ahmed|votes=2,250|percentage=7.97|change={{decrease}}4.75}}{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Malik Muhammad Yousaf|votes=1,533|percentage=5.43|change=}}{{Election box candidate|party=Others|candidate=Others (twenty five candidates)|votes=2,779|percentage=9.84|change=}}
+{{Election box turnout|votes=29,103|percentage=33.40|change={{decrease}}29.94}}
+{{Election box total valid|votes=28,239|percentage=97.03|change=}}
+{{Election box rejected|votes=864|percentage=2.97|change=}}
+{{Election box majority|votes=3,185|percentage=11.28|change=}}
+{{Election box registered electors|reg. electors=87,145}}
+{{Election box hold with party link no swing|winner=Pakistan People's Party}}
+{{Election box end}}
+
+== References ==
+<references />
+{{Constituencies of AJK Legislative Assembly}}
+
+[[Category:Kotli District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

@@ -1,0 +1,536 @@
+{
+ "Abbottabad_District": [
+  {
+   "line": 109,
+   "header0": "Tehsil",
+   "count": 4,
+   "names": [
+    "Abbottabad Tehsil",
+    "Havelian Tehsil",
+    "Lora Tehsil",
+    "Lower Tanawal Tehsil"
+   ]
+  }
+ ],
+ "Allai_District": [
+  {
+   "line": 123,
+   "header0": "Tehsil",
+   "count": 1,
+   "names": [
+    "Allai Tehsil"
+   ]
+  }
+ ],
+ "Battagram_District": [
+  {
+   "line": 121,
+   "header0": "Tehsil",
+   "count": 1,
+   "names": [
+    "Battagram Tehsil"
+   ]
+  }
+ ],
+ "Buner_District": [
+  {
+   "line": 177,
+   "header0": "Tehsil",
+   "count": 5,
+   "names": [
+    "Daggar Tehsil",
+    "Gadezai Tehsil",
+    "Gagra Tehsil",
+    "Khudu Khel Tehsil",
+    "Mandanr Tehsil"
+   ]
+  }
+ ],
+ "Bajaur_District": [
+  {
+   "line": 180,
+   "header0": "Tehsil",
+   "count": 7,
+   "names": [
+    "Bar Chamarkand Tehsil",
+    "Barang Tehsil",
+    "Khar Bajaur Tehsil",
+    "Mamund Tehsil",
+    "Nawagai Tehsil",
+    "Salarzai Tehsil",
+    "Utman Khel Tehsil"
+   ]
+  }
+ ],
+ "Bannu_District": [
+  {
+   "line": 98,
+   "header0": "Tehsil",
+   "count": 6,
+   "names": [
+    "Baka Khel Tehsil",
+    "Bannu Tehsil",
+    "Domel Tehsil",
+    "Kakki Tehsil",
+    "Miryan Tehsil",
+    "Wazir Tehsil"
+   ]
+  }
+ ],
+ "Charsadda_District,_Pakistan": [
+  {
+   "line": 170,
+   "header0": "Tehsil",
+   "count": 3,
+   "names": [
+    "Charsadda Tehsil",
+    "Shabqadar Tehsil",
+    "Tangi Tehsil"
+   ]
+  }
+ ],
+ "Central_Dir_District": [
+  {
+   "line": 56,
+   "header0": "Tehsil",
+   "count": 5,
+   "names": [
+    "Lar Jam Tehsil",
+    "Wari Tehsil",
+    "Akhagram Karo",
+    "Nehag Dara",
+    "Sahib Abad"
+   ]
+  }
+ ],
+ "Dera_Ismail_Khan_District": [
+  {
+   "line": 482,
+   "header0": "Tehsil",
+   "count": 5,
+   "names": [
+    "Daraban Tehsil",
+    "Drazanda Tehsil",
+    "Dera Ismail Khan Tehsil",
+    "Kulachi Tehsil",
+    "Paroa Tehsil"
+   ]
+  }
+ ],
+ "Hangu_District,_Pakistan": [
+  {
+   "line": 173,
+   "header0": "Tehsil",
+   "count": 3,
+   "names": [
+    "Doaba Tehsil",
+    "Hangu Tehsil",
+    "Tall Tehsil"
+   ]
+  }
+ ],
+ "Haripur_District": [
+  {
+   "line": 221,
+   "header0": "Tehsil",
+   "count": 3,
+   "names": [
+    "Ghazi Tehsil",
+    "Haripur Tehsil",
+    "Khanpur Tehsil"
+   ]
+  }
+ ],
+ "Khyber_District": [
+  {
+   "line": 103,
+   "header0": "Tehsil",
+   "count": 8,
+   "names": [
+    "Bagh Maidan Tehsil",
+    "Bara Tehsil",
+    "Bazar Zakha Khel Tehsil",
+    "Fort Salop Tehsil",
+    "Jamrud Tehsil",
+    "Landi Kotal Tehsil",
+    "Mula Gori Tehsil",
+    "Painda Cheena Tehsil"
+   ]
+  }
+ ],
+ "Karak_District": [
+  {
+   "line": 163,
+   "header0": "Tehsil",
+   "count": 3,
+   "names": [
+    "Banda Daud Shah Tehsil",
+    "Karak Tehsil",
+    "Takht-e-Nasrati Tehsil"
+   ]
+  }
+ ],
+ "Kolai_Palas_District": [
+  {
+   "line": 114,
+   "header0": "Tehsil",
+   "count": 2,
+   "names": [
+    "Bataira / Kolai",
+    "Palas"
+   ]
+  }
+ ],
+ "Kohat_District": [
+  {
+   "line": 373,
+   "header0": "Tehsil",
+   "count": 4,
+   "names": [
+    "Dara Adam Khel Tehsil",
+    "Gumbat Tehsil",
+    "Kohat Tehsil",
+    "Lachi Tehsil"
+   ]
+  }
+ ],
+ "Kurram_District": [
+  {
+   "line": 156,
+   "header0": "Tehsil",
+   "count": 3,
+   "names": [
+    "Central Kurram Tehsil",
+    "Lower Kurram Tehsil",
+    "Upper Kurram Tehsil"
+   ]
+  }
+ ],
+ "Lakki_Marwat_District": [
+  {
+   "line": 75,
+   "header0": "Tehsil",
+   "count": 4,
+   "names": [
+    "Bettani Tehsil",
+    "Ghazni Khel Tehsil",
+    "Lakki Marwat Tehsil",
+    "Sari Naurang Tehsil"
+   ]
+  }
+ ],
+ "Lower_Chitral_District": [
+  {
+   "line": 156,
+   "header0": "Tehsil",
+   "count": 2,
+   "names": [
+    "Chitral Tehsil",
+    "Drosh Tehsil"
+   ]
+  }
+ ],
+ "Lower_Dir_District": [
+  {
+   "line": 136,
+   "header0": "Tehsil",
+   "count": 7,
+   "names": [
+    "Adenzai Tehsil",
+    "Balambat Tehsil",
+    "Khal Tehsil",
+    "Lal Qilla Tehsil",
+    "Munda Tehsil",
+    "Samar Bagh Tehsil",
+    "Timergara Tehsil"
+   ]
+  }
+ ],
+ "Lower_Kohistan_District": [
+  {
+   "line": 113,
+   "header0": "Tehsil",
+   "count": 2,
+   "names": [
+    "Bankad Tehsil",
+    "Pattan Tehsil"
+   ]
+  }
+ ],
+ "Lower_South_Waziristan_District": [
+  {
+   "line": 62,
+   "header0": "Tehsil",
+   "count": 4,
+   "names": [
+    "Birmil Tehsil",
+    "Shakai Tehsil",
+    "Toi Khulla Tehsil",
+    "Wana Tehsil"
+   ]
+  }
+ ],
+ "Malakand_District": [
+  {
+   "line": 126,
+   "header0": "Tehsil",
+   "count": 4,
+   "names": [
+    "Sam Ranizai Tehsil",
+    "Swat Ranizai Tehsil",
+    "Thana Baizai Tehsil",
+    "Utman Khel Tehsil"
+   ]
+  }
+ ],
+ "Mansehra_District": [
+  {
+   "line": 192,
+   "header0": "Tehsil",
+   "count": 6,
+   "names": [
+    "Baffa Pakhal",
+    "Bala Kot Tehsil",
+    "Darband",
+    "Mansehra Tehsil",
+    "Oghi Tehsil",
+    "Tanawal Tehsil"
+   ]
+  }
+ ],
+ "Mardan_District": [
+  {
+   "line": 372,
+   "header0": "Tehsil",
+   "count": 5,
+   "names": [
+    "Ghari Kapura Tehsil",
+    "Katlang Tehsil",
+    "Mardan Tehsil",
+    "Rustam Tehsil",
+    "Takht Bhai Tehsil"
+   ]
+  }
+ ],
+ "Mohmand_District": [
+  {
+   "line": 100,
+   "header0": "Tehsil",
+   "count": 7,
+   "names": [
+    "Ambar Utman Khel Tehsil",
+    "Halim Zai Tehsil",
+    "Pindiali Tehsil",
+    "Pran Ghar Tehsil",
+    "Safi Tehsil",
+    "Upper Mohmand",
+    "Yake Ghund Tehsil"
+   ]
+  }
+ ],
+ "North_Waziristan_District": [
+  {
+   "line": 103,
+   "header0": "Tehsil",
+   "count": 9,
+   "names": [
+    "Datta Khel Tehsil",
+    "Dossali Tehsil",
+    "Gharyum Tehsil",
+    "Ghulam Khan Tehsil",
+    "Mir Ali Tehsil",
+    "Miran Shah Tehsil",
+    "Razmak Tehsil",
+    "Shewa Tehsil",
+    "Spinwam Tehsil"
+   ]
+  }
+ ],
+ "Nowshera_District": [
+  {
+   "line": 189,
+   "header0": "Tehsil",
+   "count": 3,
+   "names": [
+    "Jehangira Tehsil",
+    "Nowshera Tehsil",
+    "Pabbi Tehsil"
+   ]
+  }
+ ],
+ "Orakzai_District": [
+  {
+   "line": 110,
+   "header0": "Tehsil",
+   "count": 4,
+   "names": [
+    "Central Orakzai Tehsil",
+    "Ismail Zai Tehsil",
+    "Lower Orakzai Tehsil",
+    "Upper Orakzai Tehsil"
+   ]
+  }
+ ],
+ "Paharpur_District": [
+  {
+   "line": 87,
+   "header0": "Tehsil",
+   "count": 2,
+   "names": [
+    "Paharpur Tehsil",
+    "Paniala Tehsil"
+   ]
+  }
+ ],
+ "Peshawar_District": [
+  {
+   "line": 436,
+   "header0": "Tehsil",
+   "count": 7,
+   "names": [
+    "Badbher Tehsil",
+    "Chamkani Tehsil",
+    "Hassan Khel Tehsil",
+    "Mathra Tehsil",
+    "Peshawar City Tehsil",
+    "Peshtakhara Tehsil",
+    "Shah Alam Tehsil"
+   ]
+  }
+ ],
+ "Shangla_District": [
+  {
+   "line": 70,
+   "header0": "Tehsil",
+   "count": 7,
+   "names": [
+    "Alpuri Tehsil",
+    "Bisham Tehsil",
+    "Chakesar Tehsil",
+    "Martung Tehsil",
+    "Makhuzai Tehsil",
+    "Shahpur Tehsil",
+    "Puran Tehsil"
+   ]
+  }
+ ],
+ "Swabi_District": [
+  {
+   "line": 177,
+   "header0": "Tehsil",
+   "count": 4,
+   "names": [
+    "Lahor Tehsil",
+    "Razar Tehsil",
+    "Swabi Tehsil",
+    "Topi Tehsil"
+   ]
+  }
+ ],
+ "Swat_District": [
+  {
+   "line": 142,
+   "header0": "Tehsil",
+   "count": 7,
+   "names": [
+    "Behrain Tehsil",
+    "Matta Tehsil",
+    "Kabal Tehsil",
+    "Barikot Tehsil",
+    "Khwaza Khela Tehsil",
+    "Babuzai Tehsil",
+    "Charbagh Tehsil"
+   ]
+  }
+ ],
+ "Tank_District": [
+  {
+   "line": 95,
+   "header0": "Tehsil",
+   "count": 2,
+   "names": [
+    "Jandola Tehsil",
+    "Tank Tehsil"
+   ]
+  }
+ ],
+ "Torghar_District": [
+  {
+   "line": 126,
+   "header0": "Tehsil",
+   "count": 3,
+   "names": [
+    "Daur Maira Tehsil",
+    "Judba Tehsil",
+    "Khander Hassanzai Tehsil"
+   ]
+  }
+ ],
+ "Upper_Chitral_District": [
+  {
+   "line": 93,
+   "header0": "Tehsil",
+   "count": 4,
+   "names": [
+    "Buni Tehsil",
+    "Mulkoh Tehsil",
+    "Torkoh Tehsil",
+    "Mastuj Tehsil"
+   ]
+  }
+ ],
+ "Upper_Dir_District": [
+  {
+   "line": 122,
+   "header0": "Tehsil",
+   "count": 4,
+   "names": [
+    "Barawal Tehsil",
+    "Dir Tehsil",
+    "Kalkot Tehsil",
+    "Sharingal Tehsil"
+   ]
+  }
+ ],
+ "Upper_Kohistan_District": [
+  {
+   "line": 113,
+   "header0": "Tehsil",
+   "count": 4,
+   "names": [
+    "Dassu Tehsil",
+    "Harban Basha Tehsil",
+    "Kandia Tehsil",
+    "Seo Tehsil"
+   ]
+  }
+ ],
+ "Upper_South_Waziristan_District": [
+  {
+   "line": 64,
+   "header0": "Tehsil",
+   "count": 7,
+   "names": [
+    "Ladha Tehsil",
+    "Makin Tehsil",
+    "Sararogha Tehsil",
+    "Sarwakai Tehsil",
+    "Shaktoi Tehsil",
+    "Shawal Tehsil",
+    "Tiarza Tehsil"
+   ]
+  }
+ ],
+ "Upper_Swat_District": [
+  {
+   "line": 94,
+   "header0": "Tehsil",
+   "count": 3,
+   "names": [
+    "Behrain Tehsil",
+    "Matta Tehsil",
+    "Khwaza Khela Tehsil"
+   ]
+  }
+ ]
+}

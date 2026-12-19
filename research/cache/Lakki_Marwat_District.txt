@@ -1,0 +1,246 @@
+{{Short description|District in Pakistan}}
+{{Use Pakistani English|date=March 2024}}
+{{Use dmy dates|date=March 2024}}
+{{Infobox settlement
+| name                    = Lakki Marwat
+| official_name           = 
+| native_name             = {{lang|ur|{{nq|ضلع لکی مروت}}}}<br>{{lang|ps|{{script/Arabic|لکي مروت ولسوالۍ}}}}
+| native_name_lang        = [[Pashto]][[Urdu]]
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]]
+| total_type              = Total
+| image                   = Village Sherikhel Lakki Marwat, Pakistan.jpg
+| image_size              = 350px
+| alt                     = 
+| caption                 = Fields in Sherikhel village
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Lakki Marwat District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Bannu Division|Bannu]]
+| seat_type               = [[Headquarters]]
+| seat                    = [[Lakki Marwat]]
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Iqbal Hussain<ref>{{cite news|url=https://www.dawn.com/news/1669441|title=Widening of key Lakki road okayed|date=15 January 2022|access-date=3 March 2024|work=Dawn newspaper}}</ref>
+| leader_title1           = District Police Officer
+| leader_name1            = N/A
+| leader_title2           = District Health Officer
+| leader_name2            = N/A
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 3296
+| population_footnotes    = <ref name="2023 census"/>
+| population_rural        = 927,403 (90.10%)
+| population_urban        = 103,045 (9.90%)
+| population_as_of        = [[2023 Census of Pakistan|2023]]
+| population_total        = 1040856
+| population_density_km2  = auto
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{ bulleted list| '''Total:'''<br />48.47% | '''Male:'''<br />67.36% | '''Female:'''<br />28.95% }}
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| established_title       = Established
+| established_date        = 1 July 1992
+| custom_label_sec1       = District Council
+| custom_data_sec1        = 
+| custom_label1_sec1      = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1       = 3
+| demographics_type1      = Demographics
+| demographics1_title2    = HDI
+| demographics1_info2     = 0.577
+| demographics1_title1    = Main language(s)
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_info1     = [[Pashto]]{{*}}[[Urdu]]
+| website                 = {{URL|lakkimarwat.kp.gov.pk}}
+| postal_code             = 28420
+}}
+
+'''Lakki Marwat''' ({{langx|ps|لکي مروت ولسوالۍ}}, {{langx|ur|{{nq|ضلع لکی مروت}}}}) is a [[Districts of Pakistan|district]] in  the [[Bannu Division]] of the [[Khyber Pakhtunkhwa]] province of [[Pakistan]]. It was created as an administrative district on 1 July 1992, prior to which it was a tehsil of [[Bannu District]].
+
+==Geography==
+The district is located in a southern part of [[Khyber Pakhtunkhwa|Khyber Paktunkhwa]]. It borders [[Karak District|Karak]] and [[Bannu District|Bannu]] districts to the north, [[Tank District|Tank district]] to the west, [[Dera Ismail Khan District|Dera Ismail Khan district]] to the south, and [[Mianwali District|Mianwali district]] of [[Punjab, Pakistan|Punjab]] to the east.
+
+The district is a combination of mountains and sandy plains. The mountainous areas are along the boundaries of the district especially in the east, southeast, southwest and northwest. In the southeast, the Marwat range separates Lakki Marwat from the [[Dera Ismail Khan District|Dera Ismail Khan district]] while in the east the Karak Niazi range separates it from the [[Mianwali District]]. It is surrounded by Baittani range on the west and southwest, which separates it from [[Tank District]] and [[South Waziristan]] districts.The general elevation of these hills ranges from 500 to 1000 meters above the sea level. The [[Kurrama River|Kurram river]] flows through the district from northwest to the southeast and joins the [[Indus River]] south of [[Isakhel]] town. One of its important tributary is [[Gambila River|Gambila river]], also known as the Tochi. The major part of this basin is an alluvial plain. A northern portion of this plain is situated chiefly in the Kurram Gambila Doab and irrigated by the Kurram river. It is a flat sandy area. The southern part is made up of undulating dunes of sand, furrowed at regular intervals by deep torrent beds which carry the drainage of the Marwat and Baittani ranges to the Gambila. It is good for cultivation, water table is quite deep below the soil surface. In the western portion of the district, the soil is fairly stiff clay covered by a layer of stones at the foot of the hills. The whole district is intersected by numerous hill torrents and deep ravines. The general elevation of the plain area is about 200 to 300 meters above sea level.
+
+== Administration ==
+Lakki Marwat district is subdivided into four [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]:
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil<ref name="2017census" />
+!Area
+(km<sup>2</sup>)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km<sup>2</sup>)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Bettani Tehsil]]
+|132
+|35,571
+|269.48
+|31.62%
+|
+|-
+|[[Ghazni Khel Tehsil]]
+|1,153
+|329,775
+|286.01
+|54.29%
+|
+|-
+|[[Lakki Marwat Tehsil]]
+|1,388
+|341,693
+|246.18
+|50.06%
+|
+|-
+|[[Sari Naurang Tehsil]]
+|623
+|333,817
+|535.82
+|42.66%
+|
+|}
+The district has three municipal committees.<ref name="censusp23">1998 District Census Report of Lakki Marwat, Population Census Organisation, Statistics Division, Government of Pakistan, Islamabad, 2000 Pg 23</ref> There are 157 mauzas (the smallest revenue unit).<ref name="censusp23" />
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly 
+! colspan="2" |Party Affiliation!! Constituency !! Year
+|-
+| [[Munawar Khan]]|| bgcolor="{{party color|Muttahida Majlis-e-Amal}}" | ||[[Muttahida Majlis-e-Amal]] ||[[Constituency PK-74 (Lakki Marwat-I)|Lakki Marwat-I]]||2018
+|-
+| [[Hisham Inamullah Khan]]|| bgcolor="{{party color|Pakistan Tehreek-e-Insaf}}" | ||[[Pakistan Tehreek-e-Insaf]]||[[Constituency PK-75 (Lakki Marwat-II)|Lakki Marwat-II]]|| 2018
+|-
+| [[Anwar Hayat Khan]]|| bgcolor="{{party color|Muttahida Majlis-e-Amal}}" | ||[[Muttahida Majlis-e-Amal]]||[[Constituency PK-76 (Lakki Marwat-III)|Lakki Marwat-III]]|| 2018
+|}
+
+==Demographics==
+
+=== Population ===
+{{Historical populations|1951|117612|1961|153126|1972|225529|1981|288759|1998|490025|2017|902,541|2023|1,040,856|align=center|percentages=pagr|footnote=Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>}}
+
+As of the [[2023 Pakistani census|2023 census]], Lakki Marwat district has 131,800 households and a population of 1,040,856. The district has a sex ratio of 102.61 males to 100 females and a literacy rate of 48.47%: 67.36% for males and 28.95% for females. 344,296 (33.22% of the surveyed population) are under 10 years of age. 103,089 (9.90%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref> [[Pashto]] was the predominant language, spoken by 99.66% of the population.<ref>{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref>
+
+=== Religion ===
+{| class="wikitable sortable"
+|+ Religion in contemporary Lakki Marwat District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web |title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE |url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/ |access-date=14 October 2021}}</ref>
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Lakki Marwat |url=https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/002 |archive-url= |archive-date= |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{Cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+|100,551
+|92.82%
+| 901,932
+|99.98%
+|1,034,204
+|99.80%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+|6,954
+|6.42%
+| 16
+|~0%
+|24
+|~0%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|827
+|0.76%
+|{{N/a}}
+|{{N/a}}
+|12
+|~0%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+|0
+|0.00%
+| 43
+|~0%
+|2,040
+|0.20%
+|-
+|Others
+|0
+|0.00%
+|147
+|0.02%
+|20
+|~0%
+|-
+! Total Population
+!108,332
+!100%
+! 902,138
+! {{Percentage | 1693594 | 1693594 | 2 }}
+!1,036,300{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Lakki Marwat tehsil of erstwhile Bannu district, which roughly corresponds to contemporary Lakki Marwat district excluding the former Frontier Region Lakki Marwat. District and tehsil borders have changed since 1941.}}
+|}
+
+== Climate ==
+The region has all the characteristics of a desert due to its sand dunes, scorching heat and dry weather. Summers are hot, while winters are moderately cool. The summer season begins from early May and continues till late September. June and July are the hottest months with a maximum temperature range of 42 to 45 degree Celsius and a minimum temperature range of about 29 to 35 degree Celsius. Periodic sand storms rage through the area during May and June due to the prevalent low humidity. The hot wind, locally known as ''Lu'' blows across the district in these months. The cool wave starts in October. Late November, December, January and February and early March are the winter months. Though the daytime temperature in winter is not that low, however there is always a sharp decrease in nights. The mean maximum and minimum temperatures during this period are 20 and 4 degree Celsius respectively. Rainfall is rare and sporadic and generally rains occur in July and August.
+
+== Transport ==
+Lakki Marwat was connected with Mari Indus through a narrow gauge railway line during the Raj. The city, a tehsil of Bannu then, was a railway junction. One line went to Bannu, its district, and the other to Tank. The extent of railways network has ever since defined the limits of the settled area bordering the tribal area to its west. The railway track has since been uprooted and the area now is connected through a network of roads. A detailed account of the rise and fall of this particular railway junction was published in the Daily Dawn [https://www.dawn.com/news/1571997].
+
+==Notable people==
+*[[Abdul Shakoor]], former Minister of Religious Affairs
+*[[Sant Singh Maskeen]], influential Sikh scholar and theologian
+
+==Neighboring areas==
+*[[Mianwali District]]
+*[[Tank District]]
+*[[Waziristan]]
+*[[Karak District|Karak]]
+*[[Dera Ismail Khan]]
+*[[Bannu]]
+
+==See also==
+* [[Marwat]]
+* [[Districts of Pakistan]]
+
+==References==
+{{Reflist}}
+
+{{Notelist}}
+
+==External links==
+*[https://web.archive.org/web/20150402120057/http://www.khyber.org/tribes/info/Eary_history_of_Marwats.shtml Early history of Marwats - ARCHIVED]
+*[https://web.archive.org/web/20150411014954/http://www.khyber.org/history/a/herbert_edwardess_description_.shtml Herbert Edwardes's description of Marwats .Hadi(1996).(1848–49) - ARCHIVED]
+*[https://web.archive.org/web/20150411014956/http://www.khyber.org/history/a/_marwat_uprising_against_the_s.shtml Marwat uprising against the Sikhs (1847) - ARCHIVED]
+*[https://web.archive.org/web/20190907215023/http://lakkimarwat.gkp.pk/ District Government Lakki Marwat]
+*[https://www.dawn.com/news/1571997 The Rise and Fall of a Railway Junction]
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Lakki-Marwat-Union-Councils}}
+{{Authority control}}
+{{Coord|32.605278|70.914444|display=title}}
+
+[[Category:Lakki Marwat District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

@@ -1,0 +1,935 @@
+{
+ "NA-10_Buner.txt": {
+  "infoboxName": "NA-10 Buner",
+  "region": "Buner District",
+  "previous": "NA-28 (Buner)",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Gohar Ali Khan",
+   "votes": "110,954",
+   "percentage": "54.45",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Awami National Party",
+   "candidate": "Abdur Rauf",
+   "votes": "31,056",
+   "percentage": "15.24",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Gohar Ali Khan won the election with 110,954 votes."
+ },
+ "NA-11_Shangla.txt": {
+  "infoboxName": "NA-11 Shangla",
+  "region": "Shangla District",
+  "previous": "NA-10 Shangla",
+  "win": {
+   "party": "Pakistan Muslim League (N)",
+   "candidate": "Amir Muqam",
+   "votes": "61,204",
+   "percentage": "41.08",
+   "ptifiled": false
+  },
+  "runner": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Said Fareen",
+   "votes": "55,312",
+   "percentage": "37.12",
+   "ptifiled": true
+  },
+  "ptiBackedIndependent": false,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Amir Muqam won the election with 61,204 votes."
+ },
+ "NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Palas_Kohistan.txt": {
+  "infoboxName": "NA-12 Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan",
+  "region": "Upper Kohistan DistrictLower Kohistan DistrictKolai-Palas District",
+  "previous": "NA-11 (Kohistan)",
+  "win": {
+   "party": "Pakistan Muslim League (N)",
+   "candidate": "Malik Muhammad Idrees",
+   "votes": "28,010",
+   "percentage": "27.69",
+   "ptifiled": false
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Malak Salahuddin Khan",
+   "votes": "23,014",
+   "percentage": "22.75",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": false,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Malik Muhammad Idrees won the election with 28,010 votes."
+ },
+ "NA-13_Battagram.txt": {
+  "infoboxName": "NA-13 Battagram",
+  "region": "Battagram District",
+  "previous": "NA-17 (Mansehra Kohistan) 1977-1988",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Muhammad Nawaz Khan Allai",
+   "votes": "32,647",
+   "percentage": "35.66",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Muhanmad Yousuf",
+   "votes": "21,542",
+   "percentage": "23.53",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Muhammad Nawaz Khan Allai won the election with 32,647 votes."
+ },
+ "NA-14_Mansehra-I.txt": {
+  "infoboxName": "NA-14 Mansehra",
+  "region": "Balakot Tehsil, Mansehra Tehsil (partly), and [[Baffa Pakhal",
+  "previous": "NA-14 Mansehra-I",
+  "win": {
+   "party": "Pakistan Muslim League (N)",
+   "candidate": "Sardar Muhammad Yousuf",
+   "votes": "115,642",
+   "percentage": "45.51",
+   "ptifiled": false
+  },
+  "runner": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Muhammad Saleem Imran",
+   "votes": "103,388",
+   "percentage": "40.69",
+   "ptifiled": true
+  },
+  "ptiBackedIndependent": false,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Sardar Muhammad Yousuf won the election with 115,642 votes."
+ },
+ "NA-15_Mansehra-cum-Torghar.txt": {
+  "infoboxName": "NA-15 Mansehra-cum-Torghar",
+  "region": "Oghi Tehsil, [[Darband, Khyber Pakhtunkhwa",
+  "previous": "NA-14 Mansehra-II",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Shahzada Muhammad Gushtasap Khan",
+   "votes": "105,259",
+   "percentage": "44.12",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Muslim League (N)",
+   "candidate": "Nawaz Sharif",
+   "votes": "80,413",
+   "percentage": "33.71",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Shahzada Muhammad Gushtasap Khan won the election with 105,259 votes."
+ },
+ "NA-16_Abbottabad-I.txt": {
+  "infoboxName": "NA-16 Abbottabad-I",
+  "region": "Abbottabad Tehsil (partly), Havelian Tehsil and Lora Tehsil of Abbottabad District",
+  "previous": "NA-17 (Abbottabad-I)",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Ali Asghar Khan",
+   "votes": "105,300",
+   "percentage": "43.52",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Muslim League (N)",
+   "candidate": "Murtaza Javed Abbasi",
+   "votes": "86,621",
+   "percentage": "35.80",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Ali Asghar Khan won the election with 105,300 votes."
+ },
+ "NA-17_Abbottabad-II.txt": {
+  "infoboxName": "NA-17 Abbottabad-II",
+  "region": "Lower Tanawal Tehsil and Abbottabad Tehsil (partly) including Abbottabad City, of Abbottabad District",
+  "previous": "NA-18 (Abbottabad-II)",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Ali Khan Jadoon",
+   "votes": "97,366",
+   "percentage": "56.21",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Muslim League (N)",
+   "candidate": "Mahabat Khan",
+   "votes": "44,760",
+   "percentage": "25.84",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Ali Khan Jadoon won the election with 97,366 votes."
+ },
+ "NA-18_Haripur.txt": {
+  "infoboxName": null,
+  "region": null,
+  "previous": null,
+  "win": {
+   "party": "Independent politician",
+   "candidate": "Omar Ayub",
+   "votes": "194,429",
+   "percentage": "55.39",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Muslim League (N)",
+   "candidate": "Babar Nawaz Khan",
+   "votes": "113,079",
+   "percentage": "32.22",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Omar Ayub Khan won with 194,429 votes."
+ },
+ "NA-19_Swabi-I.txt": {
+  "infoboxName": null,
+  "region": null,
+  "previous": null,
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Asad Qaiser",
+   "votes": "115,719",
+   "percentage": "54.37",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Fazal Ali Haqqani",
+   "votes": "45,764",
+   "percentage": "21.50",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Asad Qaiser won the election with 115,719 votes."
+ },
+ "NA-1_Upper_Chitral-cum-Lower_Chitral.txt": {
+  "infoboxName": "NA-1 Upper Chitral-cum-Lower Chitral",
+  "region": "Khyber Pakhtunkhwa",
+  "previous": "NA-1 Chitral",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Abdul Latif",
+   "votes": "61,834",
+   "percentage": "38.16",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Muhammad Talha Mahmood",
+   "votes": "42,987",
+   "percentage": "26.53",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== Election 2024 == In the general elections held on 8 February 2024, PTI-backed Independent candidate Abdul Latif won the seat by getting 61,834 votes. He later joined SIC as per party policy."
+ },
+ "NA-20_Swabi-II.txt": {
+  "infoboxName": null,
+  "region": null,
+  "previous": null,
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Shahram Khan Tarakai",
+   "votes": "123,828",
+   "percentage": "57.62",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Awami National Party",
+   "candidate": "Waris Khan",
+   "votes": "48,286",
+   "percentage": "22.47",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Shahram Khan Tarakai won with 123,828 votes."
+ },
+ "NA-21_Mardan-I.txt": {
+  "infoboxName": null,
+  "region": null,
+  "previous": null,
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Mujahid Ali",
+   "votes": "119,068",
+   "percentage": "51.18",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Azam Khan",
+   "votes": "52,222",
+   "percentage": "22.45",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Mujahid Ali won with 119,068 votes."
+ },
+ "NA-22_Mardan-II.txt": {
+  "infoboxName": "NA-22 Mardan-II",
+  "region": "[[Garhi Kapoora",
+  "previous": "NA-21 (Mardan-II)",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Atif Khan",
+   "votes": "115,935",
+   "percentage": "53.83",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Awami National Party",
+   "candidate": "Haider Khan Hoti",
+   "votes": "66,952",
+   "percentage": "31.09",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Atif Khan won the election with 115,935 votes."
+ },
+ "NA-23_Mardan-III.txt": {
+  "infoboxName": "NA-23 Mardan-III",
+  "region": "Takht Bhai Tehsil (partly) and Mardan Tehsil (partly) of Mardan District",
+  "previous": "NA-22 (Mardan-III)",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Ali Muhammad Khan",
+   "votes": "102,188",
+   "percentage": "51.59",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Awami National Party",
+   "candidate": "Ahmad Khan",
+   "votes": "33,922",
+   "percentage": "17.13",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Ali Muhammad Khan won the election with 102,188 votes."
+ },
+ "NA-24_Charsadda-I.txt": {
+  "infoboxName": null,
+  "region": null,
+  "previous": null,
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Malik Anwar Taj",
+   "votes": "89,841",
+   "percentage": "45.98",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Gohar Ali",
+   "votes": "48,264",
+   "percentage": "24.93",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Malik Anwar Taj won the election with 89,841 votes."
+ },
+ "NA-25_Charsadda-II.txt": {
+  "infoboxName": "NA-25 Charsadda-II",
+  "region": "Charsadda Tehsil of [[Charsadda District, Pakistan",
+  "previous": "NA-24 Charsadda-II",
+  "win": {
+   "party": "Independent politician",
+   "candidate": "Fazal Muhammad Khan",
+   "votes": "100,742",
+   "percentage": "45.93",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Awami National Party",
+   "candidate": "Aimal Wali Khan",
+   "votes": "68,019",
+   "percentage": "31.01",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Fazal Muhammad Khan won the election with 100,742 votes."
+ },
+ "NA-26_Mohmand.txt": {
+  "infoboxName": "NA-26 Mohmand",
+  "region": "Mohmand District",
+  "previous": "NA-43 (Tribal Area-IV)",
+  "win": {
+   "party": "Independent (politician)",
+   "candidate": "Sajid Khan Mohmand",
+   "votes": "41,502",
+   "percentage": "44.20",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Muhammad Arif",
+   "votes": "19,985",
+   "percentage": "21.29",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== Election 2024 == General elections were held on 8 February 2024. Sajid Khan Mohmand won the election with 41,502 votes."
+ },
+ "NA-27_Khyber.txt": {
+  "infoboxName": "NA-27 Khyber",
+  "region": "Khyber District",
+  "previous": "NA-44 (Tribal Area-V) and NA-45 (Tribal Area-VI)",
+  "win": {
+   "party": "Independent (politician)",
+   "candidate": "Mohammed Iqbal Khan Afridi",
+   "votes": "85,647",
+   "percentage": "62.99",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Muslim League (N)",
+   "candidate": "Shahjee Gul Afridi",
+   "votes": "18,979",
+   "percentage": "13.96",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== Election 2024 == General elections were held on 8 February 2024. Mohammed Iqbal Khan Afridi won the election with 85,647 votes."
+ },
+ "NA-28_Peshawar-I.txt": {
+  "infoboxName": "NA-28 Peshawar-I",
+  "region": "[[Mathra, Khyber Pakhtunkhwa",
+  "previous": "NA-2 (Peshawar-II)NA-3 (Peshawar-III)",
+  "win": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Noor Alam Khan",
+   "votes": "138,389",
+   "percentage": "57.39",
+   "ptifiled": false
+  },
+  "runner": {
+   "party": "Independent politician",
+   "candidate": "Sajid Nawaz",
+   "votes": "65,119",
+   "percentage": "27.00",
+   "ptifiled": true
+  },
+  "ptiBackedIndependent": false,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Noor Alam Khan won the election with 138,389 votes."
+ },
+ "NA-29_Peshawar-II.txt": {
+  "infoboxName": "NA-29 Peshawar-II",
+  "region": "[[Badaber",
+  "previous": "NA-1 Peshawar-INA-4 Peshawar-IV",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Arbab Amir Ayub",
+   "votes": "68,792",
+   "percentage": "56.06",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Awami National Party",
+   "candidate": "Saqib Ullah Khan",
+   "votes": "18,888",
+   "percentage": "15.39",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== Election 2024 == General elections were held on 8 February 2024. Arbab Amir Ayub won the election with 68,972 votes."
+ },
+ "NA-2_Swat-I.txt": {
+  "infoboxName": "NA-2 Swat-I",
+  "region": "Khyber Pakhtunkhwa",
+  "previous": "NA-30 (Swat-II)",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Amjad Ali Khan",
+   "votes": "88,938",
+   "percentage": "52.22",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Muslim League (N)",
+   "candidate": "Amir Muqam",
+   "votes": "37,764",
+   "percentage": "22.17",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== Election 2024 == In the 2024 Pakistani general election, PTI backed independent Amjad Ali Khan won the election by 51,174 votes by bagging 88,938 votes while his closest competitor, Amir Muqam could only get 37,764 votes."
+ },
+ "NA-30_Peshawar-III.txt": {
+  "infoboxName": "NA-30 Peshawar-III",
+  "region": "Khyber Pakhtunkhwa",
+  "previous": "NA-2 Peshawar-IINA-3 Peshawar-IIINA-4 Peshawar-IV",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Shandana Gulzar",
+   "votes": "78,971",
+   "percentage": "59.83",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Nasir Khan Musazai",
+   "votes": "20,950",
+   "percentage": "15.87",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== 2024 general election == General elections were held on 8 February 2024. Shandana Gulzar won the election with 78,971 votes."
+ },
+ "NA-31_Peshawar-IV.txt": {
+  "infoboxName": "NA-31 Peshawar-IV",
+  "region": "Khyber Pakhtunkhwa",
+  "previous": "NA-1 (Peshawar-I)NA-2 (Peshawar-II)NA-3 (Peshawar-III)",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Sher Ali Arbab",
+   "votes": "82,985",
+   "percentage": "58.00",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Peoples Party",
+   "candidate": "Arbab Alamgir Khan",
+   "votes": "22,543",
+   "percentage": "15.76",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== 2024 general election == General elections were held on 8 February 2024. Sher Ali Arbab won the election with 82,985 votes."
+ },
+ "NA-32_Peshawar-V.txt": {
+  "infoboxName": "NA-32 Peshawar-V",
+  "region": "Peshawar city (partly) of Peshawar District",
+  "previous": "NA-1 Peshawar-INA-3 Peshawar-III",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Asif Khan",
+   "votes": "122,792",
+   "percentage": "55.69",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Awami National Party",
+   "candidate": "Ghulam Ahmad Bilour",
+   "votes": "45,846",
+   "percentage": "20.79",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== 2024 general election == A general election was held on 8 February 2024. Asif Khan won the election with 122,792 votes."
+ },
+ "NA-33_Nowshera-I.txt": {
+  "infoboxName": "NA-33 Nowshera-I",
+  "region": "Jehangira Tehsil, [[Nowshera, Khyber Pakhtunkhwa",
+  "previous": "NA-6 Nowshera-II",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Syed Shah Ahad Ali Shah",
+   "votes": "93,474",
+   "percentage": "47.43",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Tehreek-e-Insaf Parliamentarians",
+   "candidate": "Pervez Khattak",
+   "votes": "26,592",
+   "percentage": "13.49",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Syed Shah Ahad Ali Shah won with 93,474 votes."
+ },
+ "NA-34_Nowshera-II.txt": {
+  "infoboxName": "NA-34 Nowshera-II",
+  "region": "[[Cherat",
+  "previous": "NA-26 Nowshera-II",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Zulfiqar Ali",
+   "votes": "95,704",
+   "percentage": "45.98",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Tehreek-e-Insaf Parliamentarians",
+   "candidate": "Imran Khattak",
+   "votes": "32,732",
+   "percentage": "15.72",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Zulfiqar Ali won with 95,704 votes."
+ },
+ "NA-35_Kohat.txt": {
+  "infoboxName": null,
+  "region": null,
+  "previous": null,
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Shehryar Afridi",
+   "votes": "128,594",
+   "percentage": "52.68",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Muslim League (N)",
+   "candidate": "Abbas Khan Afridi",
+   "votes": "59,034",
+   "percentage": "24.18",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Shehryar Afridi won the election with 128,594 votes."
+ },
+ "NA-36_Hangu-cum-Orakzai.txt": {
+  "infoboxName": "NA-36 Hangu-cum-Orakzai",
+  "region": "[[Hangu District, Pakistan",
+  "previous": "NA-33 Hangu",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Yousuf Khan",
+   "votes": "73,347",
+   "percentage": "54.52",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Obaidullah",
+   "votes": "35,178",
+   "percentage": "26.15",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Yousuf Khan won the election with 73,347 votes."
+ },
+ "NA-37_Kurram.txt": {
+  "infoboxName": "NA-37 Kurram",
+  "region": "Kurram District",
+  "previous": "NA-37 Tribal Area-II",
+  "win": {
+   "party": "Majlis Wahdat-e-Muslimeen",
+   "candidate": "Hameed Hussain",
+   "votes": "58,661",
+   "percentage": "38.18",
+   "ptifiled": false
+  },
+  "runner": {
+   "party": "Pakistan People's Party",
+   "candidate": "Sajid Hussain Turi",
+   "votes": "54,792",
+   "percentage": "35.66",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": false,
+  "noteProse": "== Election 2024 == General elections were held on 8 February 2024. Hameed Hussain won the election with 58,661 votes."
+ },
+ "NA-38_Karak.txt": {
+  "infoboxName": null,
+  "region": null,
+  "previous": null,
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Shahid Ahmed Khattak",
+   "votes": "117,998",
+   "percentage": "54.56",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Shah Abdul Aziz",
+   "votes": "40,949",
+   "percentage": "18.94",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Shahid Ahmed Khattak won the election with 117,998 votes."
+ },
+ "NA-39_Bannu.txt": {
+  "infoboxName": null,
+  "region": null,
+  "previous": null,
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Nasim Ali Shah",
+   "votes": "146,667",
+   "percentage": "52.71",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Zahid Akram Durrani",
+   "votes": "111,293",
+   "percentage": "40.00",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Naseem Ali Shah won with 146,667 votes."
+ },
+ "NA-3_Swat-II.txt": {
+  "infoboxName": "NA-3 Swat-II",
+  "region": null,
+  "previous": "NA-29 (Swat-I)",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Salim Rehman",
+   "votes": "81,490",
+   "percentage": "50.15",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Muslim League (N)",
+   "candidate": "Wajid Ali Khan",
+   "votes": "27,941",
+   "percentage": "17.19",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== Election 2024 == General elections were held on 8 February 2024. Salim Rehman won the election with 81,490 votes."
+ },
+ "NA-40_North_Waziristan.txt": {
+  "infoboxName": "NA-40 North Waziristan",
+  "region": "North Waziristan",
+  "previous": "NA-48 North Waziristan",
+  "win": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Misbahuddin",
+   "votes": "43,400",
+   "percentage": "30.50",
+   "ptifiled": false
+  },
+  "runner": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Aurang Zeb Khan",
+   "votes": "33,799",
+   "percentage": "23.75",
+   "ptifiled": true
+  },
+  "ptiBackedIndependent": false,
+  "noteProse": "== Election 2024 == General elections were held on 8 February 2024. Misbahuddin won the election with 43,400 votes."
+ },
+ "NA-41_Lakki_Marwat.txt": {
+  "infoboxName": null,
+  "region": null,
+  "previous": null,
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Sher Afzal Marwat",
+   "votes": "117,988",
+   "percentage": "48.76",
+   "ptifiled": false
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Asjad Mehmood",
+   "votes": "68,303",
+   "percentage": "28.23",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": false,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024."
+ },
+ "NA-42_South_Waziristan_Upper-cum-South_Waziristan_Lower.txt": {
+  "infoboxName": "NA-42 South Waziristan Upper-cum-South Waziristan Lower",
+  "region": "[[Upper South Waziristan District",
+  "previous": "NA-49 Tribal Area-X & NA-50 Tribal Area-XI",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Zubair Khan Wazir",
+   "votes": "20,240",
+   "percentage": "26.92",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Independent politician",
+   "candidate": "Ali Wazir",
+   "votes": "16,302",
+   "percentage": "21.68",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== Election 2024 == General elections were held on 8 February 2024. Zubair Khan Wazir won the election with 20,240 votes."
+ },
+ "NA-42_Tank.txt": {
+  "infoboxName": "NA-43 Tank-cum-Dera Ismail Khan",
+  "region": "Tank District and Paniala Tehsil, Kulachi Tehsil and Dera Ismail Khan Tehsil (partly) of Dera Ismail Khan District",
+  "previous": "NA-37 Tank & NA-51 T.A XXII",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Dawar Khan Kundi",
+   "votes": "64,575",
+   "percentage": "38.70",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Asad Mehmood",
+   "votes": "64,020",
+   "percentage": "38.36",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== 2024 general election == General elections were held on 8 February 2024. Dawar Khan Kundi won with 64,575 votes."
+ },
+ "NA-44_Dera_Ismail_Khan-I.txt": {
+  "infoboxName": "NA-44 Dera Ismail Khan-I",
+  "region": "Paharpur Tehsil, [[Dera Ismail Khan Tehsil",
+  "previous": "NA-38 D.I.Khan",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Ali Amin Gandapur",
+   "votes": "92,161",
+   "percentage": "44.17",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Fazal-ur-Rehman",
+   "votes": "59,585",
+   "percentage": "28.56",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Ali Amin Gandapur won the election with 92,161 votes. He later vacated the seat in favour of PK-113 Dera Ismail Khan-III to become the Chief Minister of Khyber Pakhtunkhwa."
+ },
+ "NA-45_Dera_Ismail_Khan-II.txt": {
+  "infoboxName": "NA-45 Dera Ismail Khan-II",
+  "region": "[[Paroa, Khyber Pakhtunkhwa",
+  "previous": "NA-39 (Dera Ismail Khan-II)",
+  "win": {
+   "party": "Pakistan People's Party",
+   "candidate": "Fatehullah Khan Miankhel",
+   "votes": "56,944",
+   "percentage": "37.41",
+   "ptifiled": false
+  },
+  "runner": {
+   "party": "Jamiat Ulema-e-Islam (F)",
+   "candidate": "Obaid Ur Rehman",
+   "votes": "48,361",
+   "percentage": "31.77",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": false,
+  "noteProse": "== 2024 general election == General elections were held on 8 February 2024. Fatehullah Khan Miankhel won the election with 56,944 votes."
+ },
+ "NA-4_Swat-III.txt": {
+  "infoboxName": null,
+  "region": null,
+  "previous": null,
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Sohail Sultan",
+   "votes": "88,085",
+   "percentage": "56.20",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Awami National Party",
+   "candidate": "Saleem Khan",
+   "votes": "20,997",
+   "percentage": "13.40",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== 2024 general election == General elections were held on 8 February 2024. Sohail Sultan won the seat with 88,085 votes."
+ },
+ "NA-5_Upper_Dir.txt": {
+  "infoboxName": "NA-5 Upper Dir",
+  "region": "Upper Dir District",
+  "previous": "NA-33 (Upper Dir-cum-Lower Dir)",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Sahibzada Sibghatullah",
+   "votes": "91,165",
+   "percentage": "44.28",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamaat-e-Islami",
+   "candidate": "Sahabzada Tariq Ullah",
+   "votes": "49,066",
+   "percentage": "23.83",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== Election 2024 == General elections were held on 8 February 2024. Sahibzada Sibghatullah won the election with 91,165 votes."
+ },
+ "NA-6_Lower_Dir-I.txt": {
+  "infoboxName": "NA-6 Lower Dir-I",
+  "region": "Lal Qilla Tehsil, Samarbagh Tehsil, Munda Tehsil and Balambat Tehsil (partly) of Lower Dir District",
+  "previous": "NA-34 (Lower Dir)",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Muhammad Bashir Khan",
+   "votes": "81,229",
+   "percentage": "49.14",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamaat-e-Islami",
+   "candidate": "Siraj-ul-Haq",
+   "votes": "57,458",
+   "percentage": "34.76",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== 2024 general election == General elections were held on 8 February 2024. Muhammad Bashir Khan won the election with 81,229 votes."
+ },
+ "NA-7_Lower_Dir-II.txt": {
+  "infoboxName": null,
+  "region": null,
+  "previous": null,
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Mehboob Shah",
+   "votes": "84,670",
+   "percentage": "49.03",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Jamaat-e-Islami",
+   "candidate": "Muhammad Ismail",
+   "votes": "31,104",
+   "percentage": "18.01",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "== 2024 general election == General elections were held on 8 February 2024. Mehboob Shah won the seat with 84,670 votes."
+ },
+ "NA-8_Bajaur.txt": {
+  "infoboxName": "NA-8 Bajaur",
+  "region": "Bajaur District",
+  "previous": "NA-40 (Tribal Area-I), NA-41 (Tribal Area-II), NA-42 (Tribal Area-III)",
+  "win": null,
+  "runner": null,
+  "ptiBackedIndependent": false,
+  "noteProse": "== Election 2024 == Elections were scheduled to be held on 8 February 2024 but postponed due to assassination of independent candidate Rehan Zeb Khan."
+ },
+ "NA-9_Malakand.txt": {
+  "infoboxName": "NA-9 (Malakand)",
+  "region": "Malakand District",
+  "previous": "NA-35 (Malakand Protected Area)",
+  "win": {
+   "party": "Pakistan Tehreek-e-Insaf",
+   "candidate": "Junaid Akbar",
+   "votes": "113,545",
+   "percentage": "57.83",
+   "ptifiled": true
+  },
+  "runner": {
+   "party": "Pakistan Peoples Party",
+   "candidate": "Syed Ahmad Ali Shah",
+   "votes": "40,785",
+   "percentage": "20.77",
+   "ptifiled": false
+  },
+  "ptiBackedIndependent": true,
+  "noteProse": "=== 2024 general election === General elections were held on 8 February 2024. Junaid Akbar won the election with 113,545 votes."
+ }
+}

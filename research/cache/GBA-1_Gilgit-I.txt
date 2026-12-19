@@ -1,0 +1,155 @@
+{{Short description|Constituency for the Gilgit Baltistan Assembly}}
+{{Infobox constituency
+| type = 
+| name = GBA-1 Gilgit-I
+| year = 2009
+| abolished = 
+| parl_name = [[Gilgit Baltistan Assembly]]
+| party = [[Pakistan People's Party]]
+| member = [[Amjad Hussain Azar]]
+| image = File:GBA-1 Gilgit-I Map (2026).svg
+| map1 = 
+| map2 = 
+| map3 = 
+| district = [[Gilgit District]]
+| region = 
+| elects_howmany = 
+| seats = 
+| electorate = 45,792 <ref name=2026-election>{{Citation |title=GBA-1 Gilgit-I Form 49 ( 2026) |date=2026-06-08 |url=http://archive.org/details/gba-1-form-49-2026 |access-date=2026-06-15}}</ref>
+| previous = 
+| next = 
+}}
+'''GBA-1 Gilgit-I''' is a constituency of [[Gilgit Baltistan Assembly]] which is currently represented by the [[Amjad Hussain Azar]] of [[Pakistan Peoples Party]] who is the current [[Chief Minister of Gilgit-Baltistan]].<ref name=":0">{{Cite web |last=Nagri|first=Jamil|date=2026-06-22|title=PPP's Amjad Hussain elected as GB chief minister after members take oath|url=https://www.dawn.com/news/2009973|access-date=2026-06-22|website=Dawn|language=en}}</ref>
+
+==Members of Assembly==
+{| class="wikitable"
+! colspan="2" |Election
+!Member
+!Party
+!Votes received
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2009 Gilgit-Baltistan Assembly election|2009]]
+|Syed Raziuddin Rizvi
+|[[Pakistan People's Party]]{{Efn|Rizvi was elected as an independent, but later joined PPP.<ref name=Rizvi-join-PPP>{{Cite news |date=2013-03-13 |title=G-B Assembly: Legislators demand arrest of escaped prisoners - The Express Tribune |url=http://tribune.com.pk/story/519921/g-b-assembly-legislators-demand-arrest-of-escaped-prisoners/ |archive-url=https://web.archive.org/web/20160316112750/http://tribune.com.pk/story/519921/g-b-assembly-legislators-demand-arrest-of-escaped-prisoners/ |archive-date=2016-03-16 |access-date=2026-06-19 |work=The Express Tribune |language=en-US}}</ref>}}
+|10,012 votes
+|-
+| style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|[[2015 Gilgit Baltistan Assembly election|2015]]
+|[[Jafarullah Khan]]
+|[[Pakistan Muslim League (N)]]
+|7,171 votes
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2020 Gilgit Baltistan Assembly election|2020]]
+|[[Amjad Hussain Azar]]
+|[[Pakistan Peoples Party]]
+|11,178 votes
+|-
+| style="background-color: {{party color|Pakistan Peoples Party}}" |
+|[[2026 Gilgit Baltistan Assembly election|2026]]
+|[[Amjad Hussain Azar]]
+|[[Pakistan Peoples Party]]
+|11,287 votes
+|}
+
+==Election 2009==
+Syed Raziuddin Rizvi an independent politician became member of assembly by getting 10012 votes.<ref>{{Cite web|title=GBLA-1 Gilgit Election 2009 Full Result Vote Candidate|url=https://www.electionpakistani.com/gilgit-baltistan-2009/GBLA-1.html|access-date=2020-12-25|website=www.electionpakistani.com}}</ref> He later joined [[Pakistan People's Party]] (PPP).<ref name=Rizvi-join-PPP />
+
+==Election 2015==
+[[Jafarullah|Jafarullah Khan]] of [[Pakistan Muslim League (N)]] won by getting 7171 votes and became Deputy Speaker of the Assembly.<ref>{{Cite web|title = GBLA-1 Gilgit I Detail Election Result 2015|url = http://electionpakistani.com/gilgit-baltistan-2015/GBLA-1.html|website = electionpakistani.com|access-date = 2016-02-14}}</ref>{{Election box begin |title=[[2015 Gilgit Baltistan Assembly election|2015 election]]}}
+{{Election box candidate no change|
+  |candidate  = [[Jafarullah Khan]]
+  |party      = [[Pakistan Muslim League (N)]] 	
+  |votes      = 7,171
+  |percentage = 36.39
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = [[Amjad Hussain Azar]]
+  |party      = [[Pakistan Peoples Party]]
+  |votes      = 6297
+  |percentage = 31.96
+  |change     = 
+}}
+{{Election box candidate no change|
+  |candidate  = Syed Nizam Ud Din Shah
+  |party      = [[Independent politician|Independent]]
+  |votes      = 22,85
+  |percentage = 11.59
+  |change     = 
+}}
+{{Election box candidate no change|
+  |party      = [[Majlis-e-Wahdat-e-Muslimeen]]
+  |candidate  = Muhammad Ilyas Siddiqui
+  |votes      = 2109	
+  |percentage = 10.70
+  |change     = 
+}}
+{{Election box majority||votes=874|percentage=4.43|change=}}
+{{Election box turnout||votes=19,703|percentage=64.48|change=}}
+{{Election box gain with party link|
+   |winner     = Pakistan Muslim League (N)
+   |loser      = Pakistan Peoples Party
+   |swing      = 
+ }}
+{{Election box end}}
+
+== Election 2020 ==
+Amjad Hussain Azar won by 11178 votes and became the opposition leader.<ref>{{Cite web|last=MASK|title=GBLA-1 Gilgit Election 2020 Full Result Vote Candidate|url=https://www.electionpakistani.com/gilgit-baltistan-2020/GBLA-1.html|access-date=2020-12-08|website=www.electionpakistani.com}}</ref>
+{| class="wikitable"
+|+
+!
+!Party
+!Candidate
+!Votes
+|-
+!
+|[[Pakistan Peoples Party|Pakistan Peoples]] 
+[[Pakistan Peoples Party|Party]]
+|[[Amjad Hussain Azar]]
+|11178
+|-
+!
+|[[Independent politician|Independent]]
+|Maulana Sultan Rais
+|8356
+|-
+!
+|[[Pakistan Tehreek-e-Insaf]]
+|Johar Ali 
+|2000
+|-
+!
+|[[Pakistan Muslim League (N)|Pakistan Muslim League]]
+[[Pakistan Muslim League (N)|(N)]]
+|[[Jafarullah Khan]]
+|85
+|}
+
+== Election 2026 ==
+{{Further|2026 Gilgit Baltistan Assembly election}}
+A general election was held on 7 June 2026. [[Amjad Hussain Azar]] won the election with 11,287 votes.<ref name=2026-election />{{Election box begin|title=[[2026 Gilgit Baltistan Assembly election|Election 2026]]: GBA-1 Giglit-I}}
+{{Election box winning candidate with party link|party=Pakistan People's Party|candidate=[[Amjad Hussain Azar]]|votes=11,287|percentage=37.89|change=}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Shafiq Ud Din|votes=6,472|percentage=21.73|change=}}
+{{Election box candidate with party link|party=Majlis Wahdat-e-Muslimeen|candidate=Muhammad Ilyas Saddiqi|votes=3,655|percentage=12.27|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Asif Khan|votes=2,694|percentage=9.04|change=}}
+{{Election box candidate with party link|party=Pakistan Rah-e-Haq Party|candidate=Himayat Ullah Khan|votes=2,290|percentage=7.69|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Jarrar Hussain|votes=1,535|percentage=5.15|change=}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Sultan Rais|votes=988|percentage=3.32|change=}}
+{{Election box candidate|party=Others|candidate=Others (sixteen candidates)|votes=866|percentage=2.91|change=}}
+{{Election box valid no change|votes=29,787|percentage=96.95}}
+{{Election box rejected|votes=936|percentage=3.05|change=}}
+{{Election box turnout|votes=30,723|percentage=67.09|change=}}
+{{Election box majority|votes=4,815|percentage=16.16|change=}}
+{{Election box registered electors|reg. electors=45,792}}
+{{Election box hold with party link no swing|winner=Pakistan People's Party}}
+{{Election box end}}
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+[[Category:Gilgit-Baltistan Legislative Assembly constituencies]]

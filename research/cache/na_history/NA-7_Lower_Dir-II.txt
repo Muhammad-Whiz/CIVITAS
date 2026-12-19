@@ -1,0 +1,175 @@
+{{Short description|National Assembly constituency in Lower Dir District, Khyber Pakhtunkhwa, Pakistan}}
+{{Use dmy dates|date=May 2026}}
+{{Use Pakistani English|date=May 2026}}
+{{Infobox constituency
+| type              =
+| name              = NA-7 Lower Dir-II
+| year              = 2018
+| abolished         =
+| parl_name         = [[National Assembly of Pakistan]]
+| party             = [[Pakistan Tehreek-e-Insaf]]
+| member            = [[Mehboob Shah]]
+| image             = NA-7 Lower Dir-II (2024).svg
+| map1              =
+| map2              =
+| map3              =
+| region            = [[Lal Qila Tehsil]], [[Samarbagh Tehsil]], [[Munda Tehsil]], and [[Balambat Tehsil]] (partly) of [[Lower Dir District]]
+| elects_howmany    =
+| electorate        = 413,777
+| previous          = [[NA-34 (Lower Dir)]]
+| next              =
+}}
+
+'''NA-7 Lower Dir-II''' ({{Nastaliq|این اے-7، لور دیر-II}}) is a constituency of the [[National Assembly of Pakistan]], located in [[Lower Dir District]], [[Khyber Pakhtunkhwa]]. Created in 2018 through the delimitation of [[NA-34 (Lower Dir)]], which had covered most of Lower Dir District from 1977 to 2018, it comprises [[Lal Qila Tehsil]], [[Samarbagh Tehsil]], [[Munda Tehsil]], and [[Balambat Tehsil]] excluding the Balambat and Rabat [[Union councils of Pakistan|union councils]]. The remaining portion of the former NA-34 was reconstituted as [[NA-6 Lower Dir-I]].<ref>{{cite book |title=Final List of National Assembly Constituencies |publisher=Election Commission of Pakistan |date=2018 |pages=2 |url=https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf |access-date=18 May 2018 |archive-url=https://web.archive.org/web/20180510050630/https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf |archive-date=10 May 2018 |url-status=live}}</ref> At the 2024 general election the registered electorate stood at 413,777.<ref>{{cite web |title=General Elections 2024 |url=https://ecp.gov.pk/general-elections-2024 |website=ecp.gov.pk |publisher=Election Commission of Pakistan |access-date=12 April 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |archive-date=6 January 2024 |url-status=dead}}</ref>
+
+== Members of Parliament ==
+
+=== 2018 to present: NA-7 Lower Dir-II ===
+{| class="wikitable"
+|-
+! colspan="2" | Election !! Member !! Party
+|-
+| style="background-color: {{party color|PTI}}" |
+| [[2018 Pakistani general election|2018]]
+| [[Muhammad Bashir Khan]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+| style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+| [[2024 Pakistani general election|2024]]
+| [[Mehboob Shah]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+== 2018 general election ==
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-7 Lower Dir-II<ref>{{cite web |title=ECP: General Election 25 July 2018: NA-7 (Lower Dir-II) |url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-7&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018 |website=ecp.gov.pk |publisher=Election Commission of Pakistan |access-date=16 August 2018}}</ref>}}
+{{Election box candidate with party link
+  |party      = Pakistan Tehreek-e-Insaf
+  |candidate  = '''[[Muhammad Bashir Khan]]'''
+  |votes      = '''63,017'''
+  |percentage = '''43.11'''
+  |change     = {{increase}}'''12.93'''
+}}
+{{Election box candidate with party link
+  |party      = Muttahida Majlis-e-Amal
+  |candidate  = [[Siraj-ul-Haq]]
+  |votes      = 46,040
+  |percentage = 31.50
+  |change     = {{decrease}}16.73<sup>†</sup>
+}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (six candidates)
+  |votes      = 32,666
+  |percentage = 22.35
+  |change     =
+}}
+{{Election box turnout
+  |votes      = 146,178
+  |percentage = 44.22
+  |change     = {{increase}}14.07
+}}
+{{Election box rejected
+  |votes      = 4,455
+  |percentage = 3.04
+  |change     =
+}}
+{{Election box majority
+  |votes      = 16,977
+  |percentage = 11.61
+  |change     =
+}}
+{{Election box registered electors
+  |reg. electors = 330,592
+}}
+{{Election box gain with party link no swing
+  |winner     = Pakistan Tehreek-e-Insaf
+  |loser      = Jamaat-e-Islami
+}}
+{{Election box end}}
+<sup>†</sup><small>''JI and JUI-F contested as part of MMA''</small>
+
+== 2024 general election ==
+{{further|Pakistani general election, 2024}}
+General elections were held on 8 February 2024.<ref name=ECP2024>{{cite web |title=General Elections 2024 |url=https://ecp.gov.pk/general-elections-2024 |website=ecp.gov.pk |publisher=Election Commission of Pakistan |access-date=12 April 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |archive-date=6 January 2024 |url-status=dead}}</ref> [[Mehboob Shah]] won the seat with 84,670 votes.<ref>{{cite news |title=NA-7 Election Result 2024 Lower Dir-II, Candidates List |url=https://www.geo.tv/election/NA-7 |work=geo.tv |publisher=Geo Television Network |access-date=16 October 2024 |language=en}}</ref>
+{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-7 Lower Dir-II}}
+{{Election box winning candidate with party link
+  |party      = Pakistan Tehreek-e-Insaf
+  |candidate  = [[Mehboob Shah]]{{efn|Filed nomination papers as a PTI candidate but was required by the Election Commission of Pakistan to contest as an independent candidate.|name=CandidateStatus}}
+  |votes      = 84,670
+  |percentage = 49.03
+  |change     = {{increase}}5.92
+}}
+{{Election box candidate with party link
+  |party      = Jamaat-e-Islami
+  |candidate  = Muhammad Ismail
+  |votes      = 31,104
+  |percentage = 18.01
+  |change     = N/A
+}}
+{{Election box candidate with party link
+  |party      = Pakistan People's Party
+  |candidate  = Alam Zaib Khan
+  |votes      = 20,464
+  |percentage = 11.85
+  |change     = {{increase}}4.80
+}}
+{{Election box candidate with party link
+  |party      = Awami National Party
+  |candidate  = [[Zahid Khan (politician)|Zahid Khan]]
+  |votes      = 16,653
+  |percentage = 9.64
+  |change     = {{decrease}}4.18
+}}
+{{Election box candidate with party link
+  |party      = Jamiat Ulema-e-Islam (F)
+  |candidate  = Siraj Ud Din
+  |votes      = 13,862
+  |percentage = 8.03
+  |change     = N/A
+}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (eleven candidates)
+  |votes      = 5,935
+  |percentage = 3.44
+  |change     =
+}}
+{{Election box turnout
+  |votes      = 176,936
+  |percentage = 42.76
+  |change     = {{decrease}}1.46
+}}
+{{Election box rejected
+  |votes      = 4,248
+  |percentage = 2.40
+  |change     =
+}}
+{{Election box majority
+  |votes      = 53,566
+  |percentage = 31.02
+  |change     = {{increase}}19.36
+}}
+{{Election box registered electors
+  |reg. electors = 413,777
+}}
+{{Election box end}}
+
+== See also ==
+* [[NA-6 Lower Dir-I]]
+* [[NA-8 Bajaur]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|7]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|7]]
+[[Category:Lower Dir District]]
+[[Category:2018 establishments in Pakistan]]
+{{KhyberPakhtunkhwa-constituency-stub}}

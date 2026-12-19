@@ -1,0 +1,79 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-36 Jammu and Others-III
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Muslim League (N)]]
+| member = [[Muhammad Ahsan Raza]]
+| image = LA-36 Jammu and Others-III.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Sialkot Tehsil]] of [[Sialkot District]]
+| elects_howmany = 
+| electorate = 93,804
+| previous = LA-32 Jammu and Others-III
+| next = 
+}}
+'''LA-36 Jammu and Others-III''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Muhammad Ahsan Raza]] of [[Pakistan Muslim League – Nawaz|Pakistan Muslim League (N)]] (PML(N)). It covers the area of [[Sialkot Tehsil]] in [[Sialkot District]]. Only refuges from [[Jammu Division|Jammu]] and [[Ladakh]] settled in Pakistan are eligible to vote in this constituency.<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-32.html|title=LA 32 Jammu and Others III AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-32 Jammu and Others-III}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = Muhammad Ishaq
+|votes      = 18,597
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Hafiz Hamid Raza]]|votes=14,776|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Chaudhary Shaukat Ali|votes=6,460|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Afzal Humayun|votes=29|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Naseer Ahmad|votes=20|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Chaudhary Muhammad Sohail|votes=19|percentage=|change=}}
+{{Election box turnout|votes=39,897|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+
+General elections were held on 25 July 2021.<ref>{{Cite web |last= |title=LA 36 Jammu Sialkot AJK Election Result 2021 Candidate Votes Kashmir |url=https://www.electionpakistani.com/ajk2021/LA-36.html |access-date=2023-05-04 |website=www.electionpakistani.com}}</ref>{{Election box begin |title=[[Azad Kashmir Election 2021|General election 2021]]: LA-36 Jammu and Others-III}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = Hafiz Hamid Raza
+|votes      = 22,096
+|percentage =41.30 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Ishaq|votes=20,467|percentage=38.26|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Rana Adnan Jamil|votes=7,049|percentage=13.18|change=}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Chaudhry Shaukat Ali|votes=2,609|percentage=4.88|change=}}
+{{Election box candidate|party=Others|candidate=Others (eight candidates)|votes=1,279|percentage=2.39|change=}}{{Election box turnout|votes=53,500|percentage=57.03|change=}}
+{{Election box majority|votes=1,629|percentage=3.04|change=}}{{Election box registered electors|reg. electors=93,804}}{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 2 August 2026. [[Muhammad Ahsan Raza]] won the election with 27,218 votes.<ref name=":34">{{Cite web |title=LA-36 Jammu & Others-III Form 26 (2026) |url=https://archive.org/details/la-36-form-26-2026 |access-date=2026-08-03 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026]]: LA-36 Jammu and Others-III}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Muhammad Ahsan Raza]]|votes=27,218|percentage=64.32|change={{increase}}26.06}}
+{{Election box candidate with party link|party=Pakistan People's Party|candidate=Ahsan Ismail|votes=12,990|percentage=30.70|change={{increase}}25.82}}{{Election box candidate|party=Others|candidate=Others (eleven candidates)|votes=2,106|percentage=4.98|change=}}
+{{Election box turnout|votes=43,081|percentage=43.05|change={{decrease}}13.98}}
+{{Election box total valid|votes=42,314|percentage=98.22|change=}}
+{{Election box rejected|votes=767|percentage=1.78|change=}}
+{{Election box majority|votes=14,228|percentage=33.62|change=}}
+{{Election box registered electors|reg. electors=100,073}}
+{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+<references />
+[[Category:Azad Kashmir Legislative Assembly constituencies]]
+
+{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}

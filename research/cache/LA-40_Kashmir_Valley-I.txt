@@ -1,0 +1,64 @@
+{{short description|Constituency of the Azad Kashmir Legislative Assembly}}
+{{Infobox constituency
+| type = 
+| name = LA-40 Kashmir Valley-I
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Peoples Party]]
+| member = [[Amir Abdul Ghaffar Lone]]
+| image = LA-40 Kashmir Valley-I.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = 
+| district = [[Sindh]] and [[Balochistan, Pakistan|Balochistan]]
+| elects_howmany = 
+| electorate = 5,327
+| previous = LA-36 Kashmir Valley-I
+| next = 
+}}
+'''LA-40 Kashmir Valley-I''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Amir Abdul Ghaffar Lone]] of the [[Pakistan Peoples Party]] (PPP). It covers the area of [[Sindh]] and [[Balochistan, Pakistan|Balochistan]]. Only refugees from the [[Kashmir Valley]] settled in Pakistan are eligible to vote in this constituency.<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-36.html|title=LA 36 Karachi Kashmir Valley AJK Election Result 2016|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+==Election 2016==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held in this constituency on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General election 2016]]: LA-36 Kashmir Valley-I<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Peoples Party
+|candidate  = [[Amir Abdul Ghaffar Lone]]
+|votes      = 1,320
+|percentage =50.50 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Naeem Khan|votes=507|percentage=19.40|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Tahir Ali Dani|votes=379|percentage=14.50|change=}}
+{{Election box candidate with party link|party=Muttahida Qaumi Movement – London|candidate=Abdul Rehman|votes=175|percentage=6.69|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Syed Rizwan|votes=170|percentage=6.50|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Ahmar Ghaffar Loan|votes=57|percentage=2.18|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Abdul Manan Khan|votes=3|percentage=0.11|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Bilal Mashkor Butt|votes=3|percentage=0.11|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Sakeena|votes=0|percentage=0.00|change=}}
+{{Election box turnout|votes=2,614|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}Aamir Abdul Ghaffar Lone of the [[Pakistan Peoples Party]] (PPP) won the seat by getting 2,165 votes.<ref>{{Cite web|last=MASK|title=LA 40 Kashmir AJK Election Result 2021 Candidate Votes Kashmir|url=https://www.electionpakistani.com/ajk2021/LA-40.html|access-date=2021-07-28|website=www.electionpakistani.com}}</ref>
+{{Election box begin|title=[[2021 Azad Kashmiri general election|General election 2021]]: LA-40 Kashmir Valley-I}}{{Election box winning candidate with party link|party=Pakistan Peoples Party|candidate=[[Amir Abdul Ghaffar Lone]]|votes=2,165|percentage=61.73|change={{increase}}11.23}}{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Muhammad Saleem Butt|votes=875|percentage=24.95|change={{increase}}18.26}}{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Tahir Ali Wani|votes=442|percentage=12.60|change={{decrease}}6.80}}{{Election box candidate with party link|party=Pak Sarzameen Party|candidate=Shabir Ahmed Khan|votes=16|percentage=0.46|change={{increase}}0.46}}{{Election box candidate|party=Others|candidate=Others (three candidates)|votes=9|percentage=0.26|change=}}{{Election box turnout|votes=3,507|percentage=65.83|change=}}{{Election box majority|votes=1,290|percentage=36.78|change=}}{{Election box registered electors|reg. electors=5,327}}{{Election box hold with party link no swing|winner=Pakistan Peoples Party}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 2 August 2026. [[Amir Abdul Ghaffar Lone]] won the election with 2,914 votes.<ref name=":38">{{Cite web |title=LA-40 Kashmir Valley-I Form 26 (2026) |url=https://archive.org/details/la-40-form-26-2026 |access-date=2026-08-03 |website=Internet Archive |language=en}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General election 2026 ]]: LA-40 Kashmir Valley-I}}
+{{Election box winning candidate with party link|party=Pakistan Peoples Party|candidate=[[Amir Abdul Ghaffar Lone]]|votes=2,914|percentage=89.61|change={{increase}}27.88}}
+{{Election box candidate with party link|party=Istehkam-e-Pakistan Party|candidate=Muhammad Saleem Butt|votes=136|percentage=4.18|change=}}{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Muhammad Naeem Khan|votes=102|percentage=3.14|change={{decrease}}9.46}}{{Election box candidate|party=Others|candidate=Others|votes=100|percentage=3.08|change=}}
+{{Election box turnout|votes=3,278|percentage=56.74|change={{decrease}}9.09}}
+{{Election box total valid|votes=3,252|percentage=99.21|change=}}
+{{Election box rejected|votes=26|percentage=0.79|change=}}
+{{Election box majority|votes=2,778|percentage=85.43|change=}}
+{{Election box registered electors|reg. electors=5,777}}
+{{Election box hold with party link no swing|winner=Pakistan People's Party}}
+{{Election box end}}
+
+== References ==
+<references />{{Pakistan-gov-stub}}{{Constituencies of AJK Legislative Assembly}}
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

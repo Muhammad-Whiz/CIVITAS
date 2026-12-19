@@ -1,0 +1,240 @@
+{{protection padlock|small=yes}}
+{{multiple issues|
+{{More citations needed|date=November 2014}}
+{{original research|date=February 2018}}
+}}
+{{Infobox settlement
+| name               = Lower Dir District
+| official_name      = 
+| native_name        = {{lang|ur|{{nq|ضلع دیر زیریں}}}}<br>{{lang|ps|{{script/Arabic|ښکته دير ولسوالۍ}}}}
+| native_name_lang   = 
+| type    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image      = {{Photomontage
+|size = 250
+|photo1a = 
+|photo2a = Viw_of_Timergara_in_Summer._JPG.jpg
+}}
+| image_size          = 
+| alt          = 
+| caption      = Timergara, the district headquarters
+| image_map          = {{wikidata|property|raw|P242}}
+| map_size            = 
+| map_alt            = 
+| map_caption        = Lower Dir District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type   = Country
+| subdivision_name   = {{flag|Pakistan}}
+| subdivision_type1  = [[Provinces of Pakistan|Province]]
+| subdivision_name1  = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2  = [[Divisions of Pakistan|Division]]
+| subdivision_name2  = [[Malakand Division|Malakand]]
+| established_title  = Established
+| established_date   = 
+| founder            = 
+| seat_type          = [[Headquarters]]
+| seat               = [[Timergara]]
+| government_footnotes = 
+| government_type    = District Administration
+| leader_party       = 
+| leader_title       = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name        = Muhammad Fawad (BPS-20 PCS)
+| leader_title1      = District Police Officer
+| leader_name1       = Ikramullah Khan [[Police Service of Pakistan|(BPS-18 PSP)]]
+| leader_title2      = District Health Officer
+| leader_name2       = 
+| unit_pref          = Metric<!-- or US or UK -->
+| area_footnotes     = 
+| area_total_km2     = 1583
+| population_footnotes = <ref name="2023 census"/>
+| population_total   = 1650183
+| population_rural   = 1,602,327
+| population_urban   = 47,855 (2.90%)
+| population_as_of   = [[2023 Census of Pakistan|2023]]
+| population_density_km2 = auto
+| demographics1_title1 = Main language(s)
+| demographics_type2 = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics2_title1 = Literacy rate
+| demographics2_info1 = {{ bulleted list| '''Total:'''<br />57.36% | '''Male:'''<br />72.57% | '''Female:'''<br />43.16% }}
+| time_zone1          = [[Time in Pakistan|PST]]
+| utc_offset1        = 
+| custom_label_sec1    = District Council
+| custom_data_sec1    = 
+| custom_label1_sec2   = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec2   = 5
+| website            = {{URL|dirlower.kp.gov.pk}}
+| total_type         = Total
+| coordinates        = {{coord|34|51|N|71|51|E|display=inline,title|region:PK_type:adm2nd_source:GNS-enwiki}}
+}}
+'''Lower Dir District''' ({{langx|ps|ښکته دير ولسوالۍ}}, {{langx|ur|{{nq|ضلع دیر زیریں}}}}) is a [[Districts of Pakistan|district]] in the [[Khyber Pakhtunkhwa]] province of [[Pakistan]].<ref name=":0">{{Cite web |title=About District |url=https://dirlower.kp.gov.pk/page/about_district |website=Khyber Pakhtunkhwa: Deputy Commissioner Dir Lower}}</ref> [[Timergara]] is the district's headquarters and largest city.<ref name=":0" /> The Lower Dir district was formed in 1996, when [[Dir (region)|Dir District]] was divided into [[Upper Dir]] and [[Lower Dir district|Lower Dir]] districts.<ref name=":0" /> On 22 January 2023, both ''Lower Dir and Upper Dir districts'' were further bifurcated to create a new [[Central Dir District]].<ref>{{Cite web |date=2023-01-18 |title=KP gets another district |url=https://dunyanews.tv/en/Pakistan/691213-KP-gets-another-district- |access-date=2024-07-14 |website=Dunya News |language=en}}</ref>
+
+Lower Dir district borders with [[Swat District]] to the east, Afghanistan to the west, Upper Dir to the north and [[Malakand District|Malakand]] and [[Bajaur District]] to the south.
+
+== History ==
+At the time of independence of [[Pakistan]], Dir was a princely state ruled by Nawab Shah Jehan Khan. Dir was merged with Pakistan in 1969, declared a district in 1970, and split into Upper and Lower Dir in 1996.<ref name=":0" />
+
+==Education==
+* The [[University of Malakand]] is a public university located in [[Chakdara]].
+* The [[University of Dir]] is a newly established university located in Timergara.
+
+== Demographics ==
+
+{{Historical populations
+|align=center
+|percentages=pagr
+|1972 |277,481
+|1981 |404,844
+|1998 |717,649
+|2017 |1,436,082
+|2023 |1,650,183
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref><ref name="2023 census"/>}}
+
+As of the [[2023 Pakistani census|2023 census]], Lower Dir district has 202,836 households and a population of 1,650,183. The district has a sex ratio of 97.24 males to 100 females and a literacy rate of 57.36%: 72.57% for males and 43.16% for females. 542,074 (32.88% of the surveyed population) are under 10 years of age. 47,860 (2.90%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref> 4,439 (0.27%) people in the district were from religious minorities, mainly Christians.<ref>{{Cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref> [[Pashto]] was the predominant language, spoken by 99.54% of the population.<ref>{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref>
+
+==Administration==
+
+=== National Assembly ===
+[[NA-6 (Lower Dir-I)]] and [[NA-7 (Lower Dir-II)]] are constituencies of the [[National Assembly of Pakistan|National Assembly]] of Pakistan from Lower Dir district. These areas were formerly part of [[NA-34 (Lower Dir)]] constituency from 1977 to 2018. The delimitation in 2018 split Lower Dir into two separate constituencies, NA-6 (Lower Dir-I) and NA-7 (Lower Dir-II).
+
+===[[NA-34 (Lower Dir)|NA-34 constituency]] (2002-2018)===
+{| class="wikitable sortable"
+! Member of National Assembly !! Party affiliation !! Year
+|-
+| [[Qazi Hussain Ahmad]] ||[[Muttahida Majlis-e-Amal]] ||2002
+|-
+|Maulana Ahmad Ghafoor Ghawas||[[Muttahida Majlis-e-Amal]]||2003
+|-
+|  Malak Azmat Khan|| [[Pakistan Peoples Party]]|| 2008
+|-
+| Shahib Zada Muhammad Yaqub ||[[Jamaat-e-Islami Pakistan]]  ||2013
+|}
+
+===Since 2018: [[NA-6 (Lower Dir-I)]] and [[NA-7 (Lower Dir-II)]]===
+{| class="wikitable sortable"
+! Member of National Assembly !! Party affiliation !! Constituency !! Year
+|-
+|[[Mehboob Shah]]||[[Pakistan Tehreek-e-Insaf|PTI]]||[[NA-6 (Lower Dir-I)]]||2018
+|-
+| [[Muhammad Bashir Khan]] ||[[Pakistan Tehreek-e-Insaf|PTI]] ||[[NA-7 (Lower Dir-II)]]||2018
+|}
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| Muhammad Azam Khan ||[[Pakistan Tehreek-e-Insaf]] ||[[Constituency PK-13 (Lower Dir-I)|PK-13 (Lower Dir-I)]]||2018
+|-
+| Humayun Khan|| [[Pakistan Tehreek-e-Insaf]]||[[Constituency PK-14 (Lower Dir-II)|PK-14 (Lower Dir-II)]]|| 2018
+|-
+| Shafi ullah|| [[Pakistan Tehreek-e-Insaf]]||[[Constituency PK-15 (Lower Dir-III)|PK-15 (Lower Dir-III)]]|| 2018
+|-
+| Bahdur Khan||[[Awami National Party]] ||[[Constituency PK-16 (Lower Dir-IV)|PK-16 (Lower Dir-IV)]]||2018
+|-
+| Liaqat Ali Khan|| [[Pakistan Tehreek-e-Insaf]]||[[Constituency PK-17 (Lower Dir-V)|PK-17 (Lower Dir-V)]]||2018
+|}
+
+=== Tehsils ===
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Adenzai Tehsil]]
+|372
+|378,915
+|1,018.59
+|62.19%
+|
+|-
+|[[Balambat Tehsil]]
+|...
+|...
+|...
+|...
+|
+|-
+|[[Khal Tehsil]]
+|...
+|...
+|...
+|...
+|
+|-
+|[[Lal Qilla Tehsil]]
+|216
+|247,381
+|1,145.28
+|53.29%
+|
+|-
+|[[Munda Tehsil]]
+|...
+|...
+|...
+|...
+|
+|-
+|[[Samar Bagh Tehsil]]
+|419
+|427,714
+|1,020.80
+|45.75%
+|
+|-
+|[[Timergara Tehsil]]
+|576
+|596,173
+|1,035.02
+|64.06%
+|
+|}
+
+==Notable people==
+* [[Nawabzada Shahabuddin Khan]], Former Ruler of Lower Dir<ref>{{cite news |title=Tribe seeks ban on sale, purchase of shared land |url=https://www.thenews.com.pk/print/119125-Tribe-seeks-ban-on-sale-purchase-of-shared-land |work=www.thenews.com.pk |language=en}}</ref><ref>{{cite web |last1=High Court |first1=Peshawar |date=17 November 2016 |title=Judgment Sheet In The Peshawar High Court - The Government Of Khyber Pakhtunkhwa & Others Vs. Nawabzada Muhammad Shahabuddin Through Lrs & Others |url=https://www.peshawarhighcourt.gov.pk/PHCCMS//judgments/R.F.A.--No.--53-M-of-2016--Govt-of-KPK-Vs--Nawabzada-M.-Shahabuddin.pdf |access-date=18 January 2024}}</ref>
+* [[Siraj ul Haq]], politician
+* [[Muhammad Bashir Khan]], politician
+* [https://www.thenews.com.pk/print/1276499-yousafzai-jirga-chief-vows-to-work-for-pakhtuns-unity Jehan Alam Khan], President / Head of World Yousafzai Jirga (WYJ)
+* [[Naseem Shah (cricketer)|Naseem Shah]], cricketer
+* [[Zahid Khan (politician)|Zahid Khan]], Ex-Senator
+* [[Abaseen Yousafzai]], Pashto poet
+* [[Noorena Shams]], squash player
+
+== Gallery ==
+<gallery>
+File:Nadi in maidan,dir.jpg|Maidan Valley, Lower Dir
+File:Lajbouk Dir Lower.jpg|Lajbouk, Lower Dir
+File:Chakdara, Lower Dir-KPK, Pakistan.jpg|Chakdara, Lower Dir
+File:Kalpane lower dir asimmuu.jpg|Kalpani Top, Lower Dir
+</gallery>
+
+==See also==
+{{portal|Pakistan}}
+
+* [[Constituency NA-6 (Lower Dir-I)]]
+* [[Constituency NA-7 (Lower Dir-II)]]
+* [[Education in Lower Dir District]]
+* [[Upper Dir District]]
+
+== References ==
+{{reflist}}
+
+==External links==
+*[https://web.archive.org/web/20180122055254/http://www.lowerdir.pk/ Khyber-Pakhtunkhwa Government website section on Lower Dir]
+*[http://dirlower.com/ Khyber-Pakhtunkhwa news website section on Lower Dir]
+*https://senate.gov.pk/en/profile.php?uid=804
+*https://www.thenews.com.pk/print/1276499-yousafzai-jirga-chief-vows-to-work-for-pakhtuns-unity
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Lower Dir Union Councils}}
+
+[[Category:Lower Dir District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

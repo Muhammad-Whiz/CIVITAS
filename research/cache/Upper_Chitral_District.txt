@@ -1,0 +1,188 @@
+{{Short description|District in Pakistan}}
+{{Use Pakistani English|date=November 2023}}
+{{Use dmy dates|date=September 2023}}
+{{Infobox settlement
+| name                    = Upper Chitral District
+| official_name           = 
+| native_name             = {{lang|khw|{{script/Arabic|توری ݯھیترارو ضلع}}}}<br />{{lang|ur|{{nq|ضلع چترالِ بالا}}}}
+| native_name_lang        = Khowar
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]]
+| image                   = {{Photomontage
+|size = 250
+|photo1a = Sunrise in QL.jpg
+|photo2a = Bashkargol Lake being fed by glaciers.jpg
+}}
+| image_size              = 
+| alt                     = 
+| caption                 = Top: [[Qaqlasht Meadows]] above [[Buni]]<br />Bottom: [[Bashqar Gol Lake]] in Laspur valley
+| image_map               = Upper Chitral in Khyber Pakhtunkhwa (Pakistan).svg
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Location in the province of [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Malakand Division|Malakand]]
+| established_title       = Established
+| established_date        = 2018
+| seat_type               = Headquarters
+| seat                    = [[Buni]]
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Mr. Muhammad Irfan Uddin PMS (BPS-18)<ref>{{Cite web | url=https://www.dcuc.gov.pk/#:~:text=The%20newly%20appointed%20Deputy%20Commissioner,post%20on%2022%20September%202023 | title=District Administration Upper Chitral | archive-url=https://web.archive.org/web/20231031040450/https://www.dcuc.gov.pk/#:~:text=The%20newly%20appointed%20Deputy%20Commissioner,post%20on%2022%20September%202023 | archive-date=2023-10-31}}</ref>
+| leader_title1           = District Police Officer
+| leader_name1            = Shah Jahan [[Police Service of Pakistan|(BPS-18 PSP)]]
+| leader_title2           = District Health Officer
+| leader_name2            = N/A
+| area_total_km2          = 8392
+| population_footnotes    = <ref name="2023 census"/>
+| population_as_of        = [[2023 Pakistani census|2023]]
+| population_total        = 195528
+| population_rural        = 195,528
+| population_urban        = 0
+| population_density_km2  = auto
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{ bulleted list| '''Total:'''<br />73.83% | '''Male:'''<br />84.87% | '''Female:'''<br />62.11% }}
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| custom_label_sec1       = Numbers of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data_sec1        = 2
+| custom_label1_sec1      = 
+| custom_data1_sec1       = 
+| demographics1_title1    = Main language(s)
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_info1     = [[Urdu]], [[Pakistani English|English]], [[Pashto language|Pashto]], <br /> [[Khowar language|Khowar]] and [[Kalasha-mun|Kalash]]
+| website                 = {{URL|upperchitral.kp.gov.pk}}
+}}
+
+'''Upper Chitral District''' ({{langx|khw|{{script/Arabic|توری ݯھیترارو ضلع}}}}; {{langx|ur|{{nq|ضلع چترال بالا}}}}) is an administrative [[Districts of Pakistan|district]] in the province of [[Khyber Pakhtunkhwa]], Pakistan. [[Kho people]] are the dominant ethnic group in the district, forming 99.84% of the total population.
+
+[[Chitral River]] flows across the length of the district. Upper Chitral District along with [[Lower Chitral District]] were part of the erstwhile [[Chitral District]] which was the largest district in the Khyber-Pakhtunkhwa province, covering an area of 14,850 km<sup>2</sup>. Previously, it formed part of the [[Chitral (princely state)|Chitral princely state]] that encompassed the region until its incorporation into the Khyber Pakhtunkhwa province of Pakistan in 14 August 1947.<ref name="dawn">{{cite news|url=https://www.dawn.com/news/1446854|publisher=dawn.com|title=Upper Chitral gets status of separate district|date=21 November 2018|access-date=15 August 2020}}</ref> The former Chitral District was bifurcated into Upper Chitral and Lower Chitral Districts in November 2018.<ref>{{Cite web |title=Upper Chitral gets the status of separate district |date=21 November 2018 |url=https://www.dawn.com/news/1446854}}</ref>
+
+The town of [[Buni]] is the headquarters of the Chitral Upper District.<ref name="dawn"/> It borders [[Gilgit-Baltistan]] to the east, [[Badakshan]] province of [[Afghanistan]] to the north, [[Upper Dir District|Upper Dir]] District to the southwest and [[Swat District|Swat]] District to the southeast. The narrow strip of [[Wakhan Corridor]] separates Chitral from [[Tajikistan]] in the north.
+
+== Climate ==
+
+Chitral has a warm steppe climate influenced by the [[Hindu Kush]] mountain range. Summers are pleasantly warm without ever getting too hot. Winters are extremely cold; longer periods with subzero temperatures are not uncommon. Precipitation figures here are higher than in other regions in [[Pakistan]].
+
+== Demographics ==
+
+{{Historical populations
+|align=center
+|percentages=pagr
+|1961 |58,213
+|1972 |71,383
+|1981 |86,919
+|1998 |133,815
+|2017 |169,297
+|2023 |195,528
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>
+}}
+
+As of the [[2023 Pakistani census|2023 census]], Upper Chitral district has 26,365 households and a population of 195,528. The district has a sex ratio of 105.75 males to 100 females and a literacy rate of 73.83%: 84.87% for males and 62.11% for females. 44,351 (22.73% of the surveyed population) are under 10 years of age. The entire population lives in rural areas.<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+In the 2023 census, 782 (0.40% of the surveyed population) people were from religious minorities, half Christians and half 'Other' religions.<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+99.84% of the population spoke languages recorded as 'Other' on the census. The main language is [[Khowar language|Khowar]], sometimes called Chitrali, spoken by the Dardic [[Kho people|Kho]]. [[Wakhi language|Wakhi]] and [[Kyrgyz language|Kyrgyz]] is spoken in the northern regions along the Afghan border.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref><ref>{{Cite journal |last=Asim |first=Muhammad |date=2019-01-01 |title=Tajik and Kyrgyz Settlements around Broghil Pass; Impact on Khowar Culture in Khyber Pakhunkhwa and Gilgit-Baltistan |url=https://www.academia.edu/82065358/Tajik_and_Kyrgyz_Settlements_around_Broghil_Pass_Impact_on_Khowar_Culture_in_Khyber_Pakhunkhwa_and_Gilgit_Baltistan |journal=Pak-Iran Intellectuals Forum}}</ref>
+
+==Administrative Divisions==
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil<ref>[http://www.ecp.gov.pk/content/District.html Divisions/Districts of Pakistan] {{webarchive|url=https://web.archive.org/web/20060930093025/http://www.ecp.gov.pk/content/District.html|date=2006-09-30}} Note: Although divisions as an administrative structure has been abolished, the election commission of Pakistan still groups districts under the division names</ref>
+!Area
+(km²)<ref name=":0">{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KHYBER PAKHTUNKHWA |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=TABLE 12 : LITERACY RATE AND OUT OF SCHOOL POPULATION AGE (5-16) BY SEX AND RURAL/URBAN, CENSUS-2023 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_12.pdf}}</ref>
+!Union Councils
+|-
+|[[Buni Tehsil]]
+|...
+|...
+|...
+|...
+|
+|-
+|Mulkoh Tehsil
+|...
+|...
+|...
+|...
+|
+|-
+|[[Torkoh Tehsil]]
+|...
+|...
+|...
+|...
+|
+|-
+|[[Mastuj Tehsil]]
+|8,392
+|195,528
+|23.3
+|73.83%
+|
+|}
+
+== National Assembly ==
+The district along with Lower Chitral District is represented by one elected MNA (Member of National Assembly) in [[Pakistan National Assembly]]. Its constituency is [[NA-1 (Chitral)|NA-1]].
+{| class="wikitable sortable"
+!Member of National Assembly
+!Party Affiliation
+!Year
+|-
+|Abdul Akbar Khan
+|[[Muttahida Majlis-e-Amal|Muttahida Majlis e-Amal]]
+|2018
+|-
+|Abdul Latif
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|2024
+|-
+|}
+
+== Provincial Assembly ==
+The district along with Lower Chitral District is represented by one elected MPA in the [[Provincial Assembly of Khyber Pakhtunkhwa|provincial assembly]] who represent the following constituencies:PK-1
+
+== See also ==
+
+* [[List of cities in Pakistan by population]]
+** [[List of cities in Azad Jammu & Kashmir by population]]
+** [[List of cities in Gilgit-Baltistan by population]]
+** [[List of cities in Khyber Pakhtunkhwa by population]]
+** [[List of cities in Balochistan, Pakistan by population|List of cities in Balochistan by population]]
+** [[List of cities in Sindh by population]]
+** [[List of cities in Punjab, Pakistan by population]]
+* [[List of tehsils in Pakistan|Tehsils of Pakistan]]
+** [[Tehsils of Punjab, Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Tehsils of Khyber Pakhtunkhwa, Pakistan]]
+** [[List of tehsils of Balochistan|Tehsils of Balochistan, Pakistan]]
+** [[List of tehsils of Sindh|Tehsils of Sindh, Pakistan]]
+** [[List of tehsils of Azad Kashmir|Tehsils of Azad Kashmir]]
+** [[List of tehsils of Gilgit-Baltistan|Tehsils of Gilgit-Baltistan]]
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa, Pakistan]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+** [[List of districts in Gilgit-Baltistan|Districts of Gilgit-Baltistan]]
+
+== References ==
+{{Reflist}}
+{{Districts of Khyber Pakhtunkhwa}}
+
+{{coord missing|Pakistan}}
+
+[[Category:Districts of Khyber Pakhtunkhwa]]
+[[Category:Upper Chitral District]]

@@ -1,0 +1,307 @@
+{{Infobox settlement
+| name                    = Buner District
+| official_name           = 
+| native_name             = {{lang|ur|{{nq|ضلع بونیر}}}}<br />{{lang|ps|{{script/Arabic|بونېر ولسوالۍ}}}}
+| native_name_lang        = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = Buner 3.jpg
+| image_size              = 
+| alt                     = 
+| caption                 = Top: Karrakarr Buner Gateway <br />:Tabligh Markaz : Pir Baba Masjid: Torwarsak Mountain:Mahabanrr Tourist Camps
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = Buner District (red) in Khyber Pakhtunkhwa
+| custom_label_sec2       = Number of [[Union councils of Pakistan|Union Councils]]
+| custom_data_sec2        = 27<ref name="Village/Neighbourhood Council">{{cite web|url=http://lgkp.gov.pk/neighbourhood-council/|publisher=lgkp.gov.pk|title=Village/Neighbourhood Council|access-date=2017-07-03|archive-url=https://web.archive.org/web/20180226025051/http://lgkp.gov.pk/neighbourhood-council/|archive-date=2018-02-26}}</ref>
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Malakand Division|Malakand]]
+| founder                 = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Daggar, Pakistan|Daggar]]<ref name="rnw.nl">[http://www.rnw.nl/english/article/uncertainty-rules-pakistan%E2%80%99s-buner-district "Uncertainty rules Pakistan's Buner district"] {{Webarchive|url=https://web.archive.org/web/20140714152329/http://www.rnw.nl/english/article/uncertainty-rules-pakistan%E2%80%99s-buner-district |date=2014-07-14 }}, Radio Nertherlands Worldwide</ref>
+| government_footnotes    = 
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 1865
+| population_as_of        = [[2023 Census of Pakistan|2023]]
+| population_footnotes    = <ref name="2023 census"/>
+| population_total        = 1016869
+| population_density_km2  = auto
+| population_urban        = 0
+| population_rural        = 1,016,869
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{ bulleted list| '''Total:'''<br />43.75% | '''Male:'''<br />60.61% | '''Female:'''<br />27.40% }}
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| established_title       = District
+| established_date        = 1998
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Hamid Ali<ref>[https://ecp.gov.pk/storage/uploads/ZIU0DkqLCuXtnvwpQaAEFhImeLVXJHRk3lr6K4gZ.pdf List of District Returning Officers] ''[[Election Commission of Pakistan]]'' 11 December 2023 Retrieved 10 January 2024</ref>
+| leader_title1           = District Police Officer
+| leader_name1            = 
+| leader_title2           = District Health Officer
+| leader_name2            = Akhtar Nawaz
+| custom_label_sec1       = District Council
+| custom_data_sec1        = 
+| custom_label1_sec1      = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1       = '''6'''
+| demographics1_title1    = Main languages
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_info1     = [[Pashto language|Pashto]], [[Urdu]], [[Pakistani English|English]]
+| website                 = {{URL|buner.kp.gov.pk}}
+| nickname                = Gul Da Namair<ref>{{Cite web|url = https://tnnurdu.com/kp/39927/|title = بونیر کے روایتی پھول نمیر سے منسوب تین روزہ میلہ شروع ہوگیا|date = 13 October 2017|access-date = 30 June 2021|archive-date = 20 November 2022|archive-url = https://web.archive.org/web/20221120174313/https://tnnurdu.com/kp/39927/}}</ref>
+| area_code               = 0939
+| Populated Town          = 
+| postal_code_type        = Postal code of Daggar
+| postal_code             = 19290
+| motto                   = The Land of sufis          اولیاء کی سرزمین
+| population_demonym      = Buneri
+}}
+'''Buner District''' ({{langx|ps|بونېر ولسوالۍ}}, {{langx|ur|{{nq|ضلع بونیر}}}}) is a [[Districts of Pakistan|district]] in the [[Malakand Division]] of the Khyber Pakhtunkhwa province of Pakistan. Before receiving the status of a district in 1991, it was a [[tehsil]] in [[Swat District]].<ref name="1998census">{{Cite book| title = 1998 District Census report of Buner| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =98| date = 2000}}</ref>
+
+Buner, known for its large marble reserves, is home to the Shrine of [[Pir Baba]], a [[Sufi saint]] and spiritual guide of the Mughal Emperor Babur.<ref>{{Cite web |last=Khan |first=Nisar Ahmad |date=2015-12-13 |title=Mughal emperors' courtroom in ruins |url=https://www.dawn.com/news/1226028 |access-date=2025-10-07 |website=Dawn |language=en}}</ref> The armies of [[Alexander the Great]] passed through 
+the district, most notably in Karakar, Daggar, and Ambela. The locals later fought [[Mughal Empire|Mughal]] and British armies.<ref>{{Cite web |title=Buner |url=http://buner.kp.gov.pk/ |archive-url=https://web.archive.org/web/20250625011221/http://buner.kp.gov.pk/ |archive-date=2025-06-25 |access-date=2025-06-27 |website=buner.kp.gov.pk}}</ref>
+
+Buner's altitude starts at 1200&nbsp;ft in the south in Totalai and reaches a maximum height of 9,550&nbsp;ft at the Dosara Peak in the north. Most of the hills that encircle the Buner District are covered in pine trees. The Barandu, Chamla, and Budal are the three principal rivers; the former flows through the center of the district. The majority of people reside in rural areas, where agriculture is their primary source of income. The region's principal crops include sugarcane, tobacco, wheat, and maize.<ref>{{Cite web |date= |title=Buner |url=https://kp.gov.pk/page/m2_motorway/page_type/asdasdf |website=Khyber Pakhtunkhwa Official Web |archive-date=2023-11-26 |archive-url=https://web.archive.org/web/20231126043643/https://kp.gov.pk/page/m2_motorway/page_type/asdasdf |url-status=live }}</ref>
+
+The marble reserves of Buner make up 68% of the total marble reserves of Pakistan. A total of 450 factories and 316 marble mines currently operate in Buner District, annually contributing Rs 470m in royalty.<ref>{{Cite web |date=October 16, 2023 |title=High time for govt to protect Buner's marble industry from collapse |url=https://www.samaa.tv/208732749-high-time-for-govt-to-protect-buner-s-marble-industry-from-collapse |access-date=November 26, 2023 |website=Samaa TV |archive-date=November 26, 2023 |archive-url=https://web.archive.org/web/20231126043642/https://www.samaa.tv/208732749-high-time-for-govt-to-protect-buner-s-marble-industry-from-collapse |url-status=live }}</ref>
+
+== History ==
+The Buner Valley lies between [[Swabi]] to the south and [[Swat District|Swat]] to the north. It is a valley dotted with villages and divided into four sub-divisions. The Mora Hills and the Ilam range divide it from the [[Swat Valley]], while the Sinawar range from Yusafzai, the Guru mountains from the [[Mardan, Pakistan|Mardan Valley]], and the Duma range from the [[Puran, Pakistan|Puran Valley]].<ref name=EB1911>{{EB1911|inline=1 |wstitle=Buner |volume=4|page=798}}</ref>
+
+During the 1580s, a significant uprising against the [[Mughal Empire]] took place among the [[Yusufzai]] tribe.<ref>{{cite web|url=https://dsal.uchicago.edu/reference/gazetteer/pager.html?objectid=DS405.1.I34_V19_154.gif|title=Imperial Gazetteer2 of India, Volume 19– Imperial Gazetteer of India|publisher=Digital South Asia Library|page=152|access-date=22 April 2015|archive-date=5 December 2021|archive-url=https://web.archive.org/web/20211205202857/https://dsal.uchicago.edu/reference/gazetteer/pager.html?objectid=DS405.1.I34_V19_154.gif|url-status=live}}</ref> In late 1585, Mughal Emperor [[Akbar]] sent military forces under [[Zain Khan Koka]] and [[Birbal]] to crush the rebellion. In February 1586, near the [[Karakar Pass]], about 8,000 Mughal soldiers, including Birbal, were [[Battle of the Malandari Pass (1586)|killed]] by the [[Yusufzai|Yusufzai lashkar]], led by [[Kalu Khan Yousafzai|Kalu Khan]]. This was the greatest disaster faced by the [[Army of the Mughal Empire|Mughal Army]] during Akbar's reign.<ref>{{cite book |first=John F. |last=Richards |author-link=John F. Richards |series=The New Cambridge History of India |title=The Mughal Empire |publisher=Cambridge University Press |year=1993 |pages=50–51 |url=https://books.google.com/books?id=HHyVh29gy4QC&pg=PA50 |isbn=978-0-521-56603-2 |access-date=2020-09-07 |archive-date=2024-08-19 |archive-url=https://web.archive.org/web/20240819163422/https://books.google.com/books?id=HHyVh29gy4QC&pg=PA50#v=onepage&q&f=false |url-status=live }}</ref>
+
+During the 19th century, the inhabitants of Buner stood up twice against the [[British Raj]] during the [[Ambela campaign|Ambela Campaign]] and their [[Operations of the Buner Field Force (1897–1898)|rebellion]] in the [[Siege of Malakand|1897 Frontier Revolt]].{{sfn|Chisholm|1911}}
+
+In April 2009, militants of the extremist [[Tehrik-i-Taliban Pakistan]] seized control of Buner after a short battle with the local residents{{Citation needed|date=August 2023}} and began imposing strict regulations, which reportedly included the closure of video stores, ban on trimming beards, and restrictions on women's presence in public spaces.<ref>{{Cite news|url=https://www.npr.org/templates/story/story.php?storyId=103334961|title=Taliban Exert Influence In Pakistan|newspaper=NPR.org|access-date=2018-04-05|archive-date=2019-06-21|archive-url=https://web.archive.org/web/20190621155447/https://www.npr.org/templates/story/story.php?storyId=103334961|url-status=live}}</ref> On 29 April, the Government of Pakistan responded to the Taliban by deploying the army to the region, even parachuting troops in via helicopters.<ref>[https://web.archive.org/web/20090504084848/http://news.xinhuanet.com/english/2009-04/29/content_11280866.htm Pakistani forces seize main town of Buner district from Taliban]</ref> By the end of May 2009, almost the entire Buner was liberated from the Taliban's grip.<ref>{{Cite web |url=https://www.nation.com.pk/27-May-2009/90pc-buner-cleared-29-militants-6-troops-killed |title=90% Buner Cleared: May 27, 2009 |date=27 May 2009 |access-date=2009-06-12 |archive-url=https://web.archive.org/web/20120318054736/http://www.nation.com.pk/pakistan-news-newspaper-daily-english-online/Politics/27-May-2009/90pc-Buner-cleared-29-militants-6-troops-killed |archive-date=2012-03-18 |url-status=live }}</ref>
+
+=== 2025 flash flood ===
+{{main|2025 Khyber Pakhtunkhwa flash floods}}On the morning of August 15th, 2025, a cloudburst occurred in Beshonai village of Buner, causing more than 150 mm of rain in one hour only.<ref>{{Cite news |last1=Soomro |first1=Akhtar |last2=Shah |first2=Saeed |last3=Shah |first3=Saeed |date=2025-08-17 |title=Flash floods devastate Buner, Pakistan after rare cloudburst kills hundreds |url=https://www.reuters.com/business/environment/flash-floods-devastate-buner-pakistan-after-rare-cloudburst-kills-hundreds-2025-08-17/ |access-date=2025-08-23 |work=Reuters |language=en}}</ref> This led to flash floods in the district. Other villages affected severely included Pir Baba, Qadar Nagar, and Chagharzi.<ref>{{Cite web |last=Ali |first=Marium |title=Pakistan floods and cloudbursts visualised in maps and satellite images |url=https://www.aljazeera.com/news/2025/8/19/pakistan-floods-and-cloudbursts-visualised-in-maps-and-satellite-images |access-date=2025-08-23 |website=Al Jazeera |language=en}}</ref>
+
+The destruction caused by the flash flood was devastating. More than 200 people tragically lost their lives in Buner alone. Entire families were wiped out along with their homes when the Beshonai village was hit by giant rocks that were forced down from a mountain by the intense cloudburst.<ref>{{Cite web |title=PEOC RMS |url=https://rms.pdma.gov.pk/ViewDSR.aspx?DSRID=7418 |access-date=2025-08-23 |website=rms.pdma.gov.pk}}</ref>
+
+In the aftermath of the flood, the KP government released PKR 150 Million to cater to the immediate needs of the situation. Afterwards, the government raised PKR 500 Million for Buner.<ref>{{Cite web |last=Naqash |first=Zahid Imdad {{!}} APP {{!}} Muqadam Khan {{!}} Imran Gabol {{!}} Imtiaz Ali Taj {{!}} Tariq |date=2025-08-18 |title=KP govt releases Rs800m for flood-hit areas, Rs500m for worst-affected Buner as deaths hit 341 |url=https://www.dawn.com/news/1931669 |access-date=2025-08-23 |website=DAWN.COM |language=en}}</ref>
+
+== Demographics ==
+===Population===
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |109,147
+|1961 |123,217
+|1972 |187,984
+|1981 |265,517
+|1998 |506,048
+|2017 |895,460
+|2023 |1,016,869
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher=[[Pakistan Bureau of Statistics]] |access-date=2023-08-04 |archive-date=2023-06-05 |archive-url=https://web.archive.org/web/20230605161446/https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |url-status=live }}</ref>}}
+
+As of the [[2023 Pakistani census|2023 census]], Buner district has 118,665 households and a population of 1,016,869. The district has a sex ratio of 99.90 males to 100 females and a literacy rate of 43.75%: 60.61% for males and 27.40% for females. 310,484 (30.54% of the surveyed population) are under 10 years of age. The entire population lives in rural areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1|url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf|website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]|access-date=2024-08-01|archive-date=2024-07-26|archive-url=https://web.archive.org/web/20240726060615/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf|url-status=live}}</ref>
+
+===Languages===
+{{Pie chart
+| thumb = right
+| caption = Languages of Buner district (2023)
+| label1 = [[Pashto]]
+| value1 = 95
+| color1 = olive
+| label2 = [[Hindko]] & [[Gujari]]<ref name=":1" />
+| value2 = 5
+| color2 = lightblue
+}}
+
+At the time of the 2023 census, 95.91% of the population spoke [[Pashto]] and 2.07% [[Hindko]] as their first language.<ref name="2023census">{{cite web |title=Pakistan Census 2023 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]] |access-date=2024-08-01 |archive-date=2024-08-19 |archive-url=https://web.archive.org/web/20240819163312/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |url-status=live }}</ref>
+
+===Ethnic groups===
+[[Pashtun]],<ref name=":1">{{Cite journal |last=Rahman |first=Saddiq Ur |last2=Ullah |first2=Zahid |last3=Ali |first3=Ahmad |last4=Aziz |first4=Muhammad Abdul |last5=Alam |first5=Naveed |last6=Sher |first6=Hassan |last7=Ali |first7=Iftikhar |date=2022-08-01 |title=Traditional knowledge of medicinal flora among tribal communities of Buner Pakistan |url=https://www.sciencedirect.com/science/article/pii/S2667031322000604 |journal=Phytomedicine Plus |volume=2 |issue=3 |article-number=100277 |doi=10.1016/j.phyplu.2022.100277 |issn=2667-0313 |quote=The area is inhabited predominantly by various subtribes of the Yousafzai and Mandanr tribes of Pakhtuns, with a significant portion of Gujjars and Syeds (Arab descendants) as well. The native language of the area is Pashto, being understood by about 95% of the inhabitants, while 5% people are bilingual with Gujjari being their mother tongue, however they are fluent in Pashto as well.|doi-access=free }}</ref> [[Muslim Gurjars|Gujjar]]<ref name=":1" /><ref>{{Cite book |last1=Dichter |first1=David |url=https://books.google.com/books?id=qs5-AAAAMAAJ |title=The North-West Frontier of West Pakistan: A Study in Regional Geography |last2=Popkin |first2=Nathan S. |date=1967 |publisher=Clarendon P. |page=54 |language=en |quote=Sprinkled throughout Kohistan and Upper Hazara, and even extend-ing into Buner are a nomadic-type people known as Gujars.}}</ref> and Sayeds are Major ethnic groups in the Buner district. Other ethnic groups in region are [[Swati people (Pakistan)|Swati]] and [[Kho people|Chitarali]].
+
+===Religions===
+{| class="wikitable sortable"
+|+ ''Religion in Buner District''
+! rowspan="2" |Religion
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Buner |url=https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/019 |archive-url=https://web.archive.org/web/20240819163312/https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/019 |archive-date=2024-08-19 |website=[[Pakistan Bureau of Statistics]] |url-status=live }}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]] |access-date=2024-08-01 |archive-date=2024-08-19 |archive-url=https://web.archive.org/web/20240819163309/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |url-status=live }}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+| 894,058
+|99.84%
+|1,013,575
+|99.70%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+| 246
+|0.03%
+|141
+|0.01%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+| 23
+|~0%
+|1,872
+|0.18%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|{{N/a}}
+|{{N/a}}
+|1,200
+|0.10%
+|-
+|Others
+|1,133
+|0.13%
+|63
+|0.01%
+|-
+! Total Population
+! 895,460
+! {{Percentage | 1693594 | 1693594 | 2 }}
+!1,016,674{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|}
+
+==Administration==
+
+=== Buner Tehsils ===
+Buner District is subdivided into 6 [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]:
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu) (Pashto)
+!Area
+(km²)<ref>{{Cite web |title=Table 1: Area, Population by Sex, Sex Ratio, Population Density, Urban Population, Household Size and Annual Growth Rate, Census-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=Literacy Rate, Enrolment and Out of School Population by Sex and Rural/Urban, Census-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|
+
+|
+|-
+|[[Daggar Tehsil]]
+|({{langx|ur|{{nq|تحصیل ڈگر}}}})({{langx|ps|{{script/Arabic|ډاګر تحصیل}}}})
+|290
+|192,776
+|664.74
+|47.57%
+|
+|-
+|[[Gadezai Tehsil]]
+|({{langx|ur|{{nq|تحصیل  سلارزئی گدیزئی}}}})({{langx|ps|<nowiki>{{script/Arabic|ګدېزي  سلارزئي تحصیل </nowiki>}})
+|472
+|197,466
+|418.36
+|44.22%
+|
+|-
+|[[Gagra Tehsil]]
+|({{langx|ur|{{nq|تحصیل گاگرہ}}}})({{langx|ps|{{script/Arabic|ګګرا تحصیل}}}})
+|217
+|179,087
+|825.29
+|46.22%
+|
+|-
+|[[Khudu Khel Tehsil]]
+|({{langx|ur|{{nq|تحصیل خدو خیل}}}})({{langx|ps|{{script/Arabic|خدو خېل تحصیل}}}})
+|343
+|136,560
+|398.13
+|45.10%
+|
+|-
+|[[Mandanr Tehsil]]
+|({{langx|ur|{{nq|تحصیل چملہ}}}})({{langx|ps|{{script/Arabic|چملا تحصیل}}}})
+|325
+|185,031
+|569.33
+|39.47%
+|
+|}
+
+===National assembly===
+This district is represented by one elected MNA (Member of National Assembly) in [[Pakistan National Assembly]]. Its constituency is [[Constituency NA-28|NA-28]].<ref>{{cite web |url=http://ecp.gov.pk/GE.aspx |archive-url=https://web.archive.org/web/20130224004052/http://ecp.gov.pk/GE.aspx |archive-date=2013-02-24 |title=Election Commission of Pakistan}}</ref>
+{| class="wikitable"
+|-
+!colspan="1"|Election!!Member!!Party
+|-
+|| [[2002 Pakistani general election|2002]] || [[Sher Akbar Khan]]
+| [[Qaumi Watan Party|PPP (S)]]
+|-
+|| [[2008 Pakistani general election|2008]] || [[Istiqbal Khan]]
+| [[Awami National Party|ANP]]
+|-
+|| [[2013 Pakistani general election|2013]] || [[Sher Akbar Khan]]
+| [[Jamaat-e-Islami Pakistan|JI]]
+|-
+|| [[2018 Pakistani general election|2018]] || [[Sher Akbar Khan]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+|| [[2024 Pakistani general election|2024]] || [[Gohar Ali Khan|Barrister Gohar Ali]]
+| IND.
+|}
+===Provincial assembly===
+The district has three constituencies in the [[Provincial Assembly of Khyber Pakhtunkhwa]]<ref>[http://www.panwfp.gov.pk/index.php/members/bydistrict/en/9/65 Constituencies and MPAs – Website of the Provincial Assembly of the NWFP] {{webarchive |url=https://web.archive.org/web/20090422041524/http://www.panwfp.gov.pk/index.php/members/bydistrict/en/9/65 |date=April 22, 2009 }}</ref> and one in the [[National Assembly of Pakistan]].
+
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| [[Riaz Khan (politician)|Riaz Khan]] ||[[Pakistan Tehreek-e-Insaf]] ||PK-20 Buner-I||2024
+|-
+| [[Syed Fakhr e Jehan]]||[[Pakistan Tehreek-e-Insaf]]||PK-21 Buner-II|| 2024
+|-
+| [[Abdul Kabir Khan]] ||[[Pakistan Tehreek-e-Insaf|PTI]]||PK-22 Buner-III||2024
+|}
+
+==Education==
+* [[University of Buner]]
+
+== Largest villages ==
+* [[Torwarsak]] is the most populated town in Buner which had population of about 39,514 in 2023.
+[[File:Torwarsak village Beautiful view.jpg|thumb|[[Torwarsak]] village in 2020]]
+* [[Totalai]] is the second most populated town with population of about 28,975 in 2023.
+* [[Ellai]] is the third most populated town with population of about 26,965 in 2023.
+* [[Rega, Buner]] is the fourth most populated town with population of about 25,538 in 2023.
+* '''Bajkata''' the population of bajkata union council is approximately 20,017  people in 2017 according to local administrative and national census record.
+* Kalpani is another town with a population of about 18,500 in 2018.<ref name=":0">{{Cite web |url=https://www.politicpk.com/bunner-district-population-of-cities-towns-and-villages-2017-2018/ |title=Buner District Population of Cities, Towns and Villages 2017-2018 |first=Rafiullah |last=Babbar |date=26 May 2018 |access-date=22 November 2021 |archive-url=https://web.archive.org/web/20250822170547/https://www.politicpk.com/bunner-district-population-of-cities-towns-and-villages-2017-2018/ |archive-date=2025-08-22}}</ref>
+{{Clear}}
+
+== See also ==
+{{Portal|Pakistan}}
+* [[Rustam, Mardan]]
+* [[Mardan]]
+* [[Swabi]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+==External links==
+{{commons category|Buner District}}
+{{Buner-Union-Councils|state=expanded}}
+{{Districts of Khyber Pakhtunkhwa|state=collapsed}}
+{{Authority control}}
+
+{{Coord|34.5169|N|72.4839|E|source:kolossus-cawiki|display=title}}
+
+[[Category:Buner District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

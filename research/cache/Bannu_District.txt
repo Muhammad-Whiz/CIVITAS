@@ -1,0 +1,537 @@
+{{Short description|District in Pakistan}}
+{{Use Pakistani English|date=March 2024}}
+{{Use dmy dates|date=March 2024}}
+{{Infobox settlement
+| name                    = District Bannu
+| official_name           = 
+| native_name             = {{lang|ur|{{nq|ضلع بنوں}}}}<br>{{lang|ps|{{script/Arabic|بنو ولسوالۍ}}}}
+| native_name_lang        = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]]
+| total_type              = Total
+| image                   = Akra Mound back.jpg
+| image_size              = 300px
+| alt                     = 
+| caption                 = Mound at [[Akra, Bannu|Akra]]
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_caption             = Bannu District (red) in [[Khyber Pakhtunkhwa]]
+| coordinates             = {{Coord|33.06048|70.552176|display=title}}
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Bannu Division|Bannu]]
+| established_title       = Established
+| established_date        = 
+| founder                 = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Bannu]]
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name             = Mohammad Khan Bangash
+| leader_title1           = Member of National Assambley
+| leader_name1            = Mualana Nasim Ali Shah
+| leader_title2           = District Health Officer
+| leader_name2            = N/A
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 1972
+| population_total        = 1,357,890
+| population_rural        = 1,309,492
+| population_urban        = 48398
+| population_as_of        = [[2023 Census of Pakistan|2023]]
+| population_footnotes    = <ref name="2023 census"/>
+| population_density_km2  = auto
+| demographics1_title1    = Main language(s)
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_info1     = [[Pashto]]{{*}}[[Urdu]]
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{ bulleted list| '''Total:'''<br />41.75% | '''Male:'''<br />58.47% | '''Female:'''<br />23.84% }}
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| custom_label_sec1       = District Council
+| custom_data_sec1        = 
+| custom_label1_sec1      = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1       = 5
+| website                 = {{URL|bannu.kp.gov.pk}}
+}}
+
+'''Bannu District''' ({{langx|ps|بنو ولسوالۍ}}, {{langx|ur|{{nq|ضلع بنوں}}}}) is a district in the [[Bannu Division]] of [[Khyber Pakhtunkhwa]], Pakistan. Its status as a district was formally recorded in 1861 during the [[British Raj]].<ref name="gazetteer"/><ref name="thor">{{cite book | title=Bannu; or our Afghan Frontier | publisher=Trűbner & Co. | date=1883 | author=S.S. Thorbourne | isbn=1314135279 | location=London}}<!--| access-date=9 May 2016 --></ref>{{rp|3}}
+
+Cloth weaving, sugar mills and the manufacturing of cotton fabrics, machinery and equipment are the major industries in Bannu. It is also known for its weekly ''Jumma'' fair.
+
+==Geography==
+District borders [[North Waziristan]] to the northwest, [[Karak District|Karak]] to the northeast, [[Lakki Marwat]] and [[Bettani]] to the southeast, and [[South Waziristan]] to the southwest. It is represented in the [[Provincial Assembly of Khyber Pakhtunkhwa|provincial assembly]] by four [[Member of the Provincial Assembly|MPAs]].<ref name="thor" />{{rp| 3–16}} It is surrounded by rugged and dry mountains, it is a fertile place, and early English visitors had been known to refer to it as a "paradise" – see the description by Edwardes quoted by Thornton.<ref name="gazetteer"/><ref name="thor" />{{rp|6–7}}
+
+The district forms a basin drained by the [[Kurram River]], [[Gambila River]] and [[Tochi river]]<ref name="gazetteer">{{cite web |title=Bannu District |url=https://dsal.uchicago.edu/reference/gazetteer/pager.html?objectid=DS405.1.I34_V06_398.gif |website=Imperial Gazetteer of India, v. 6, page 392|access-date=4 March 2024}}</ref>{{rp|392}} which originate in the hills of Waziristan. Extending its reach to the base of the frontier hills, the Bannu Valley unfolds as an asymmetrical oval, spanning 60 miles (97&nbsp;km) from north to south and 40 miles (64&nbsp;km) from east to west.<ref name="EB1911">{{EB1911|inline=1|wstitle=Bannu|volume=3|page=355}}</ref>
+
+==History==
+{{See also|Bannu}}
+The history of Bannu goes back to prehistoric times due to its strategic location. Notably, [[Sheri Khan Tarakai]] is an ancient settlement site located in the Bannu District. Here, remnants bear witness to the presence of the most ancient village settlement within the Bannu region. This site witnessed occupation from the late fifth century to the early third millennium BC.<ref>Petrie, C.A., Thomas, K.D. & Morris, J.C. 2010. Chronology of Sheri Khan Tarakai, in Petrie, C.A. (ed.). ''Sheri Khan Tarakai and early village life in the borderlands of north-west Pakistan'', Bannu Archaeological Project Monographs – Volume 1, Oxbow Books, Oxford: 343–352.</ref>
+
+The sacred texts of [[Zend Avesta]] and [[Vendidad]] mentions Varəna, the [[Avesta]]n predecessor of the name for Bannu, as one of the sixteen most beautiful and perfect lands created by [[Ahura Mazda]].<ref>[http://www.people.fas.harvard.edu/~witzel/AryanHome.pdf Michael Witzel, "The Home of the Aryans"] people.fas.harvard.edu.</ref> Bannu is the homeland and birthplace of [[Fereydun]].<ref>Gherardo Gnoli. Zoroaster's Time and Homeland: a study on the origins of Mazdeism.Published by Istituto Universitario Orientale (1980), ASIN: B0018NEFO0.</ref>{{rp|47–50}}
+
+[[Malik Dilasa Khan]] had also fought a successful battle against the Sikh Empire.<ref>{{Cite book |last=Rashid |first=Haroon |url=https://books.google.com/books?id=S3YMAQAAMAAJ&q=Ghazi+Dilasa+khan |title=History of the Pathans: The Ghurghushti, Beitani and Matti tribes of Pathans |date=2008 |publisher=Haroon Rashid |pages=436 |language=en}}</ref> in which he killed one of the prominent Sikh Military commander Jai Singh Atariwala in the Battle of Bannu.<ref>{{Cite book |last=Chopra |first=Gulshan Lall |url=https://books.google.com/books?id=mI9PAQAAMAAJ |title=Chiefs and Families of Note in the Punjab |date=1940 |publisher=Government Printing |pages=200 |language=en}}</ref>
+
+===British era (1849–1947)===
+Bannu District was annexed by the British from its former [[Sikhs|Sikh]] rulers after the [[Second Anglo-Sikh War]] of 1848–1849.<ref>{{Cite book |last=Banerjee |first=Abhijit |url=https://eml.berkeley.edu/~webfac/bardhan/e271_sp03/2_18.pdf |title=History, Institutions and Economic Performance: The Legacy of Colonial Land Tenure Systems in India (BREAD Working Paper No. 003) |last2=Iyer |first2=Lakshmi |date=January 2003 |publisher=Bureau for Research in Economic Analysis of Development |pages=39 |chapter=Appendix Table 1: Districts of British India, With Dates and Mode of Acquisition by the British}}</ref> After the British annexation of [[Punjab]], then including parts of the [[North-West Frontier Province (1901–55)|North-West Frontier Province]] (NWFP), the valley was administered by [[Herbert Edwardes]].<ref name="EB1911"/> In 1857 revolt the valley was peaceful, it was subject to incursions from the [[Wazir (Pashtun tribe)|Waziri tribes]] of the [[Tochi Valley]] and the neighbouring hills. The primary export of the region was [[wheat]], [[Salt]] and [[alum]] were also quarried at [[Kalabagh]].<ref name="EB1911"/>
+
+As of 1911, the [[Indus]] had no bridges within the district, but was navigable for local boats throughout its course of {{convert|76|mi|0|abbr=on}}.<ref name="EB1911"/>
+[[File:Hindus and Sikhs Migration to India.jpg|thumb|250px|right|Hindus and Sikhs of Bannu migrating to India during the [[Partition of India|partition of 1947]].]]
+
+===Jirga===
+====Bannu Jirga (1947)====
+{{Main|Bannu Resolution}}
+On 21 June 1947 in Bannu, a [[jirga]] was held by Pashtun leaders including [[Bacha Khan]], his brother [[List of Chief Ministers of Khyber Pakhtunkhwa|Chief Minister]] [[Dr Khan Sahib]], the [[Khudai Khidmatgars]], members of the Provincial Assembly, [[Mirzali Khan]] (Faqir of Ipi), and other tribal chiefs, just seven weeks before the [[Partition of India]]. The jirga declared the [[Bannu Resolution]],  which demanded that the Pashtuns be given a choice to have an independent state of [[Pashtunistan]] composing all Pashtun territories of British India, instead of being made to join either India or Pakistan. However, the [[British Raj]] refused to comply with the demand of this resolution, in response to which the Khudai Khidmatgars boycotted the [[1947 North-West Frontier Province referendum]] for merging the province into Pakistan.<ref>{{cite book |last=Ali Shah |first=Sayyid Vaqar |date=1993 |title=Afghanistan and the Frontier |url=https://books.google.com/books?id=c05uAAAAMAAJ |location=[[University of Michigan]] |publisher=Emjay Books International |page=256 |editor1-first=Fazal-ur-Rahim Khan |editor1-last=Marwat |access-date=2019-08-18 |archive-date=2019-12-19 |archive-url=https://web.archive.org/web/20191219182034/https://books.google.com/books?id=c05uAAAAMAAJ |url-status=live }}</ref><ref>{{cite book |last1=H Johnson |first1=Thomas |author-link1=Thomas Howard Johnson |last2=Zellen |first2=Barry |date=2014 |title=Culture, Conflict, and Counterinsurgency |url=https://books.google.com/books?id=B9ZZAgAAQBAJ |publisher=[[Stanford University Press]] |page=154 |isbn=9780804789219 |access-date=2019-08-18 |archive-date=2019-12-19 |archive-url=https://web.archive.org/web/20191219182407/https://books.google.com/books?id=B9ZZAgAAQBAJ |url-status=dead}}</ref>
+
+====Pashtun National Jirga (2022)====
+{{Main|Pashtun National Jirga}}
+On 11–14 March 2022, the [[Pashtun National Jirga]] was held at [[Mirakhel]] in Bannu District in order to defend the rights of the [[Pashtun people]] in the country. The critical issues which were faced by the Pashtuns were discussed during the jirga in a bid to suggest solutions to them.<ref>{{Cite web|url=https://www.thenews.com.pk/print/940729-nationalist-parties-convene-jirga-on-pakhtun-issues|title=Nationalist parties convene jirga on Pakhtun issues|date=March 12, 2022|website=The News International}}</ref><ref name="mashaal" >{{Cite web|url=https://www.mashaalradio.com/a/%D8%A8%D9%86%D9%88-%D9%BE%DA%9A%D8%AA%D9%88%D9%86-%D9%82%D8%A7%D9%85%D9%8A-%D8%AC%D8%B1%DA%AB%D9%87-%D9%BE%DB%8C%D9%84/31747725.html|title=په بنو کې درې ورځنۍ "پښتون قامي جرګه" روانه ده|website=Radio Mashaal|language=ps}}</ref>
+
+==Administrative subdivisions==
+Bannu District is divided into 6 [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]] and 46 [[Union councils of Pakistan|union councils]].<ref name=":0">{{Cite web|url=http://www.pbscensus.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf|title=Pakistan Tehsil Wise Census 2017 [PDF] (official)|website=www.pbscensus.gov.pk|archive-url=https://web.archive.org/web/20171107021641/http://www.pbscensus.gov.pk/sites/default/files/PAKISTAN%20TEHSIL%20WISE%20FOR%20WEB%20CENSUS_2017.pdf|archive-date=2017-11-07|url-status=dead|access-date=2017-11-11}}</ref><ref>{{cite web | url=http://www.pdma.gov.pk/documents/District_Tehsil_and_Union_code_Reference_Map_Bannu.pdf | title=Pakistan: North West Frontier Province District, Tehsil and Union Code Reference Map | publisher=United Nations Pakistan unportal.un.org.pk | date=1 July 2009 | author=Provincial Disaster Management Authority, Government of Khyber Pakhtunkhwa | archive-url=https://web.archive.org/web/20130810074849/http://www.pdma.gov.pk/documents/District_Tehsil_and_Union_code_Reference_Map_Bannu.pdf | archive-date=10 August 2013 | url-status=dead}}</ref>
+
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil<ref>[http://www.ecp.gov.pk/content/District.html Divisions/Districts of Pakistan] {{webarchive|url=https://web.archive.org/web/20060930093025/http://www.ecp.gov.pk/content/District.html|date=2006-09-30}} Note: Although divisions as an administrative structure has been abolished, the election commission of Pakistan still groups districts under the division names</ref>
+!Name 
+(Urdu)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Baka Khel Tehsil]]
+|({{langx|ur|{{nq|تحصیل بکاخیل}}}})
+({{langx|ps|{{script/Arabic|بکاخېل تحصیل}}}})
+|367
+|192,797
+|107.84
+|28.25%
+|
+|-
+|[[Bannu Tehsil]]
+|({{langx|ur|{{nq|تحصیل بنوں}}}})
+({{langx|ps|{{script/Arabic|بنو تحصیل}}}})
+|228
+|644,909
+|106.97
+|49.46%
+|
+|-
+|[[Domel Tehsil]]
+|({{langx|ur|{{nq|تحصیل ڈومیل}}}})
+({{langx|ps|{{script/Arabic|ډومیل تحصیل}}}})
+|425
+|224,428
+|115.54
+|41.38%
+|
+|-
+|[[Kakki Tehsil]]
+|({{langx|ur|{{nq|تحصیل ککی}}}})
+({{langx|ps|{{script/Arabic|ککي تحصیل}}}})
+|66
+|92,021
+|109.01
+|42.62%
+|
+|-
+|[[Miryan Tehsil]]
+|({{langx|ur|{{nq|تحصیل میریان}}}})
+({{langx|ps|{{script/Arabic|میریان تحصیل}}}})
+|141
+|166,473
+|1,180.66
+|31.77%
+|
+|-
+|[[Wazir Tehsil]]
+|
+|745
+|37,262
+|50.02
+|16.33%
+|
+|}
+
+
+== Provincial and National Assembly Seats ==
+The district has 4 Provincial Seats in the [[Khyber Pakhtunkhwa Assembly|Khyber-Pakhtunkhwa Assembly]]<ref>{{Cite web|url=http://www.pakp.gov.pk/2013/members-directory/by-seat/|title=By Seat {{!}} KP Assembly|website=www.pakp.gov.pk|language=en-US|access-date=2017-11-13|archive-date=4 February 2018|archive-url=https://web.archive.org/web/20180204125021/http://www.pakp.gov.pk/2013/members-directory/by-seat/|url-status=dead}}</ref> while it has 1 seat in [[National Assembly of Pakistan|National Assembly]].<ref>{{Cite web|url=http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-26|title=The Election Commission :: Untitled Page|date=2012-11-15|access-date=2017-11-13|url-status=bot: unknown|archive-url=https://web.archive.org/web/20121115231135/http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-26|archive-date=2012-11-15}}</ref>
+
+=== National Assembly ===
+* [[NA-39 (Bannu)]]
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || [[Syed Nasib Ali Shah|Maulana Syed Nasib Ali Shah]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2008 Pakistani general election|2008]] || [[Fazal-ur-Rehman (politician, born 1953)|Maulana Fazal-ur-Rehman]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|JUI-F}}" |
+|| [[2013 Pakistani general election|2013]] || [[Akram Khan Durrani]]
+| [[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+|-
+|style="background-color: {{party color|PTI}}" |
+|| [[2018 Pakistani general election|2018]] || |[[Imran Khan]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+| style="background-color: {{party color|MMA}}" |
+|| 2018 (by-election) || [[Zahid Akram Durrani]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|}
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly 
+! colspan="2" |Party Affiliation!! Constituency !! Year
+|-
+| [[Sher Azam Khan]] || bgcolor={{party color|Pakistan Peoples Party}}| ||[[Pakistan Peoples Party Parliamentarians]]||[[PK-99 (Bannu-I)|Bannu-I]]||2018
+|-
+| [[Pakhtoon Yar Khan]] || bgcolor={{party color|Pakistan Tehreek-e-Insaf}} | ||[[Pakistan Tehreek-e-Insaf]]||[[PK-100 (Bannu-II)|Bannu-II]]|| 2018
+|-
+| [[Shah Muhammad Khan]] || bgcolor={{party color|Pakistan Tehreek-e-Insaf}} | ||[[Pakistan Tehreek-e-Insaf]]||[[PK-101 (Bannu-III)|Bannu-III]]|| 2018
+|-
+| [[Akram Khan Durrani]] || bgcolor={{party color|MMA}} | ||[[Muttahida Majlis-e-Amal]]||[[PK-102 (Bannu-IV)|Bannu-IV]]||2018
+|}
+
+==Demographics==
+{{Historical populations
+|align=center
+|percentages=pagr
+|1972 |392,468
+|1981 |485,240
+|1998 |695,260
+|2017 |1,210,183
+|2023 |1,357,890
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref><ref name="2023 census"/>
+}}
+
+As of the [[2023 Pakistani census|2023 census]], Bannu district has 183,130 households and a population of 1,357,890. The district has a sex ratio of 108.33 males to 100 females and a literacy rate of 41.75%: 58.47% for males and 23.84% for females. 445,307 (32.87% of the surveyed population) are under 10 years of age. 48,398 (3.56%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+=== Religion ===
+
+{| class="wikitable sortable"
+|+ Religion in contemporary Bannu District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web |title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE |url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/ |access-date=14 October 2021}}</ref>
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Hangu |url=https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/011 |archive-url= |archive-date= |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref>{{Cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+|157,097
+|83.74%
+| 1,208,054
+|{{Percentage | 1208054 | 1210183 | 2 }}
+|1,349,359
+|99.61%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+|24,517
+|13.07%
+| 275
+|{{Percentage | 275 | 1210183 | 2 }}
+|279
+|0.02%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|5,285
+|2.82%
+|{{N/a}}
+|{{N/a}}
+|22
+|~0%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+|467
+|0.25%
+| 1,494
+|{{Percentage | 1494 | 1210183 | 2 }}
+|4,844
+|0.36%
+|-
+|Others
+|232
+|0.12%
+|360
+|0.04%
+|170
+|0.01%
+|-
+! Total Population
+!187,598
+!100%
+! 1,210,183
+! {{Percentage | 1693594 | 1693594 | 2 }}
+!1,354,674{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Bannu tehsil of erstwhile Bannu district, which roughly corresponds to contemporary Bannu district sans the former Frontier Region of Bannu. District and tehsil borders have changed since 1941.}}
+|}
+
+{| class="wikitable sortable"
+|+ Religious groups in Bannu District ([[British North-West Frontier Province]] era)
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1881<ref name="Census1881B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25057657 |jstor=saoa.crl.25057657 |access-date=16 June 2024 |title=Census of India, 1881 Report on the Census of the Panjáb Taken on the 17th of February 1881, vol. II. |year=1881 |pages=17}}</ref>
+! colspan="2" |1891<ref name="Census1891B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25318669 |jstor=saoa.crl.25318669 |access-date=22 June 2024 |title=The Punjab and its feudatories, part II--Imperial Tables and Supplementary Returns for the British Territory |year=1891 |pages=14}}</ref>
+! colspan="2" |1901<ref name="Census1901B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25363739 |jstor=saoa.crl.25363739 |access-date=25 February 2024 |title=Census of India 1901. [Vol. 17A]. Imperial tables, I-VIII, X-XV, XVII and XVIII for the Punjab, with the native states under the political control of the Punjab Government, and for the North-west Frontier Province. |year=1901 |pages=34}}</ref>
+! colspan="2" |1911<ref name="Census1911B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25394102 |jstor=saoa.crl.25394102 |access-date=23 September 2021 |title=Census of India 1911. Vol. 13, North-west Frontier Province : part I, Report; part II, Tables. |year=1911 |pages=306}}</ref>
+! colspan="2" |1921<ref name="Census1921B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25430163 |jstor=saoa.crl.25430163 |access-date=2 February 2023 |title=Census of India 1921. Vol. 14, North-west Frontier Province : part I, Report; part II, Tables. |year=1921 |pages=344}}</ref>
+! colspan="2" |1931<ref name="Census1931B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25793233|jstor=saoa.crl.25793233 |access-date=7 February 2023 |title=Census of India, 1931, vol. XV. North-west frontier province. Part I-Report. Part II-Tables |last1=Mallam |first1=G. L. |last2=Dundas |first2=A. D. F. |year=1933 |publisher=Peshawar, Printed by the manager, Government stationery and printing, 1933. |pages=373}}</ref>
+! colspan="2" |1941<ref name="Census1941B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.28215543 |jstor=saoa.crl.28215543 |access-date=23 September 2021 |title=Census of India, 1941. Vol. 10, North-West Frontier Province |year=1941 |pages=22}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+! [[Islam]] [[File:Star and Crescent.svg|15px]]
+| 301,002
+| {{Percentage | 301002 | 332577 | 2 }}
+| 337,269
+| {{Percentage | 337269 | 372276 | 2 }}
+| 206,429
+| {{Percentage | 206429 | 231485 | 2 }}
+| 225,374
+| {{Percentage | 225374 | 250086 | 2 }}
+| 219,695
+| {{Percentage | 219695 | 246734 | 2 }}
+| 237,674
+| {{Percentage | 237674 | 270301 | 2 }}
+| 257,648
+| {{Percentage | 257648 | 295930 | 2 }}
+|-
+! [[Hinduism]] [[File:Om.svg|15px]]
+| 30,643
+| {{Percentage | 30643 | 332577 | 2 }}
+| 33,832
+| {{Percentage | 33832 | 372276 | 2 }}
+| 22,178
+| {{Percentage | 22178 | 231485 | 2 }}
+| 20,721
+| {{Percentage | 20721 | 250086 | 2 }}
+| 23,509
+| {{Percentage | 23509 | 246734 | 2 }}
+| 26,181
+| {{Percentage | 26181 | 270301 | 2 }}
+| 31,471
+| {{Percentage | 31471 | 295930 | 2 }}
+|-
+! [[Sikhism]] [[File:Khanda.svg|15px]]
+| 790
+| {{Percentage | 790 | 332577 | 2 }}
+| 1,062
+| {{Percentage | 1062 | 372276 | 2 }}
+| 2,673
+| {{Percentage | 2673 | 231485 | 2 }}
+| 3,746
+| {{Percentage | 3746 | 250086 | 2 }}
+| 3,286
+| {{Percentage | 3286 | 246734 | 2 }}
+| 5,482
+| {{Percentage | 5482 | 270301 | 2 }}
+| 6,112
+| {{Percentage | 6112 | 295930 | 2 }}
+|-
+! [[Christianity]] [[File:Christian cross.svg|15px]]
+| 82
+| {{Percentage | 82 | 332577 | 2 }}
+| 58
+| {{Percentage | 58 | 372276 | 2 }}
+| 183
+| {{Percentage | 183 | 231485 | 2 }}
+| 245
+| {{Percentage | 245 | 250086 | 2 }}
+| 244
+| {{Percentage | 244 | 246734 | 2 }}
+| 964
+| {{Percentage | 964 | 270301 | 2 }}
+| 699
+| {{Percentage | 699 | 295930 | 2 }}
+|-
+! [[Jainism]] [[File:Jain_Prateek_Chihna.svg|15px]]
+| 60
+| {{Percentage | 60 | 332577 | 2 }}
+| 55
+| {{Percentage | 55 | 372276 | 2 }}
+| 22
+| {{Percentage | 22 | 231485 | 2 }}
+| 0
+| {{Percentage | 0 | 250086 | 2 }}
+| 0
+| {{Percentage | 0 | 246734 | 2 }}
+| 0
+| {{Percentage | 0 | 270301 | 2 }}
+| 0
+| {{Percentage | 0 | 295930 | 2 }}
+|-
+! [[Zoroastrianism]] [[File:Faravahar.svg|15px]]
+| 0
+| {{Percentage | 0 | 332577 | 2 }}
+| 0
+| {{Percentage | 0 | 372276 | 2 }}
+| 0
+| {{Percentage | 0 | 231485 | 2 }}
+| 0
+| {{Percentage | 0 | 250086 | 2 }}
+| 0
+| {{Percentage | 0 | 246734 | 2 }}
+| 0
+| {{Percentage | 0 | 270301 | 2 }}
+| 0
+| {{Percentage | 0 | 295930 | 2 }}
+|-
+! [[Buddhism]] [[File:Dharma_Wheel_(2).svg|15px]]
+| 0
+| {{Percentage | 0 | 332577 | 2 }}
+| 0
+| {{Percentage | 0 | 372276 | 2 }}
+| 0
+| {{Percentage | 0 | 231485 | 2 }}
+| 0
+| {{Percentage | 0 | 250086 | 2 }}
+| 0
+| {{Percentage | 0 | 246734 | 2 }}
+| 0
+| {{Percentage | 0 | 270301 | 2 }}
+| 0
+| {{Percentage | 0 | 295930 | 2 }}
+|-
+! [[Judaism]] [[File:Star_of_David.svg|15px]]
+| {{N/a}}
+| {{N/a}}
+| 0
+| {{Percentage | 0 | 372276 | 2 }}
+| 0
+| {{Percentage | 0 | 231485 | 2 }}
+| 0
+| {{Percentage | 0 | 250086 | 2 }}
+| 0
+| {{Percentage | 0 | 246734 | 2 }}
+| 0
+| {{Percentage | 0 | 270301 | 2 }}
+| 0
+| {{Percentage | 0 | 295930 | 2 }}
+|-
+! Others
+| 0
+| {{Percentage | 0 | 332577 | 2 }}
+| 0
+| {{Percentage | 0 | 372276 | 2 }}
+| 0
+| {{Percentage | 0 | 231485 | 2 }}
+| 0
+| {{Percentage | 0 | 250086 | 2 }}
+| 0
+| {{Percentage | 0 | 246734 | 2 }}
+| 0
+| {{Percentage | 0 | 270301 | 2 }}
+| 0
+| {{Percentage | 0 | 295930 | 2 }}
+|-
+! Total population
+! 332,577
+! {{Percentage | 332577 | 332577 | 2 }}
+! 372,276
+! {{Percentage | 372276 | 372276 | 2 }}
+! 231,485
+! {{Percentage | 231485 | 231485 | 2 }}
+! 250,086
+! {{Percentage | 250086 | 250086 | 2 }}
+! 246,734
+! {{Percentage | 246734 | 246734 | 2 }}
+! 270,301
+! {{Percentage | 270301 | 270301 | 2 }}
+! 295,930
+! {{Percentage | 295930 | 295930 | 2 }}
+|- class="sortbottom"
+| colspan="15" | {{small|Note1: [[British North-West Frontier Province]] era district borders are not an exact match in the present-day due to various bifurcations to district borders — which since created new districts — throughout the region during the post-independence era that have taken into account population increases.<br><br>Note2: Population decrease noted between 1891 census and 1901 census due to the creation of [[British North-West Frontier Province]], bifurcating from [[British Punjab province]]. The trans-Indus tract of Bannu district was allotted to the newly formed North-West Frontier Province, the cis-Indus tract remaining in the Punjab jurisdiction. The cis-Indus portions of the Dera Ismail Khan and the Bannu districts would comprise the new Punjab district of [[Mianwali District|Mianwali]].}}
+|}
+
+===Language===
+{{Pie chart
+| thumb = right
+| caption = Languages by number of speakers in the [[Bannu|Bannu city]], 1881<ref>{{Cite book|url=https://www.jstor.org/stable/saoa.crl.25057657|title=Report on the census of the Panjáb taken on the 17th of February 1881
+|jstor=saoa.crl.25057657
+|last1=Denzil Ibbetson
+|first1=Sir
+|last2=(India)
+|first2=Punjab
+|date=1881
+|volume=2
+}}</ref>
+| label1 = [[Pashto]]
+| value1 = 52.79
+| color1 = green
+| label2 = [[Punjabi language|Punjabi]]
+| value2 = 46.69
+| color2 = red
+| value3 = 0.33
+| color3 = orange
+| label3 = [[Hindustani language|Hindustani]]
+| label4 = Other
+| value4 = 0.19
+| color4 = yellow
+}}
+
+[[Pashto]] is the predominant language, spoken by 99.09% of the population.<ref>{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref>
+
+== Universities in Bannu ==
+District Bannu has two Universities with one i.e [https://ustb.edu.pk/ University of Science & Technology, Bannu] (USTB),<ref>{{Cite web|last=mskd|title=University of Science & Technology, Bannu|url=https://ustb.edu.pk/|access-date=2022-02-25|website=University of Science & Technology, Bannu|language=en}}</ref> founded in 2005 by Mr. Akram Khan Durrani, the then Chief Minister, has a full degree awarding status and another one as a campus of the University of Engineering & Technology (UET), Peshawar.  USTB offers a wide variety of courses in Science, Engineering and Arts subjects at Bachelors, Master and PhD level. These universities host students from District Bannu, the neighboring districts of Lakki Marwat, Karak, Waziristan  as well as from all over Pakistan.
+
+==See also==
+{{portal|Pakistan}}
+* [[Khyber Pakhtunkhwa]]
+
+==References==
+{{reflist}}
+
+{{Notelist}}
+
+==External links==
+* {{usurped|1={{Deprecated archive|url=https://archive.today/20120904142241/http://www.khyber.org/publications/031-035/bannuhistory.shtml|title="History and Settlement of Bannu, Excerpts from Gazetteer of the Bannu District, 1887", Khyber.org|sec=el}}}}
+* [http://www.bannu.com.pk Website about Bannu]
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Bannu-Union-Councils}}
+{{Authority control}}
+
+[[Category:Bannu District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]
+[[Category:1861 establishments in British India]]
+
+[[sv:Bannu District]]

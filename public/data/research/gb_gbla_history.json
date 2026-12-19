@@ -1,0 +1,1000 @@
+{
+  "meta": {
+    "title": "GBLA winners 2009 & 2015",
+    "retrieved": "2026-12-19",
+    "policy": "Real winners only. null when not found — never invented.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/2009_Gilgit-Baltistan_Assembly_election",
+      "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan",
+      "https://en.wikipedia.org/wiki/GBA-1_Gilgit-I",
+      "https://en.wikipedia.org/wiki/GBA-2_Gilgit-II",
+      "https://en.wikipedia.org/wiki/GBA-3_Gilgit-III",
+      "https://en.wikipedia.org/wiki/GBA-4_Nagar-I",
+      "https://en.wikipedia.org/wiki/GBA-5_Nagar-II",
+      "https://en.wikipedia.org/wiki/GBA-6_Hunza",
+      "https://en.wikipedia.org/wiki/GBA-7_Skardu-I",
+      "https://en.wikipedia.org/wiki/GBA-8_Skardu-II",
+      "https://en.wikipedia.org/wiki/GBA-9_Skardu-III",
+      "https://en.wikipedia.org/wiki/GBA-10_Skardu-IV",
+      "https://en.wikipedia.org/wiki/GBA-11_Kharmang",
+      "https://en.wikipedia.org/wiki/GBA-12_Shigar",
+      "https://en.wikipedia.org/wiki/GBA-13_Astore-I",
+      "https://en.wikipedia.org/wiki/GBA-14_Astore-II",
+      "https://en.wikipedia.org/wiki/GBA-15_Diamer-I",
+      "https://en.wikipedia.org/wiki/GBA-16_Diamer-II",
+      "https://en.wikipedia.org/wiki/GBA-17_Diamer-III",
+      "https://en.wikipedia.org/wiki/GBA-18_Diamer-IV",
+      "https://en.wikipedia.org/wiki/GBA-19_Ghizer-I",
+      "https://en.wikipedia.org/wiki/GBA-20_Ghizer-II",
+      "https://en.wikipedia.org/wiki/GBA-21_Ghizer-III",
+      "https://en.wikipedia.org/wiki/GBA-22_Ghanche-I",
+      "https://en.wikipedia.org/wiki/GBA-23_Ghanche-II",
+      "https://en.wikipedia.org/wiki/GBA-24_Ghanche-III"
+    ],
+    "counts": {
+      "rows": 48,
+      "byElection": {
+        "2009": 24,
+        "2015": 24
+      }
+    },
+    "notes": [
+      "2009: first GBLA election (12 November 2009), 24 general seats (GBA-1..GBA-24); GBA-19 poll postponed to 22 December 2009 (won by Karam Ali Shah, PPP). Reserved seats for women/technocrats are not included here.",
+      "2015: second GBLA election (8 June 2015), 24 general seats; winner/runner-up votes from the official Election Commission GB results table reproduced on Wikipedia.",
+      "Party names are Wikipedia article titles. 2009 winners shown as \"Independent\" were elected as independents; several later joined PPP or Islami Tehreek Pakistan (noted per row).",
+      "district = platform district(s) from public/data/admin_hierarchy.json regions.GB.districts that the seat covers per Wikipedia; constituency-name based for the pre-2015 Hunza–Nagar seats (GBA-4/5 → Nagar, GBA-6 → Hunza)."
+    ],
+    "gbChiefMinisters": [
+      {
+        "name": "Syed Mehdi Shah",
+        "party": "Pakistan Peoples Party",
+        "role": "Chief Minister",
+        "from": "2009-12",
+        "until": "2014-12",
+        "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan",
+        "confidence": "A",
+        "note": "First GBLA chief minister; entered office 11 December 2009 (sworn in after the 2009 election), left office 11 December 2014 per Wikipedia’s list (caretaker Sher Jehan Mir followed until June 2015)."
+      },
+      {
+        "name": "Hafiz Hafeezur Rehman",
+        "party": "Pakistan Muslim League (N)",
+        "role": "Chief Minister",
+        "from": "2015-06",
+        "until": "2020-06",
+        "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan",
+        "confidence": "A",
+        "note": "Elected GBA-2 (Gilgit-II) in 2015; entered office 26 June 2015, left 23 June 2020 (caretaker Mir Afzal followed until December 2020)."
+      },
+      {
+        "name": "Khalid Khurshid",
+        "party": "Pakistan Tehreek-e-Insaf",
+        "role": "Chief Minister",
+        "from": "2020-12",
+        "until": "2023-07",
+        "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan",
+        "confidence": "A",
+        "note": "Entered office 1 December 2020 after the 2020 election; left office 4 July 2023 (disqualification). Runner-up at GBA-13 (Astore-I) in 2015 as an independent."
+      }
+    ]
+  },
+  "rows": [
+    {
+      "constituency": "GBA-1 (Gilgit-I)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Gilgit"
+      ],
+      "winner": {
+        "name": "Syed Raziuddin Rizvi",
+        "party": "Independent"
+      },
+      "votes": 10012,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-1_Gilgit-I",
+      "confidence": "A",
+      "note": "Elected as an independent; later joined PPP. Constituency page prose/members table: 10,012 votes."
+    },
+    {
+      "constituency": "GBA-2 (Gilgit-II)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Gilgit"
+      ],
+      "winner": {
+        "name": "Deedar Ali",
+        "party": "Independent"
+      },
+      "votes": 5241,
+      "runnerUp": {
+        "name": "Jamil Ahmad",
+        "party": "Pakistan Peoples Party"
+      },
+      "source": "https://en.wikipedia.org/wiki/GBA-2_Gilgit-II",
+      "confidence": "B",
+      "note": "Elected as an independent; later joined Islami Tehreek Pakistan. Wikipedia election box shows conflicting winner total (5,486). Runner-up per page election box."
+    },
+    {
+      "constituency": "GBA-3 (Gilgit-III)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Gilgit"
+      ],
+      "winner": {
+        "name": "Aftab Haider",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 6214,
+      "runnerUp": {
+        "name": "Capt(Rtd.) Hadi Hussain",
+        "party": "Muttahida Qaumi Movement"
+      },
+      "source": "https://en.wikipedia.org/wiki/GBA-3_Gilgit-III",
+      "confidence": "A",
+      "note": "Re-polling was held in this constituency after the 12 Nov 2009 poll."
+    },
+    {
+      "constituency": "GBA-4 (Nagar-I)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Nagar"
+      ],
+      "winner": {
+        "name": "Muhammad Ali Akhtar",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 3890,
+      "runnerUp": {
+        "name": "Muhammad Ali",
+        "party": "Independent"
+      },
+      "source": "https://en.wikipedia.org/wiki/GBA-4_Nagar-I",
+      "confidence": "A",
+      "note": "Seat fell in the Hunza–Nagar district in the pre-2015 setup; mapped by constituency name (Nagar-I / Nagar-II / Hunza). Page prose cites 3,885; election box and members table give 3,890."
+    },
+    {
+      "constituency": "GBA-5 (Nagar-II)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Nagar"
+      ],
+      "winner": {
+        "name": "Mirza Hussain",
+        "party": "Pakistan Muslim League (Q)"
+      },
+      "votes": 1890,
+      "runnerUp": {
+        "name": "Zulfiqar Ali Murad",
+        "party": "Pakistan Peoples Party"
+      },
+      "source": "https://en.wikipedia.org/wiki/GBA-5_Nagar-II",
+      "confidence": "A",
+      "note": "Seat fell in the Hunza–Nagar district in the pre-2015 setup; mapped by constituency name (Nagar-I / Nagar-II / Hunza)."
+    },
+    {
+      "constituency": "GBA-6 (Hunza)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Hunza"
+      ],
+      "winner": {
+        "name": "Wazir Baig",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 5270,
+      "runnerUp": {
+        "name": "Kamil Jan",
+        "party": "Muttahida Qaumi Movement"
+      },
+      "source": "https://en.wikipedia.org/wiki/GBA-6_Hunza",
+      "confidence": "A",
+      "note": "Seat fell in the Hunza–Nagar district in the pre-2015 setup; mapped by constituency name (Nagar-I / Nagar-II / Hunza)."
+    },
+    {
+      "constituency": "GBA-7 (Skardu-I)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Skardu"
+      ],
+      "winner": {
+        "name": "Syed Mehdi Shah",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 6997,
+      "runnerUp": {
+        "name": "Prince Sher Yar Khan",
+        "party": "Pakistan Muslim League (Q)"
+      },
+      "source": "https://en.wikipedia.org/wiki/GBA-7_Skardu-I",
+      "confidence": "A",
+      "note": "Mehdi Shah became the 1st Chief Minister of Gilgit-Baltistan."
+    },
+    {
+      "constituency": "GBA-8 (Skardu-II)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Skardu"
+      ],
+      "winner": {
+        "name": "Sheikh Nisar Hussain Sarbaz",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 8077,
+      "runnerUp": {
+        "name": "Syed Muhammad Ali Shah",
+        "party": "Independent"
+      },
+      "source": "https://en.wikipedia.org/wiki/GBA-8_Skardu-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-9 (Skardu-III)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Skardu"
+      ],
+      "winner": {
+        "name": "Wazir Shakeel Ahmed",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 6432,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-9_Skardu-III",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-10 (Skardu-IV)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Skardu"
+      ],
+      "winner": {
+        "name": "Wazir Hassan",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 3578,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-10_Skardu-IV",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-11 (Kharmang)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Kharmang"
+      ],
+      "winner": {
+        "name": "Syed Mohammad Ali Shah",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 3145,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-11_Kharmang",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-12 (Shigar)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Shigar"
+      ],
+      "winner": {
+        "name": "Raja Azam Khan Amacha",
+        "party": "Muttahida Qaumi Movement"
+      },
+      "votes": 10520,
+      "runnerUp": {
+        "name": "Imran Nadeem",
+        "party": "Pakistan Peoples Party"
+      },
+      "source": "https://en.wikipedia.org/wiki/GBA-12_Shigar",
+      "confidence": "B",
+      "note": "Only seat won by MQM in 2009. Page prose/election box give 10,520 (19,338 votes cast; runner-up Imran Nadeem 8,818); the members table gives 5,039."
+    },
+    {
+      "constituency": "GBA-13 (Astore-I)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Astore"
+      ],
+      "winner": {
+        "name": "Abdul Hameed Khan",
+        "party": "Independent"
+      },
+      "votes": 3771,
+      "runnerUp": {
+        "name": "Rana Farman Ali",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "source": "https://en.wikipedia.org/wiki/GBA-13_Astore-I",
+      "confidence": "A",
+      "note": "Elected as an independent; later joined PPP."
+    },
+    {
+      "constituency": "GBA-14 (Astore-II)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Astore"
+      ],
+      "winner": {
+        "name": "Mohammad Naseer",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 1915,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-14_Astore-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-15 (Diamer-I)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Diamer"
+      ],
+      "winner": {
+        "name": "Bashir Ahmed",
+        "party": "Pakistan Muslim League (Q)"
+      },
+      "votes": 2356,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-15_Diamer-I",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-16 (Diamer-II)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Diamer"
+      ],
+      "winner": {
+        "name": "Janbaz Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 2403,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-16_Diamer-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-17 (Diamer-III)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Diamer"
+      ],
+      "winner": {
+        "name": "Rehmat Khaliq",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "votes": 4403,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-17_Diamer-III",
+      "confidence": "A",
+      "note": "The 2009 article infobox miscites Khaliq’s seat as GBA-18; the by-constituency table and the GBA-17 constituency page confirm GBA-17."
+    },
+    {
+      "constituency": "GBA-18 (Diamer-IV)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Diamer"
+      ],
+      "winner": {
+        "name": "Gulbar Khan",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "votes": 2741,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-18_Diamer-IV",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-19 (Ghizer-I)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Ghizer"
+      ],
+      "winner": {
+        "name": "Karam Ali Shah",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": null,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-19_Ghizer-I",
+      "confidence": "A",
+      "note": "Poll postponed from 12 Nov 2009 due to the death of an MQM candidate; held 22 December 2009, won by Karam Ali Shah (Election Commission GB cited on constituency page). No vote total stated on Wikipedia. Shah became Governor in 2011; Nawaz Khan Naji (Balawaristan National Front) won the 2011 by-election."
+    },
+    {
+      "constituency": "GBA-20 (Ghizer-II)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Ghizer"
+      ],
+      "winner": {
+        "name": "Ali Madad Sher",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 3206,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-20_Ghizer-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-21 (Ghizer-III)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Ghizer",
+        "Gupis-Yasin"
+      ],
+      "winner": {
+        "name": "Muhammad Ayub Shah",
+        "party": "Independent"
+      },
+      "votes": 3206,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-21_Ghizer-III",
+      "confidence": "B",
+      "note": "Elected as an independent; later joined PPP. Wikipedia states the same vote figure (3,206) for GBA-20 and GBA-21 — treat with caution."
+    },
+    {
+      "constituency": "GBA-22 (Ghanche-I)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Ghanche"
+      ],
+      "winner": {
+        "name": "Mohammad Jaffer",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 3772,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-22_Ghanche-I",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-23 (Ghanche-II)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Ghanche"
+      ],
+      "winner": {
+        "name": "Maulana Mohammad Abdullah",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 4240,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-23_Ghanche-II",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-24 (Ghanche-III)",
+      "election": "2009",
+      "region": "GB",
+      "district": [
+        "Ghanche"
+      ],
+      "winner": {
+        "name": "Muhammad Ismail",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 4770,
+      "runnerUp": null,
+      "source": "https://en.wikipedia.org/wiki/GBA-24_Ghanche-III",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-1 (Gilgit-I)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Gilgit"
+      ],
+      "winner": {
+        "name": "Jafarullah Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 7171,
+      "runnerUp": {
+        "name": "Amjad Hussain Azar",
+        "party": "Pakistan Peoples Party"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-2 (Gilgit-II)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Gilgit"
+      ],
+      "winner": {
+        "name": "Hafiz Hafeezur Rehman",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 10739,
+      "runnerUp": {
+        "name": "Jamil Ahmad",
+        "party": "Pakistan Peoples Party"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": "Hafeezur Rehman became the 2nd Chief Minister of Gilgit-Baltistan (elected 26 June 2015)."
+    },
+    {
+      "constituency": "GBA-3 (Gilgit-III)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Gilgit"
+      ],
+      "winner": {
+        "name": "Muhammad Iqbal",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 7852,
+      "runnerUp": {
+        "name": "Muhammad Shafi",
+        "party": "Islami Tehreek Pakistan"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-4 (Nagar-I)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Nagar"
+      ],
+      "winner": {
+        "name": "Muhammad Ali Haidar",
+        "party": "Islami Tehreek Pakistan"
+      },
+      "votes": 5039,
+      "runnerUp": {
+        "name": "Javed Hussain",
+        "party": "Pakistan Peoples Party"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-5 (Nagar-II)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Nagar"
+      ],
+      "winner": {
+        "name": "Rizwan Ali",
+        "party": "Majlis Wahdat-e-Muslimeen"
+      },
+      "votes": 2171,
+      "runnerUp": {
+        "name": "Prince Qasim Ali",
+        "party": "Independent"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": "Constituency page members table gives 2,141; the 2015 results table (official EC GB) gives 2,171."
+    },
+    {
+      "constituency": "GBA-6 (Hunza)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Hunza"
+      ],
+      "winner": {
+        "name": "Mir Ghazanfar Ali Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 8242,
+      "runnerUp": {
+        "name": "Baba Jan",
+        "party": "Awami Workers Party"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-7 (Skardu-I)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Skardu"
+      ],
+      "winner": {
+        "name": "Muhammad Akbar",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 3331,
+      "runnerUp": {
+        "name": "Raja Jalal Hussain Maqpoon",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": "Won by a single vote (3,331 vs 3,330) after a ballot recount."
+    },
+    {
+      "constituency": "GBA-8 (Skardu-II)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Skardu"
+      ],
+      "winner": {
+        "name": "Kacho Imtiaz Haider",
+        "party": "Majlis Wahdat-e-Muslimeen"
+      },
+      "votes": 10411,
+      "runnerUp": {
+        "name": "Syed Muhammad Ali",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-9 (Skardu-III)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Skardu"
+      ],
+      "winner": {
+        "name": "Fida Muhammad Nashad",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 6201,
+      "runnerUp": {
+        "name": "Wazir Muhammad Saleem",
+        "party": "Majlis Wahdat-e-Muslimeen"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-10 (Skardu-IV)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Skardu"
+      ],
+      "winner": {
+        "name": "Muhammad Sikandar",
+        "party": "Islami Tehreek Pakistan"
+      },
+      "votes": 4949,
+      "runnerUp": {
+        "name": "Raja Nasir Ali Khan Maqpoon",
+        "party": "Majlis Wahdat-e-Muslimeen"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-11 (Kharmang)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Kharmang"
+      ],
+      "winner": {
+        "name": "Iqbal Hassan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 5165,
+      "runnerUp": {
+        "name": "Syed Amjad Ali Zaidi",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-12 (Shigar)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Shigar"
+      ],
+      "winner": {
+        "name": "Imran Nadeem",
+        "party": "Pakistan Peoples Party"
+      },
+      "votes": 10422,
+      "runnerUp": {
+        "name": "Raja Azam Khan Amacha",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": "Only general seat won by PPP in 2015."
+    },
+    {
+      "constituency": "GBA-13 (Astore-I)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Astore"
+      ],
+      "winner": {
+        "name": "Rana Farman Ali",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 5942,
+      "runnerUp": {
+        "name": "Khalid Khurshid",
+        "party": "Independent"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-14 (Astore-II)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Astore"
+      ],
+      "winner": {
+        "name": "Barkat Jamil",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 3994,
+      "runnerUp": {
+        "name": "Abdul Sami",
+        "party": "Jamaat-e-Islami Pakistan"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-15 (Diamer-I)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Diamer"
+      ],
+      "winner": {
+        "name": "Shah Baig",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "votes": 3713,
+      "runnerUp": {
+        "name": "Fidaullah",
+        "party": "Pakistan Peoples Party"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-16 (Diamer-II)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Diamer"
+      ],
+      "winner": {
+        "name": "Janbaz Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 3622,
+      "runnerUp": {
+        "name": "Abdul Aziz",
+        "party": "Independent"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": "Constituency page (GBVotes source) gives 3,327; the 2015 results table (official EC GB) gives 3,622."
+    },
+    {
+      "constituency": "GBA-17 (Diamer-III)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Diamer"
+      ],
+      "winner": {
+        "name": "Haider Khan",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 4184,
+      "runnerUp": {
+        "name": "Rehmat Khaliq",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-18 (Diamer-IV)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Diamer"
+      ],
+      "winner": {
+        "name": "Muhammad Wakeel",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 3761,
+      "runnerUp": {
+        "name": "Gulbar Khan",
+        "party": "Jamiat Ulema-e-Islam (F)"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": "Constituency page members table gives 3,527; the 2015 results table (official EC GB) gives 3,761."
+    },
+    {
+      "constituency": "GBA-19 (Ghizer-I)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Ghizer"
+      ],
+      "winner": {
+        "name": "Nawaz Khan Naji",
+        "party": "Independent"
+      },
+      "votes": 5259,
+      "runnerUp": {
+        "name": "Shakeel Ahmed",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": "Elected as an independent (BNF leader); assembly records indicate he later joined the Balawaristan National Front."
+    },
+    {
+      "constituency": "GBA-20 (Ghizer-II)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Ghizer"
+      ],
+      "winner": {
+        "name": "Fida Khan",
+        "party": "Independent"
+      },
+      "votes": 4991,
+      "runnerUp": {
+        "name": "Sultan Madad",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": "Elected as an independent; later joined PML(N)."
+    },
+    {
+      "constituency": "GBA-21 (Ghizer-III)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Ghizer",
+        "Gupis-Yasin"
+      ],
+      "winner": {
+        "name": "Raja Jehanzaib",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "votes": 7252,
+      "runnerUp": {
+        "name": "Ghulam Muhammad",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-22 (Ghanche-I)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Ghanche"
+      ],
+      "winner": {
+        "name": "Muhammad Ibrahim Sanai",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 11382,
+      "runnerUp": {
+        "name": "Amina Bibi Ansari",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-23 (Ghanche-II)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Ghanche"
+      ],
+      "winner": {
+        "name": "Ghulam Hussain",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 6657,
+      "runnerUp": {
+        "name": "Amina Bibi Ansari",
+        "party": "Pakistan Tehreek-e-Insaf"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": null
+    },
+    {
+      "constituency": "GBA-24 (Ghanche-III)",
+      "election": "2015",
+      "region": "GB",
+      "district": [
+        "Ghanche"
+      ],
+      "winner": {
+        "name": "Mohammad Shafiq",
+        "party": "Pakistan Muslim League (N)"
+      },
+      "votes": 5226,
+      "runnerUp": {
+        "name": "Muhammad Ismail",
+        "party": "Pakistan Peoples Party"
+      },
+      "source": "https://en.wikipedia.org/wiki/2015_Gilgit-Baltistan_Assembly_election",
+      "confidence": "A",
+      "note": "Official 2015 result. On 4 June 2020 Muhammad Ismail was notified as the winner of this 2015 seat after a legal challenge, but the Assembly was dissolved on 23 June 2020 before he could be sworn in."
+    }
+  ]
+}

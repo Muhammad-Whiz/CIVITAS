@@ -1,0 +1,35 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Infobox constituency
+|type=
+|name=NA-12 Abbottabad
+|year= 1977
+|abolished= 2018
+|parl_name=[[National Assembly of Pakistan]]
+|party=
+|image=
+|map1=
+|map2=
+|map3=
+|region=
+|elects_howmany=
+|electorate=
+|previous=
+|next= [[NA-15 (Abbottabad-I)]],<BR>[[NA-16 (Abbottabad-II)]]
+}}
+
+'''NA-12 (Abbottabad)''' was a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]].<ref>[https://ecp.gov.pk/storage/files/1/ge1988-cw1.pdf CONSTITUENCY-WISE DETAILED RESULTS]</ref> The constituency was established in 1977. The name changed to NA-18 (Abbottabad-II) in 2002 and later replaced by [[NA-15 (Abbottabad-I)]] and [[NA-16 (Abbottabad-II)]] during the 2018 delimitation.
+
+[[Muhammad Iqbal Khan Jadoon]] was elected MNA in the 1977 general election.<ref>[https://www.electionpakistani.com/ge1977/NA-12.htm NA 12 Abbottabad General Election 1977 Result]</ref>
+
+[[Javed Iqbal Abbasi]] was one of the senators for this constituency.<ref>[https://www.dawn.com/news/8677/ex-senator-gets-five-years-ri Ex-senator gets five years’ RI]</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+[[Category:National Assembly Constituencies of Pakistan]]
+[[Category:Constituencies of Khyber Pakhtunkhwa]]
+
+{{KhyberPakhtunkhwa-constituency-stub}}

@@ -1,0 +1,179 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Infobox constituency
+|type=
+|name=NA-49 (Tribal Area-X)
+|year=
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|member=
+|image=FATA Dist South Wazir.svg
+|map1=
+|map2=
+|map3=
+|region=[[South Waziristan]]
+|elects_howmany=
+|electorate=178,293
+|previous=NA-42 (Tribal Area-VII)
+|next=[[NA-43 South Waziristan Upper-cum-South Waziristan Lower]]
+}}
+
+'''NA-49 (Tribal Area-X)''' ({{langx|ur|این اے-۴۲، قباَئلی علاقہ-۷}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]] comprising [[Ladha Subdivision]], [[Makin Subdivision]], [[Sararogha Subdivision]], and [[Serwekai Subdivision]] of [[South Waziristan]].
+
+==Members of Parliament==
+
+===2002–2018: NA-42 (Tribal Area-VII)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2002 Pakistani general election|2002]] || [[Mohammad Merajuddin|Maulana Mohammad Merajuddin]]
+| [[Independent (politician)|Independent]]
+|-
+|style="background-color: {{party color|Independent (politician)}}" |
+|| [[2008 Pakistani general election|2008]] || TBC
+| TBC
+|-
+|style="background-color: {{party color|JUI-F}}" |
+|| [[2013 Pakistani general election|2013]] || Muhammad Jamal ud Din
+| [[Jamiat Ulema-e-Islam (F)|JUI (F)]]
+|}
+
+===Since 2018: NA-49 (Tribal Area-X)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Muttahida Majlis-e-Amal}}" |
+|| [[2018 Pakistani general election|2018]] || [[Muhammad Jamal ud Din]]
+| [[Muttahida Majlis-e-Amal|MMA]]
+|}
+
+== Election 2002 ==
+{{further|Pakistani general election, 2002}}
+General elections were held on 10 Oct 2002. Muhammad Miraj-ud-Din an [[independent candidate]] won by 12,360 votes.<ref>{{cite web |url=http://election2013.geo.tv/constituency/results/42/NA-42.html |title=Election Result NA-42 Fata &#124; Pakistan Election 2013 - geo.tv |access-date=2014-03-24 |url-status=dead |archive-url=https://web.archive.org/web/20140324155912/http://election2013.geo.tv/constituency/results/42/NA-42.html |archive-date=2014-03-24 }}</ref>
+
+== Election 2008 ==
+{{further|Pakistani general election, 2008}}
+Due to security reason elections didn't take place.<ref name=Result>{{cite web|title=Election result 2008 for NA-42|url=http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-42|publisher=[[Election Commission of Pakistan|ECP]]|access-date=October 17, 2012|archive-url=https://web.archive.org/web/20121115224337/http://www2.ecp.gov.pk/vsite/ElectionResult/Search.aspx?constituency=NA&constituencyid=NA-42|archive-date=November 15, 2012|url-status=dead|df=mdy-all}}</ref>
+
+== Election 2013 ==
+{{further|Pakistani general election, 2013}}
+General elections were held on 11 May 2013. Muhammad Jamal Ud Din of [[JUI-F]] won by 3,468 votes and became the  member of [[National Assembly (Pakistan)|National Assembly]].<ref>{{cite web|url=http://www.na.gov.pk/en/profile.php?uid=713|title=National Assembly of Pakistan|website=www.na.gov.pk|access-date=20 April 2018|archive-url=https://web.archive.org/web/20160918104146/http://www.na.gov.pk/en/profile.php?uid=713|archive-date=18 September 2016|url-status=live|df=dmy-all}}</ref>
+
+== Election 2018==
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-49 (Tribal Area-X)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-49&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=6 August 2018|archive-url=https://web.archive.org/web/20180807111821/https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-49&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|archive-date=7 August 2018|url-status=live|df=dmy-all}}</ref>}}
+{{Election box candidate with party link
+  |party      = Muttahida Majlis-e-Amal
+  |candidate  = '''[[Muhammad Jamal ud Din]]'''
+  |votes      = '''7,794'''
+  |percentage = '''21.10'''
+  |change     = 
+}}
+{{Election box candidate with party link
+  |party      = Pakistan Tehreek-e-Insaf
+  |candidate  = Dost Muhammad Khan
+  |votes      = 6,606
+  |percentage = 17.89
+  |change     = 
+}}
+{{Election box candidate with party link
+  |party      = Independent (politician)
+  |candidate  = Qayyum Sher
+  |votes      = 6,075
+  |percentage = 16.45
+  |change     = 
+}}
+{{Election box candidate with party link
+  |party      = Independent (politician)
+  |candidate  = Abdul Raheem Khan Burki
+  |votes      = 3,800
+  |percentage = 10.29
+  |change     = 
+}}
+{{Election box candidate with party link
+  |party      = Independent (politician)
+  |candidate  = Muhammad Iqbal
+  |votes      = 2,588
+  |percentage = 7.01
+  |change     = 
+}}
+{{Election box candidate with party link
+  |party      = Awami National Party
+  |candidate  = Malak Jehangir Khan
+  |votes      = 2,333
+  |percentage = 6.32
+  |change     = 
+}}
+{{Election box candidate with party link
+  |party      = Independent (politician)
+  |candidate  = Sherpao
+  |votes      = 2,129
+  |percentage = 5.76
+  |change     = 
+}}
+{{Election box candidate with party link
+  |party      = Independent (politician)
+  |candidate  = Noor Hassan
+  |votes      = 1,907
+  |percentage = 5.16
+  |change     = 
+}}
+{{Election box candidate with party link
+  |party      = Independent (politician)
+  |candidate  = Saddam Hussain
+  |votes      = 1,225
+  |percentage = 3.32
+  |change     = 
+}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (sixteen candidates)
+|votes      = 1,972
+|percentage = 5.34
+|change     = 
+}}
+{{Election box turnout
+  |votes      = 36,930
+  |percentage = 20.71
+  |change     = 
+}}
+{{Election box rejected
+  |votes = 501
+  |percentage = 1.36
+  |change =
+}}
+{{Election box majority
+  |votes = 1,188
+  |percentage = 3.21
+  |change =
+}}
+{{Election box registered electors
+  |reg. electors = 178,293
+}}
+{{Election box hold
+  |winner = [[Muttahida Majlis-e-Amal|MMA]]<sup>†</sup>
+  |swing = N/A
+ }}
+{{Election box end}}
+<sup>†</sup><small>''JUI-F contested as part of MMA''</small>
+
+==See also==
+*[[NA-48 (Tribal Area-IX)]]
+*[[NA-50 (Tribal Area-XI)]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|49]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|49]]
+
+
+{{KhyberPakhtunkhwa-constituency-stub}}

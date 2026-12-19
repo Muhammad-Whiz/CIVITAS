@@ -1,0 +1,876 @@
+[
+ {
+  "file": "LA-1_Mirpur-I.txt",
+  "num": 1,
+  "title": "LA-1 Mirpur-I",
+  "districts": [
+   "Mirpur"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Masood Khalid",
+   "winVotes": null,
+   "run": {
+    "name": "Muhammad Afsar Shahid",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-1 Mirpur-I",
+  "turnout": 34
+ },
+ {
+  "file": "LA-2_Mirpur-II.txt",
+  "num": 2,
+  "title": "LA-2 Mirpur-II",
+  "districts": [
+   "Mirpur"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Peoples Party",
+   "winCand": "Chaudhry Abdul Majid",
+   "winVotes": null,
+   "run": {
+    "name": "Muhammad Nazir",
+    "party": "Pakistan Muslim League (N)",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-2 Mirpur-II",
+  "turnout": 31
+ },
+ {
+  "file": "LA-3_Mirpur-III.txt",
+  "num": 3,
+  "title": "LA-3 Mirpur-III",
+  "districts": [
+   "Mirpur"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Muhammad Saeed",
+   "winVotes": null,
+   "run": {
+    "name": "Sultan Mehmood Chaudhry",
+    "party": "Pakistan Tehreek-e-Insaf",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-3 Mirpur-III",
+  "turnout": 37
+ },
+ {
+  "file": "LA-4_Mirpur-IV.txt",
+  "num": 4,
+  "title": "LA-4 Mirpur-IV",
+  "districts": [
+   "Mirpur"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Chaudhry Rukhsar Ahmed",
+   "winVotes": null,
+   "run": {
+    "name": "Chaudry Arshad Hussain",
+    "party": "Pakistan Tehreek-e-Insaf",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-4 Mirpur-IV",
+  "turnout": 43
+ },
+ {
+  "file": "LA-5_Bhimber-I.txt",
+  "num": 5,
+  "title": "LA-5 Bhimber-I",
+  "districts": [
+   "Bhimber"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Waqar Ahmed Noor",
+   "winVotes": null,
+   "run": {
+    "name": "Pervaiz Ashraf",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-5 Bhimber-I}}",
+  "turnout": 51
+ },
+ {
+  "file": "LA-6_Bhimber-II.txt",
+  "num": 6,
+  "title": "LA-6 Bhimber-II",
+  "districts": [
+   "Bhimber"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Independent politician",
+   "winCand": "Chaudry Ali Shan Soni",
+   "winVotes": 23322,
+   "run": {
+    "name": "Raja Maqsood Ahmed Khan",
+    "party": "Pakistan Muslim League (N)",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-6 Bhimber-II",
+  "turnout": 50
+ },
+ {
+  "file": "LA-7_Bhimber-III.txt",
+  "num": 7,
+  "title": "LA-7 Bhimber-III",
+  "districts": [
+   "Bhimber"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Chaudhry Tariq Farooq",
+   "winVotes": null,
+   "run": {
+    "name": "Chaudhry Anwarul Haq",
+    "party": "Independent politician",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-7 Bhimber-III",
+  "turnout": 63
+ },
+ {
+  "file": "LA-8_Kotli-I.txt",
+  "num": 8,
+  "title": "LA-8 Kotli-I",
+  "districts": [
+   "Kotli"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "All Jammu and Kashmir Muslim Conference",
+   "winCand": "Malik Muhammad Nawaz",
+   "winVotes": null,
+   "run": {
+    "name": "Malik Muhammad Yusaf",
+    "party": "Pakistan Muslim League (N)",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-8 Kotli-I",
+  "turnout": 54
+ },
+ {
+  "file": "LA-9_Kotli-II.txt",
+  "num": 9,
+  "title": "LA-9 Kotli-II",
+  "districts": [
+   "Kotli"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Farooq Sikander Khan",
+   "winVotes": null,
+   "run": {
+    "name": "Chaudhry Javed Iqbal Budhanvi",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-9 Kotli-II",
+  "turnout": 54
+ },
+ {
+  "file": "LA-10_Kotli-III.txt",
+  "num": 10,
+  "title": "LA-10 Kotli-III",
+  "districts": [
+   "Kotli"
+  ],
+  "has2016": false
+ },
+ {
+  "file": "LA-11_Kotli-IV.txt",
+  "num": 11,
+  "title": "LA-11 Kotli-IV",
+  "districts": [
+   "Kotli"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Raja Muhammad Nasser",
+   "winVotes": null,
+   "run": {
+    "name": "Chaudry Muhammad Ikhlaq",
+    "party": "Pakistan Tehreek-e-Insaf",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-10 Kotli-III",
+  "turnout": 58
+ },
+ {
+  "file": "LA-12_Kotli-V.txt",
+  "num": 12,
+  "title": "LA-12 Kotli-V",
+  "districts": [
+   "Kotli"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Peoples Party",
+   "winCand": "Chaudhry Muhammad Yasin",
+   "winVotes": null,
+   "run": {
+    "name": "Raja Muhammad Iqbal Khan",
+    "party": "Pakistan Muslim League (N)",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-11 (Kotli-IV)",
+  "turnout": 60
+ },
+ {
+  "file": "LA-13_Kotli-VI.txt",
+  "num": 13,
+  "title": "LA-13 Kotli-VI",
+  "districts": [
+   "Kotli"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Raja Nisar Ahmed Khan",
+   "winVotes": null,
+   "run": {
+    "name": "Muhammad Matloob Inqalabi",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-12 Kotli-V",
+  "turnout": 54
+ },
+ {
+  "file": "LA-14_Bagh-I.txt",
+  "num": 14,
+  "title": "LA-14 Bagh-I",
+  "districts": [
+   "Bagh"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "All Jammu and Kashmir Muslim Conference",
+   "winCand": "Attique Ahmed Khan",
+   "winVotes": null,
+   "run": {
+    "name": "Raja Ifthikhar Ayub",
+    "party": "Pakistan Muslim League (N)",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-13 Bagh-I",
+  "turnout": 55
+ },
+ {
+  "file": "LA-15_Bagh-II.txt",
+  "num": 15,
+  "title": "LA-15 Bagh-II",
+  "districts": [
+   "Bagh"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Mushtaq Minhas",
+   "winVotes": null,
+   "run": {
+    "name": "Khursheed Ahmed Khan",
+    "party": "Pakistan Tehreek-e-Insaf",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-14 Bagh-II",
+  "turnout": 50
+ },
+ {
+  "file": "LA-16_Bagh-III.txt",
+  "num": 16,
+  "title": "LA-16 Bagh-III",
+  "districts": [
+   "Bagh"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Mir Akbar Khan",
+   "winVotes": null,
+   "run": {
+    "name": "Ziaul Qamar",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-15 Bagh-III",
+  "turnout": 45
+ },
+ {
+  "file": "LA-17_Bagh-IV.txt",
+  "num": 17,
+  "title": "LA-17 Bagh-IV",
+  "districts": [
+   "Haveli"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Chaudhary Muhammad Aziz",
+   "winVotes": null,
+   "run": {
+    "name": "Khawja Tariq Saeed",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-16 Bagh-IV",
+  "turnout": 59
+ },
+ {
+  "file": "LA-18_Poonch_&_Sudhnoti-I.txt",
+  "num": 18,
+  "title": "LA-18 Poonch & Sudhnoti-I",
+  "districts": [
+   "Poonch (AJK)"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Chaudhary Muhammad Yasin Gulshan",
+   "winVotes": null,
+   "run": {
+    "name": "Abdul Qayyum Khan Niazi",
+    "party": "All Jammu and Kashmir Muslim Conference",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-17 Poonch & Sudhnoti-I",
+  "turnout": 48
+ },
+ {
+  "file": "LA-19_Poonch_&_Sudhnoti-II.txt",
+  "num": 19,
+  "title": "LA-19 Poonch & Sudhnoti-II",
+  "districts": [
+   "Poonch (AJK)"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Sardar Khan Bahadur Khan",
+   "winVotes": null,
+   "run": {
+    "name": "Sardar Ghulam Sadiq Khan",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-18 Poonch & Sudhnoti-II",
+  "turnout": 47
+ },
+ {
+  "file": "LA-20_Poonch_&_Sudhnoti-III.txt",
+  "num": 20,
+  "title": "LA-20 Poonch & Sudhnoti-III",
+  "districts": [
+   "Poonch (AJK)"
+  ],
+  "has2016": false
+ },
+ {
+  "file": "LA-21_Poonch_&_Sudhnoti-IV.txt",
+  "num": 21,
+  "title": "LA-21 Poonch & Sudhnoti-IV",
+  "districts": [
+   "Poonch (AJK)"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Jammu Kashmir Peoples Party",
+   "winCand": "Khalid Ibrahim Khan",
+   "winVotes": null,
+   "run": {
+    "name": "Farzana Ahmad Yaqoob",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-19 Poonch & Sudhnoti-III",
+  "turnout": 53
+ },
+ {
+  "file": "LA-22_Poonch_&_Sudhnoti-V.txt",
+  "num": 22,
+  "title": "LA-22 Poonch & Sudhnoti-V",
+  "districts": [
+   "Poonch (AJK)"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "All Jammu and Kashmir Muslim Conference",
+   "winCand": "Sardar Muhammad Sagheer Chugtai",
+   "winVotes": null,
+   "run": {
+    "name": "Sardar Mehmood Iqbal",
+    "party": "Jammu Kashmir Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-20 Poonch & Sudhnoti-IV",
+  "turnout": 37
+ },
+ {
+  "file": "LA-23_Poonch_&_Sudhnoti-VI.txt",
+  "num": 23,
+  "title": "LA-23 Poonch & Sudhnoti-VI",
+  "districts": [
+   "Sudhnoti"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Doctor Muhammad Najeeb Naqi Khan",
+   "winVotes": null,
+   "run": {
+    "name": "Moulana Saeed Yousif",
+    "party": "Jamiat Ulema-e-Islam (F)",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-21 Pooch & Sudhnoti-V",
+  "turnout": 55
+ },
+ {
+  "file": "LA-24_Poonch_&_Sudhnoti-VII.txt",
+  "num": 24,
+  "title": "LA-24 Poonch & Sudhnoti-VII",
+  "districts": [
+   "Sudhnoti"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Sardar Farooq Ahmed Tahir",
+   "winVotes": null,
+   "run": {
+    "name": "Sardar Faheem Akhtar",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-22 Poonch & Sudhnoti-VI",
+  "turnout": 51
+ },
+ {
+  "file": "LA-25_Neelum-I.txt",
+  "num": 25,
+  "title": "LA-25 Neelum-I",
+  "districts": [
+   "Neelum"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Shah Ghulam Qadir",
+   "winVotes": null,
+   "run": {
+    "name": "Abdul Waheed",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-23 Neelum",
+  "turnout": 68
+ },
+ {
+  "file": "LA-26_Neelum-II.txt",
+  "num": 26,
+  "title": "LA-26 Neelum-II",
+  "districts": [
+   "Neelum"
+  ],
+  "has2016": false
+ },
+ {
+  "file": "LA-27_Muzaffarabad-I.txt",
+  "num": 27,
+  "title": "LA-27 Muzaffarabad-I",
+  "districts": [
+   "Muzaffarabad"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Noreen Arif",
+   "winVotes": null,
+   "run": {
+    "name": "Mir Atiq ur Rehman",
+    "party": "All Jammu and Kashmir Muslim Conference",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-24 Muzaffarabad-I",
+  "turnout": 50
+ },
+ {
+  "file": "LA-28_Muzaffarabad-II.txt",
+  "num": 28,
+  "title": "LA-28 Muzaffarabad-II",
+  "districts": [
+   "Muzaffarabad"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Chaudhary Shahzad Mehmood",
+   "winVotes": null,
+   "run": {
+    "name": "Syed Bazil Ali Naqvi",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-25 Muzaffarabad-II",
+  "turnout": 45
+ },
+ {
+  "file": "LA-29_Muzaffarabad-III.txt",
+  "num": 29,
+  "title": "LA-29 Muzaffarabad-III",
+  "districts": [
+   "Muzaffarabad"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Iftikhar Gilani",
+   "winVotes": null,
+   "run": {
+    "name": "Khawaja Farooq Ahmed",
+    "party": "Pakistan Tehreek-e-Insaf",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-26 Muzafarabad-III",
+  "turnout": 37
+ },
+ {
+  "file": "LA-30_Muzaffarabad-IV.txt",
+  "num": 30,
+  "title": "LA-30 Muzaffarabad-IV",
+  "districts": [
+   "Muzaffarabad",
+   "Hattian Bala"
+  ],
+  "has2016": false
+ },
+ {
+  "file": "LA-31_Muzaffarabad-V.txt",
+  "num": 31,
+  "title": "LA-31 Muzaffarabad-V",
+  "districts": [
+   "Muzaffarabad"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Raja Muhammad Abdul Qayyum Khan",
+   "winVotes": null,
+   "run": {
+    "name": "Chaudhry Latif Akbar",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-27 Muzaffarabad-IV}}",
+  "turnout": 58
+ },
+ {
+  "file": "LA-32_Muzaffarabad-VI.txt",
+  "num": 32,
+  "title": "LA-32 Muzaffarabad-VI",
+  "districts": [
+   "Hattian Bala"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Farooq Haider Khan",
+   "winVotes": null,
+   "run": {
+    "name": "Ishfaq Zafar",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-28 Muzaffarabad-V",
+  "turnout": 56
+ },
+ {
+  "file": "LA-33_Muzaffarabad-VII.txt",
+  "num": 33,
+  "title": "LA-33 Muzaffarabad-VII",
+  "districts": [
+   "Hattian Bala"
+  ],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Mustafa Bashir Abbasi",
+   "winVotes": null,
+   "run": {
+    "name": "Chaudhry Muhammad Rasheed",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-29 Muzaffarabad-VI",
+  "turnout": 53
+ },
+ {
+  "file": "LA-34_Jammu_and_Others-I.txt",
+  "num": 34,
+  "title": "LA-34 Jammu and Others-I",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Nasir Hussain Dar",
+   "winVotes": null,
+   "run": {
+    "name": "Maqsood Uz Zaman Khan",
+    "party": "Pakistan Tehreek-e-Insaf",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-30 Jammu and Others-I",
+  "turnout": 9
+ },
+ {
+  "file": "LA-35_Jammu_and_Others-II.txt",
+  "num": 35,
+  "title": "LA-35 Jammu and Others-II",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Chaudhry Muhammad Ismail Gujjar",
+   "winVotes": null,
+   "run": {
+    "name": "Maqbool Ahmed Gujjar",
+    "party": "Pakistan Tehreek-e-Insaf",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-31 Jammu and Others-II",
+  "turnout": 32
+ },
+ {
+  "file": "LA-36_Jammu_and_Others-III.txt",
+  "num": 36,
+  "title": "LA-36 Jammu and Others-III",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Muhammad Ishaq",
+   "winVotes": null,
+   "run": {
+    "name": "Hafiz Hamid Raza",
+    "party": "Pakistan Tehreek-e-Insaf",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-32 Jammu and Others-III}}",
+  "turnout": 39
+ },
+ {
+  "file": "LA-37_Jammu_and_Others-IV.txt",
+  "num": 37,
+  "title": "LA-37 Jammu and Others-IV",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Mian Muhammad Yasir Rasheed",
+   "winVotes": null,
+   "run": {
+    "name": "Muhammad Akmal Sargala",
+    "party": "Pakistan Tehreek-e-Insaf",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-33 Jammu and Others-IV",
+  "turnout": 48
+ },
+ {
+  "file": "LA-38_Jammu_and_Others-V.txt",
+  "num": 38,
+  "title": "LA-38 Jammu and Others-V",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Chaudry Javid Akhtar",
+   "winVotes": null,
+   "run": {
+    "name": "Chaudhary Mohammad Akbar Ibrahim",
+    "party": "Independent politician",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-34 Jammu and Others-V",
+  "turnout": 32
+ },
+ {
+  "file": "LA-39_Jammu_and_Others-VI.txt",
+  "num": 39,
+  "title": "LA-39 Jammu and Others-VI",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Raja Muhammad Siddique Khan",
+   "winVotes": null,
+   "run": {
+    "name": "Chaudhary Fakhar Zaman",
+    "party": "Pakistan Peoples Party",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-35 Jammu & Others-VI",
+  "turnout": 25
+ },
+ {
+  "file": "LA-40_Kashmir_Valley-I.txt",
+  "num": 40,
+  "title": "LA-40 Kashmir Valley-I",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Peoples Party",
+   "winCand": "Amir Abdul Ghaffar Lone",
+   "winVotes": null,
+   "run": {
+    "name": "Muhammad Naeem Khan",
+    "party": "Pakistan Muslim League (N)",
+    "votes": 507
+   }
+  },
+  "boxTitle": "LA-36 Kashmir Valley-I",
+  "turnout": 2
+ },
+ {
+  "file": "LA-41_Kashmir_Valley-II.txt",
+  "num": 41,
+  "title": "LA-41 Kashmir Valley-II",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Tehreek-e-Insaf",
+   "winCand": "Ghulam Mohiuddin Dewan",
+   "winVotes": null,
+   "run": {
+    "name": "Ghulam Abbas Mir",
+    "party": "Pakistan Muslim League (N)",
+    "votes": 909
+   }
+  },
+  "boxTitle": "LA-37 Kashmir Valley-II",
+  "turnout": 2
+ },
+ {
+  "file": "LA-42_Kashmir_Valley-III.txt",
+  "num": 42,
+  "title": "LA-42 Kashmir Valley-III",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Syed Shaukat Ali Shah",
+   "winVotes": null,
+   "run": {
+    "name": "Muhammad Shah",
+    "party": "Pakistan Tehreek-e-Insaf",
+    "votes": 657
+   }
+  },
+  "boxTitle": "LA-38 Kashmir Valley-III",
+  "turnout": 2
+ },
+ {
+  "file": "LA-43_Kashmir_Valley-IV.txt",
+  "num": 43,
+  "title": "LA-43 Kashmir Valley-IV",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Asad Aleem Shah",
+   "winVotes": null,
+   "run": {
+    "name": "Azhar Hussain Gillani",
+    "party": "Pakistan Peoples Party",
+    "votes": 893
+   }
+  },
+  "boxTitle": "LA-39 Kashmir Valley-IV",
+  "turnout": 2
+ },
+ {
+  "file": "LA-44_Kashmir_Valley-V.txt",
+  "num": 44,
+  "title": "LA-44 Kashmir Valley-V",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Muslim League (N)",
+   "winCand": "Muhammad Ahmed Raza Qadri",
+   "winVotes": null,
+   "run": {
+    "name": "Mehar un Nisa",
+    "party": "All Jammu and Kashmir Muslim Conference",
+    "votes": null
+   }
+  },
+  "boxTitle": "LA-40 Kashmir Valley-V",
+  "turnout": 4
+ },
+ {
+  "file": "LA-45_Kashmir_Valley-VI.txt",
+  "num": 45,
+  "title": "LA-45 Kashmir Valley-VI",
+  "districts": [],
+  "has2016": true,
+  "box": {
+   "winParty": "Pakistan Tehreek-e-Insaf",
+   "winCand": "Abdul Majid Khan (Pakistani politician)",
+   "winVotes": null,
+   "run": {
+    "name": "Noor Ul Bari",
+    "party": "Jamaat-e-Islami",
+    "votes": 980
+   }
+  },
+  "boxTitle": "LA-41 Kashmir Valley-VI",
+  "turnout": 4
+ }
+]

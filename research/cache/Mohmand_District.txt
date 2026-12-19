@@ -1,0 +1,271 @@
+{{Short description|District in Peshawar Division of Khyber Pakhtunkhwa, Pakistan}}
+{{Use Pakistani English|date=July 2026}}
+{{Use dmy dates|date=July 2026}}
+{{Infobox settlement
+<!-- See Template:Infobox settlement for additional fields and descriptions -->
+| name             = Mohmand District
+| native_name      = {{lang|ur|{{nq|ضلع مہمند}}}}<br>{{lang|ps|{{script/Arabic|ده مومندو ولسوالۍ}}}}
+| native_name_lang = ps
+| type             = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+
+| image       = Koh e suleman from kabul river.jpg
+| caption     = View of Mohmand District
+| image_flag  = Khyber Pakhtunkhwa flag.png
+| flag_alt    = lag of Khyber Pakhtunkhwa
+| image_seal  = 
+| seal_alt    = Emblem of Mohmand District
+| image_map   = Mohmand District, Khyber Pakhtunkhwa.png
+| map_alt     = Map of Mohmand District
+| map_caption = Location of Mohmand District in Khyber Pakhtunkhwa
+
+| coordinates = {{coord|34|30|N|71|20|E|type:adm2nd_region:PK_dim:50000|display=inline,title}}
+
+| subdivision_type  = Country
+| subdivision_name  = Pakistan
+| subdivision_type1 = Province
+| subdivision_name1 = Khyber Pakhtunkhwa
+| subdivision_type2 = Division
+| subdivision_name2 = Peshawar Division
+
+| established_title  = Established (Agency)
+| established_date   = 1951
+| established_title1 = Upgraded to District
+| established_date1  = 2018
+
+| seat_type = District headquarters
+| seat      = [[Ghalanai]]
+
+| parts_type  = Tehsils
+| parts_style = coll,para
+| parts       = 7
+| p1          = '''[[Ambar Utmankhel Tehsil|Ambar Utmankhel]]'''<br />
+                             '''[[Halim Zai Tehsil|Halimzai]]'''<br />
+                             '''[[Pindiali Tehsil|Pindiali]]'''<br />
+                             '''[[Prang Ghar|Prang Ghar]]'''<br />
+                             '''[[Safi Tehsil|Safi]]'''<br />
+                             '''[[Upper Mohmand Tehsil|Upper Mohmand]]'''<br />
+                             '''[[Yake Ghund Tehsil|Yake Ghund]]''' tarakzai qasim khel srow kaly mazitabar and amantabar
+
+| government_type = District administration
+| governing_body  = District administration
+| leader_title    = [[Deputy commissioner (Pakistan)|Deputy Commissioner (DC)]]
+| leader_name     = Mansoor Arshad
+| leader_title1   = [[Khyber Pakhtunkhwa Police|District Police Officer (DPO)]]
+| leader_name1    = Vacant
+| leader_title2   = [[Healthcare in Pakistan|District Health Officer (DHO)]]
+| leader_name2    = Vacant
+| leader_title3   = [[Education in Pakistan|District Education Officer (DEO)]]
+| leader_name3    = Vacant
+
+| unit_pref      = Metric
+| area_total_km2 = 2296
+
+| population_as_of        = 2023 census
+| population_total        = 553,933
+| population_density_km2  = 241
+| population_urban        = 0
+| population_rural        = 553,933
+| population_blank1_title = Muslims
+| population_blank1       = 553,933
+| population_blank2_title = Non-Muslims
+| population_blank2       = 0
+
+| demographics_type1   = Languages
+| demographics1_title1 = Official
+| demographics1_info1  = [[English language|English]]
+| demographics1_title2 = National
+| demographics1_info2  = [[Urdu]]
+| demographics1_title3 = Native
+| demographics1_info3  = [[Pashto]]
+
+| demographics_type2   = Ethnicity
+| demographics2_title1 = Ethnicity
+| demographics2_info1  = [[Pashtuns|Pashtun]]
+| demographics2_title2 = Tribal confederation
+| demographics2_info2  = [[Ghoryakhel]]
+| demographics2_title3 = Tribe
+| demographics2_info3  = [[Mohmand (tribe)|Mohmand]]
+
+| time_zone1  = PST
+| utc_offset1 = +5
+
+| postal_code_type = Postal code
+| postal_code      = 49750
+}}
+'''Mohmand District''' ({{langx|ps|ده مومندو ولسوالۍ}}, {{langx|ur|{{nq|ضلع مہمند}}}}) is a district of [[Khyber Pakhtunkhwa]] ([[Administrative units of Pakistan|Province of Pakistan]]). It is Situated in the Peshawar Division, it is bordered by [[Bajaur District|Bajaur]] to the north, [[Khyber District|Khyber]] to the south, and districts of [[Malakand District|Malakand]], [[Charsadda District, Pakistan|Charsadda]], and [[Peshawar District|Peshawar]] to the east while to the west it shares [[Durand Line|international border]] with [[Nangarhar Province]] and [[Kunar Province]] of [[Afghanistan]]. It is known for its tribal Pashtun population, rugged terrain, mineral deposits (marble/chromite), and agriculture.
+
+== Administration ==
+It was Established in 1951 as an [[Federally Administered Tribal Areas#Administrative divisions|agency]] of [[Federally Administered Tribal Areas]]  (FATA) and was administrated by [[Government of Pakistan|Federal Government of Pakistan]]. On 31 May 2018, with the application of [[Twenty-fifth Amendment to the Constitution of Pakistan|25th Amendment]], the Federally Administered Tribal Areas ceased to exist, and stood [[Merger of tribal areas with Khyber Pakhtunkhwa|merged]] into neighbouring province of Khyber Pakhtunkhwa, while along with all other Seven Tribal Agencies,the status of Mohmand Agency was upgraded to District.<ref>{{Cite web |last=Portal |first=Khyber Pakhtunkhwa |title=Khyber Pakhtunkhwa Portal |url=https://kp.gov.pk/ |access-date=2026-07-05 |website=Khyber Pakhtunkhwa Portal |language=English}}</ref>
+
+Mohmand District is currently subdivided into seven [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]<ref name="census">{{cite web|url=http://www.pbscensus.gov.pk/sites/default/files/bwpsr/fata/MOHMAND%20AGENCY_SUMMARY.pdf|title=DISTRICT AND TEHSIL LEVEL POPULATION SUMMARY WITH REGION BREAKUP [PDF]|publisher=www.pbscensus.gov.pk|date=2018-01-03|access-date=2018-03-25|archive-url=https://web.archive.org/web/20180326141557/http://www.pbscensus.gov.pk/sites/default/files/bwpsr/fata/MOHMAND%20AGENCY_SUMMARY.pdf|archive-date=2018-03-26|url-status=dead}}</ref> organized into upper and lower subdivisions, while district headquarter is located in town of [[Ghalanai]]. 
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu) (Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Ambar Utman Khel Tehsil]]
+|({{langx|ur|{{nq|تحصیل امبر اتمان خیل}}}})({{langx|ps|{{script/Arabic|امبر اتمان خېل تحصیل}}}})
+|273
+|79,455
+|291.04
+|21.71%
+|
+|-
+|[[Halim Zai Tehsil]]
+|({{langx|ur|{{nq|تحصیل حلیم زئی}}}})({{langx|ps|{{script/Arabic|حلیمزي تحصیل}}}})
+|211
+|89,149
+|422.51
+|45.18%
+|
+|-
+|[[Pindiali Tehsil]]
+|({{langx|ur|{{nq|تحصیل پنڈیالی}}}})({{langx|ps|{{script/Arabic|پنډیالي تحصیل}}}})
+|454
+|112,247
+|247.24
+|29.11%
+|
+|-
+|[[Pran Ghar Tehsil]]
+|({{langx|ur|{{nq|تحصیل پڑانگ غار}}}})({{langx|ps|{{script/Arabic|پړانګ غار تحصیل}}}})
+|257
+|36,046
+|140.26
+|35.46%
+|
+|-
+|[[Safi Tehsil]]
+|({{langx|ur|{{nq|تحصیل صافی}}}})({{langx|ps|{{script/Arabic|صافي تحصیل}}}})
+|322
+|109,620
+|340.43
+|26.21%
+|
+|-
+|[[Upper Mohmand Tehsil|Upper Mohmand]]
+|({{langx|ur|{{nq|تحصیل مہمند بالا}}}})({{langx|ps|{{script/Arabic|پورتنۍ مومندو تحصیل}}}})
+|513
+|63,659
+|124.09
+|21.62%
+|
+|-
+|[[Yake Ghund Tehsil]]
+|({{langx|ur|{{nq|تحصیل یکہ غنڈ}}}})({{langx|ps|{{script/Arabic|یکه غنډ تحصیل}}}})
+|266
+|63,757
+|239.69
+|41.38%
+|
+|-
+|
+|
+| rowspan="5" |
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|
+|
+|-
+|
+|
+|
+|
+|
+|
+|
+|}
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+
+|-
+| [[Mehboob Sher]]||[[Pakistan Tehreek-e-Insaf]] ||[[PK-67 (Mohmand-I)|PK-67 Mohmand-I]]
+|[[2024 Khyber Pakhtunkhwa provincial election|2024]]
+
+|-
+| [[Nisar Mohmand]]||[[Awami National Party]] ||[[PK-64 (Mohmand-I)|PK-64 Mohmand-I]]
+| rowspan="2" |[[2019 Khyber Pakhtunkhwa provincial election|2019]]
+|-
+| [[Malik Abbas Rehman]]||[[Balochistan Awami Party ]]||[[PK-65 (Mohmand-II)|PK-65 Mohmand-II]]
+|}
+
+== Demographics==
+
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |129,300
+|1961 |294,215
+|1972 |382,922
+|1981 |163,933
+|1998 |334,453
+|2017 |474,345
+|2023 |553,933
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref><ref name="2023 census"/>}}
+
+As of the [[2023 Pakistani census|2023 census]], Mohmand district has 63,973 households and a population of 553,933. The district has a sex ratio of 103.24 males to 100 females and a literacy rate of 31.28%: 46.85% for males and 15.10% for females. 191,753 (34.62% of the surveyed population) are under 10 years of age. The entire population lives in rural areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref> 1,592 (0.29%) people in the district were from religious minorities, mainly [[Christians]].<ref>{{Cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref> [[Pashto]] was the predominant language, spoken by 99.80% of the population.<ref>{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref>
+
+==War on Terror==
+Despite its attraction for tourists, Mohmand District has been an area of conflict between Pakistan Army and some militant groups.<ref>{{cite news |newspaper=The News Tribe|location=Bradford, UK|title=Forces Kill 18 militants in Mohmand District |url=http://www.thenewstribe.com/2011/04/14/forces-kill-18-militants-in-mohmand-agency/ |archive-url=https://web.archive.org/web/20120127032343/http://www.thenewstribe.com/2011/04/14/forces-kill-18-militants-in-mohmand-agency/ |url-status=usurped |archive-date=27 January 2012 |last=Fida|first=Noman|date=2011-04-14}}</ref>
+
+On September 16, 2011, security forces cleared ninety percent of Mohmand District from the militants, normal life was restored and development activities were launched.<ref>{{cite news |newspaper=[[The Nation (Pakistan)|The Nation]]|location=Lahore, Pakistan|publisher=[[Nawa-i-Waqt]]|title=90% of Mohmand District cleared of militants; IDPs return home|archive-url=https://web.archive.org/web/20110928144441/http://www.nation.com.pk/pakistan-news-newspaper-daily-english-online/Politics/16-Sep-2011/90-of-Mohmand-Agency-cleared-of-militants-IDPs-return-home|archive-date=2011-09-28 |url=http://www.nation.com.pk/pakistan-news-newspaper-daily-english-online/Politics/16-Sep-2011/90-of-Mohmand-District-cleared-of-militants-IDPs-return-home|date=2011-09-16|access-date=2018-04-09}}</ref>
+
+In 2012, the Pakistani Army declared full control of Mohmand District and de-notified it as a conflict zone and transferred its control to the [[Frontier Corps]].<ref>{{cite news |newspaper=[[Dawn (newspaper)|Dawn]]|publisher=[[Pakistan Herald Publications]]|place=Karachi, Pakistan|title=South Waziristan operation: Only Sararogha cleared in three years |url=https://www.dawn.com/news/740145/south-waziristan-operation-only-sararogha-cleared-in-3-years|last=Ali|first=Zulfiqar|date=2012-08-06}}</ref> However, terrorists continue to pose a threat to the peace by launching scattered terrorist attacks across from the [[Pakistan–Afghanistan border]].
+
+==2020 Marble Mine Incident==
+{{main|Mohmand Marble Mine Incident}} In [[Safi Subdivision|Safi Tehsil]] a marble mine collapsed and killed at least 19 people and more than 20 people were also injured.
+
+== See also ==
+*[[Elazay]]
+* [[Mohmand Rifles]]
+
+== References ==
+{{reflist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Authority control}}
+
+[[Category:Mohmand District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

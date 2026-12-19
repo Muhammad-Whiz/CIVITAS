@@ -1,0 +1,228 @@
+{{tone|date=July 2019}}
+{{Infobox settlement
+<!-- See Template:Infobox settlement for additional fields and descriptions -->| name = Orakzai District
+| native_name = {{lang|ur|{{nq|ضلع اورکزئی}}}}<br>{{lang|ps|{{script/Arabic|اورکزي ولسوالۍ}}}}
+| native_name_lang = 
+| official_name = 
+| other_name = 
+| type = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image = Orakzai.jpg
+| image_size = 340px
+| alt = 
+| caption = Village in Orakzai district
+| image_map = {{wikidata|property|raw|P242}}
+| map_alt = 
+| map_caption = Orakzai District (red) in [[Khyber Pakhtunkhwa]]
+| coordinates = {{coord|33|43|50.2|N|71|00|54.2|E|display=inline,title}}
+| subdivision_type = Country
+| subdivision_name = {{flag|Pakistan}}
+| subdivision_type1 = [[Subdivisions of Pakistan|Province]]
+| subdivision_name1 = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2 = [[Divisions of Pakistan|Division]]
+| subdivision_name2 = [[Kohat Division|Kohat]]
+| established_title = Established
+| established_date = 30 November 1973 (as an [[Agency (country subdivision)|agency]] of [[Federally Administered Tribal Areas]])
+<!-- seat, smaller parts ------->| seat_type = Headquarters
+| seat = [[Ghiljo Bazar]]<small> (Upper Orakzai)</small><br>[[Kalaya]]<small> (Lower Orakzai)</small>
+| parts_type = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| parts_style = para
+| p1 = 4
+| p2 = <!-- etc., up to p50: for separate parts to be listed-->
+<!-- government type, leaders -->| government_footnotes = <!-- for references: use <ref> tags -->
+| government_type = District Administration
+| leader_party = 
+| leader_title = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name = Mr Muhammad Khalid [[Pakistan Administrative Service|(BPS-18 PAS)]]
+| leader_title1 = District Police Officer
+| leader_name1 = Nazir Ahmed Khan Tanoli [[Police Service of Pakistan|(BPS-18 PSP)]]
+| leader_title2 = District Health Officer
+| leader_name2 = N/A
+<!-- area ---------------------->| area_footnotes = <ref name="1998census">{{Cite book| title = 1998 Census report of Orakzai Agency| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  143}}</ref>{{rp|1}}
+| area_total_km2 = 1538
+<!-- elevation ----------------->| elevation_footnotes = <!-- for references: use <ref> tags -->
+| elevation_m = 
+| elevation_max_footnotes = <!-- for references: use <ref> tags -->
+| elevation_max_m = 
+| elevation_min_footnotes = <!-- for references: use <ref> tags -->
+| elevation_min_m = <!-- population ---------------->
+| population_footnotes = <ref name="2023 census"/>
+| population_total = 387561
+| population_as_of = [[2023 Pakistani census|2023]]
+| population_density_km2 = auto
+<!-- time zone(s) -------------->| population_urban = 0
+| population_rural = 387,561
+| demographics_type1 = Literacy
+| demographics1_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_title1 = Literacy rate
+| time_zone1 = [[Pakistan Standard Time|PST]]
+| utc_offset1 = +5
+<!-- postal codes, area code --->| postal_code_type = <!-- enter ZIP code, Postcode, Post code, Postal code... -->
+| postal_code = 
+| iso_code = <!-- twin cities --------------->
+| custom_label_sec1 = Main language(s)
+| custom_data_sec1 = [[Pashto]]<ref name="1998census"/>{{rp|16}}
+<!-- website, footnotes -------->| website = {{url|orakzai.kp.gov.pk}}
+| footnotes = 
+| demographics1_info1 = {{ bulleted list| '''Total:'''<br />33.57% | '''Male:'''<br />50.70% | '''Female:'''<br />14.97% }}
+}}
+
+'''Orakzai District''' ({{langx|ps|اورکزي ولسوالۍ}}, {{langx|ur|{{nq|ضلع اورکزئی}}}}) is a district in [[Kohat Division]] of [[Khyber Pakhtunkhwa]], Pakistan. Before 1973, it was part of the [[Frontier Regions|Frontier Region]] of Kohat. Up until 2018, it was an [[Agency (country subdivision)|agency]] within the erstwhile [[Federally Administered Tribal Areas]]. However, with the merger of the [[Federally Administered Tribal Areas|FATA]] with KPK, it attained the status of a district.
+
+==History==
+The [[Orakzai]] tribe derives its name, Wrak Zoy ("the lost son" ), in a literal sense, from a romantic legend, Sikandar Shah. This ancestral figure, a prince hailing from Iran, was subjected to exile. After a series of adventures, he married and ruled in the region of [[Tirah]].<ref>{{Cite web |title=11 militants killed in Pakistan's Orakzai agency |url=https://www.upi.com/Top_News/Special/2013/03/08/11-militants-killed-in-Pakistans-Orakzai-agency/97121362765044/ |access-date=2022-04-25 |website=UPI |language=en}}</ref><ref>{{Cite journal |last=Hussain |first=Syed Iftikhar |last2=Marwat |first2=Fazal-ur-Rahim |date=2009 |title=A New Look at Federally Administered Tribal Areas |url=http://ojs.uop.edu.pk/ancientpakistan/article/view/138 |journal=Ancient Pakistan |language=en |volume=20 |pages=123–136 |issn=2708-4590}}</ref> The tribal area now forming Orakzai District was previously included in the Frontier Region of Kohat district. This status persisted until the 30th of November, 1973.{{Citation needed|date=August 2023}}
+
+Due to a long-standing demand of the Orakzais, the then [[President of Pakistan]] announced the creation of Orakzai Agency on 3rd of November, 1973 and was formally inaugurated on 1st of December, 1973. Before it gained the status of an agency, this area was administered as a Frontier Region of the Kohat district by the Deputy Commissioner of Kohat.
+
+Then Prime Minister [[Zulfiqar Ali Bhutto]] announced the creation of the agency at a grand tribal [[jirga]] in Samana, and it began functioning on 1 December 1973. Before this, the Orakzai tribes were part of the [[Kohat]] and Hangu Frontier region. The headquarters of the agency are at [[Hangu District, Pakistan|Hangu District]], but [[tehsil]]-level headquarters are in Kalaya and [[Ghiljo Bazar]].{{Citation needed|date=July 2010}}
+
+==Geography==
+[[File:Orakzai District.png|thumb|429x429px|Tehsils of Orakzai District]]
+
+The Orakzai District consists of two sub-divisions: Upper sub-division and Lower sub-division. The Upper sub-division comprises two Tehsils, Upper Tehsil and Ismailzai Tehsil, and the Lower sub-division also has two Tehsils, Lower Tehsil and Central Tehsil. It is bordered in the north by Khyber District, in the east by FR Kohat, in the south by the Kohat and Hangu districts, and in the west by Kurram District. The total area of the district is 1,538 square kilometers.
+
+The valley is flanked by mountain ranges {{convert|6,000|ft|m|order=flip}} to {{convert|7000|ft|m|order=flip}} high. Among the seven tribal agencies, Orakzai Agency is the second smallest in area after [[Bajaur Agency]]. It is bounded by [[Kurram Agency]] in the west, [[Khyber Agency|Khyber]] in the north, [[Kohat District]] on the south and [[Peshawar]] in the east. The whole of the territory of Orakzai agency is a mountainous tract dissected by numerous dry water courses, especially in the southwest part of the agency. The two major streams are the Mastura River and [[Khanki Toi River]], both of which originate from the hills to west and run eastwards.{{Citation needed|date=July 2010}}
+
+Orakzai Agency is a hilly region with a fertile valley. The elevation of the hills varies from over {{convert|10000|ft|m}} in the west and to less than {{convert|6650|ft|m|order=flip}} in east. Generally, the elevation of the plain varies from {{convert|5,200|ft|m|order=flip}} to {{convert|5500|ft|m|order=flip}} above sea level. Important peaks are [[Sangla, India|Sangla]] ({{convert|6325|ft|m|order=flip}}) and Chara Kandaco ({{convert|5643|ft|m|order=flip}}).{{Citation needed|date=July 2010}}
+
+== Demographics ==
+{{Historical populations
+|align=center
+|percentages=pagr
+|1961 |209,616
+|1972 |283,557
+|1981 |358,751
+|1998 |225,441
+|2017 |254,303
+|2023 |387,561
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref><ref name="2023 census"/>}}
+
+As of the [[2023 Pakistani census|2023 census]], Orakzai district has 52,104 households and a population of 387,561. The district has a sex ratio of 112.14 males to 100 females and a literacy rate of 33.57%: 50.70% for males and 14.97% for females. 138,265 (35.68% of the surveyed population) are under 10 years of age. The entire population lives in rural areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref> 812 (0.21%) people in the district were from religious minorities, mainly [[Christians]].<ref>{{Cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref> [[Pashto]] was the predominant language, spoken by 99.87% of the population.<ref>{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref>
+
+==Tourism==
+{{Unsourced section|date=April 2026}}
+Nanawar Cave is situated in Mani Khel Dara in the Orakzai Tribal District. This approximately 200-meter-long cave features two entrances and serves as a natural habitat for thousands of bats and spiders.
+The cave's origins trace back thousands of years, though its exact formation remains a subject of debate among experts. One theory suggests that ancient volcanic activity created the cave when lava erupted in the area, trapping a bubble that eventually formed the cavern. Another geological interpretation proposes that Nanawar is a limestone cave that developed along an underground water channel, with water flowing beneath the surface during summer months.
+From a historical perspective, some historians note that the graves found in the surrounding area do not appear to be Muslim in origin. This observation has led to speculation that the cave may have served as a meditation retreat during the Kanishka period around 127 CE, when Buddhism flourished in the region.
+Contrary to local myths suggesting the cave extends indefinitely into unexplored depths, the cave does have a definite end point. The passage gradually narrows toward its terminus, creating an increasingly suffocating atmosphere due to diminishing oxygen levels, which naturally limits further exploration.
+
+==Administration==
+
+Orakzai District is currently subdivided into four [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]].<ref name="census">{{cite web|url=http://www.pbscensus.gov.pk/sites/default/files/bwpsr/fata/ORAKZAI_SUMMARY.pdf|title=DISTRICT AND TEHSIL LEVEL POPULATION SUMMARY WITH REGION BREAKUP [PDF]|publisher=www.pbscensus.gov.pk|date=2018-01-03|access-date=2018-03-25|archive-url=https://web.archive.org/web/20180326141522/http://www.pbscensus.gov.pk/sites/default/files/bwpsr/fata/ORAKZAI_SUMMARY.pdf|archive-date=2018-03-26|url-status=dead}}</ref>
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu) (Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Central Orakzai Tehsil]]
+|({{langx|ur|{{nq|تحصیل اورکزئی وسطی}}}})({{langx|ps|{{script/Arabic|منځني اورکزي تحصیل}}}})
+|399
+|92,819
+|232.63
+|34.79%
+|
+|-
+|[[Ismail Zai Tehsil]]
+|({{langx|ur|{{nq|تحصیل اسماعیل زئی}}}})({{langx|ps|{{script/Arabic|اسماعیلزي تحصیل}}}})
+|275
+|39,328
+|143.01
+|34.20%
+|
+|-
+|[[Lower Orakzai Tehsil]]
+|({{langx|ur|{{nq|تحصیل اورکزئی زیریں}}}})({{langx|ps|{{script/Arabic|ښکته اورکزي تحصیل}}}})
+|565
+|125,944
+|222.91
+|41.86%
+|
+|-
+|[[Upper Orakzai Tehsil]]
+|({{langx|ur|{{nq|تحصیل اورکزئی بالا}}}})({{langx|ps|{{script/Arabic|پورتنۍ اورکزي تحصیل}}}})
+|299
+|129,470
+|433.01
+|23.98%
+|
+|}
+
+===Upper Orakzai===
+Upper Orakzai is a [[National Assembly of Pakistan|National Assembly]] constituency in the Orakzai District.<ref>{{cite web |url=http://www.ecp.gov.pk/content/ROARONA.htm |title=List of Returning Officers and Assistant Returning Officers of the National Assembly Constituencies |access-date=20 February 2008 |work=Election Commission of Pakistan |archive-date=17 January 2008 |archive-url=https://web.archive.org/web/20080117213054/http://www.ecp.gov.pk/content/ROARONA.htm |url-status=dead }}</ref>
+
+Some of main areas of Upper Orakzai include:
+* [[Ghiljo Bazar]]
+* 
+* Sama Bazar
+* [[Ghotak Eisa khel]]
+* Mishti mela
+Upper Orakzai is the Sub-Division of Orakzai District.
+The main office are in [[Ghiljo Bazar]].
+Upper Orakzai includes four big sections:
+Ali khel
+Mola Khel
+Mamozai
+Ali Sherzai
+Eisa khel
+Ahkhel
+Shikhan
+
+===Lower Orakzai===
+The Lower Orakzai agency is a subdivision of the Orakzai region. The headquarters is in '''Kalaya''', also known as Kalaya Headquarters, and is a fairly populated area of the Orakzai agency. The main sections include: '''Sepoy''', '''Bar Muhammad Khel''', '''Mani Khel''', '''Feroz Khel''', '''Utman Khel''', '''Bezoti''', and '''Stori Khel'''.
+
+====Sepoy====
+Sepoy has two main sub-tribes (Taps): '''Mitha Khan Khel''' and '''Lakhkri Khel'''. Within these tribes, there are smaller mini-tribes, each located in separate areas. The mini-tribes in '''Mitha Khan Khel''' include: '''Zanzeer Khel''', '''Umbra Khel''', '''Arunkhel''', '''Shekhi Nawasi''', '''Usai''', and '''Baba Nawasi'''. 
+
+The Zanzeer Khel, '''Gul Hasan Nawasi''', some of the '''Shekhi Nawasi''', and the Hamsayas of '''Bar Muhammad Khel''' and '''Karegran''' are located in '''Paloosi''' village, which is a notable settlement in the region. 
+
+A famous Malik from Sepoy was Syed Jafar of the Zanzeer Khel, who was known for his visionary mindset and bright intellect. He was the son of '''Muhammad Jafar''', who, in turn, was the son of '''Ali Jafar'''. '''Ali Jafar''' was the son of '''Dil Sher''', who was the brother of '''Lal Sher'''. Both '''Lal Sher''' and '''Dil Sher''' were sons of '''Mirza'''.
+
+The main big villages in this area include '''Paloosi''', '''Khura Baba Nawasi''', and '''Wazir Garhi'''.
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| [[Syed Ghazi Ghazan Jamal Orakzai]]||[[Pakistan Tehreek-e-Insaf]] ||[[PK-94 (Orakzai)|PK-94 Orakzai]]||[[2019 Khyber Pakhtunkhwa provincial election|2019]]
+|}
+
+== Education ==
+According to Pakistan District Education Rankings 2017 published by [[Alif Ailaan]], Orakzai District ranks 125th in Pakistan in terms of primary school infrastructure while it ranks 132nd in Pakistan for middle school infrastructure.
+
+In terms of education score, Orakzai District stands at 103rd number in National Ranking. The retention score is 30.03 whereas the gender parity score is 63.14 from the available data.
+
+Lack of government schools and provision of teachers are among the main issues reported by the residents of Orakzai District using the [https://web.archive.org/web/20180803074507/https://elections.alifailaan.pk/taleemdo-app/ Taleem Do! App].
+
+==Climate==
+Orakzai Agency is characterized by extreme cold winters and mild summers. December, January and February are the coldest months and snow falls in these months. Summers are mild and the maximum temperature does not go above 30 degrees Celsius. Surrounding mountains are covered by dense thick forests, which produce a cooling effect in summer. Due to the geographical position of Orakzai and its thick forest cover, it rains throughout the year. In winter, the precipitation is snowfall over the surrounding mountains and the valley. There is no rain gauge, but rainfall is estimated to be around {{convert|36|in|mm|order=flip}} per year.
+
+==Talibanization and Army offensive==
+The [[Talibanization]] of the area began in 2006 during a period of intense sectarian violence. Initially, the Taliban were welcomed by locals who were unaware of their true intentions. The militants integrated themselves into local communities, and once they had established sufficient numbers, they began imposing their authority on the population. Local residents found themselves powerless and were compelled to comply with Taliban demands.
+
+In August 2013, the Taliban launched a devastating attack on Kalaya village, kidnapping 230 Orakzai residents, including elderly people, young men, women, and children. The militants tortured many captives and killed 80 innocent civilians. One week later, survivors were freed during a Pakistan Army operation against the Taliban, though many sustained injuries. The Taliban completely destroyed Kalaya village and devastated the local Orakzai economy. Residents fled to various locations within Pakistan and abroad to escape the violence.
+Following their defeat in Waziristan, Taliban forces retreated to Orakzai Agency, where intense violence soon erupted. The Pakistan Army launched an unannounced offensive, the Orakzai and Kurram operation, strategically cutting off Taliban escape routes: from Kurram Agency to the west, Kohat to the south, and Bara to the east. With local support, the army forced the Taliban to abandon the lower subdivision, inflicting heavy casualties on militant forces in the upper subdivision and significantly diminishing their regional influence.
+
+This military campaign resulted in a mass displacement of internally displaced persons to Kohat and Hangu, where they received shelter in refugee camps. While the security situation has improved considerably in the Lower Orakzai division, military operations against Taliban militants continue in the Central and Upper subdivisions.<ref>{{Cite web |last=Ali |first=Zulfiqar |date=2012-08-06 |title=South Waziristan operation: Only Sararogha cleared in three years |url=https://www.dawn.com/news/740145/south-waziristan-operation-only-sararogha-cleared-in-3-years |access-date=2022-04-25 |website=DAWN.COM |language=en}}</ref>
+
+==See also==
+* [[Wachpal]]
+* [[Orakzai Scouts]]
+
+==References==
+<references />
+{{Districts of Khyber Pakhtunkhwa}}
+{{Authority control}}
+
+[[Category:Orakzai District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

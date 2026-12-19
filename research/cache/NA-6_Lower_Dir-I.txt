@@ -1,0 +1,141 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Use Pakistani English|date=October 2024}}
+{{Use dmy dates|date=October 2024}}
+{{Infobox constituency
+|type=
+|name=NA-6 Lower Dir-I
+|year=2018
+|abolished=
+|parl_name=[[National Assembly of Pakistan]]
+|party=[[Pakistan Tehreek-e-Insaf]]|member=[[Muhammad Bashir Khan]]
+|image=NA-6 Lower Dir-I (2024).svg
+|map1=
+|map2=
+|map3=
+|region=[[Lal Qilla Tehsil]], [[Samarbagh Tehsil]], [[Munda Tehsil]] and [[Balambat Tehsil]] (partly) of [[Lower Dir District]]
+|elects_howmany=
+|electorate=457,078 <ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+|previous=[[NA-34 (Lower Dir)]]
+|next=
+}}
+'''NA-6 Lower Dir-I''' ({{Nastaliq|این اے-6، لور دیر-I}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. The area was formerly part of [[NA-34 (Lower Dir)]] constituency  from 1977 to 2018. The delimitation in 2018 split Lower Dir into two separate constituencies, NA-6 (Lower Dir-I) and [[NA-7 (Lower Dir-II)]].<ref>{{Cite book|url=https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|title=Final List of National Assembly Constituencies|publisher=Election Commission of Pakistan|year=2018|pages=2|access-date=2018-05-18|archive-url=https://web.archive.org/web/20180510050630/https://ecp.gov.pk/Documents/delimitation2018finalissued/National%20Assembly.pdf|archive-date=2018-05-10|url-status=live}}</ref>
+
+==Members of Parliament==
+
+===2018-present: NA-6 (Lower Dir-I)===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PTI}}" |
+|[[2018 Pakistani general election|2018]]
+| [[Mehboob Shah]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+|style="background-color: {{party color|Pakistan Tehreek-e-Insaf}}" |
+|[[2024 Pakistani general election|2024]]
+|[[Muhammad Bashir Khan]]
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+== 2018 general election ==
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-6 (Lower Dir-I)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-6&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=15 August 2018}}</ref>}}
+{{Election box candidate with party link
+  |party      = Pakistan Tehreek-e-Insaf
+  |candidate  = '''[[Mehboob Shah]]'''
+  |votes      = '''63,440'''
+  |percentage = '''36.93'''
+  |change     = {{increase}}'''6.75'''
+}}
+{{Election box candidate with party link
+  |party      = Muttahida Majlis-e-Amal
+  |candidate  = Maulana Asadullah
+  |votes      = 36,665
+  |percentage = 21.34
+  |change     = {{decrease}}26.89<sup>†</sup>
+}}
+{{Election box candidate with party link
+  |party      = Awami National Party
+  |candidate  = [[Zahid Khan (politician)|Zahid Khan]]
+  |votes      = 30,682
+  |percentage = 17.86
+  |change     = {{increase}}11.86
+}}
+{{Election box candidate with party link
+  |party      = Pakistan Peoples Party
+  |candidate  = Ahmed Hassan
+  |votes      = 27,774
+  |percentage = 16.17
+  |change     = {{increase}}11.97
+}}
+{{Election box candidate
+  |party      = Others
+  |candidate  = Others (four candidates)
+  |votes      = 8,259
+  |percentage = 4.81
+  |change     = 
+}}
+{{Election box turnout
+  |votes      = 171,775
+  |percentage = 48.90
+  |change     = {{increase}}18.75
+}}
+{{Election box rejected
+  |votes = 4,955
+  |percentage = 2.89
+  |change =
+}}
+{{Election box majority
+  |votes = 26,775
+  |percentage = 15.59
+  |change =
+}}
+{{Election box registered electors
+  |reg. electors = 351,245
+}}
+{{Election box gain with party link no swing
+  |winner     = Pakistan Tehreek-e-Insaf
+  |loser      = Jamaat-e-Islami
+}}
+{{Election box end}}
+<sup>†</sup><small>''JI and JUI-F contested as part of MMA''</small>
+
+== 2024 general election ==
+{{further|Pakistani general election, 2018}}
+General elections were held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Muhammad Bashir Khan]] won the election with 81,229 votes.<ref>{{Cite web |title=NA-6 Election Result 2024 Lower Dir 1, Candidates List |url=https://www.geo.tv/election/NA-6 |access-date=2024-10-16 |website=www.geo.tv |language=en}}</ref>{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-6 Lower Dir-I}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Muhammad Bashir Khan]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}|percentage=49.14|change={{increase}}12.21|votes=81,229}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=[[Siraj-ul-Haq]]|votes=57,458|percentage=34.76|change=N/A}}{{Election box candidate
+  |party      = Others
+  |candidate  = Others (nine candidates)
+  |votes      = 26,622
+  |percentage = 16.10
+  |change     = 
+}}
+{{Election box turnout|votes=169,830|percentage=37.16|change={{decrease}}11.74}}
+{{Election box rejected
+  |votes = 4,521
+  |percentage = 2.66
+  |change =
+}}
+{{Election box majority|votes=23,771|percentage=14.38|change={{decrease}}1.21}}
+{{Election box registered electors
+  |reg. electors = 457,075
+}}
+{{Election box end}}
+
+==See also==
+*[[NA-5 Upper Dir]]
+*[[NA-7 Lower Dir-II]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist|2}}
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|6]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|6]]

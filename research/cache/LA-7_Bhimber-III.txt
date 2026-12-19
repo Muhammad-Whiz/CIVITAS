@@ -1,0 +1,102 @@
+{{Short description|Electoral district in Azad Jammu and Kashmir}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type = 
+| name = LA-7 Bhimber-III
+| year = 
+| abolished = 
+| parl_name = [[Azad Kashmir Legislative Assembly]]
+| party = [[Pakistan Muslim league (N)]]
+| member = [[Chaudhary Tariq Farooq]]
+| image = LA-7 Bhimber-III.svg
+| map1 = 
+| map2 = 
+| map3 = 
+| region_label = Province
+| district = [[Bhimber District]]
+| elects_howmany = 
+| electorate = 130,000
+| previous = 
+| next = 
+}}
+'''LA-7 Bhimber-III''' is a constituency of the [[Azad Kashmir Legislative Assembly]] which is currently represented by [[Chaudhary Tariq Farooq]] of the [[Pakistan Muslim League (N)]] (PTI). It covers the area of [[Bhimber]] in [[Bhimber District]].<ref>{{Cite web|url=https://www.electionpakistani.com/azad-kashmir/LA-7.html|title=LA 7 Bhimber AJK Election Result 2016 Information Samhani|website=www.electionpakistani.com|access-date=2019-09-02}}</ref>
+
+== Election 2016 ==
+{{Further|2016 Azad Kashmiri general election}}
+
+General elections were held on 21 July 2016.<ref> {{cite web|url=https://www.ecp.gov.pk/|title=ECP - Election Commission of Pakistan|website=www.ecp.gov.pk|accessdate=19 August 2018|archive-url=https://web.archive.org/web/20180808103453/https://www.ecp.gov.pk/|archive-date=2018-08-08|url-status=live}} </ref>
+{{Election box begin |title=[[Azad Kashmir Election 2016|General elections 2016]]: LA-7 Bhimber-III<ref>{{cite web|url=https://drive.google.com/drive/u/0/mobile/folders/1N__F60FsbJrsAA7s0G6Tww8ALhW-fiPo/1SWlmxNtzYkM_YWysh-rt9Ga46j_bnRQW/1ysQ9KU6IIUcH0RmrX3fyfGpdNbIdnaxC?usp=sharing&sort=13&direction=a|title=National Assembly - Google Drive|author=|date=|website=drive.google.com|accessdate=23 October 2018}}</ref>}}
+{{Election box winning candidate with party link
+|party      = Pakistan Muslim League (N)
+|candidate  = [[Chaudhry Tariq Farooq]]
+|votes      = 30,339
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=[[Chaudhry Anwarul Haq]]|votes=27,676|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=Inam Ul Haq|votes=1,607|percentage=|change=}}
+{{Election box candidate with party link|party=Pakistan Peoples Party|candidate=Muhammad Imtiaz Khan|votes=1,446|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Riaz Ahmed|votes=1,120|percentage=|change=}}
+{{Election box candidate with party link|party=All Jammu and Kashmir Muslim Conference|candidate=Muhammad Mustafa|votes=810|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Raja Mazhar Iqbal|votes=124|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Ilyas Taimor|votes=119|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Raja Azhar Iqbao|votes=96|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Abid Zubair|votes=75|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Chaudry Muhammad Saeed|votes=63|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Qayyum Yousif|votes=54|percentage=|change=}}
+{{Election box candidate 
+|party      = Sunni Ittehad Council
+|candidate  = Raja Muhammad Rafiq
+|votes      = 54
+|percentage = 
+|change     = 
+}}
+{{Election box candidate with party link|party=Independent politician|candidate=Chaudry Muhammad Najeeb|votes=23|percentage=|change=}}
+{{Election box candidate with party link|party=Independent politician|candidate=Muhammad Arif Sarfaraz|votes=15|percentage=|change=}}
+{{Election box turnout|votes=63,627|percentage=|change=}}
+{{Election box end}}
+
+== Election 2021 ==
+{{Further|2021 Azad Kashmiri general election}}
+General elections were held on 25 July 2021.
+
+{{Election box begin |title=[[Azad Kashmir Election 2021|General elections 2021]]: LA-7 Bhimber-III}}
+{{Election box winning candidate with party link
+|party      = Pakistan Tehreek-e-Insaf
+|candidate  = [[Chaudhry Anwarul Haq]]
+|votes      = 38,303
+|percentage =49.13 
+|change     = 
+}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Chaudhry Tariq Farooq]]|votes=32,245|percentage=41.36|change=}}
+{{Election box candidate with party link|party=Tehreek-e-Labbaik Pakistan|candidate=Muhammad Zubair|votes=3,804|percentage=4.88|change=}}
+{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Riaz Ahmed|votes=1,133|percentage=1.45|change=}}
+{{Election box candidate 
+|party      = Others
+|candidate  = Others (twenty candidates)
+|votes      = 2,482
+|percentage =3.18 
+|change     = 
+}}
+{{Election box turnout|votes=77,967|percentage=69.60|change=}}{{Election box majority|votes=6,058|percentage=7.77|change=}}{{Election box registered electors|reg. electors=112,029}}
+{{Election box gain with party link no swing|winner=Pakistan Tehreek-e-Insaf|loser=Pakistan Muslim League (N)}}{{Election box end}}
+
+== Election 2026 ==
+{{Further|2026 Azad Kashmiri general election}}
+General elections were held on 27 July 2026. [[Chaudhry Tariq Farooq]] of [[Pakistan Muslim League (N)]] (PML(N)) won the election with 37,613 votes.<ref>{{Citation |title=LA-7 Bhimber-III Form 26 (2026) |date=2026-07-27 |url=http://archive.org/details/la-7-form-26-2026 |access-date=2026-07-29}}</ref>{{Election box begin|title=[[2026 Azad Kashmiri general election|General elections 2026]]: LA-7 Bhimber-III}}
+{{Election box winning candidate with party link|party=Pakistan Muslim League (N)|candidate=[[Chaudhry Tariq Farooq]]|votes=37,613|percentage=51.16|change={{increase}}9.80}}
+{{Election box candidate with party link|party=Independent politician|candidate=[[Chaudhry Anwarul Haq]]|votes=25,534|percentage=34.73|change=}}{{Election box candidate with party link|party=Independent politician|candidate=Asif Mehmood|votes=4,355|percentage=5.92|change=}}{{Election box candidate with party link|party=Jamaat-e-Islami|candidate=Abdul Sattar|votes=2,886|percentage=3.93|change={{increase}}0.75}}{{Election box candidate|party=Others|candidate=Others (twenty four candidates)|votes=3,132|percentage=4.26|change=}}
+{{Election box turnout|votes=75,414|percentage=58.01|change={{decrease}}11.59}}
+{{Election box total valid|votes=73,520|percentage=97.49|change=}}
+{{Election box rejected|votes=1,894|percentage=2.51|change=}}
+{{Election box majority|votes=12,079|percentage=16.43|change=}}
+{{Election box registered electors|reg. electors=129,994}}
+{{Election box gain with party link no swing|loser=Pakistan Tehreek-e-Insaf|winner=Pakistan Muslim League (N)}}
+{{Election box end}}
+
+== References ==
+<references />{{Constituencies of AJK Legislative Assembly}}
+{{Pakistan-gov-stub}}
+[[Category:Bhimber District]]
+[[Category:Azad Kashmir Legislative Assembly constituencies]]

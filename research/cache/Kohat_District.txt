@@ -1,0 +1,463 @@
+{{Short description|Administrative sub-division in Pakistan}}
+{{Use Pakistani English|date=August 2015}}
+{{Use dmy dates|date=October 2023}}
+{{Infobox settlement
+| name               = Kohat District
+| official_name      = 
+| native_name        = {{nq|ضلع کوہاٹ}}<br>{{script/Arabic|کوهاټ ولسوالۍ}}
+| native_name_lang   = 
+| type    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image      = {{Photomontage
+|size = 280
+|photo1a = Durrani prince tomb in kohat.jpg
+|photo2a = Thanda Dam Kohat.jpg
+}}
+| alt          = 
+| caption      = Top: Tomb of a Durrani prince, [[Kohat]]<br>Bottom: [[Tanda Dam]]
+| image_map          = {{wikidata|property|raw|P242}}
+| map_size            = 
+| map_alt            = 
+| map_caption        = Kohat District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type   = Country
+| subdivision_name   = Pakistan
+| subdivision_type1  = [[Provinces of Pakistan|Province]]
+| subdivision_name1  = Khyber Pakhtunkhwa
+| subdivision_type2  = [[Divisions of Pakistan|Division]]
+| subdivision_name2  = [[Kohat Division|Kohat]]
+| founder            = 
+| established_title  = Established
+| established_date   = 
+| seat_type          = [[Headquarters]]
+| seat               = [[Kohat]]
+| government_footnotes = 
+| government_type    = District Administration
+| leader_party       = 
+| leader_title       = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name        = Roshan Mehsud
+| leader_title1      = District Police Officer
+| leader_name1       = N/A
+| leader_title2      = District Health Officer
+| leader_name2       = N/A
+| unit_pref          = Metric<!-- or US or UK -->
+| area_footnotes     = 
+| area_total_km2     = 2991
+| population_as_of   = 2023
+| population_footnotes = <ref name="2023 census"/>
+| population_total   = 1234661
+| population_density_km2 = 412.8
+| population_urban   = 278741
+| population_rural   = 955,920
+| demographics2_title1 = Literacy rate
+| demographics2_info1 = {{ bulleted list| '''Total:'''<br />58.55% | '''Male:'''<br />76.38% | '''Female:'''<br />40.28% }}
+| time_zone1          = [[Time in Pakistan|PST]]
+| utc_offset1        = +5
+| custom_label_sec1    = District Council
+| custom_data_sec1    = 
+| custom_label1_sec1   = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1   = 4
+| demographics1_title1 = Main language(s)
+| demographics_type2 = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_info1 = [[Pashto language|Pashto]], [[Hindko]] ([[Kohati]] dialect)
+| website            = {{URL|kohat.kp.gov.pk}}
+}}
+
+'''Kohat District''' ({{langx|ps|کوهاټ ولسوالۍ}}, {{langx|ur|{{nq|ضلع کوہاٹ}}}}) is a [[Districts of Pakistan|district]] of the [[Kohat Division]] in the [[Khyber Pakhtunkhwa]] province of [[Pakistan]]. The city of [[Kohat]] is the capital of the district.
+
+== History ==
+From the early sixteenth century, the history of Kohat revolves around three major tribes, namely [[Bangash]], [[Banoori]], and [[Afridi]]. These people seemingly established their settlements within the district during the 14th and 15th centuries. From 16th to 18th centuries, Kohat, being a part of the [[Mughal Empire]], was administered by the chiefs of the two{{inline contradiction|date=August 2026}} aforementioned tribes.{{Cn|date=April 2026}}
+
+Kohat district was annexed by the [[British Empire|British]] from its former [[Sikhs|Sikh]] [[Sikh Empire|rulers]] after the [[Second Anglo-Sikh War]] of 1848–1849.<ref>{{Cite book |last=Banerjee |first=Abhijit |url=https://eml.berkeley.edu/~webfac/bardhan/e271_sp03/2_18.pdf |title=History, Institutions and Economic Performance: The Legacy of Colonial Land Tenure Systems in India (BREAD Working Paper No. 003) |last2=Iyer |first2=Lakshmi |date=January 2003 |publisher=Bureau for Research in Economic Analysis of Development |pages=39 |chapter=Appendix Table 1: Districts of British India, With Dates and Mode of Acquisition by the British}}</ref>
+
+== Demography ==
+
+=== Population ===
+{{Historical populations
+|align=center
+|percentages=pagr
+|1961 |209,817
+|1972 |308,507
+|1981 |383,862
+|1998 |651,100
+|2017 |1,111,266
+|2023 |1,234,661|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher=[[Pakistan Bureau of Statistics]] |access-date=3 August 2023 |archive-date=5 June 2023 |archive-url=https://web.archive.org/web/20230605161446/https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |url-status=live }}</ref>}}
+
+As of the [[2023 Pakistani census|2023 census]], Kohat district has 169,679 households and a population of 1,234,661. The district has a sex ratio of 104.05 males to 100 females and a literacy rate of 58.55%: 76.38% for males and 40.28% for females. 334,178 (27.07% of the surveyed population) are under 10 years of age. 278,741 (22.58%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1|url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf|website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]|access-date=1 August 2024|archive-date=26 July 2024|archive-url=https://web.archive.org/web/20240726060615/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf|url-status=live}}</ref>
+
+=== Languages ===
+{{Pie chart
+| thumb = right
+| caption = Languages of Kohat district (2023)<ref name="2023language"/>
+| label1 = [[Pashto]]
+| value1 = 85.90
+| color1 = olive
+| label2 = [[Hindko]]
+| value2 = 12.43
+| color2 = lightblue
+| label3 = Others
+| value3 = 1.67
+| color3 = grey
+}}
+
+At the time of the 2023 census, 85.90% of the population spoke [[Pashto]], 12.43% [[Hindko]], and 0.83% [[Urdu]] as their first language.<ref name="2023language">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] |access-date=1 August 2024 |archive-date=19 August 2024 |archive-url=https://web.archive.org/web/20240819163312/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |url-status=live }}</ref>
+
+=== Religion ===
+In Kohat District, 99.49% people subscribe to Islamic faith.{{bar box
+|title=Religions in Kohat district (2023)<ref name="2023censusreligion"/>
+|titlebar=#FCD116
+|left1=Religion
+|right1=Percent
+|float=right
+|bars=
+{{bar percent|[[Islam]]|green|99.49}}
+{{bar percent|[[Christianity in Pakistan|Christianity]]|dodgerblue|0.44}}
+{{bar percent|Other or not stated|black|0.07}}
+}}
+
+{| class="wikitable sortable"
+|+ Religion in contemporary Kohat District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web |title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE |url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/ |access-date=14 October 2021 |archive-date=11 October 2022 |archive-url=https://web.archive.org/web/20221011130147/https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/ |url-status=live }}</ref>{{rp|22}}
+! colspan="2" |2017<ref name="2017censusA">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Kohat |url=https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/013 |archive-url=https://web.archive.org/web/20240818041526/https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/013 |archive-date=18 August 2024 |access-date= |website=[[Pakistan Bureau of Statistics]] |url-status=live }}</ref><ref name="2017censusB">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: FR Kohat |url=https://www.pbs.gov.pk/census-2017-district-wise/results/035 |access-date=1 May 2025 |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{Cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]] |access-date=1 August 2024 |archive-date=19 August 2024 |archive-url=https://web.archive.org/web/20240819163309/https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |url-status=live }}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+|[[Islam]] [[File:Star and Crescent.svg|15px]]
+|100,868
+|88.01%
+|1,106,709
+|{{Percentage | 1106709 | 1111266 | 2 }}
+|1,228,271
+|99.49%
+|-
+|[[Hinduism]] [[File:Om.svg|15px]]
+|9,156
+|7.99%
+|1,004
+|{{Percentage | 1004 | 1111266 | 2 }}
+|609
+|0.05%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|3,613
+|3.15%
+|{{N/a}}
+|{{N/a}}
+|106
+|0.01%
+|-
+|[[Christianity]] [[File:Christian cross.svg|15px]]
+|596
+|0.52%
+|3,190
+|{{Percentage | 3190 | 1111266 | 2 }}
+|5,464
+|0.44%
+|-
+|Others
+|383
+|0.33%
+|363
+|{{Percentage | 363 | 1111266 | 2 }}
+|129
+|0.01%
+|-
+!Total Population
+!114,616
+!{{Percentage | 289404 | 289404 | 2 }}
+!1,111,266
+!{{Percentage | 1111266 | 1111266 | 2 }}
+!1,234,579
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Kohat tehsil of Kohat district, which roughly corresponds to contemporary Kohat district, excluding erstwhile Frontier Region Kohat. District and tehsil borders have changed since 1941.}}
+|}
+
+{| class="wikitable sortable"
+|+ Religious groups in Kohat District ([[British North-West Frontier Province]] era)
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1881<ref name="Census1881B">{{cite web |url=https://www.jstor.org/stable/saoa.crl.25057657 |jstor=saoa.crl.25057657 |access-date=16 June 2024 |title=Census of India, 1881 Report on the Census of the Panjáb Taken on the 17th of February 1881, vol. II. |year=1881 |pages=17 |archive-date=15 January 2024 |archive-url=https://web.archive.org/web/20240115015938/https://www.jstor.org/stable/saoa.crl.25057657 |url-status=live }}</ref>
+! colspan="2" |1891<ref name="Census1891B">{{cite web |url=https://www.jstor.org/stable/saoa.crl.25318669 |jstor=saoa.crl.25318669 |access-date=22 June 2024 |title=The Punjab and its feudatories, part II--Imperial Tables and Supplementary Returns for the British Territory |year=1891 |pages=14 |archive-date=9 January 2024 |archive-url=https://web.archive.org/web/20240109220505/https://www.jstor.org/stable/saoa.crl.25318669 |url-status=live }}</ref>
+! colspan="2" |1901<ref name="Census1901B">{{cite web |url=https://www.jstor.org/stable/saoa.crl.25363739 |jstor=saoa.crl.25363739 |access-date=25 February 2024 |title=Census of India 1901. [Vol. 17A]. Imperial tables, I-VIII, X-XV, XVII and XVIII for the Punjab, with the native states under the political control of the Punjab Government, and for the North-west Frontier Province. |year=1901 |pages=34 |archive-date=28 January 2024 |archive-url=https://web.archive.org/web/20240128154853/https://www.jstor.org/stable/saoa.crl.25363739 |url-status=live }}</ref>
+! colspan="2" |1911<ref name="Census1911B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25394102 |jstor=saoa.crl.25394102 |access-date=23 September 2021 |title=Census of India 1911. Vol. 13, North-west Frontier Province : part I, Report; part II, Tables. |year=1911 |pages=306}}</ref>
+! colspan="2" |1921<ref name="Census1921B">{{cite web |url=https://www.jstor.org/stable/saoa.crl.25430163 |jstor=saoa.crl.25430163 |access-date=2 February 2023 |title=Census of India 1921. Vol. 14, North-west Frontier Province : part I, Report; part II, Tables. |year=1921 |pages=344 |archive-date=12 February 2023 |archive-url=https://web.archive.org/web/20230212084456/https://www.jstor.org/stable/saoa.crl.25430163 |url-status=live }}</ref>
+! colspan="2" |1931<ref name="Census1931B">{{cite web |url=https://www.jstor.org/stable/saoa.crl.25793233 |jstor=saoa.crl.25793233 |access-date=7 February 2023 |title=Census of India, 1931, vol. XV. North-west frontier province. Part I-Report. Part II-Tables |last1=Mallam |first1=G. L. |last2=Dundas |first2=A. D. F. |year=1933 |publisher=Peshawar, Printed by the manager, Government stationery and printing, 1933. |pages=373 |archive-date=8 February 2023 |archive-url=https://web.archive.org/web/20230208000202/https://www.jstor.org/stable/saoa.crl.25793233 |url-status=live }}</ref>
+! colspan="2" |1941<ref name="Census1941B">{{cite web |url=https://www.jstor.org/stable/saoa.crl.28215543 |jstor=saoa.crl.28215543 |access-date=23 September 2021 |title=Census of India, 1941. Vol. 10, North-West Frontier Province |year=1941 |pages=22 |archive-date=29 January 2023 |archive-url=https://web.archive.org/web/20230129064219/https://www.jstor.org/stable/saoa.crl.28215543 |url-status=live }}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+! [[Islam]] [[File:Star and Crescent.svg|15px]]
+| 169,219
+| {{Percentage | 169219 | 181540 | 2 }}
+| 187,661
+| {{Percentage | 187661 | 203175 | 2 }}
+| 199,722
+| {{Percentage | 199722 | 217865 | 2 }}
+| 208,868
+| {{Percentage | 208868 | 222690 | 2 }}
+| 197,496
+| {{Percentage | 197496 | 214123 | 2 }}
+| 218,445
+| {{Percentage | 218445 | 236273 | 2 }}
+| 266,224
+| {{Percentage | 266224 | 289404 | 2 }}
+|-
+! [[Hinduism]] [[File:Om.svg|15px]]
+| 9,828
+| {{Percentage | 9828 | 181540 | 2 }}
+| 10,791
+| {{Percentage | 10791 | 203175 | 2 }}
+| 14,480
+| {{Percentage | 14480 | 217865 | 2 }}
+| 10,848
+| {{Percentage | 10848 | 222690 | 2 }}
+| 12,879
+| {{Percentage | 12879 | 214123 | 2 }}
+| 13,393
+| {{Percentage | 13393 | 236273 | 2 }}
+| 17,527
+| {{Percentage | 17527 | 289404 | 2 }}
+|-
+! [[Sikhism]] [[File:Khanda.svg|15px]]
+| 2,240
+| {{Percentage | 2240 | 181540 | 2 }}
+| 4,474
+| {{Percentage | 4474 | 203175 | 2 }}
+| 3,344
+| {{Percentage | 3344 | 217865 | 2 }}
+| 2,739
+| {{Percentage | 2739 | 222690 | 2 }}
+| 2,674
+| {{Percentage | 2674 | 214123 | 2 }}
+| 3,249
+| {{Percentage | 3249 | 236273 | 2 }}
+| 4,349
+| {{Percentage | 4349 | 289404 | 2 }}
+|-
+! [[Christianity]] [[File:Christian cross.svg|15px]]
+| 212
+| {{Percentage | 212 | 181540 | 2 }}
+| 197
+| {{Percentage | 197 | 203175 | 2 }}
+| 317
+| {{Percentage | 317 | 217865 | 2 }}
+| 222
+| {{Percentage | 222 | 222690 | 2 }}
+| 1,074
+| {{Percentage | 1074 | 214123 | 2 }}
+| 1,186
+| {{Percentage | 1186 | 236273 | 2 }}
+| 1,304
+| {{Percentage | 1304 | 289404 | 2 }}
+|-
+! [[Jainism]] [[File:Jain Prateek Chihna.svg|15px]]
+| 41
+| {{Percentage | 41 | 181540 | 2 }}
+| 50
+| {{Percentage | 50 | 203175 | 2 }}
+| 0
+| {{Percentage | 0 | 217865 | 2 }}
+| 0
+| {{Percentage | 0 | 222690 | 2 }}
+| 0
+| {{Percentage | 0 | 214123 | 2 }}
+| 0
+| {{Percentage | 0 | 236273 | 2 }}
+| 0
+| {{Percentage | 0 | 289404 | 2 }}
+|-
+! [[Zoroastrianism]] [[File:Faravahar.svg|15px]]
+| 0
+| {{Percentage | 0 | 181540 | 2 }}
+| 0
+| {{Percentage | 0 | 203175 | 2 }}
+| 0
+| {{Percentage | 0 | 217865 | 2 }}
+| 0
+| {{Percentage | 0 | 222690 | 2 }}
+| 0
+| {{Percentage | 0 | 214123 | 2 }}
+| 0
+| {{Percentage | 0 | 236273 | 2 }}
+| 0
+| {{Percentage | 0 | 289404 | 2 }}
+|-
+! [[Buddhism]] [[File:Dharma Wheel (2).svg|15px]]
+| 0
+| {{Percentage | 0 | 181540 | 2 }}
+| 0
+| {{Percentage | 0 | 203175 | 2 }}
+| 0
+| {{Percentage | 0 | 217865 | 2 }}
+| 0
+| {{Percentage | 0 | 222690 | 2 }}
+| 0
+| {{Percentage | 0 | 214123 | 2 }}
+| 0
+| {{Percentage | 0 | 236273 | 2 }}
+| 0
+| {{Percentage | 0 | 289404 | 2 }}
+|-
+! [[Judaism]] [[File:Star of David.svg|15px]]
+| {{N/a}}
+| {{N/a}}
+| 0
+| {{Percentage | 0 | 203175 | 2 }}
+| 2
+| {{Percentage | 2 | 217865 | 2 }}
+| 13
+| {{Percentage | 13 | 222690 | 2 }}
+| 0
+| {{Percentage | 0 | 214123 | 2 }}
+| 0
+| {{Percentage | 0 | 236273 | 2 }}
+| 0
+| {{Percentage | 0 | 289404 | 2 }}
+|-
+! Others
+| 0
+| {{Percentage | 0 | 181540 | 2 }}
+| 2
+| {{Percentage | 2 | 203175 | 2 }}
+| 0
+| {{Percentage | 0 | 217865 | 2 }}
+| 0
+| {{Percentage | 0 | 222690 | 2 }}
+| 0
+| {{Percentage | 0 | 214123 | 2 }}
+| 0
+| {{Percentage | 0 | 236273 | 2 }}
+| 0
+| {{Percentage | 0 | 289404 | 2 }}
+|-
+! Total population
+! 181,540
+! {{Percentage | 181540 | 181540 | 2 }}
+! 203,175
+! {{Percentage | 203175 | 203175 | 2 }}
+! 217,865
+! {{Percentage | 217865 | 217865 | 2 }}
+! 222,690
+! {{Percentage | 222690 | 222690 | 2 }}
+! 214,123
+! {{Percentage | 214123 | 214123 | 2 }}
+! 236,273
+! {{Percentage | 236273 | 236273 | 2 }}
+! 289,404
+! {{Percentage | 289404 | 289404 | 2 }}
+|- class="sortbottom"
+| colspan="15" | {{small|Note: [[British North-West Frontier Province]] era district borders are not an exact match in the present-day due to various bifurcations to district borders — which since created new districts — throughout the region during the post-independence era that have taken into account population increases.}}
+|}
+
+== Administration ==
+Kohat district is divided into four [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]:
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu)
+(Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Dara Adam Khel Tehsil]]
+|({{langx|ur|{{nq|تحصیل درہ آدم خیل}}}})({{langx|ps|{{script/Arabic|دره ادم خېل تحصیل}}}})
+|446
+|139,839
+|313.54
+|58.90%
+|
+|-
+|[[Gumbat Tehsil]]
+|({{langx|ur|{{nq|تحصیل گمبٹ}}}})({{langx|ps|{{script/Arabic|ګمبټ تحصیل}}}})
+|503
+|124,530
+|247.57
+|54.55%
+|
+|-
+|[[Kohat Tehsil]]
+|({{langx|ur|{{nq|تحصیل کوہاٹ}}}})({{langx|ps|{{script/Arabic|کوهاټ تحصیل}}}})<ref name="NRB">{{cite web |title=Tehsils & Unions in the District of Kohat |url=http://www.nrb.gov.pk/lg_election/union.asp?district=61&dn=Kohat |url-status=dead |archive-url=https://web.archive.org/web/20120326132638/http://www.nrb.gov.pk/lg_election/union.asp?district=61&dn=Kohat |archive-date=26 March 2012 |access-date=26 October 2023 |website=National Reconstruction Bureau (NRB), Government of Pakistan website}}</ref>
+|911
+|817,610
+|897.49
+|58.19%
+|
+|-
+|[[Lachi Tehsil]]
+|({{langx|ur|{{nq|تحصیل لاچی}}}})({{langx|ps|{{script/Arabic|لاچي تحصیل}}}})
+|1,131
+|152,682
+|135
+|63.39%
+|
+|}
+
+=== Provincial Assembly ===
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| [[Amjad Khan Afridi]]||[[Independent politician|Independent]] ||PK-80 Kohat-I||2018
+|-
+| [[Shah Dad Khan]]||[[Muttahida Majlis-e-Amal]]||PK-81 Kohat-II|| 2018
+|-
+| [[Zia Ullah Khan Bangash]]||[[Pakistan Tehreek-e-Insaf]]||PK-82 Kohat-III|| 2018
+|}
+
+== See also ==
+
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+== Bibliography ==
+* {{Cite book| title = 1981 District Census report of Kohat| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| volume =  27| date = 1983| ref = {{harvid|PCO|1981}} }}
+* {{Cite book| title = 1998 District Census report of Kohat| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  42| date = 1999| ref = {{harvid|PCO|1998}} }}
+* {{Cite journal| last = Shackle| first = Christopher| author-link = Christopher Shackle| date = 1980| doi = 10.1017/S0041977X00137401| issn = 0041-977X| volume = 43| issue = 3| pages = 482–510| title = Hindko in Kohat and Peshawar| journal = Bulletin of the School of Oriental and African Studies| s2cid = 129436200}}
+* {{Cite EB1911|wstitle=Kohat|volume=15|page=886}} This provides a detailed geographical description of the Kohat district of British India, which was larger than the current district.
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Kohat-Union-Councils}}
+{{Authority control}}
+
+{{Coord|33|20|N|71|10|E|region:PK_type:adm3rd_source:GNS-enwiki|display=title}}
+
+[[Category:Kohat District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]
+[[Category:Long stubs with short prose]]
+
+{{Kohat-geo-stub}}

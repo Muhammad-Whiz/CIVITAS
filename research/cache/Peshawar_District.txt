@@ -1,0 +1,653 @@
+{{Infobox settlement
+| name             = Peshawar District
+| native_name      = {{lang|ur|ضلع پشاور}}<br>{{lang|ps|پېښور ولسوالۍ}}<br>{{lang|hno|پشور ضلع}}
+| native_name_lang = ur, ps, hno
+
+| type    = District
+| image   = {{Photomontage
+|size = 280
+|photo1a = MohabbatKhanMosque.png
+|photo2a = View of entry gate of Gorkhatree.jpg
+}}
+| caption = Top: [[Mahabat Khan Mosque]]<br>Bottom: Entrance to [[Gorkhatri]]
+
+| image_map    = {{wikidata|property|raw|P242}}
+| map_caption  = Peshawar District (red) in [[Khyber Pakhtunkhwa]]
+| image_map1   = 
+| map_caption1 = Location of Peshawar District in [[Pakistan]]
+
+| subdivision_type = Country
+| subdivision_name = [[Pakistan]]
+
+| subdivision_type1 = [[Province]]
+| subdivision_name1 = [[Khyber-Pakhtunkhwa]]
+
+| subdivision_type2 = [[Administrative division|Division]]
+| subdivision_name2 = [[Peshawar Division|Peshawar]]
+
+| seat_type = Headquarter
+| seat      = [[Peshawar]]
+
+| government_type = District Administration
+
+| leader_title = [[Deputy Commissioner (Pakistan)|District Commissioner]]
+| leader_name  = Syed Musa Raza
+
+| leader_title1 = Number of [[Local government in Pakistan|Tehsils]]
+| leader_name1  = 7
+
+| leader_title2 = Number of Local [[Local government in Pakistan|Urban Councils (NC)]]
+| leader_name2  = 130
+
+| leader_title3 = Number of Local [[Local government in Pakistan|Rural Councils (VC)]]
+| leader_name3  = 227
+
+| leader_title4 = Total Local Councils (NC&VC)
+| leader_name4  = 357
+
+| unit_pref = Metric
+
+| area_total_km2 = 1518
+
+| population_total = 4758762
+| population_as_of = 2023
+
+| population_density_km2 = 3135
+
+| population_urban = 1905884
+| population_rural = 2900465
+
+| demographics_type1   = Languages
+| demographics1_title1 = Official
+| demographics1_info1  = [[English language|English]] , [[Urdu]]
+| demographics1_title2 = Spoken
+| demographics1_info2  = [[Pashto]], [[Hindko]], [[Punjabi language|Punjabi]], [[Kohistani languages|Kohistani]]
+}}
+'''Peshawar District''' ({{langx|ps|پېښور ولسوالۍ}}, {{langx|hnd|{{nq|ضلع پشور‎}}}}, {{langx|ur|{{nq|ضلع پشاور‎}}}}) is a [[Districts of Pakistan|district]] in the [[Peshawar Division]] of the [[Khyber Pakhtunkhwa]] province of [[Pakistan]]. It is located about 160&nbsp;km west of the Pakistan's capital [[Islamabad]]. The district headquarter is the city of [[Peshawar]], which is also the capital of [[Khyber Pakhtunkhwa|Khyber Paktunkhwa]].<ref>{{Cite web|url=http://paiman.jsi.com/Resources/Docs/district-health-profile-peshawar.pdf|title=District Health Profile Peshawar District (PDF)|website=paiman.jsi.com|access-date=2017-12-20|archive-date=2018-05-17|archive-url=https://web.archive.org/web/20180517130653/http://paiman.jsi.com/Resources/Docs/district-health-profile-peshawar.pdf|url-status=dead}}</ref>
+
+==History==
+
+===Ancient History===
+
+====Foundation and Early Invasions====
+Peshawar was established as the city of Puruṣapura on the Gandhara Plains in the broad Valley of Peshawar, after 100 CE. It may have been named after a Hindu raja who ruled the city and was known as Purush. The city likely first existed as a small village in the fifth century BCE, near the ancient Gandharan capital city of Pushkalavati, close to present-day Charsadda. In the winter of 327–26 BCE, Alexander the Great subdued the Valley of Peshawar during his invasion of the Indus Valley, as well as the nearby Swat and Buner valleys. Following Alexander's conquest, the Valley of Peshawar came under the suzerainty of Seleucus I Nicator, founder of the Seleucid Empire. A locally made vase fragment that was found in Peshawar depicts a scene from Sophocles' play Antigone, highlighting the cultural reach of the Hellenistic world.
+
+====Mauryan, Greek, Parthian Rule====
+Following the Seleucid–Mauryan war, the region was ceded to the Mauryan Empire in 303 BCE. Around 300 BCE, the Greek diplomat and historian Megasthenes noted that Purushapura was the western terminus of a Mauryan road that connected the city to the empire's capital at Pataliputra, near the modern-day city of Patna in the Indian state of Bihar. As Mauryan power declined, the Greco-Bactrian Kingdom, based in modern Afghanistan, declared its independence from the Seleucid Empire and quickly seized the region around 190 BCE. The city was then captured by Gondophares, founder of the Indo-Parthian Kingdom, who established the nearby Takht-i-Bahi monastery in 46 CE.
+
+====The Kushan Empire====
+In the first century CE, Purushapura came under the control of Kujula Kadphises, founder of the Kushan Empire, and was made the empire's winter capital. The Kushan's summer capital at Kapisi (modern Bagram, Afghanistan) was seen as the secondary capital, while Purushapura was considered to be the empire's primary capital. Ancient Peshawar's population was estimated to be 120,000, which would make it the seventh-most populous city in the world at the time. As a devout Buddhist, the emperor built the grand Kanishka Mahavihara monastery. After his death, the magnificent Kanishka stupa was built in Peshawar to house Buddhist relics. The golden age of the Kushan empire in Peshawar ended in 232 CE with the death of the last great Kushan king, Vasudeva I.
+
+====Sasanian Invasions====
+Around 260 CE, the armies of the Sasanid Emperor Shapur I launched an attack against Peshawar and severely damaged Buddhist monuments and monasteries throughout the Valley of Peshawar. Shapur's campaign also resulted in damage to the city's monumental stupa and monastery. The Kushans were made subordinate to the Sasanids and their power rapidly dwindled, as the Sasanids blocked lucrative trade routes westward out of the city. Kushan Emperor Kanishka III was able to temporarily reestablish control over the entire Valley of Peshawar after Shapur's invasion, but the city was then captured by the Central Asian Kidarite kingdom in the early 400s CE.
+
+====The White Huns====
+The White Huns devastated ancient Peshawar in the 460s CE and ravaged the entire region of Gandhara, destroying its numerous monasteries. The Kanishka stupa was rebuilt during the White Hun era with the construction of a tall wooden superstructure, built atop a stone base, and crowned with a 13-layer copper-gilded chatra. In the 400s CE, the Chinese Buddhist pilgrim Faxian visited the structure and described it as "the highest of all the towers" in the "terrestrial world", which ancient travelers claimed was up to {{convert|170.6|m|ft}} tall, though modern estimates suggest a height of {{convert|121.9|m|ft}}. In 520 CE, the Chinese monk Song Yun visited Gandhara and ancient Peshawar during the White Hun era and noted that it was in conflict with nearby Kapisa. The Chinese monk and traveler Xuanzang visited ancient Peshawar around 630 CE, after Kapisa's victory, and expressed lament that the city and its great Buddhist monuments had decayed to ruin—although some monks studying Theravada Buddhism continued to study at the monastery's ruins. Xuanzang estimated that only about 1,000 families continued in a small quarter among the ruins of the former grand capital.
+
+===Medieval History===
+
+====Hindu Shahis====
+Until the mid-seventh century, the residents of ancient Peshawar were ruled by Kabul Shahis, who were then displaced by the Hindu Shahis of Kabul. Islam is believed to have been first introduced to the Buddhist, Hindu and other indigenous inhabitants of Purushapura in the later seventh century. In 986–87 CE, Peshawar's first encounter with Muslim armies occurred when Sabuktigin invaded the area and fought the Hindu Shahis under their king, Anandpal. On 28 November 1001, Sabuktigin's son Mahmud Ghazni decisively defeated the army of Raja Jayapala, son of Anandpal, at the Battle of Peshawar and established the rule of the Ghaznavid Empire in the region. During the Ghaznavid era, Peshawar served as an important stop between the Afghan plateau and the Ghaznavid garrison city of Lahore. During the tenth–12th century, Peshawar served as a headquarters for Hindu Nath Panthi Yogis, who in turn are believed to have extensively interacted with Muslim Sufi mystics. As the first Pashtun tribe to settle in the region, the Dilazak Pashtuns began settling in the Valley of Peshawar and are believed to have settled regions up to the Indus River by the 11th century. The Arab historian and geographer al-Masudi noted that by the mid-tenth century, the city had become known as Parashāwar.
+
+====Delhi Sultanate ====
+In 1179–80, Muhammad Ghori captured Peshawar, though the city was then destroyed in the early 1200s at the hands of the Mongols. Peshawar was an important regional centre under the Lodi dynasty of the Delhi Sultanate. Several other Pashtun tribes began settling rural regions around Peshawar in the late 15th and 16th centuries. The Ghoryakhel and Khashi Khel tribes pushed the Dilazak Pashtun tribes east of the Indus River following a battle in 1515 near the city of Mardan. Hindko continued to be the language of trade and business in the city.
+
+====Mughal Empire==== 
+In July 1526, Emperor Babur captured Peshawar. During Babur's rule, the city was known as Begram, and he rebuilt the city's fort, using it as a base for expeditions to other nearby towns. Peshawar remained an important centre on trade routes between India and Central Asia during the Mughal period, and the region was a cosmopolitan area in which goods, peoples, and ideas would pass along trade routes. Its importance as a trade centre is highlighted by the destruction of over one thousand camel-loads of merchandise following an accidental fire at Bala Hissar fort in 1586. Under the reign of Babur's son, Humayun, direct Mughal rule over the city was briefly challenged with the rise of the Pashtun king, Sher Shah Suri, who began construction of the famous Grand Trunk Road in the 16th century. Mughal rule in the area was tenuous, as Mughal suzerainty was only firmly exercised in the Peshawar valley, while the neighbouring valley of Swat was under Mughal rule only during the reign of Akbar. During Akbar's rule, the name of the city changed from Begram to Peshawar. In 1586, Pashtuns rose against Mughal rule during the Roshani Revolt under the leadership of Bayazid Pir Roshan, founder of the egalitarian Roshani movement, who assembled Pashtun armies in an attempted rebellion against the Mughals; the Roshani followers laid siege to the city until 1587. Peshawar was bestowed with its own set of Shalimar Gardens during the reign of Shah Jahan, which no longer exist. Emperor Aurangzeb's governor of Kabul, Mohabbat Khan, used Peshawar as his winter capital during the 17th century and bestowed the city with its famous Mohabbat Khan Mosque in 1630. The Yusufzai tribes rose against Mughal rule during the Yusufzai Revolt of 1667 and engaged in pitched-battles with Mughal battalions near Attock. The Afridi tribes resisted Mughal rule during the Afridi Revolt of the 1670s; they massacred a Mughal battalion in the nearby Khyber Pass in 1672 and shut the pass to lucrative trade routes. Mughal armies led by Emperor Aurangzeb himself regained control of the entire area in 1674. Following the death of Aurangzeb in 1707, his son Bahadur Shah I, former governor of Peshawar and Kabul, was selected to be the new Mughal Emperor, but as Mughal power declined, the empire's defenses were severely weakened. On 18 November 1738, Peshawar was captured from the Mughal governor Nawab Nasir Khan by the Afsharid armies during the Persian invasion of the Mughal Empire under Nader Shah.
+
+====Durrani Empire ====
+In 1747, Peshawar was taken by Ahmad Shah Durrani, founder of the Afghan Durrani Empire. The city was captured in spring of 1758 by the Maratha Confederacy in alliance with the Sikhs. Before that, the fort of Peshawar was being guarded by Durrani troops under Timur Shah Durrani and Jahan Khan. When Raghunathrao, Malhar Rao Holkar and the Sikh alliance of Charat Singh and Jassa Singh Ahluwalia left Peshawar, Tukoji Rao Holkar was appointed as the representative in this area of the sub-continent. In the following year, Ahmad Shah again occupied the city. Under the reign of his son Timur Shah, the Mughal practice of using Kabul as a summer capital and Peshawar as a winter capital was reintroduced, with the practice maintained until the Sikh invasion. Peshawar's Bala Hissar Fort served as the residence of Afghan kings during their winter stay, and it was noted to be the main centre of trade between Bukhara and India by British explorer William Moorcroft during the late 1700s. Peshawar was at the centre of a productive agricultural region that provided much of north India's dried fruit. Timur Shah's grandson, Mahmud Shah Durrani, became king and quickly seized Peshawar from his half-brother, Shah Shuja Durrani. Shah Shujah was then himself proclaimed king in 1803 and recaptured Peshawar while Mahmud Shah was imprisoned at Bala Hissar fort until his eventual escape. In 1809, the British sent an emissary to the court of Shah Shujah in Peshawar, marking the first diplomatic meeting between the British and Afghans. His half-brother Mahmud Shah then allied himself with the Barakzai Pashtuns and captured Peshawar once again, reigning until the Battle of Nowshera in March 1823.
+
+====Sikh Empire====
+Ranjit Singh invaded Peshawar in 1818, but handed its rule to Peshawar Sardars as vassals. Following the Sikh victory against Azim Khan at Nowshera in March 1823, Ranjit Singh captured Peshawar again and reinstated Yar Mohammed as the governor. By 1830, Peshawar's economy was noted by Scottish explorer Alexander Burnes to have sharply declined, with Ranjit Singh's forces having destroyed the city's palace and agricultural fields. Much of Peshawar's caravan trade from Kabul ceased on account of skirmishes between Afghan and Sikh forces, as well as a punitive tax levied on merchants by Ranjit Singh's forces. Singh's government also required Peshawar to forfeit much of its leftover agricultural output to the Sikhs as tribute, while agriculture was further decimated by a collapse of the dried fruit market in north India. Singh appointed Neapolitan mercenary Paolo Avitabile as administrator of Peshawar, who is remembered for having unleashed a reign of terror; his time in Peshawar is known as a time of "gallows and gibbets". The city's famous Mahabat Khan Mosque, built in 1630 in the Jeweler's Bazaar, was badly damaged and desecrated by the Sikh occupation. The Sikh Empire formally annexed Peshawar in 1834 following advances from the armies of Hari Singh Nalwa, bringing the city under direct control of the Sikh Empire's Lahore Durbar. An 1835 attempt by Dost Muhammad Khan to re-occupy the city was unsuccessful after being unable to breach the Peshawar fort's defenses. Sikh settlers from Punjab were settled in the city during Sikh rule; the city's only remaining Gurdwaras were built by Hari Singh Nalwa to accommodate the newly settled Sikhs. The Sikhs also rebuilt the Bala Hissar fort during their occupation of the city.
+
+== Demographics ==
+=== Population ===
+
+{{Historical populations
+|align=left
+|percentages=pagr
+|1951 |424,937
+|1961 |572,443
+|1972 |867,144
+|1981 |1,150,364
+|1998 |2,080,692
+|2017 |4,331,959
+|2023 |4,758,762
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref><ref name="2023 census"/>}}
+
+As of the [[2023 Pakistani census|2023 census]], Peshawar district has 690,976 households and a population of 4,758,762. The district has a sex ratio of 103.99 males to 100 females and a literacy rate of 53%: 65% for males and 41% for females. 1,355,625 (28.54% of the surveyed population) are under 10 years of age. Approximately 1,905,975 (40.05%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+=== Languages ===
+{{Pie chart
+|thumb = left
+|caption = Languages of Peshawar district (2023)
+|label1 = [[Pashto]] |value1 = 93.07 |color1 = olive
+|label2 = [[Hindko]] |value2 = 3.79 |color2 = lightblue
+|label3 = [[Urdu]] |value3 = 1.80 |color3 = darkblue
+|label4 = [[Punjabi language|Punjabi]] |value4 = 0.55 |color4 = cornflowerblue
+|label5 = Others (mainly [[Gujari]], [[Kohistani languages|Kohistani]])|value5 = 0.79 |color5 = grey
+}}
+
+At the time of the 2023, 93.07% of the district’s population spoke [[Pashto]], 3.79% [[Hindko]], 1.8% [[Urdu]] and 0.55% [[Punjabi language|Punjabi]] as their first language.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref> Due to the settlement of Afghan refugees and language shift Pashto has gained ground at the expense of Hindko. Other minority spoken languages are Gujari and Kohistani. As per 2023 estimates by [[Tablue Public]] in Peshawar District [[Gujari]] along with [[Kohistani languages|Kohistani]] is spoken by 0.10% of the population.<ref>{{Cite web |title=Language map of Pakistan: Peshawar district |url=https://public.tableau.com/shared/N52JRGY49?:display_count=n&:origin=viz_share_link |website=Tableau Public|quote=0.10% of people in Peshawar district speak Kohistani\Gujari. That's about 3,940 people. A total of 5 languages are spoken in this area. The most common language here spoken is Pashto and it is spoken by 90.60% of the population.}}</ref>
+
+According to linguists, the nearly-extinct [[Tirahi language]] was likely spoken in the region before the arrival of the Afghans.<ref name="morg">{{Cite journal |last=Turner |first=R. L. |date=1934-01-01 |title=Review of Report on a Linguistic Mission to North-Western India |journal=Journal of the Royal Asiatic Society of Great Britain and Ireland |volume=66 |issue=4 |pages=801–803 |doi=10.1017/S0035869X00112675 |jstor=25201006}}</ref><ref>{{Cite web |last=Strand |first=Richard |date=2001 |title=Indo-Âryan-Speaking Peoples of the Hindu-Kush Region |url=https://nuristan.info/IndoAryan/IndoAryas.html |website=Nuristan}}</ref>
+
+{{clear}}
+
+===Ethnic groups===
+The main ethnic groups in Peshawar district are:
+*[[Hindkowans|Hindkowan]]
+*[[Gurjar|Gujjar]]<ref>{{Cite book |last=Morgan |first=Llewelyn |url=https://www.google.com/books/edition/The_View_from_Malakand_Harold_Deane_s_No/A_FyEAAAQBAJ?hl=en |title=The View from Malakand: Harold Deane’s ‘Note on Udyana and Gandhara’ |last2=Oliveri |first2=Luca Maria |date=2022-06-02 |publisher=Archaeopress Publishing Ltd |isbn=978-1-80327-208-5 |pages=87_89 |language=en |quote=In the Peshawar District & on the hills bordering on the Peshawar District the Gujars all speak Pushtu (Pashto) and in some ways are more Pathan than the Pathans themselves.}}</ref><ref>{{Cite book |last=Jeratha |first=Aśoka |url=https://www.google.com/books/edition/The_Splendour_of_Himalayan_Art_and_Cultu/IQDkxM0GTw4C?hl=en |title=The Splendour of Himalayan Art and Culture |date=1995 |publisher=Indus Publishing |isbn=978-81-7387-034-7 |pages=18 |language=en |quote=Gujjars reside in several cities and the localities of Attak (Attock), ''Peshawar'', Jhelam, Rawal Pindi, Gujranwala, Sialokote, Lahore, etc, in Pakistan.}}</ref>
+*[[Pashtun]]
+*[[Indus Kohistani people|Kohistani]]
+
+=== Religion ===
+
+{{bar box
+|title=Religions in Peshawar district (2023)<ref name="2023censusreligion"/>
+|titlebar=#FCD116
+|left1=Religion
+|right1=Percent
+|float=right
+|bars=
+{{bar percent|[[Islam]]|green|99.21}}
+{{bar percent|[[Christianity in Pakistan|Christianity]]|dodgerblue|0.70}}
+{{bar percent|Other|grey|0.09}}
+}}
+
+[[Muslims]] make up the majority in Peshawar. Peshawar once had significant minorities of [[Hindus]] and [[Sikhs]] living in the small towns and [[Peshawar|Peshawar city]], but most fled during Partition. 1,800 Hindus and 1,400 Sikhs remain in the district. [[Christians]] however have continued to grow.
+{| class="wikitable sortable"
+|+ Religion in contemporary Peshawar District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941B"/>
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Peshawar |url=https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/018 |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{Cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]] 
+|335,871
+|86.27%
+| 4,300,937
+| {{Percentage | 4300937 | 4331959 | 2 }}
+|4,713,004
+|99.21%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+|33,551
+|8.62%
+| 1,811
+| {{Percentage | 1709 | 4331959 | 2 }}
+|1,822
+|0.04%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|15,454
+|3.97%
+|{{N/a}}
+|{{N/a}}
+|1,481
+|0.03%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+|2,618
+|0.67%
+| 25,125
+| {{Percentage | 25125 | 4331959 | 2 }}
+|33,249
+|0.70%
+|-
+| [[Zoroastrianism]]
+|{{N/a}}
+|{{N/a}}
+|{{N/a}}
+|{{N/a}}
+|5
+|~0%
+|-
+|Others
+|1,835
+|0.49%
+|2,561
+|{{Percentage | 2561 | 4331959 | 2 }}
+|827
+|0.02%
+|-
+! Total Population
+!389,329
+!100%
+! 4,331,959
+! {{Percentage | 4331959 | 4331959 | 2 }}
+!4,750,388
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Peshawar tehsil of erstwhile Peshawar district, which roughly corresponds to contemporary Peshawar district sans former Frontier Region Peshawar. District and tehsil borders have changed since 1941.}}
+|}
+{| class="wikitable sortable"
+|+ Religious groups in Peshawar District ([[British North-West Frontier Province]] era)
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1881<ref name="Census1881B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25057657 |jstor=saoa.crl.25057657 |access-date=16 June 2024 |title=Census of India, 1881 Report on the Census of the Panjáb Taken on the 17th of February 1881, vol. II. |year=1881 |pages=17}}</ref>
+! colspan="2" |1891<ref name="Census1891B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25318669 |jstor=saoa.crl.25318669 |access-date=22 June 2024 |title=The Punjab and its feudatories, part II--Imperial Tables and Supplementary Returns for the British Territory |year=1891 |pages=14}}</ref>
+! colspan="2" |1901<ref name="Census1901B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25363739 |jstor=saoa.crl.25363739 |access-date=25 February 2024 |title=Census of India 1901. [Vol. 17A]. Imperial tables, I-VIII, X-XV, XVII and XVIII for the Punjab, with the native states under the political control of the Punjab Government, and for the North-west Frontier Province. |year=1901 |pages=34}}</ref>
+! colspan="2" |1911<ref name="Census1911B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25394102 |jstor=saoa.crl.25394102 |access-date=23 September 2021 |title=Census of India 1911. Vol. 13, North-west Frontier Province : part I, Report; part II, Tables. |year=1911 |pages=306}}</ref>
+! colspan="2" |1921<ref name="Census1921B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25430163 |jstor=saoa.crl.25430163 |access-date=2 February 2023 |title=Census of India 1921. Vol. 14, North-west Frontier Province : part I, Report; part II, Tables. |year=1921 |pages=344}}</ref>
+! colspan="2" |1931<ref name="Census1931B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.25793233|jstor=saoa.crl.25793233 |access-date=7 February 2023 |title=Census of India, 1931, vol. XV. North-west frontier province. Part I-Report. Part II-Tables |last1=Mallam |first1=G. L. |last2=Dundas |first2=A. D. F. |year=1933 |publisher=Peshawar, Printed by the manager, Government stationery and printing, 1933. |pages=373}}</ref>
+! colspan="2" |1941<ref name="Census1941B">{{cite web|url=https://www.jstor.org/stable/saoa.crl.28215543 |jstor=saoa.crl.28215543 |access-date=23 September 2021 |title=Census of India, 1941. Vol. 10, North-West Frontier Province |year=1941 |pages=22}}</ref><ref name="PeshawarDistrict1941">{{cite web|url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/|title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE|access-date=14 October 2021}}</ref>{{rp|22}}
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+! [[Islam]] [[File:Star and Crescent.svg|15px]]
+| 546,117
+| {{Percentage | 546117 | 592674 | 2 }}
+| 654,443
+| {{Percentage | 654443 | 703768 | 2 }}
+| 732,870
+| {{Percentage | 732870 | 788707 | 2 }}
+| 807,788
+| {{Percentage | 807788 | 865009 | 2 }}
+| 836,222
+| {{Percentage | 836222 | 907367 | 2 }}
+| 898,683
+| {{Percentage | 898683 | 974321 | 2 }}
+| 769,589
+| {{Percentage | 769,589 | 851833 | 2 }}
+|-
+! [[Hinduism]] [[File:Om.svg|15px]]
+| 39,321
+| {{Percentage | 39321 | 592674 | 2 }}
+| 35,417
+| {{Percentage | 35417 | 703768 | 2 }}
+| 40,183
+| {{Percentage | 40183 | 788707 | 2 }}
+| 35,367
+| {{Percentage | 35367 | 865009 | 2 }}
+| 48,144
+| {{Percentage | 48144 | 907367 | 2 }}
+| 42,321
+| {{Percentage | 42321 | 974321 | 2 }}
+| 51,212
+| {{Percentage | 51212 | 851833 | 2 }}
+|-
+! [[Christianity]] [[File:Christian cross.svg|15px]]
+| 4,088
+| {{Percentage | 4088 | 592674 | 2 }}
+| 4,742
+| {{Percentage | 4742 | 703768 | 2 }}
+| 4,288
+| {{Percentage | 4288 | 788707 | 2 }}
+| 5,604
+| {{Percentage | 5604 | 865009 | 2 }}
+| 7,652
+| {{Percentage | 7652 | 907367 | 2 }}
+| 8,974
+| {{Percentage | 8974 | 974321 | 2 }}
+| 6,890
+| {{Percentage | 6890 | 851833 | 2 }}
+|-
+! [[Sikhism]] [[File:Khanda.svg|15px]]
+| 3,103
+| {{Percentage | 3103 | 592674 | 2 }}
+| 9,125
+| {{Percentage | 9125 | 703768 | 2 }}
+| 11,318
+| {{Percentage | 11318 | 788707 | 2 }}
+| 16,196
+| {{Percentage | 16196 | 865009 | 2 }}
+| 15,326
+| {{Percentage | 15326 | 907367 | 2 }}
+| 24,271
+| {{Percentage | 24271 | 974321 | 2 }}
+| 24,030
+| {{Percentage | 24030 | 851833 | 2 }}
+|-
+! [[Zoroastrianism]] [[File:Faravahar.svg|15px]]
+| 39
+| {{Percentage | 39 | 592674 | 2 }}
+| 37
+| {{Percentage | 37 | 703768 | 2 }}
+| 46
+| {{Percentage | 46 | 788707 | 2 }}
+| 49
+| {{Percentage | 49 | 865009 | 2 }}
+| 20
+| {{Percentage | 20 | 907367 | 2 }}
+| 59
+| {{Percentage | 59 | 974321 | 2 }}
+| 24
+| {{Percentage | 24 | 851833 | 2 }}
+|-
+! [[Jainism]] [[File:Jain_Prateek_Chihna.svg|15px]]
+| 3
+| {{Percentage | 3 | 592674 | 2 }}
+| 0
+| {{Percentage | 0 | 703768 | 2 }}
+| 0
+| {{Percentage | 0 | 788707 | 2 }}
+| 4
+| {{Percentage | 4 | 865009 | 2 }}
+| 3
+| {{Percentage | 3 | 907367 | 2 }}
+| 0
+| {{Percentage | 0 | 974321 | 2 }}
+| 0
+| {{Percentage | 0 | 851833 | 2 }}
+|-
+! [[Buddhism]] [[File:Dharma_Wheel_(2).svg|15px]]
+| 0
+| {{Percentage | 0 | 592674 | 2 }}
+| 0
+| {{Percentage | 0 | 703768 | 2 }}
+| 0
+| {{Percentage | 0 | 788707 | 2 }}
+| 0
+| {{Percentage | 0 | 865009 | 2 }}
+| 0
+| {{Percentage | 0 | 907367 | 2 }}
+| 2
+| {{Percentage | 2 | 974321 | 2 }}
+| 18
+| {{Percentage | 18 | 851833 | 2 }}
+|-
+! [[Judaism]] [[File:Star_of_David.svg|15px]]
+| {{N/a}}
+| {{N/a}}
+| 4
+| {{Percentage | 4 | 703768 | 2 }}
+| 2
+| {{Percentage | 2 | 788707 | 2 }}
+| 1
+| {{Percentage | 1 | 865009 | 2 }}
+| 0
+| {{Percentage | 0 | 907367 | 2 }}
+| 11
+| {{Percentage | 11 | 974321 | 2 }}
+| 70
+| {{Percentage | 70 | 851833 | 2 }}
+|-
+! Others
+| 3
+| {{Percentage | 3 | 592674 | 2 }}
+| 0
+| {{Percentage | 0 | 703768 | 2 }}
+| 0
+| {{Percentage | 0 | 788707 | 2 }}
+| 0
+| {{Percentage | 0 | 865009 | 2 }}
+| 0
+| {{Percentage | 0 | 907367 | 2 }}
+| 0
+| {{Percentage | 0 | 974321 | 2 }}
+| 0
+| {{Percentage | 0 | 851833 | 2 }}
+|-
+! Total population
+! 592,674
+! {{Percentage | 592674 | 592674 | 2 }}
+! 703,768
+! {{Percentage | 703768 | 703768 | 2 }}
+! 788,707
+! {{Percentage | 788707 | 788707 | 2 }}
+! 865,009
+! {{Percentage | 865009 | 865009 | 2 }}
+! 907,367
+! {{Percentage | 907367 | 907367 | 2 }}
+! 974,321
+! {{Percentage | 974321 | 974321 | 2 }}
+! 851,833
+! {{Percentage | 851833 | 851833 | 2 }}
+|- class="sortbottom"
+| colspan="15" | {{small|Note: [[British North-West Frontier Province]] era district borders are not an exact match in the present-day due to various bifurcations to district borders — which since created new districts — throughout the region during the post-independence era that have taken into account population increases.}}
+|}
+
+=== 1897 Gazetteer ===
+According to the 1897 district gazetteer, published during the [[British Raj]], most people living in Peshawar valley were [[Pathans]] and belonged to an agricultural community but there was also large number of [[Punjabi people|Punjabi]] and [[Hindkowans|Hindkowan]] communities living in the valley; all three ethnolinguistic groups religiously belonged to [[Islam]], [[Hinduism]] and [[Sikhism]].<ref name="Gazetteer1897">{{cite web|url=https://archive.org/details/dli.pahar.1483/mode/2up |access-date=2 June 2025 |title=Gazetteer of the Peshawar District 1897-98 |year=1899}}</ref> Most people in the [[Peshawar]] city spoke and understood [[Urdu]], while economic elites from small towns such as big feudal [[Khan (surname)|Khan]] families, traders, alongside many [[Hindus]] also spoke [[Urdu]].<ref name="Gazetteer1897"/> [[Persian language|Persian]] was also spoken by elites of the [[Peshawar]] city and by traders from [[Kabul]], despite a majority of the district population especially the agriculturists and Pathans only spoke [[Pashto language|Pashto]].<ref name="Gazetteer1897"/>
+
+At the time, during the late 19th century, approximately 92–93 percent of the total population of Peshawar Valley followed Islam, while the remaining 7–8 percent followed [[Hinduism]], [[Sikhism]] and other religions.<ref name="Gazetteer1897"/> Persons adhering to minority religions primarily lived in major urban centres, cities, towns, and cantonments such as [[Peshawar]], [[Charsadda]] (now in the [[Charsadda District, Pakistan|Charsadda District]]) and [[Hoti, Pakistan|Hoti]] (now in the [[Mardan District]]).<ref name="Gazetteer1897"/> 97 percent of the population living in rural towns practiced Islam.<ref>{{cite book|title=The Church Missionary Review, Volume 48|author=Church Missionary Society|date=1897|publisher=Cornell University|isbn=0815797613|page=757}}</ref>
+
+===Refugees===
+In recent years, Peshawar district hosts up to 20% of all [[Afghans in Pakistan|Afghan refugees in Pakistan]].<ref name="UNHCR" /> In 2005, Peshawar district was home to 611,501 Afghan refugees who constituted 19.7% of the district's total population.<ref name="UNHCR">{{cite web |author1=Afghanistan Research and Evaluation Unit |title=AFGHANS IN PESHAWAR Migration, Settlements and Social Networks |url=http://www.unhcr.org/43e754da2.pdf |website=Collective for Social Science Research |publisher=[[United Nations High Commissioner for Refugees]] |access-date=5 April 2017 |date=January 2006 |archive-date=5 April 2017 |archive-url=https://web.archive.org/web/20170405172225/http://www.unhcr.org/43e754da2.pdf |url-status=live }}</ref> Peshawar's immediate environs were home to large Afghan refugee camps, with [[Jalozai]] camp hosting up to 300,000 refugees in 2001<ref name="Aljazeera">{{cite news |title=Fearing and fleeing in Pakistan |url=http://www.aljazeera.com/indepth/features/2014/03/fearing-fleeing-pakistan-201434849183800.html |access-date=5 April 2017 |publisher=Al Jazeera |date=5 March 2014 |archive-date=5 April 2017 |archive-url=https://web.archive.org/web/20170405171610/http://www.aljazeera.com/indepth/features/2014/03/fearing-fleeing-pakistan-201434849183800.html |url-status=live }}</ref> making it the largest refugee camp in Asia at the time.<ref name="Aljazeera" /> By 1980, 100,000 refugees a month were entering the province,<ref name="UNHCR2">{{cite web |author1=Afghanistan Research and Evaluation Unit |date=January 2006 |title=AFGHANS IN PESHAWAR Migration, Settlements and Social Networks |url=http://www.unhcr.org/43e754da2.pdf |url-status=live |archive-url=https://web.archive.org/web/20170405172225/http://www.unhcr.org/43e754da2.pdf |archive-date=5 April 2017 |access-date=5 April 2017 |website=Collective for Social Science Research |publisher=[[United Nations High Commissioner for Refugees]]}}</ref> with 25% of all refugees living in Peshawar district in 1981.<ref name="UNHCR2"/>
+
+Afghan refugees began to be frequently accused of involvement with terrorist attacks that occurred during Pakistan's [[War in North-West Pakistan|war against radical Islamists]].<ref name="PRI" /> By 2015 the Pakistani government adopted a policy to repatriate Afghan refugees, including many who had spent their entire life in Pakistan.<ref name="PRI">{{cite news |title=Pakistan wants millions of Afghan refugees gone. It's a humanitarian crisis waiting to happen. |url=https://theworld.org/stories/2017/03/30/pakistan-forcing-out-millions-afghan-refugees-its-humanitarian-crisis-waiting |access-date=5 April 2017 |agency=Reuters |publisher=Public Radio International |date=30 March 2017 |archive-date=12 January 2020 |archive-url=https://web.archive.org/web/20200112100212/https://www.pri.org/stories/2017-03-30/pakistan-wants-millions-afghan-refugees-gone-its-humanitarian-crisis-waiting |url-status=live }}</ref> The policy of repatriation was also encouraged by the government of Afghanistan,<ref name="Constable">{{cite news |last1=Constable |first1=Pamela |author-link=Pamela Constable |title='There is nothing here but dust': What Afghan deportees face after years as refugees in Pakistan |url=https://www.washingtonpost.com/world/asia_pacific/there-is-nothing-here-but-dust-what-afghan-deportees-face-after-years-as-refugees-in-pakistan/2017/03/19/8fc648a6-03f6-11e7-9d14-9724d48f5666_story.html |access-date=5 April 2017 |newspaper=The Washington Post |date=19 March 2017 |archive-date=6 January 2019 |archive-url=https://web.archive.org/web/20190106221137/https://www.washingtonpost.com/world/asia_pacific/there-is-nothing-here-but-dust-what-afghan-deportees-face-after-years-as-refugees-in-pakistan/2017/03/19/8fc648a6-03f6-11e7-9d14-9724d48f5666_story.html |url-status=live }}</ref> though many refugees had not registered themselves in Pakistan. Un registered refugees returning to Afghanistan without their old Afghan identification documents now have no official status in Afghanistan either.<ref name="Constable" />
+
+== Administration ==
+The district Peshawar is administrated by Deputy commissioner who is chief administrative, land revenue officer and the representative of government in district. DC is assisted by Additional Deputy commissioner and Assistant commissioner. Peshawar is divided into seven tehsil which are further divided into village council (rural areas) and neighbourhood council (urban areas). There are total 357 councils in peshawar district out of which 130 are neighbourhood councils and 227 are village councils.
+Each tehsil has its own government known as tehsil municipal administration having an elected tehsil council and tehsil chairman except Peshawar city tehsil, which is administrated by a city local government, which is composed of an elected city council and an elected mayor.
+
+=== Tehsils of Peshawar District ===
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Name
+(Urdu) (Pashto)
+!Area
+(km²)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km²)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Badbher Tehsil]]
+|({{langx|ur|{{nq|تحصیل بڈبھیر}}}})({{langx|ps|{{script/Arabic|بډبیر تحصیل}}}})
+|357
+|439,912
+|1,232.25
+|38.66%
+|
+|-
+|[[Chamkani Tehsil]]
+|({{langx|ur|{{nq|تحصیل چمکنی}}}})({{langx|ps|{{script/Arabic|چمکني تحصیل}}}})
+|226
+|624,354
+|2,762.63
+|54.72%
+|
+|-
+|[[Hassan Khel Tehsil]]
+|({{langx|ur|{{nq|تحصیل حسن خیل}}}})({{langx|ps|{{script/Arabic|حسن خېل تحصیل}}}})
+|261
+|72,557
+|278
+|55.34%
+|
+|-
+|[[Mathra Tehsil]]
+|({{langx|ur|{{nq|تحصیل متھرا}}}})({{langx|ps|{{script/Arabic|متهرا تحصیل}}}})
+|218
+|495,059
+|2,270.91
+|45.79%
+|
+|-
+|[[Peshawar City Tehsil]]
+|({{langx|ur|{{nq|تحصیل پشاور شہر}}}})({{langx|ps|{{script/Arabic|پېښور ښار تحصیل}}}})
+|176
+|2,113,596
+|12,009.07
+|60.88%
+|
+|-
+|[[Peshtakhara Tehsil]]
+|({{langx|ur|{{nq|تحصیل پشتخرہ}}}})({{langx|ps|{{script/Arabic|پشتخرې تحصیل}}}})
+|135
+|480,436
+|3,558.79
+|45.45%
+|
+|-
+|[[Shah Alam Tehsil]]
+|({{langx|ur|{{nq|تحصیل شاہ عالم}}}})({{langx|ps|{{script/Arabic|شاه عالم تحصیل}}}})
+|145
+|532,848
+|3,674.81
+|44.96%
+|
+|}
+
+===Neighbourhood and Village Councils of Peshawar District===
+1. Peshawar City Tehsil
+Village Councils = 9 Neighbourhood Councils =121 	  Total Councils = 130.
+2. Badhaber tehsil
+Village Councils = 37 Neighbourhood Councils = 0 	  Total Councils = 37. 
+3. Chamkani tehsil
+Village Councils = 42 Neighbourhood Councils = 4 	  Total Councils = 46. 
+4. Shah Alam tehsil
+Village Councils = 41 Neighbourhood Councils = 2 	  Total Councils = 43. 
+5. Pishtakhara tehsil
+Village Councils = 34 Neighbourhood Councils = 2 	  Total Councils = 36. 
+6. Mathra tehsil
+Village Councils = 53 Neighbourhood Councils = 1 	  Total Councils = 54.
+7. Hassan Khel
+Village Councils = 11 Neighbourhood Councils = 0	  Total Councils = 11.
+
+Each Village and Neighborhood Council is composed of 7 Members which are as given below
+
+1. Chairman of VC or NC
+
+2. Vice Chairman of VC or NC
+
+3. General Councilor
+
+4. Women Councilor
+
+5. Youth Councilor
+
+6. Worker and Peasant Councilor
+
+7. Minority Councilor
+
+These members are elected by voter directly through local elections
+
+=== Provincial Assembly Seats ===
+According to new delimitation list made by election commission of Pakistan the district Peshawar is represented in provincial assembly through 14 constituencies. Currently all seats are empty because assembly is dissolved and new elections are going to happen soon.
+
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Constituency 
+|-
+| assembly dissolved ||PK-69 Peshawar-I
+|-
+| assembly dissolved ||PK-70 Peshawar-II
+|-
+| assembly dissolved ||PK-71Peshawar-III
+|-
+| assembly dissolved || PK-72 Peshawar-IV
+|-
+| assembly dissolved || PK-73 Peshawar-V
+|-
+| assembly dissolved || PK-74 Peshawar-VI
+|-
+|  assembly dissolved || PK-75 Peshawar-VII
+|-
+|  assembly dissolved || PK-76 Peshawar-VIII
+|-
+| assembly dissolved || PK-77 Peshawar-IX
+|-
+| assembly dissolved || PK-78 Peshawar-X
+|-
+|  assembly dissolved || PK-79 Peshawar-XI
+|-
+|  assembly dissolved || PK-80 Peshawar-XII
+|-
+| assembly dissolved || PK-81 Peshawar-XIII
+|-
+|  assembly dissolved || PK-82 Peshawar-XIV
+|}
+
+=== National Assembly Seats ===
+The district is represented in the [[National Assembly of Pakistan|Pakistan National Assembly]] by five (5) members.<ref name=":1">{{Cite news |last=Report |first=Bureau |date=2002-08-09 |title=PESHAWAR: Peshawar gets 4 NA, 11 PA seats |language=en-US |work=DAWN.COM |url=https://www.dawn.com/news/51800 |access-date=2017-11-30}}</ref>
+{| class="wikitable sortable"
+|-
+! Constituency !! Member of National Assembly 
+|-
+| NA 28 Peshawar I || Vacant
+|-
+| NA 29 Peshawar II || Vacant
+|-
+| NA 30 Peshawar III || Vacant
+|-
+| NA 31 Peshawar IV || Vacant
+|-
+| NA 32 Peshawar V || Vacant
+|}
+
+== Education ==
+[[File:University of Peshawar.jpg|thumb|University of Peshawar (Public Sector)]]
+
+Peshawar District has many universities for various disciplines starting from [[Humanities]], [[General science|General Sciences]], [[Science]]s, [[Engineering Science]]s to [[Medical sciences|Medical Sciences]], [[Agricultural science|Agriculture Sciences]] and [[Management science|Management Sciences]]. Currently, there are nine medical colleges of which two are in the public sector, including [[Khyber Medical University]], and seven in the private sector, which all are recognised and approved by Pakistan Medical and Dental Association.<ref name=":2" />
+
+The first public sector university was the [[University of Peshawar]]<ref>{{Cite web|url=http://www.uop.edu.pk/|title=University of Peshawar|last=UoP|first=CITS|website=University of Peshawar|access-date=2017-12-04}}</ref> which was established in 1950. The [[University of Engineering and Technology, Peshawar]]<ref>{{Cite web|url=http://www.uetpeshawar.edu.pk/|title=University of Engineering & Technology, Peshawar, Pakistan|website=www.uetpeshawar.edu.pk|access-date=2017-12-04}}</ref> and the [[Agricultural University Peshawar|University of Agriculture, Peshawar]]<ref>{{Cite web|url=http://www.aup.edu.pk/|title=The University of Agriculture, Peshawar-Pakistan|website=www.aup.edu.pk|access-date=2017-12-04}}</ref> were also established in 1980 and 1981 respectively. The first private sector university [[CECOS University of Information Technology and Emerging Sciences|CECOS University of IT and Emerging Sciences]],<ref>{{Cite web|url=http://www.cecos.edu.pk/|title=CECOS – University of Information Technology and Emerging Sciences|website=www.cecos.edu.pk|language=en-US|access-date=2017-12-04|archive-date=2017-12-24|archive-url=https://web.archive.org/web/20171224055353/http://www.cecos.edu.pk/|url-status=dead}}</ref> started functioning in 1986. Soon after, another university by the name of [https://www.brains.edu.pk/ Brains]<ref>{{Cite web|title=The Brains Institute Peshawar|url=https://www.brains.edu.pk/|access-date=2020-09-26|website=www.brains.edu.pk|language=en-US}}</ref> [https://www.brains.edu.pk/ Institute and post graduate college] was established. In 1995, a public sector management institute named as [[Institute of Management Sciences (Peshawar)|Institute of Management Sciences]]<ref>{{Cite web|url=http://www.imsciences.edu.pk/|title=IMSciences|website=www.imsciences.edu.pk|language=en-gb|access-date=2017-12-08}}</ref> was established, which became degree awarding institute in 2005.
+
+In 2001, four (4) new private sector universities started working in Peshawar. The name of these universities are [[Qurtuba University]],<ref>{{Cite web|url=http://www.qurtuba.edu.pk/|title=Qurtuba University Peshawar|website=www.qurtuba.edu.pk|access-date=2017-12-08}}</ref> [[Sarhad University of Science and Information Technology|Sarhad University of Science and IT]],<ref>{{Cite web|url=http://www.suit.edu.pk/|title=Sarhad University|website=www.suit.edu.pk|language=en|access-date=2017-12-08}}</ref> [[National University of Computer and Emerging Sciences|Fast University, Peshawar Campus]]<ref>{{Cite web|url=http://pwr.nu.edu.pk/|title=FAST-NUCES Peshawar {{!}} National University of Computer and Emerging Sciences|website=pwr.nu.edu.pk|language=en-US|access-date=2017-12-08}}</ref> and [[City University of Science and Information Technology, Peshawar|City University of Science and IT]].<ref>{{Cite web|url=http://www.cityuniversity.edu.pk/cusitnew/index.php|title=CUSIT: City University of Science and Information Technology, Peshawar|website=www.cityuniversity.edu.pk|access-date=2017-12-08|archive-date=2017-12-25|archive-url=https://web.archive.org/web/20171225172421/http://www.cityuniversity.edu.pk/cusitnew/index.php|url-status=dead}}</ref> [[Gandhara University]]<ref>{{Cite web|url=http://www.gandhara.edu.pk/|title=Gandhara University Peshawar Pakistan: Home Page|website=www.gandhara.edu.pk|access-date=2017-12-08}}</ref> was established in 2002 while [[Abasyn University]]<ref>{{Cite web|url=http://abasyn.edu.pk/|title=Abasyn University|website=abasyn.edu.pk|language=en|access-date=2017-12-08}}</ref> was created in 2007. 
+[[File:City University Peshawar.jpg|thumb|City University Peshawar (Private Sector)]]
+In 2007, [[Government of Khyber Pakhtunkhwa]] established first public sector medical university, [[Khyber Medical University]]<ref>{{Cite web|url=https://www.kmu.edu.pk/|title=Khyber Medical University {{!}} Committed to Excellence in Medical Education and Research|website=www.kmu.edu.pk|language=en|access-date=2017-12-09|archive-date=2017-12-24|archive-url=https://web.archive.org/web/20171224144037/http://kmu.edu.pk/|url-status=dead}}</ref><ref name=":4">{{Cite news|url=https://www.dawn.com/news/660792|title=University status for Khyber Medical College planned|date=2011-09-21|work=DAWN.COM|access-date=2017-12-12|language=en-US}}</ref> and the district also has 2 public sector medical colleges, one is [[Khyber Medical College]]<ref name=":4" /> and one for girls named as [[Khyber Girls Medical College]].<ref name=":2">{{Cite web|url=http://www.pmdc.org.pk/AboutUs/RecognizedMedicalDentalColleges/tabid/109/Default.aspx|title=Pakistan Medical & Dental Council > About Us > Recognized Medical/Dental Colleges|last=Council|first=Pakistan Medical & Dental|website=www.pmdc.org.pk|language=en-US|access-date=2017-12-09|url-status=dead|archive-url=https://web.archive.org/web/20120116114959/http://www.pmdc.org.pk/AboutUs/RecognizedMedicalDentalColleges/tabid/109/Default.aspx|archive-date=2012-01-16}}</ref>
+
+The first women university was established in 2012, when [[Shaheed Benazir Bhutto Women University]]<ref>{{Cite web|url=http://www.sbbwu.edu.pk/sbbwu/|title=Shaheed Benazir Bhutto Women University Peshawar|last=SBBWU|first=ITC|website=www.sbbwu.edu.pk|access-date=2017-12-09}}</ref> started working while private sector [[IQRA National University]]<ref>{{Cite web|url=http://www.inu.edu.pk/|title=IQRA NAtional University {{!}} Peshawar, Hayatabad|website=www.inu.edu.pk|language=en-GB|access-date=2017-12-09}}</ref> was also established in 2012.
+
+Apart from excellent range of universities, Peshawar district also has huge numbers of [[further education]] (Post School) institutes both in public and private sectors. The most renowned are [[Islamia College Peshawar]], which was established in 1913 and was upgraded to become university in 2008 and [[Edwardes College Peshawar]], which is the oldest of all institutions in the district started functioning in 1900.
+
+=== State of Education in Peshawar ===
+According to Pakistan District Education Rankings 2017 published by [[Alif Ailaan]], Peshawar ranks 4th in Pakistan in terms of primary school infrastructure while it ranks 52nd in Pakistan for middle school infrastructure. In terms of education score, Peshawar ranks 64th in Pakistan with having a relatively low retention score. Beyond Primary Readiness in Peshawar is on the lower side as it ranks 62nd in Pakistan.
+
+The main issues reported in [https://web.archive.org/web/20180803074507/https://elections.alifailaan.pk/taleemdo-app/ Taleem Do! App] for district Peshawar are overcrowded class rooms and lack of class rooms in schools.
+
+Girls’ education is also one of the most reported issues in the app, with main focus on lesser number of Girls schools and also schools located at long distances.
+
+Issues of lack of teachers, non availability of science labs and lack of High Schools were also reported.
+
+Issues regarding the high fee collections in private schools was also reported on multiple occasions.
+
+== See also ==
+*[[Union Councils of District Peshawar]]
+*[[Districts of Pakistan]]
+**[[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa]]
+*[[List of tehsils of Pakistan|Tehsils of Pakistan]]
+**[[List of tehsils of Khyber Pakhtunkhwa|Tehsils of Khyber Pakhtunkhwa]]
+*[[Divisions of Pakistan]]
+**[[Divisions of Khyber Pakhtunkhwa]]
+
+==References==
+{{Reflist}}
+
+{{Notelist}}
+
+== Bibliography ==
+*{{Cite book |title=1981 District census report of Peshawar |location=Islamabad |publisher=Population Census Organization, Statistics Division, Government of Pakistan |volume=26 |date=1983 |page=86 |ref={{harvid|District census report of Peshawar|1981}}}}
+*{{Cite book |title=1998 District census report of Charsadda |location=Islamabad |publisher=Population Census Organization, Statistics Division, Government of Pakistan |series=Census publication |volume=68 |date=2000 |ref={{harvid|District census report of Charsadda|1998}}}}
+*{{Cite book |title=1998 District census report of Nowshera |location=Islamabad |publisher=Population Census Organization, Statistics Division, Government of Pakistan |series=Census publication |volume=55 |date=1999 |ref={{harvid|District census report of Nowshera|1998}}}}
+*{{Cite book |title=1998 District census report of Peshawar |location=Islamabad |publisher=Population Census Organization, Statistics Division, Government of Pakistan |series=Census publication |volume=33 |date=1999 |ref={{harvid|District census report of Peshawar|1998}}}}
+
+==External links==
+{{Commons category-inline}}
+
+{{Neighbourhoods of Peshawar}}
+{{Districts of Khyber Pakhtunkhwa}}
+{{Tehsils of Khyber Pakhtunkhwa}}
+{{Authority control}}
+{{coord|34|00|N|71|45|E|region:PK_type:adm3rd_source:GNS-enwiki|display=title}}
+
+[[Category:Peshawar District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

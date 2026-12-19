@@ -1,0 +1,244 @@
+{{Short description|Unicameral legislature of Azad Kashmir}}
+{{Use dmy dates|date=June 2025}}
+{{Infobox legislature
+| header_color = {{party color|Pakistan Peoples Party}}
+| name = Legislative Assembly of Azad Jammu and Kashmir
+| native_name = {{nobold|{{Nastaliq| قانون ساز اسمبلی آزاد جموں و کشمیر}}}}
+| transcription_name = {{nobold|''Qānūn-sāz Asamblī Āzād Jammūñ-o-Kaśmīr''}}
+| legislature = [[List of members of the 12th Legislative Assembly of Azad Kashmir|12th Azad Kashmiri Legislative Assembly]]
+| coat_of_arms = State Seal of Azad Jammu and Kashmir (Pakistan).png
+| coat_of_arms_size = 150px
+| coat_of_arms_caption = [[State emblem of Pakistan#Regional emblems|State emblem of Azad Jammu and Kashmir]]
+| picture_width = 
+| picture_caption = 
+| formed = 
+| house_type = [[Unicameral]]
+| houses = 1
+| term_limits = 5 years
+| preceding1 = 
+| preceding2 = 
+| founded = {{start date and age|df=y|1971|01|07}}
+| new_session = {{start date|2026|08|24|df=y}}
+| preceded_by = [[Azad Kashmir#History|State Council]]
+| dissolved = 
+| superseding = 
+| jurisdiction = 
+| coordinates = 
+| employees = 
+| budget = 
+| leader1_type = [[#Speakers of Azad Jammu and Kashmir Legislative Assembly|Speaker]]
+| leader1 = [[Chaudhry Tariq Farooq]]
+| party1 = [[Pakistan Muslim League (N)|PML(N)]]
+| election1 = 25 August 2026
+| leader2_type = [[#Speakers of Azad Jammu and Kashmir Legislative Assembly|Deputy Speaker]]
+| leader2 = [[Muhammad Ahmed Raza Qadri]]
+| party2 = [[Pakistan Muslim League (N)|PML(N)]]
+| election2 = 25 August 2026
+| leader3_type = [[Prime Minister of Azad Jammu and Kashmir|Leader of the House]]
+| leader3 = [[Iftikhar Gilani]]
+| leader4 = [[Chaudhry Muhammad Yasin]]
+| party3 = [[Pakistan Muslim League (N)|PML(N)]]
+| election3 = 28 August 2026
+| leader4_type = [[Leader of the Opposition]]
+| party4 = [[Pakistan People's Party|PPP]]
+| election4 = 28 August 2026
+| seats = 53
+| house1 = 
+| house2 = 
+| structure1_image = Pakistan Azad Kashmir Legislative Assembly 2026.svg
+| structure1_size = 225px
+| political_groups1 = '''[[Government of Azad Kashmir|Government]] (32)'''
+* {{Color box|{{party color|Pakistan Muslim League (N)}}}} [[Pakistan Muslim League (N)|PMLN]] (31)
+* {{Color box|{{party color|Jammu and Kashmir Awami Dast-o-Bazu}}}} [[Jammu and Kashmir Awami Dast-o-Bazu|JKADB]] (1)
+'''Opposition (14)'''
+*{{Color box|{{party color|Pakistan Peoples Party}}}} [[Pakistan People’s Party|PPP]] (14)
+Vacant (7)
+| voting_system1 = Mixed member majoritarian:
+*45 seats elected by [[First past the post|FPTP]]
+*5 seats for women,<br/>1 seat for [[Technocracy|technocrats]],<br/>1 seat for [[Ulama|ulema]],<br/>1 seat for [[Overseas constituency|overseas]] through [[proportional representation|PR]]
+| last_election1 = [[2026 Azad Kashmiri general election|27 July to 10 August 2026]]
+| next_election1 = TBD
+| meeting_place = [[Muzaffarabad]], [[Azad Kashmir]]
+| website = {{URL|www.ajkassembly.gok.pk/}}
+| constitution = [[Interim Constitution of Azad Jammu and Kashmir (1974)|Interim Constitution of Azad Jammu and Kashmir]]
+}}
+The '''Legislative Assembly of Azad Jammu and Kashmir''' (abbreviated as '''AJK Legislative Assembly''') is the supreme [[Legislature|legislative body]] of [[Azad Jammu and Kashmir]], an [[Administrative units of Pakistan|autonomous state]] in [[Pakistani-administered Kashmir]]. It is a [[Unicameralism|unicameral legislature]] of elected [[List of members of the 12th Legislative Assembly of Azad Kashmir|representatives]] of the state, which convenes in the Azad Kashmiri capital of [[Muzaffarabad]]. It was established under the [[Interim Constitution of Azad Jammu and Kashmir]], having a total of 53 seats, of which 45 are general seats (33 elected from constituencies within AJK, and 12 for refugees from [[Indian-administered Kashmir]] who live across Pakistan), while 8 are reserved of which 5 are for women, 1 for [[ulama]], 1 for a [[Technocrats|technocrat]] and 1 for [[Azad Kashmiri diaspora|Azad Kashmiris residing abroad]].<ref>{{Cite web |title=Azad Jammu And Kashmir – An Introduction! |url=http://www.ajkassembly.gok.pk/ajkintroduction.htm |url-status=dead |archive-url=https://web.archive.org/web/20140116163139/http://www.ajkassembly.gok.pk/ajkintroduction.htm |archive-date=2014-01-16 |access-date=2014-08-24}}</ref><ref>{{Cite web |last=Hussain |first=Abid |title=Pakistan’s Kashmir votes: Why the election hinges on 12 disputed seats |url=https://www.aljazeera.com/news/2026/7/27/pakistans-kashmir-votes-why-the-election-hinges-on-12-disputed-seats |access-date=2026-08-01 |website=Al Jazeera |language=en}}</ref>
+
+== Members of Legislative Assembly ==
+
+The members of legislative Assembly are elected for a five-year term on the basis of adult franchise and [[one person, one vote]].
+
+== List of Assemblies of Azad Kashmir ==
+{| class="wikitable"
+!No.
+!Name
+!Term start
+!Term end
+|-
+!1
+|1st Assembly of the Azad Kashmir
+|1971
+|1975
+|-
+!2
+|2nd Assembly of the Azad Kashmir
+|1975
+|1977
+|-
+!3
+|3rd Assembly of the Azad Kashmir
+|1985
+|1990
+|-
+!4
+|4th Assembly of the Azad Kashmir
+|1990
+|1991
+|-
+!5
+|5th Assembly of the Azad Kashmir
+|1991
+|1996
+|-
+!6
+|6th Assembly of the Azad Kashmir
+|1996
+|2001
+|-
+!7
+|7th Assembly of the Azad Kashmir
+|2001
+|2006
+|-
+!8
+|[[List of members of the 8th Legislative Assembly of Azad Kashmir|8th Assembly of the Azad Kashmir]]
+|2006
+|2011
+|-
+!9
+|9th Assembly of the Azad Kashmir
+|2011
+|2016
+|-
+!10
+|[[List of members of the 10th Legislative Assembly of Azad Kashmir|10th Assembly of the Azad Kashmir]]
+|2016
+|2021
+|-
+!11
+|11th Assembly of the Azad Kashmir
+|2021
+|2026
+|-
+!12
+|[[List of members of the 12th Legislative Assembly of Azad Kashmir|12th Assembly of the Azad Kashmir]]
+|2026
+|
+|}
+
+== Speakers of Azad Jammu and Kashmir Legislative Assembly ==
+{| class="wikitable"
+!No.
+!Names
+!Start of term
+!End of term
+|-
+!1
+|Sheikh Manzar Masood
+|7 January 1971
+|30 June 1975
+|-
+!2
+|Mohammad Mansha Khan
+|30 June 1975
+|11 August 1977
+|-
+!3
+|Mohammad Ayub Khan
+|15 June 1985
+|29 June 1990
+|-
+!4
+|[[Sahibzada Muhammad Ishaq Zaffar]]
+|29 June 1990
+|29 July 1991
+|-
+!5
+|[[Abdul Rashid Abbasi]]
+|29 July 1991
+|30 July 1996
+|-
+!6
+|[[Raja Mumtaz Hussain Rathore]]
+|30 July 1996
+|22 June 1998
+|-
+!7
+|[[Chaudhry Abdul Majid]]
+|22 June 1998
+|24 July 2001
+|-
+!8
+|[[Muhammad Sayab Khalid Khan]]
+|24 July 2001
+|24 July 2006
+|-
+!9
+|[[Shah Ghulam Qadir]]
+|24 July 2006
+|12 August 2010
+|-
+!10
+|[[Chaudhry Anwarul Haq]]
+|16 August 2010
+|25 July 2011
+|-
+!11
+|Sardar Ghulam Sadiq
+|25 July 2011
+|30 July 2016
+|-
+!12
+|[[Shah Ghulam Qadir]]
+|30 July 2016
+|3 August 2021
+|-
+!13
+|[[Chaudhry Anwarul Haq]]
+|3 August 2021
+|20 April 2023
+|-
+!14
+|[[Chaudhry Latif Akbar]]
+|3 June 2023
+|25 August 2026
+|-
+!15
+|[[Chaudhry Tariq Farooq]]
+|25 August 2026<ref>{{Cite web |last=Naqash |first=Tariq |date=2026-08-25 |title=Speaker, deputy speaker take oath after election to AJK Assembly |url=https://www.dawn.com/news/2025235 |access-date=2026-08-26 |website=Dawn |language=en}}</ref>
+|
+|}
+
+==See also==
+* [[2016 Azad Kashmiri general election]]
+* [[Constituency LA-37 Jammu - 4 (Narowal)]]
+* [[Government of Azad Kashmir]]
+* [[List of Azad Kashmir Legislative Assembly constituencies]]
+* [[President of Azad Kashmir]]
+* [[Prime Minister of Azad Kashmir]]
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|http://www.ajkassembly.gok.pk/}}
+
+{{Azad Kashmir topics}}
+{{Legislatures of Pakistan}}
+
+[[Category:Provincial Assemblies of Pakistan]]
+[[Category:Unicameral legislatures|Punjab]]
+[[Category:Government of Azad Kashmir]]
+
+
+{{Pakistan-gov-stub}}

@@ -1,0 +1,309 @@
+{{Short description|District in Khyber Pakhtunkhwa, Pakistan}}
+{{Use Pakistani English|date=July 2024}}
+{{Use dmy dates|date=July 2021}}
+{{Infobox settlement
+| name                    = Upper Dir District
+| official_name           = 
+| native_name             = {{lang|ur|{{nq|ضلع دیر بالا}}}}<br>{{lang|ps|{{script/Arabic|پورتنۍ دیر اولسوالۍ}}}}
+| native_name_lang        = 
+| type                    = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image                   = {{Photomontage
+|size = 250
+|photo1a = Jazz banda dir.jpg
+|photo2a = Hindukush Lowaro Top - 10.jpg
+}}
+| image_size              = 
+| alt                     = 
+| caption                 = Top: [[Jahaz Banda]] in [[Kumrat valley]]<br />Bottom: Lowaro Top
+| image_map               = {{wikidata|property|raw|P242}}
+| map_size                = 
+| map_alt                 = 
+| map_caption             = District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type        = Country
+| subdivision_name        = {{flag|Pakistan}}
+| subdivision_type1       = [[Provinces of Pakistan|Province]]
+| subdivision_name1       = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2       = [[Divisions of Pakistan|Division]]
+| subdivision_name2       = [[Malakand Division|Malakand]]
+| established_title       = Established
+| established_date        = 1996
+| founder                 = 
+| seat_type               = [[Headquarters]]
+| seat                    = [[Dir (city)|Dir]]
+| government_footnotes    = 
+| government_type         = District Administration
+| leader_party            = 
+| leader_title            = Deputy Commissioner
+| leader_name             = Naveed Akbar [[Pakistan Administrative Service|(BPS-18 PAS)]]
+| leader_title1           = District Police Officer
+| leader_name1            = Syed Muhammad Bilal [[Police Service of Pakistan|(BPS-18 PSP)]]
+| leader_title2           = District Health Officer
+| leader_name2            = Dr. Ikhtiar Ali
+| unit_pref               = Metric<!-- or US or UK -->
+| area_footnotes          = 
+| area_total_km2          = 3699
+| population_total        = 1083566
+| population_footnotes    = <ref name="2023 census"/>
+| population_as_of        = [[2023 Census of Pakistan|2023]]
+| population_density_km2  = auto
+| population_urban        = 47842
+| population_rural        = 1,035,724
+| demographics1_title1    = Main language(s)
+| demographics_type2      = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title=Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics2_title1    = Literacy rate
+| demographics2_info1     = {{ bulleted list| '''Total:'''<br />46.77% | '''Male:'''<br />62.76% | '''Female:'''<br />31.67% }}
+| time_zone1              = [[Time in Pakistan|PST]]
+| utc_offset1             = +5
+| custom_label_sec1       = District Council
+| custom_data_sec1        = 
+| custom_label1_sec1      = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1       = 6
+| demographics_type1      = Languages
+| demographics1_title2    = Official
+| demographics1_info2     = [[English language|English]], [[Urdu]]
+| demographics1_title3    = Spoken
+| demographics1_info3     = [[Pashto]], [[Hindko]], [[Kohistani languages|Kohistani]], [[Gujari]]
+| website                 = {{URL|dirupper.kp.gov.pk}}
+}}
+
+'''Upper Dir District''' ({{langx|ps|پورتنۍ دیر اولسوالۍ}}, {{langx|ur|{{nq|ضلع دیر بالا}}}}) is a [[Districts of Pakistan|district]] located in the [[Malakand Division]] of [[Khyber Pakhtunkhwa]] province of Pakistan. The city of [[Dir (city)|Dir]] is its district headquarters. Geographically, it is located in the northern part of Pakistan. It borders the [[Chitral district]] on the north, [[Afghanistan]] on the northwest, the [[Swat district]] on the east, and the [[Lower Dir District|Lower Dir]] district on the south. The district shares a 40 kilometer to 50 kilometer-long border with Afghanistan.
+
+==History==
+
+[[File:Kumrat valley, Upper Dir.jpg|280px|thumbnail|Kalkot Kumrat valley, Kakad,{Doag Dair}°Upper Dir|left]]
+
+Dir was home to various civilizations. It was the place where the Aryans, the Buddhists, and the Mughals lived. Dir was also home to the [[Gandhara civilisation|Gandhara civilization]]. It was invaded by Alexander the Great.
+
+In 1898, [[Muhammad Sharif Khan]] was declared the Nawab of Dir. He was succeeded by his son Nawab Aurang Zeb Khan in 1904, who ruled until his death in 1925. Subsequently, his son Shah Jehan Khan succeeded him, and ruled the state for almost 35 years.{{Citation needed|date=August 2023|reason=A citation needed to reference to the information communicated in the above sentences}} At the time of the independence of Pakistan in 1947, [[Dir (princely state)|Dir]] was still a princely state, separate from Pakistan. It was no later than 1969 when it was annexed with the Khyber Pakhtunkhwa province of Pakistan.<ref>{{Cite web |title=About Malakand Division |url=https://cmd.kp.gov.pk/page/about_malakand_division/page_type/message |archive-url=https://web.archive.org/web/20190209222733/http://cmd.kp.gov.pk/page/about_malakand_division/page_type/message |archive-date=9 February 2019 |publisher=The Commissioner Of Malakand, The Government Of Khyber Pakhtunkhwa |access-date=8 August 2023 |url-status=live }}</ref> Until 1996, Dir was a single unified district. In 1996, the Dir District was divided into the Upper and Lower Dir districts.
+
+== Demographics ==
+===Population===
+{{Historical populations
+|align=center
+|percentages=pagr
+|1972 |251,045
+|1981 |362,565
+|1998 |575,858
+|2017 |947,401
+|2023 |1,083,566
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951-1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+}}
+
+As of the [[2023 Pakistani census|2023 census]], Upper Dir district has 149,536 households and a population of 1,083,566. The district has a sex ratio of 98.36 males to 100 females and a literacy rate of 46.77%: 62.76% for males and 31.67% for females. 392,214 (36.24% of the surveyed population) are under 10 years of age. 47,842 (4.42%) live in urban areas.<ref name="2023 census">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 1 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+===Language===
+{{Pie chart
+| thumb = left
+| caption = Languages of Upper Dir district (2023)<ref name="2023censuslanguage"/>
+| label1 = [[Pashto]]
+| value1 = 91.02
+| color1 = olive
+| label2 = [[Dardic languages|Kohistani]]
+| value2 = 5.11
+| color2 = salmon
+| label3 = [[Hindko]]
+| value3 = 0.51
+| color3 = white
+| label4 = [[Urdu]]
+| value4 = 0.38
+| color4 = yellow
+| label5 = Others (mainly [[Gujari]])
+| value5 = 2.98
+| color5 = grey
+}}
+
+[[Pashto]] is the predominant language, spoken by 91.02% of the population. [[Kohistani languages]] are spoken by 5.11% of the population, and 3.87% of the population speak 'Other' languages.<ref name="2023censuslanguage">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |publisher=[[Pakistan Bureau of Statistics]]}}</ref> Other minority languages spoken include Gujari, Hindko and [[Urdu]]. According to 2023 estimates by Tablue Public, in Upper Dir District [[Gujari]] along with Kohistani is spoken by 4.92% of the population.<ref name=":0">{{Cite web |title=Language map of Pakistan: Upper  Dir District |url=https://public.tableau.com/shared/PBDYWBXQJ?:display_count=n&:origin=viz_share_link |access-date=2026-09-01 |website=Tableau Public|quote=4.92% of people in Upper Dir District speak Kohistani\Gujari. That's about 47,550 people. A total of 4 languages are spoken in this area. The most common language here spoken is  Pashto and it is spoken by 94.19% of the population.}}</ref> [[Hindko]] is spoken by 0.51% and Urdu is spoken by 0.38%.<ref name=":0" />
+
+===Religion===
+According to 2023 census of Pakistan, 2,415 (0.22%) of the people in the district are from religious minorities, mainly Christians.<ref name="2023censusreligion">{{cite web |title=7th Population and Housing Census - Detailed Results: Table 9 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+
+== Administration ==
+Upper Dir District has four [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]].<ref>{{Cite web |title=District Dir Upper |url=https://www.lgkp.gov.pk/districts/district-dir-upper/ |publisher=Government of Khyber Pakhtunkhwa |access-date=18 November 2025 |archive-date=28 November 2022 |archive-url=https://web.archive.org/web/20221128171514/https://www.lgkp.gov.pk/districts/district-dir-upper/ |url-status=dead }}</ref>
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+!Area
+(km<sup>2</sup>)<ref>{{Cite web |title=Table 1: Area, Population by Sex, Sex Ratio, Population Density, Urban Population, Household Size and Annual Growth Rate, Census-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km<sup>2</sup>)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=Literacy Rate, Enrolment and out of School Population by Sex and Rural/urban, Census-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Barawal Tehsil]]
+|...
+|...
+|...
+|...
+|
+|-
+|[[Dir Tehsil]]
+|1,012
+|384,667
+|380.11
+|48.26%
+|
+|-
+|[[Kalkot Tehsil]]
+|...
+|...
+|...
+|...
+|
+|-
+|[[Sharingal Tehsil]]
+|1,140
+|210,356
+|184.52
+|37.15%
+|
+|}
+
+=== National Assembly ===
+This district is represented by one elected MNA (Member of National Assembly) in [[Pakistan National Assembly]]. Its constituency is [[NA-5 (Upper Dir)]].<ref>{{Cite web |title=Election Commission of Pakistan |url=http://ecp.gov.pk/GE.aspx |url-status=dead |archive-url=https://web.archive.org/web/20151110154333/http://ecp.gov.pk/GE.aspx |archive-date=2015-11-10 |access-date=2015-11-06 |publisher=Election Commission of Pakistan}}</ref>
+{| class="wikitable sortable"
+|-
+! Member of National Assembly !! Party affiliation !! Year
+|-
+| Molana Asad Ullah ||[[Muttahida Majlis-e-Amal]] ||2002
+|-
+|  Najum-din Khan|| [[Pakistan Peoples Party]]|| 2008
+|- Sahibzada Tariq Ullah Juamt-i-islami 2013
+| Sahibzada Sebgat Ullah
+|[[Pakistan Tehreek-e-Insaf]]  ||2018
+|-
+|Jamil Haider
+|PML-N
+|2013
+|}
+
+=== Provincial Assembly ===
+In the provincial assembly of Khyber Pakhtunkhwa, there are three seats for the Upper Dir district. Its constituencies are PK-11, PK-12 and PK-13.
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| [[Gul Ibrahim Khan]]||[[Pakistan Tehreek-e-Insaf]]||[[PK-11 Upper Dir-I|PK-11 Upper Dir -I]]||2024
+|-
+|  [[Muhammad Yamin (Pakistani politician)|Muhammad Yamin]]|| [[Pakistan Tehreek-e-Insaf]]||[[PK-12 Upper Dir-II|PK-12 Upper Dir -II]]||2024
+|-
+|[[Muhammad Anwar Khan (Upper Dir politician)|Muhammad Anwar Khan]] || [[Pakistan Tehreek-e-Insaf]]||[[PK-13 Upper Dir-III|PK-13 Upper Dir -II]]I||2024
+|}
+
+==Towns==
+[[File:Landscapes of Northern Pakistan.JPG|280px|thumbnail]]
+Except for the town of Dir and a number of rapidly growing towns along the main road, the population is rural. The population of Dir is scattered across more than 1,200 villages in the deep narrow valleys of the [[Panjkora]] and its tributaries.
+
+Of these, notable villages include:
+{{Div col|colwidth=18em}}
+* [[Khas Dir]]
+* Panakot
+* Roghano Darra-Jelar
+* Usheri
+* Sundrawal
+* Hattan
+* Barawal Bandai
+* [[Qashqaray]]
+* Qulandai
+* Benr
+* Nusrat
+* Ben Shahi
+* Sunai
+* Surbat
+* Kair
+* Pataw (Patao)
+* Kalkot
+* Patrak
+* [[Sheringal]]
+* [[Doog Dara]]
+* [[Barawal]]
+* Chumra
+* [[Gandigar]]
+* Katan
+* Doryal
+* [[Toormang]]
+* [[Darorra]]
+* [[Ganori]]
+* [[Shalkani]]
+* [[Wari, Upper Dir|Wari]]
+* [[Kakad]]
+* Chaper
+* [[Chukiatan, Dir Upper|Chukiatan]]
+{{div col end}}
+
+[[File:Dir upper pakistan 3.JPG|280px|thumbnail]]
+
+===Popular places===
+Other popular places:<ref>{{Cite web |date=2009-07-01 |title=Pakistan: North West Frontier Province District, Tehsil and Union code Reference Map - Upper Dir |url=https://reliefweb.int/map/pakistan/pakistan-north-west-frontier-province-district-tehsil-and-union-code-reference-map-11 |access-date=2024-01-20 |website=Relief Web}}</ref>
+
+{{Div col|colwidth=18em}}
+* [[Qashqaray]]
+* Panakot
+* [[Kumrat Valley]]
+* [[Kalkot]]
+* [[Sheringal]]
+* Bibyawar, Malakabad
+* [[Doog Dara]]
+* [[Ushirai Dara]]
+* Shahi Koto
+*Doryal kozkaly
+* Nehag Dara
+* [[Barawal]]
+* [[Ganori]]
+* [[Gandigar]]
+* [[Nowra]]
+* Lowari Top
+*Seratai
+*[[sawni]]
+*Doryall
+*Guli Bagh Karo
+*Khaposai Karo
+* [[kakad]]
+* Roghano Darra
+* [[Wari, Upper Dir|Wari City]]
+{{div col end}}. Kadekhel Darra (Jogha,Malanga,Bagh, etc.)
+
+== Notable people ==
+<!---♦♦♦ Only add a person to this list if they already have their own article on the English Wikipedia ♦♦♦---> 
+<!---♦♦♦ Please keep the list in alphabetical order by LAST NAME ♦♦♦---> 
+* [[Dr Zia Ul Haq]] (born 1980), university Vice Chancellor
+* [[Inayatullah Khan (Pakistani politician)|Inayatullah Khan]], JI provincial president and former Senior minister of Khyber Pakhtunkhwa.
+
+== See also ==
+{{Portal|Pakistan}}
+* [[Dir (city)]]
+* [[Dir (princely state)]]
+* [[Lower Dir District]]
+* [[Chitral District]]
+* [[Swat District]]
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+** [[List of districts in Gilgit-Baltistan|Districts of Gilgit-Baltistan]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Balochistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+** [[Divisions of Punjab, Pakistan]]
+** [[Divisions of Sindh]]
+** [[Divisions of Azad Kashmir]]
+** [[Divisions of Gilgit-Baltistan]]
+
+==References==
+{{Commons category|Upper Dir District}}
+{{Reflist}}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Upper Dir-Union-Councils}}
+{{Authority control}}
+
+{{Coord|35|12|15|N|71|52|20|E|region:PK-NW_type:adm2nd_source:kolossus-dewiki|display=title}}
+
+[[Category:Upper Dir District| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

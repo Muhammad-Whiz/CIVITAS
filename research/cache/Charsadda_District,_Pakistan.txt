@@ -1,0 +1,293 @@
+{{Distinguish|Charsadda District, Afghanistan}}
+{{Use Pakistani English|date=April 2024}}
+{{Use dmy dates|date=April 2024}}
+{{Infobox settlement
+| name = Charsadda District
+| official_name = 
+| native_name = {{lang|ur|{{nq|ضلع چارسدہ}}}}<br>{{lang|ps|{{script/Arabic|چارسده ولسوالۍ}}}}
+| native_name_lang = 
+| type = [[List of districts in Khyber Pakhtunkhwa|District]] of [[Khyber Pakhtunkhwa]]
+| image = {{Photomontage
+|size = 250
+|photo1a = Bacha Khan Square In Charsadda.jpg
+|photo2a = Bala Hisar - Charsadda - Northern Mound.JPG
+}}
+| image_size = 
+| alt = 
+| caption = Top: Bottom: [[Abdul Ghaffar Khan|Bacha Khan]] Square in [[Charsadda]]<br>[[Bala Hissar, Peshawar|Bala Hisar]] mound
+| image_map = {{wikidata|property|raw|P242}}
+| map_size = 
+| map_alt = 
+| map_caption = Charsadda District (red) in [[Khyber Pakhtunkhwa]]
+| subdivision_type = [[Country]]
+| subdivision_name = {{flagu|Pakistan}}
+| subdivision_type1 = [[Provinces of Pakistan|Province]]
+| subdivision_name1 = {{flag|Khyber Pakhtunkhwa}}
+| subdivision_type2 = [[Divisions of Pakistan|Division]]
+| subdivision_name2 = [[Peshawar Division|Peshawar]]
+| established_title = Established
+| established_date = 
+| founder = 
+| seat_type = [[Headquarters]]
+| seat = [[Charsadda]]
+| government_footnotes = 
+| government_type = District Administration
+| leader_party = 
+| leader_title = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name = Saad Hussain
+| leader_title1 = District Police Officer
+| leader_name1 = N/A
+| leader_title2 = District Health Officer
+| leader_name2 = N/A
+| unit_pref = Metric<!-- or US or UK -->
+| area_footnotes = 
+| area_total_km2 = 996
+| population_footnotes = <ref name="2023 census"/>
+| population_as_of = [[2023 Census of Pakistan|2023]]
+| population_total = 1835504
+| population_rural = 1,543,108
+| population_urban = 292,396 (15.93%)
+| population_density_km2 = auto
+| demographics2_title1 = Literacy rate
+| demographics2_info1 = {{
+bulleted list
+|'''Total:'''<br />(53.94%)
+|'''Male:'''<br />(66.55%)
+|'''Female:'''<br />(40.36%)
+}}
+| time_zone1 = [[Time in Pakistan|PST]]
+| utc_offset1 = +5
+| custom_label_sec1 = District Council
+| custom_data_sec1 = 
+| custom_label1_sec1 = Number of [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]]
+| custom_data1_sec1 = 3
+| demographics1_title1 = Main language(s)
+| demographics_type2 = Literacy
+| demographics2_footnotes = <ref>{{Cite web |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf |title= Literacy rate, enrolments, and out-of-school population by sex and rural/urban, CENSUS-2023, KPK}}</ref>
+| demographics1_info1 = [[pushto]], [[Pakistani English|English]], [[urdu language|Pashto]]
+| website = {{URL|charsadda.kp.gov.pk}}
+| total_type = Total
+}}
+
+'''Charsadda District''' ({{langx|ps|چارسده ولسوالۍ}}, {{langx|ur|{{nq|ضلع چارسدہ}}}}) is a [[Districts of Pakistan|district]] in the [[Peshawar Division]] of the [[Khyber Pakhtunkhwa]] province of [[Pakistan]]. Prior to its establishment as a separate district in 1998, it was a [[tehsil]] within the [[Peshawar District]].{{sfn|PCO|1998|p=1}} The district headquarter is the town of [[Charsadda]], which was once part of the [[Peshawar]] ex-metropolitan region.
+
+== History ==
+
+The district lies between 34 and 03' and 34-38' north latitudes and 71-28' and 71-53' east longitudes. Charsadda is located in the west of the [[Khyber Pakhtunkhwa]] and is bounded by the [[Malakand District]] to the north, [[Mardan district]] to the east, [[Nowshera, Khyber-Pakhtunkhwa|Nowshera]] and [[Peshawar]] districts to the south and [[Mohmand District|Mohmand district]] to the west. The district covers an area of 996 square kilometers.
+
+Charsadda was once part of the kingdom of [[Gandhara]]. However, around 516 BC Gandhara became part of the seventh [[satrapy]] or province of the [[Achaemenid Empire]] and paid tribute to [[Darius the Great of Persia]], until it was overthrown by [[Alexander the Great]] in the 4th century BC.
+
+After the death of Alexander in 323 BC, the Indian Emperor [[Chandragupta Maurya]] rose to power and brought Gandhara under his sway. According to a popular tradition, Emperor [[Ashoka]] built one of his stupas there.{{Citation needed|date=August 2023}} Actually, there were two stupas built by Ashoka, mentioned by the famous Chinese Buddhist pilgrim [[Xuanzang|Hieun Tsang]], who visited it in 630 AD. Both were near the town of Po-Lu-Sha: one was outside the eastern gate of the town, and the other 20 li (10&nbsp;km) northeast of it, on the mount Dantaloka.<ref>Beal, Samuel, (ed. & trans.), (1884). [https://ia801607.us.archive.org/1/items/siyukibuddhistre01hsuoft/siyukibuddhistre01hsuoft_bw.pdf Si-yu-ki: Buddhist Records of the Wester World, Volume 1], Author: Huen Tsang, '''p. 112:''' "Outside the eastern gate of the town of Po-lu-sha is a sangharama with about fifty priests, who all study the Great Vehicle. Here is a stupa built by Asoka-raja [...] To the north-east of Po-lu-sha city about 20 li or so we come to Mount Dantaloka. Above a ridge of that mountain is a stupa built by Asoka-raja."</ref>
+
+To the east, a [[Brahminical]] temple stood while to the north, a monastery was located. According to Buddhists, this monastery was the place where [[The Buddha|Buddha]] preached the Law. The name Gandhara went out of usage after [[Mahmud of Ghazni]] [[Second Battle of Laghman|conquered the area]] and converted it to Islam in 1026.{{Citation needed|date=August 2023}}
+
+The city of [[Charsadda]], originally known as [[Pushkalavati]], is mentioned in the Hindu epic story the [[Ramayana]], where Bharata brings this new conquered city to one of his sons, Pushkala.<ref>Shastri, Hari Prasad, (1952). [https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424876.html "Uttara-kanda, Chapter 101: The slaying of the Gandharvas and the conquest of their Country"], in: ''The Ramayana of Valmiki'': "Bharata, the son of Kaikeyi entered those two opulent and magnificent cities, and there, Bharata established Taksha in Takshashila and Pushkala in Pushkalavata, in the country of the Gandharvas, in the ravishing region of Gandhara."</ref>
+
+[[Bala Hissar, Peshawar|Bala Hisar]] was excavated twice by the head of the [[Archaeological Survey of India]], [[John Marshall (archaeologist)|Sir John Marshall]], in 1902 and by Sir [[Mortimer Wheeler]] in 1958. According to the South Asian Archaeology Research Group of [[Bradford University]], Wheeler suggested that Bala Hisar "was founded by the Persians in the sixth century BC as a colony guarding the eastern edge of their empire".<ref>{{Cite web |url=http://www.brad.ac.uk/archsci/depart/resgrp/southasia/charsadda/ |title=Bradford University – The Bala Hisar of Charsadda |access-date=2007-06-16 |archive-url=https://web.archive.org/web/20071213023502/http://www.brad.ac.uk/archsci/depart/resgrp/southasia/charsadda/ |archive-date=2007-12-13 |url-status=dead }}</ref>
+
+== Demographics ==
+
+{{Historical populations
+|align=center
+|percentages=pagr
+|1951 |282,618
+|1961 |364,088
+|1972 |513,193
+|1981 |630,811
+|1998 |1,022,364
+|2017 |1,610,960
+|footnote= Sources:<ref>{{cite web |title=Population by administrative units 1951–1998 |url=https://www.pbs.gov.pk/sites/default/files/population/1998/administrative_units.pdf |publisher = [[Pakistan Bureau of Statistics]]}}</ref>|2023|1,835,504}}
+
+As of the [[2023 Pakistani census|2023 census]], Charsadda district has a population of 1,835,504 in 263,934 households. The district has a sex ratio of 107.49 males to 100 females and a literacy rate of 53.94%: 66.55% for males and 40.36% for females. 542,879 (29.58% of the surveyed population) are under 10 years of age. 292,426 (15.93%) live in urban areas.<ref name="2023 census">{{cite web|title=7th Population and Housing Census - Detailed Results: Table 1 |url= https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_1.pdf |website=www.pbscensus.gov.pk|publisher=[[Pakistan Bureau of Statistics]]}}</ref> [[Pashto]] is the predominant language, spoken by 99.66% of the population.<ref>{{cite web |title=7th Population and Housing Census - Detailed Results: Table 11 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_11.pdf |website=[[Pakistan Bureau of Statistics]] }}</ref>
+
+{| class="wikitable sortable"
+|+ Religion in contemporary Charsadda District
+! rowspan="2" |[[Religion in Pakistan|Religious]]<br>group
+! colspan="2" |1941<ref name="Census1941">{{cite web |title=CENSUS OF INDIA, 1941 VOLUME X NORTH-WEST FRONTIER PROVINCE |url=https://www.jstor.org/site/south-asia-open-archives/saoa/censusofindia1941-28216851/ |access-date=14 October 2021}}</ref>
+! colspan="2" |2017<ref name="2017census">{{Cite web |title=Pakistan Census 2017 District-Wise Tables: Charsadda |url=https://www.pbs.gov.pk/index.php/census-2017-district-wise/results/011 |archive-url= |archive-date= |access-date= |website=[[Pakistan Bureau of Statistics]]}}</ref>
+! colspan="2" |2023<ref name="2023censusreligion">{{cite web |title=Pakistan Census 2023 |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/kp/dcr/table_9.pdf |website=www.pbscensus.gov.pk |publisher=[[Pakistan Bureau of Statistics]]}}</ref>
+|-
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+!{{abbr|Pop.|Population}}
+!{{Abbr|%|percentage}}
+|-
+| [[Islam]] [[File:Star and Crescent.svg|15px]]
+|239,634
+|98.11%
+|1,610,087
+|{{Percentage | 1610087 | 1610960 | 2 }}
+|1,830,646
+|99.76%
+|-
+| [[Hinduism]] [[File:Om.svg|15px]]
+|2,533
+|1.04%
+|38
+|{{Percentage | 38 | 1610960 | 2 }}
+|41
+|~0%
+|-
+| [[Sikhism]] [[File:Khanda.svg|15px]]
+|1,940
+|0.79%
+|{{N/a}}
+|{{N/a}}
+|14
+|~0%
+|-
+| [[Christianity]] [[File:Christian cross.svg|15px]]
+|127
+|0.05%
+|518
+|{{Percentage | 518 | 1610960 | 2 }}
+|4,392
+|0.24%
+|-
+|Others
+|12
+|0.01%
+|317
+|{{Percentage | 317 | 1610960 | 2 }}
+|43
+|~0%
+|-
+! Total Population
+!244,246
+!100%
+!1,610,960
+!{{Percentage | 1610960 | 1610960 | 2 }}
+!1,835,136{{Efn|Different from official population figure since it excludes sensitive areas where religion was not asked}}
+!100%
+|- class="sortbottom"
+| colspan="7" | {{small|Note: 1941 census data is for Charsadda tehsil of erstwhile Peshawar district, which roughly corresponds to contemporary Charsadda district. District and tehsil borders have changed since 1941.}}
+|}
+
+==Administration==
+The district is administratively subdivided into 3 [[List of tehsils of Khyber Pakhtunkhwa|Tehsils]] comprising a total of 58 [[Union Councils of Pakistan|Union Councils]]:<ref>[http://www.nrb.gov.pk/lg_election/union.asp?district=52&dn=Charsada Tehsils & Unions in the District of Charsada - Government of Pakistan] {{webarchive |url=https://web.archive.org/web/20080322212739/http://www.nrb.gov.pk/lg_election/union.asp?district=52&dn=Charsada |date=March 22, 2008 }}</ref>
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil
+![[Urdu language|Urdu Name]]
+![[Pashto language|Pashto Name]]
+!Area
+(km<sup>2</sup>)<ref>{{Cite web |title=TABLE 1 : AREA, POPULATION BY SEX, SEX RATIO, POPULATION DENSITY, URBAN POPULATION, HOUSEHOLD SIZE AND ANNUAL GROWTH RATE, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_1_kp_districts.pdf}}</ref>
+!Pop.
+(2023)
+!Density
+(ppl/km<sup>2</sup>)
+
+(2023)
+!Literacy rate
+(2023)<ref>{{Cite web |title=LITERACY RATE, ENROLMENT AND OUT OF SCHOOL POPULATION BY SEX AND RURAL/URBAN, CENSUS-2023, KPK |url=https://www.pbs.gov.pk/sites/default/files/population/2023/tables/table_12_kp_districts.pdf}}</ref>
+!Union Councils
+|-
+|[[Charsadda Tehsil]]
+|{{lang|ur|{{nq|تحصیل چارسدہ}}}}
+|{{lang|ps|{{script/Arabic|چارسدې تحصیل}}}}
+|445
+|909,438
+|2,043.68
+|58.56%
+|34
+|-
+|[[Shabqadar Tehsil]]
+|{{lang|ur|{{nq|تحصیل شب قدر}}}}
+|{{lang|ps|{{script/Arabic|شب قدر تحصیل}}}}
+|204
+|440,524
+|2,159.43
+|49.65%
+|12
+|-
+|[[Tangi Tehsil]]
+|{{lang|ur|{{nq|تحصیل تنگی}}}}
+|{{lang|ps|{{script/Arabic|تنګي تحصیل}}}}
+|347
+|485,542
+|1,399.26
+|48.85%
+|12
+|}
+
+=== National Assembly Seats ===
+The district is represented in the [[National Assembly of Pakistan|National Assembly]] by two MNAs who represent the following constituencies:<ref>[https://www.na.gov.pk/en/all_members.php Members of the National Assembly of Pakistan]</ref>
+ 	
+{| class="wikitable"
+|-
+! Constituency
+! MNA
+! Party
+|-
+| [[NA-24 (Charsadda-I)]]
+| Malik Anwar Taj
+| [[Sunni Ittehad Council|SIC]]
+|-
+| [[NA-25 (Charsadda-II)]]
+| Fazal Muhammad Khan 
+| [[Sunni Ittehad Council|SIC]]
+|}
+
+=== Provincial Assembly Seats ===
+In 2018, the district was represented in the [[Khyber Pakhtunkhwa Assembly|Provincial Assembly]] by five MPAs who represented the following constituencies:<ref>[http://www.pakp.gov.pk/2013/members-directory/by-districts/ Members of the Khyber Pakhtunkhwa Assembly]</ref>
+
+{| class="wikitable sortable"
+|-
+! Member of Provincial Assembly !! Party affiliation !! Constituency !! Year
+|-
+| [[Khalid Khan (politician)|Khalid Khan]]||[[Pakistan Tehreek-e-Insaf]] ||[[PK-59 (Charsadda-I)]]|| rowspan="5" |[[2018 Khyber Pakhtunkhwa provincial election|2018]]
+|-
+| [[Shakeel Bashir Khan]]||[[Awami National Party]] ||[[PK-60 (Charsadda-II)]]
+|-
+| [[Sultan Mohammad Khan (politician)|Sultan Mohammad Khan]]||[[Pakistan Tehreek-e-Insaf]]||[[PK-61 (Charsadda-III)]]
+|-
+| [[Fazle Shakoor Khan]]||[[Pakistan Tehreek-e-Insaf]]||[[PK-62 (Charsadda-IV)]]
+|-
+| [[Mohammad Arif]]||[[Pakistan Tehreek-e-Insaf]]||[[PK-63 (Charsadda-V)]]
+|}
+==Important places==
+===Shabqadar===
+[[Shabqadar]] is a tehsil within the District Charsadda. It is {{convert|17|mi|km}} northwest of Peshawar. A fort was built here by the Sikhs called Sharkargarh. The town was burnt by the [[Mohmand (tribe)|Mohmand]]s in 1897. It has since been rebuilt.{{Citation needed|date=August 2023}}
+
+===Bibi Syeda Dheri===
+
+Bibi Syeda Dheri is a site half a mile to the north of Umarzai village in Charsadda tehsil. At this location, a mound rises to a height of {{convert|60|ft|m|abbr=on}}. It is believed to be the site of the stupa erected to commemorate the conversion by Buddha of goddess [[Hariti]] who used to devour children of the locality. There is also a shrine of a lady saint Bibi Syeda.{{Citation needed|date=August 2023}}
+
+===Shar-i-Napursan===
+
+Shar-i-Napursan is an archaeological site in Charsadda tehsil near the village [[Rajjar 1|Rajjar]]. Excavations have unearthed two distinct settlements of the Buddhist period and two of the Muslim period. Coins of [[Menander I|Menander]], [[Hermaeus]] and [[Kanishka]] have been unearthed.<ref>{{Cite book |last=Province (Pakistan) |first=North-west Frontier |url=https://books.google.com/books?id=pY21AAAAIAAJ&dq=shar-i-napursan&pg=PA320 |title=N.-W.F. Province Gazetteers |date=1931 |page=320 |language=en}}</ref>
+
+===Palatu Dheri===
+[[File:Hashtnagar Buddha piedestal with Year 384 inscription.jpg|thumb|Piedestal of a Buddha statue, with Year 384 inscription, from Palatu Dheri.<ref>Problems of Chronology in Gandharan Art [https://www.carc.ox.ac.uk/PublicFiles/media/Final%20e-version%20Problems%20of%20Chronology%20in%20Gandharan%20Art.pdf p.37]</ref>]]
+Palatu Dheri is another archaeological site near Charsadda tehsil. A mile from Shar-i-Napursan is a mound which contains the remains of a stupa, which according to Hieun Tsiang, was built by one Deven. Some coins which connect them both to the first century AD have been unearthed. Other finds include the image of the goddess [[Kali|Kalika]]. Three inscribed jars, which were presented by some laymen to "the Community of the Four Quarters", are now in the [[Peshawar Museum]].{{Citation needed|date=August 2023}}
+
+===Towns and villages===
+<!---♦♦♦ Only add a location to this list if they already have their own article on the English Wikipedia ♦♦♦---> 
+<!---♦♦♦ Please keep the list in alphabetical order ♦♦♦---> 
+* [[Sardheri]]
+* [[Sukar]]
+* [[Ambhader]]
+* [[Daulat Pura]]
+* [[Kangra, Charsadda|Kangra]]
+
+==See also==
+* [[Akbar Khan (Pakistani general)]]
+
+==References==
+{{Reflist}}
+
+{{Notelist}}
+
+== Bibliography ==
+*{{Cite book| title = 1998 District census report of Charsadda| location = Islamabad| publisher = Population Census Organization, Statistics Division, Government of Pakistan| series = Census publication | volume =  68| date = 2000| ref = {{harvid|PCO|1998}} }}
+
+{{Districts of Khyber Pakhtunkhwa}}
+{{Charsadda-Union-Councils}}
+{{Authority control}}
+
+{{Coord missing|Khyber Pakhtunkhwa}}
+
+[[Category:Charsadda District, Pakistan| ]]
+[[Category:Districts of Khyber Pakhtunkhwa]]

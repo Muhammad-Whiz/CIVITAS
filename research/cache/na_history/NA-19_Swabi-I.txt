@@ -1,0 +1,392 @@
+{{Short description|Constituency of the National Assembly of Pakistan}}
+{{Use Pakistani English|date=August 2024}}
+{{Use dmy dates|date=August 2024}}
+{{Infobox constituency
+| type           = 
+| name           = NA-19 Swabi-I
+| year           = 
+| abolished      = 
+| parl_name      = [[National Assembly of Pakistan]]
+| party          = [[Pakistan Tehreek-e-Insaf]]|member=[[Asad Qaiser]]
+| image          = NA-19 Swabi-I (2024).svg
+| map1           = 
+| map2           = 
+| map3           = 
+| region         = [[Swabi Tehsil|Swabi]], [[Topi Tehsil|Topi]] Tehsils and [[Lahor Tehsil]] (partly) of [[Swabi District]]
+| elects_howmany = 
+| electorate     = 551,703 <ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-01-06 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref>
+| previous       = NA-18 Swabi-I
+| next           = 
+}}
+'''NA-19 Swabi-I''' ({{Nastaliq|این اے-19، صوابی-۱}}) is a constituency for the [[National Assembly of Pakistan|National Assembly]] of [[Pakistan]]. The constituency was formerly known as NA-12 (Swabi-I) from 1977 to 2018. The name changed to NA-18 (Swabi-I) after the delimitation in 2018 and to NA-19 (Swabi-I) after the delimitation in 2022.<ref>{{Cite web |title=ECP - Election Commission of Pakistan |url=https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |access-date=2022-12-25 |website=www.ecp.gov.pk |archive-date=26 November 2022 |archive-url=https://web.archive.org/web/20221126224432/https://www.ecp.gov.pk/frmGenericPage.aspx?PageID=3308 |url-status=dead }}</ref>
+
+== Members of Parliament ==
+
+=== 1977–2002: NA-12 Swabi-I ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PPPP}}" |
+|| [[1977 Pakistani general election|1977]] || Mohammed Iqbal Khan
+| [[Pakistan Peoples Party|PPP]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[1985 Pakistani general election|1985]] || Malik Abdul Rauf || [[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|Islamic Democratic Alliance}}" |
+|| [[1988 Pakistani general election|1988]] || Sardar Haji Gul Khitab Khan || [[Islami Jamhoori Ittehad|IJI]]
+|-
+|style="background-color: {{party color|Islamic Democratic Alliance}}" |
+|| [[1990 Pakistani general election|1990]] || Javed Iqbal Abbasi || [[Islami Jamhoori Ittehad|IJI]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1993 Pakistani general election|1993]] || Nawaz Sharif || [[Pakistan Muslim League (N)|PML-N]]
+|-
+|style="background-color: {{party color|Pakistan Muslim League (N)}}" |
+|| [[1997 Pakistani general election|1997]] || Nawaz Sharif || [[Pakistan Muslim League (N)|PML-N]]
+|}
+
+=== 2002–2018: NA-12 Swabi-I ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|MMA}}" |
+|| [[2002 Pakistani general election|2002]] || Muhammad Usman 
+| [[Muttahida Majlis-e-Amal|MMA]]
+|-
+|style="background-color: {{party color|Independent}}" |
+|| [[2008 Pakistani general election|2008]] || Engineer Usman Khan Tarkai 
+| [[Independent politician|Independent]]
+|-
+|style="background-color: {{party color|Awami Jamhuri Ittehad Pakistan}}" |
+|| [[2013 Pakistani general election|2013]] || Engineer Usman Khan Tarkai 
+| [[Awami Jamhuri Ittehad Pakistan|AJIP]]
+|}
+
+=== 2018–2023: NA-18 Swabi-I ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|PTI}}" |
+|[[2018 Pakistani general election|2018]]
+| [[Asad Qaiser]]
+| [[Pakistan Tehreek-e-Insaf|PTI]]
+|}
+
+=== 2023–present: NA-19 Swabi-I ===
+{| class="wikitable"
+|-
+!colspan="2"|Election!!Member!!Party
+|-
+|style="background-color: {{party color|Sunni Ittehad Council}}" |
+|[[2024 Pakistani general election|2024]]
+| [[Asad Qaiser]]
+| [[Sunni Ittehad Council|SIC]]
+|}
+
+== Elections since 2002 ==
+
+=== 2002 general election ===
+{{Election box begin |title=[[2002 Pakistani general election|2002 General Election]]: NA-12 (Swabi-I)<ref>{{cite web|title=Pakistan GE Results 2002|url=http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf|website=ECP.gov.pk|publisher=Election Commission of Pakistan |access-date=2016-05-09 |archive-url=https://web.archive.org/web/20151222124528/http://test1947.ecp.gov.pk/Documents/General%20Election%202002/National.pdf |archive-date=2015-12-22 |url-status=dead }}</ref>}}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = '''Muhammad Usman'''
+   |votes      = '''53,825'''
+   |percentage = '''61.99'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = [[Shehryar Khan]]
+   |votes      = 32,038
+   |percentage = 36.90
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (Z)|PML-Z]]
+   |candidate  = Khalid Jehangir
+   |votes      = 967
+   |percentage = 1.11
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 21,787
+  |percentage = 25.09
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 86,830
+  |percentage = 37.60
+  |change     = 
+}}
+{{Election box gain|
+  |winner     = MMA
+  |loser      = PML-N
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''2,009''' votes were rejected.''
+
+=== 2008 general election ===
+{{Election box begin |title=[[2008 Pakistani general election|2008 General Election]]: NA-12 (Swabi-I)<ref>{{cite web | title=Untitled Page | url=http://ecp.gov.pk/electionresult2008/Search2008.aspx?constituency=NA&constituencyid=NA-12 | archive-url=https://web.archive.org/web/20160603120332/http://ecp.gov.pk/electionresult2008/Search2008.aspx?constituency=NA&constituencyid=NA-12 | archive-date=3 June 2016 }}</ref>}}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = '''Engineer Usman Khan Tarkai'''
+   |votes      = '''49,872'''
+   |percentage = '''45.82'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Asfandyar Wali Khan
+   |votes      = 49,574
+   |percentage = 45.55
+   |change     = +8.65
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Umar Farooq Khan Shawa
+   |votes      = 7,163
+   |percentage = 6.58
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Muttahida Majlis-e-Amal|MMA]]
+   |candidate  = Said Mukhtar Ahmed
+   |votes      = 1,462
+   |percentage = 1.34
+   |change     = -60.65
+ }}
+{{Election box candidate|
+   |party      = [[Image:flag of Pakistan.svg|20px]] Pakistan Awami
+   |candidate  = Raziq Dad
+   |votes      = 775
+   |percentage = 0.71
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 298
+  |percentage = 0.27
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 108,846
+  |percentage = 39.26
+  |change     = +1.66
+}}
+{{Election box gain|
+  |winner     = Independent (politician)
+  |loser      = MMA
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''3,041''' votes were rejected.''
+
+=== 2013 general election ===
+{{Election box begin |title=[[2013 Pakistani general election|2013 General Election]]: NA-12 (Swabi-I)<ref>http://test1947.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-12&type=NA {{Dead link|date=September 2022}}</ref>}}
+{{Election box candidate|
+   |party      = [[Awami Jamhuri Ittehad Pakistan|AJIP]]
+   |candidate  = '''Engineer Usman Khan Tarrakai'''
+   |votes      = '''56,680'''
+   |percentage = '''37.18'''
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Red flag II.svg|20px]] [[Awami National Party|ANP]]
+   |candidate  = Haji Rehmanullah
+   |votes      = 37,437
+   |percentage = 24.55
+   |change     = -21.00
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Jamiat Ulema-e Islam.svg|20px]] [[Jamiat Ulema-e-Islam (F)|JUI-F]]
+   |candidate  = Ishfaq Ullah Khan
+   |votes      = 21,651
+   |percentage = 14.20
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Pakistan Tehreek-e-Insaf flag (25-32 ratio).svg|20px]] [[Pakistan Tehreek-e-Insaf|PTI]]
+   |candidate  = Anwar Haqdad
+   |votes      = 19,661
+   |percentage = 12.90
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pakistan Muslim League.svg|20px]] [[Pakistan Muslim League (N)|PML-N]]
+   |candidate  = Muhammad Israr
+   |votes      = 7,227
+   |percentage = 4.74
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Image:Flag of Pakistan People's Party.svg|20px]] [[Pakistan Peoples Party|PPPP]]
+   |candidate  = Ahmad Mustafa
+   |votes      = 4,949
+   |percentage = 3.25
+   |change     = -3.33
+ }}
+{{Election box candidate|
+   |party      = [[Image:Jamaat-e-Islami Pakistan Flag.svg|20px]] [[Jamaat-e-Islami Pakistan|JI]]
+   |candidate  = Mian Saleem Akbar
+   |votes      = 2,166
+   |percentage = 1.42
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Shah Faisal Khan
+   |votes      = 852
+   |percentage = 0.56
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      =[[All Pakistan Muslim League|APML]]
+   |candidate  = Khalid Ibrar
+   |votes      = 394
+   |percentage = 0.26
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Amanullah
+   |votes      = 360
+   |percentage = 0.24
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[Mutahida Deeni Mahaz|MDM]]
+   |candidate  = Abdul Hakam
+   |votes      = 329
+   |percentage = 0.21
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of the Pashtunkhwa Milli Awami Party.svg|20px]] [[Pakhtunkhwa Milli Awami Party|PkMAP]]
+   |candidate  = Murad Ali
+   |votes      = 242
+   |percentage = 0.16
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = Pak Justice Party (Haqiqi)
+   |candidate  = Shahid Ahmad
+   |votes      = 203
+   |percentage = 0.13
+   |change     = 
+ }}
+{{Election box candidate|
+   |party      = [[File:Flag of Awami Workers party.jpg|20px]] [[Awami Workers Party|AWP]]
+   |candidate  = Khan Zada
+   |votes      = 152
+   |percentage = 0.10
+   |change     = 
+ }}
+{{Election box candidate with party link|
+   |party      = Independent (politician)
+   |candidate  = Said Mukhtiar Bacha
+   |votes      = 152
+   |percentage = 0.10
+   |change     = 
+ }}
+{{Election box majority|
+  |votes      = 19,243
+  |percentage = 12.63
+  |change     =
+}}
+{{Election box turnout|
+  |votes      = 152,455
+  |percentage = 44.12
+  |change     = +4.86
+}}
+{{Election box gain|
+  |winner     = AJIP
+  |loser      = Independent (politician)
+  |swing      = 
+}}
+{{Election box end}}
+
+''A total of '''4,094''' votes were rejected.''
+
+=== 2018 general election ===
+{{further|Pakistani general election, 2018}}
+General elections were held on 25 July 2018.
+{{Election box begin |title=[[2018 Pakistani general election|General election 2018]]: NA-18 (Swabi-I)<ref>{{cite web|url=https://www.ecp.gov.pk/ConstResult.aspx?Const_Id=NA-18&type=NA&Election_ID=10070&Election=GENERAL+ELECTION+25+JUL+2018|title=ECP – Election Commission of Pakistan|website=www.ecp.gov.pk|access-date=16 August 2018}}</ref>}}
+{{Election box candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate='''[[Asad Qaiser]]'''|votes='''78,970'''|percentage='''40.53'''|change={{increase}}'''27.63'''}}
+{{Election box candidate with party link|party=Muttahida Majlis-e-Amal|candidate=[[Fazal Ali Haqqani]]|votes=34,217|percentage=17.56|change={{increase}}1.73<sup>†</sup>}}
+{{Election box candidate with party link|party=Awami National Party|candidate=Muhammad Islam Khan|votes=26,472|percentage=13.59|change={{decrease}}10.96}}
+{{Election box candidate with party link|party=Pakistan Muslim League (N)|candidate=Haji Sajjad Ahmed|votes=24,664|percentage=12.66|change={{increase}}7.92}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (nine candidates)
+|votes      = 23,220
+|percentage = 11.92
+|change     = 
+}}
+{{Election box turnout|votes=194,828|percentage=43.39|change={{decrease}}0.73}}
+{{Election box rejected
+|votes = 7,285
+|percentage = 3.74
+|change     =
+}}
+{{Election box majority|votes=44,753|percentage=22.97|change=}}
+{{Election box registered electors
+|reg. electors  = 449,012
+}}
+{{Election box gain with party link no swing
+|winner     = Pakistan Tehreek-e-Insaf
+|loser      = Awami Jamhuri Ittehad Pakistan
+}}
+{{Election box end}}
+<sup>†</sup><small>''Change from combined vote of JUI-F, JI, and MDM in 2013''</small>
+
+=== 2024 general election ===
+{{further|Pakistani general election, 2024}}
+General elections were held on 8 February 2024.<ref>{{Cite web |title=Election Commission of Pakistan |url=https://ecp.gov.pk/general-elections-2024 |access-date=2024-04-12 |website=ecp.gov.pk |archive-date=6 January 2024 |archive-url=https://web.archive.org/web/20240106074323/https://ecp.gov.pk/general-elections-2024 |url-status=dead }}</ref> [[Asad Qaiser]] won the election with 115,719 votes.<ref>{{Cite web |title=NA-19 Election Result 2024 Swabi 1, Candidates List |url=https://www.geo.tv/election/NA-19 |access-date=2024-10-16 |website=www.geo.tv |language=en}}</ref>{{Election box begin |title=[[2024 Pakistani general election|General election 2024]]: NA-19 Swabi-I}}
+{{Election box winning candidate with party link|party=Pakistan Tehreek-e-Insaf|candidate=[[Asad Qaiser]]{{efn|Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent|name=Candidate status}}|votes=115,719|percentage=54.37|change={{increase}}13.84}}
+{{Election box candidate with party link|party=Jamiat Ulema-e-Islam (F)|candidate=[[Fazal Ali Haqqani]]|votes=45,764|percentage=21.50|change=N/A}}
+{{Election box candidate with party link|party=Awami National Party|candidate=Shahnawaz Khanzada|votes=24,226|percentage=11.38|change={{decrease}}2.21}}
+{{Election box candidate
+|party      = Others
+|candidate  = Others (thirteen candidates)
+|votes      = 27,137
+|percentage = 12.75
+|change     = 
+}}
+{{Election box turnout|votes=221,010|percentage=40.06|change={{decrease}}3.33}}
+{{Election box rejected
+|votes = 8,164
+|percentage = 3.69
+|change     =
+}}
+{{Election box majority|votes=69,955|percentage=32.87|change={{increase}}9.90}}
+{{Election box registered electors
+|reg. electors  = 551,691
+}}
+{{Election box end}}
+
+== See also ==
+*[[NA-18 Haripur]]
+*[[NA-20 Swabi-II]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://web.archive.org/web/20121012161506/http://www2.ecp.gov.pk/vsite/ElectionResult/Default.aspx Election result]'s official website
+
+{{National Assembly constituencies of Pakistan}}
+
+[[Category:National Assembly Constituencies of Pakistan|18]]
+[[Category:Constituencies of Khyber Pakhtunkhwa|18]]
+[[Category:Long stubs with short prose]]
+
+{{KhyberPakhtunkhwa-constituency-stub}}
