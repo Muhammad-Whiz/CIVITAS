@@ -414,11 +414,23 @@ export default function IntelMapTab() {
   const [person, setPerson] = useState<PersonRef>(null);
   const [query, setQuery] = useState("");
   const bioRef = useRef<HTMLDivElement | null>(null);
+  const detailRef = useRef<HTMLDivElement | null>(null);
 
-  const windows = tenureWin?.windows ?? [];
-  const activeWindow = windows.find((w) => w.id === windowId) ?? windows[windows.length - 1] ?? null;
+  const windows = useMemo(() => tenureWin?.windows ?? [], [tenureWin]);
+  const activeWindow = useMemo(() => windows.find((w) => w.id === windowId) ?? windows[windows.length - 1] ?? null, [windows, windowId]);
   const activeWinKey = (activeWindow?.label ?? "").replace(/[\u2013\u2014]/g, "-");
+  const windowElection = useMemo(() => (activeWindow ? WINDOW_ELECTION[activeWinKey] ?? null : null), [activeWindow, activeWinKey]);
   const { fromYear, untilYear } = activeWindow ? windowYears(activeWindow.from, activeWindow.until) : { fromYear: 2024, untilYear: 2029 };
+
+  /* one chronological vertical line of everyone who held power in the window */
+  const mergedExecs = useMemo(() => {
+    if (!activeWindow?.tenuresByScope) return [];
+    const out: (WindowExecutive & { scopeLabel: string })[] = [];
+    for (const [scope, execs] of Object.entries(activeWindow.tenuresByScope)) {
+      for (const e of execs ?? []) out.push({ ...e, scopeLabel: scope });
+    }
+    return out.sort((a, b) => (a.from ?? "").localeCompare(b.from ?? ""));
+  }, [activeWindow]);
 
   /* ---- lookups ---- */
   const hierBy = useMemo(() => new Map((hier?.districts ?? []).map((d) => [d.name, d])), [hier]);
@@ -699,7 +711,6 @@ export default function IntelMapTab() {
   useEffect(() => { applyLayers(layers); }, [layers, applyLayers]);
 
   /* ---- tenure winners for the selected district + window ---- */
-  const windowElection = activeWindow ? WINDOW_ELECTION[activeWinKey] ?? null : null;
   const seatRows = useMemo<NaHistoryRow[]>(() => {
     if (!selectedDistrict || !activeWindow) return [];
     const region = selectedDistrict.region;
@@ -990,7 +1001,7 @@ export default function IntelMapTab() {
         </div>
         <div className="mt-3 flex flex-wrap gap-1.5" role="tablist" aria-label="Tenure windows">
           {windows.map((w) => (
-            <button key={w.id} role="tab" aria-selected={windowId === w.id} onClick={() => { setWindowId(w.id); setPerson(null); }}
+            <button key={w.id} role="tab" aria-selected={windowId === w.id} onClick={() => { setWindowId(w.id); setPerson(null); requestAnimationFrame(() => { try { detailRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }); } catch { /* noop */ } }); }}
               className={`rounded-[7px] border px-3.5 py-1.5 font-mono text-[12px] font-bold tracking-wide ${windowId === w.id ? "border-[var(--cv-gold)] bg-[var(--cv-gold)]/15 text-[var(--cv-gold-bright)]" : "border-[var(--cv-line)] bg-transparent text-[var(--cv-ink-soft)] hover:border-[var(--cv-gold)]/40 hover:text-[var(--cv-ink)]"}`}>
               {w.label}
             </button>
@@ -1002,21 +1013,24 @@ export default function IntelMapTab() {
           </p>
         )}
         {activeWindow && (
-          <div className="mt-3 grid gap-2 md:grid-cols-2 xl:grid-cols-4">
-            {Object.entries(activeWindow.tenuresByScope ?? {}).slice(0, 8).map(([scope, execs]) => (
-              <div key={scope} className="rounded-[8px] border border-[var(--cv-line)] bg-[var(--cv-navy-2)] px-3 py-2">
-                <p className="text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--cv-gold)]">{scope}</p>
-                <ul className="mt-1 space-y-1">
-                  {execs.slice(0, 4).map((e) => (
-                    <li key={e.id} className="text-[11.5px] leading-snug text-[var(--cv-ink)]">
+          <div ref={detailRef} className="cv-scroll mt-3 max-h-[420px] scroll-mt-24 overflow-y-auto border-l-2 border-[var(--cv-gold)]/40 pl-4" aria-label="Vertical tenure detail line">
+            <p className="mb-2 text-[10.5px] font-bold uppercase tracking-[0.14em] text-[var(--cv-gold)]">Who held power, line by line, in this window (real record)</p>
+            {mergedExecs.map((e, i) => (
+              <div key={`${e.id}-${i}`} className="relative pb-2.5">
+                <span className="absolute -left-[23px] top-2 h-2 w-2 rounded-full bg-[var(--cv-gold)]" aria-hidden />
+                <div className="flex items-start gap-2">
+                  <PersonAvatar name={e.executive} photo={e.photoUrl} size={30} />
+                  <div className="min-w-0 flex-1">
+                    <p className="text-[11.5px] leading-snug text-[var(--cv-ink)]">
                       <span className="font-semibold">{e.executive}</span>
                       {e.role && <span className="text-[var(--cv-ink-soft)]"> — {e.role}</span>}
+                      <span className="ml-1.5 rounded bg-[var(--cv-navy)] px-1 py-0.5 text-[9px] font-bold uppercase tracking-wide text-[var(--cv-gold)]">{e.scopeLabel}</span>
                       <span className="ml-1 font-mono text-[10px] text-[var(--cv-grey)]">{e.from}→{e.until ?? "open"}</span>
                       {e.status !== "completed" && <span className="ml-1 rounded bg-[var(--cv-gold)]/15 px-1 text-[9.5px] uppercase text-[var(--cv-gold-bright)]">{e.status}</span>}
-                      {e.note && <p className="text-[10px] italic text-[var(--cv-ink-soft)]">{e.note}</p>}
-                    </li>
-                  ))}
-                </ul>
+                    </p>
+                    {e.note && <p className="text-[10px] italic leading-snug text-[var(--cv-ink-soft)]">{e.note}</p>}
+                  </div>
+                </div>
               </div>
             ))}
           </div>
