@@ -1,0 +1,41 @@
+h1       ONE NATION
+button   Home
+button   About Us
+button   Mission
+button   Projects
+button   Get Involved
+button   Contact
+button   Become a Volunteer
+button   Collaborate With Us
+button   READ FULL MISSION
+h3       MUSHTAQ AHMED GHANI
+h4       Our mission is to serve humanity with integrity, transparency and compassion.
+button   View Projects
+button   Support Our Mission
+h3       DR. HARMAIN GHANI
+h4       Founder's Message
+button   Join as Volunteer
+h2       Why Collaborate With Us?
+h3       Direct Field Outreach
+h3       Youth Mobilization
+h3       Radical Transparency
+h2       Active Welfare Preview
+button   VIEW ALL PROJECTS
+h3       Medical Camp
+h3       Stray Animal Welfare
+h3       Nature Rehabilitation
+h2       Global Ambassadors
+h4       Dr. Waseef Ullah
+h4       Ayesha Khan
+h4       NAVIGATIONS
+button   Home
+button   About Us
+button   Mission
+button   Projects
+h4       SUPPORT CHANNELS
+button   Volunteer
+button   Collaborate
+button   Contact
+h4       NEWSLETTER DIGEST
+button   SUBSCRIBE
+a        Admin

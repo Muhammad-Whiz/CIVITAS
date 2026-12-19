@@ -1,0 +1,4300 @@
+{
+ "region": "KP",
+ "retrieved": "2026-12-19",
+ "divisions": [
+  {
+   "name": "Hazara",
+   "districts": [
+    "Abbottabad",
+    "Allai",
+    "Battagram",
+    "Haripur",
+    "Kolai Palas",
+    "Lower Kohistan",
+    "Mansehra",
+    "Torghar",
+    "Upper Kohistan"
+   ]
+  },
+  {
+   "name": "Kohat",
+   "districts": [
+    "Hangu",
+    "Karak",
+    "Kohat",
+    "Kurram",
+    "Orakzai"
+   ]
+  },
+  {
+   "name": "Bannu",
+   "districts": [
+    "Bannu",
+    "Lakki Marwat",
+    "North Waziristan"
+   ]
+  },
+  {
+   "name": "Peshawar",
+   "districts": [
+    "Charsadda",
+    "Khyber",
+    "Mohmand",
+    "Nowshera",
+    "Peshawar"
+   ]
+  },
+  {
+   "name": "Dera Ismail Khan",
+   "districts": [
+    "Dera Ismail Khan",
+    "Lower South Waziristan",
+    "Paharpur",
+    "Tank",
+    "Upper South Waziristan"
+   ]
+  },
+  {
+   "name": "Mardan",
+   "districts": [
+    "Mardan",
+    "Swabi"
+   ]
+  },
+  {
+   "name": "Malakand",
+   "districts": [
+    "Buner",
+    "Bajaur",
+    "Central Dir",
+    "Lower Chitral",
+    "Lower Dir",
+    "Malakand",
+    "Shangla",
+    "Swat",
+    "Upper Chitral",
+    "Upper Dir",
+    "Upper Swat"
+   ]
+  }
+ ],
+ "districts": [
+  {
+   "name": "Abbottabad District",
+   "division": "Hazara",
+   "hq": "Abbottabad",
+   "tehsils": [
+    "Abbottabad Tehsil",
+    "Havelian Tehsil",
+    "Lora Tehsil",
+    "Lower Tanawal Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Abbottabad District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-16",
+     "name": "Abbottabad-I",
+     "winner": {
+      "name": "Ali Asghar Khan",
+      "party": "PTI",
+      "votes": "105,300",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Murtaza Javed Abbasi",
+      "party": "PML-N",
+      "votes": "86,621"
+     }
+    },
+    {
+     "constituency": "NA-17",
+     "name": "Abbottabad-II",
+     "winner": {
+      "name": "Ali Khan Jadoon",
+      "party": "PTI",
+      "votes": "97,366",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Mahabat Khan",
+      "party": "PML-N",
+      "votes": "44,760"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-42",
+     "name": "Abbottabad-I",
+     "winner": {
+      "name": "Nazir Ahmed Abbasi",
+      "party": "PTI",
+      "votes": "35,443"
+     },
+     "runnerUp": {
+      "name": "Sardar Farid Ahmed Khan",
+      "party": "PML-N",
+      "votes": "27,623"
+     }
+    },
+    {
+     "constituency": "PK-43",
+     "name": "Abbottabad-II",
+     "winner": {
+      "name": "Rajab Ali Khan Abbasi",
+      "party": "PTI",
+      "votes": "41,242"
+     },
+     "runnerUp": {
+      "name": "Muhammad Javed Abbasi",
+      "party": "IND",
+      "votes": "20,869"
+     }
+    },
+    {
+     "constituency": "PK-44",
+     "name": "Abbottabad-III",
+     "winner": {
+      "name": "Iftikhar Ahmad Jadoon",
+      "party": "PTI",
+      "votes": "34,867"
+     },
+     "runnerUp": {
+      "name": "Aurangzeb Nalota",
+      "party": "PML-N",
+      "votes": "32,858"
+     }
+    },
+    {
+     "constituency": "PK-45",
+     "name": "Abbottabad-IV",
+     "winner": {
+      "name": "Mushtaq Ahmed Ghani",
+      "party": "PTI",
+      "votes": "50,143"
+     },
+     "runnerUp": {
+      "name": "Muhammad Arshad",
+      "party": "PML-N",
+      "votes": "27,498"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Abbottabad District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Abbottabad_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-16_Abbottabad-I ; https://en.wikipedia.org/wiki/NA-17_Abbottabad-II",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Allai District",
+   "division": "Hazara",
+   "hq": "Allai Valley",
+   "tehsils": [
+    "Allai Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Allai District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "as of page retrieved 2026-12-19 (district created 2022)",
+   "na2024": null,
+   "pk2024": null,
+   "na2018": null,
+   "pk2018": null,
+   "notes": "District separated from Battagram in 2022; page documents a single tehsil (Allai). No separate 2024 NA/PK constituencies documented for Allai; 2024 seats covering its area are pending verification.",
+   "sources": [
+    {
+     "src": "Wikipedia: Allai District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Allai_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Battagram District",
+   "division": "Hazara",
+   "hq": "Battagram",
+   "tehsils": [
+    "Battagram Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Battagram District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-13",
+     "name": "Battagram",
+     "winner": {
+      "name": "Muhammad Nawaz Khan Allai",
+      "party": "PTI",
+      "votes": "32,647",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Muhanmad Yousuf",
+      "party": "JUI-F",
+      "votes": "21,542"
+     },
+     "note": "Constituency named Battagram; coverage of Allai District (separate district since 2022) not stated on the constituency page - pending verification."
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-34",
+     "name": "Battagram-I",
+     "winner": {
+      "name": "Zubair Khan",
+      "party": "PTI",
+      "votes": "13,501"
+     },
+     "runnerUp": {
+      "name": "Shah Hussain Khan",
+      "party": "JUI-F",
+      "votes": "11,628"
+     }
+    },
+    {
+     "constituency": "PK-35",
+     "name": "Battagram-II",
+     "winner": {
+      "name": "Taj Muhammad",
+      "party": "PTI",
+      "votes": "24,142"
+     },
+     "runnerUp": {
+      "name": "Nawab Zada Wali Muhammad Khan",
+      "party": "JUI-F",
+      "votes": "17,340"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": "Page states the district has only one tehsil (Battagram); Allai Tehsil separated in 2022.",
+   "sources": [
+    {
+     "src": "Wikipedia: Battagram District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Battagram_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-13_Battagram",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Buner District",
+   "division": "Malakand",
+   "hq": "Daggar, Pakistan",
+   "tehsils": [
+    "Daggar Tehsil",
+    "Gadezai Tehsil",
+    "Gagra Tehsil",
+    "Khudu Khel Tehsil",
+    "Mandanr Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Buner District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era list as of page retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-10",
+     "name": "Buner",
+     "winner": {
+      "name": "Gohar Ali Khan",
+      "party": "PTI",
+      "votes": "110,954",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Abdur Rauf",
+      "party": "ANP",
+      "votes": "31,056"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-25",
+     "name": "Buner-I",
+     "winner": {
+      "name": "Riaz Khan",
+      "party": "PTI",
+      "votes": "28,490"
+     },
+     "runnerUp": {
+      "name": "Fazli Ghafoor",
+      "party": "JUI-F",
+      "votes": "12,702"
+     }
+    },
+    {
+     "constituency": "PK-26",
+     "name": "Buner-II",
+     "winner": {
+      "name": "Syed Fakhr e Jehan",
+      "party": "PTI",
+      "votes": "26,782"
+     },
+     "runnerUp": {
+      "name": "Nasir Ali",
+      "party": "JI",
+      "votes": "15,216"
+     }
+    },
+    {
+     "constituency": "PK-27",
+     "name": "Buner-III",
+     "winner": {
+      "name": "Abdul Kabir Khan",
+      "party": "PTI",
+      "votes": "27,821"
+     },
+     "runnerUp": {
+      "name": "Sardar Hussain Babak",
+      "party": "ANP",
+      "votes": "15,439"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": "Page prose says 6 tehsils but the tehsil table lists 5 named tehsils (Daggar, Gadezai, Gagra, Khudu Khel, Mandanr); 6th name not given in source.",
+   "sources": [
+    {
+     "src": "Wikipedia: Buner District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Buner_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-10_Buner",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Bajaur District",
+   "division": "Malakand",
+   "hq": "Khar, Bajaur",
+   "tehsils": [
+    "Bar Chamarkand Tehsil",
+    "Barang Tehsil",
+    "Khar Bajaur Tehsil",
+    "Mamund Tehsil",
+    "Nawagai Tehsil",
+    "Salarzai Tehsil",
+    "Utman Khel Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Bajaur District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-8",
+     "name": "Bajaur",
+     "winner": {
+      "name": "Mubarak Zeb Khan",
+      "party": "IND",
+      "votes": "74,008",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Gul Zafar Khan",
+      "party": "SIC",
+      "votes": "47,282"
+     },
+     "note": "General election postponed in NA-8 (candidate Rehan Zeb Khan assassinated); seat filled by by-election on 21 April 2024."
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-19",
+     "name": "Bajaur-I",
+     "winner": {
+      "name": "Hamid Ur Rehman",
+      "party": "PTI",
+      "votes": "23,044"
+     },
+     "runnerUp": {
+      "name": "Khalid Khan",
+      "party": "BPP",
+      "votes": "13,571"
+     }
+    },
+    {
+     "constituency": "PK-20",
+     "name": "Bajaur-II",
+     "winner": {
+      "name": "Anwar Zeb Khan",
+      "party": "PTI",
+      "votes": "12,917"
+     },
+     "runnerUp": {
+      "name": "Shahab Uddin Khan",
+      "party": "PML-N",
+      "votes": "6,969"
+     }
+    },
+    {
+     "constituency": "PK-21",
+     "name": "Bajaur-III",
+     "winner": {
+      "name": "Ajmal Khan",
+      "party": "PTI",
+      "votes": "16,712"
+     },
+     "runnerUp": {
+      "name": "Sardar Khan",
+      "party": "JI",
+      "votes": "8,128"
+     }
+    },
+    {
+     "constituency": "PK-22",
+     "name": "Bajaur-IV",
+     "winner": {
+      "name": "Muhammad Nisar",
+      "party": "ANP",
+      "votes": "11,926"
+     },
+     "runnerUp": {
+      "name": "Najibullah Khan",
+      "party": "BPP",
+      "votes": "10,622"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Bajaur District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Bajaur_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-8_Bajaur",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Bannu District",
+   "division": "Bannu",
+   "hq": "Bannu",
+   "tehsils": [
+    "Baka Khel Tehsil",
+    "Bannu Tehsil",
+    "Domel Tehsil",
+    "Kakki Tehsil",
+    "Miryan Tehsil",
+    "Wazir Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Bannu District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-39",
+     "name": "Bannu",
+     "winner": {
+      "name": "Nasim Ali Shah",
+      "party": "PTI",
+      "votes": "146,667",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Zahid Akram Durrani",
+      "party": "JUI-F",
+      "votes": "111,293"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-99",
+     "name": "Bannu-I",
+     "winner": {
+      "name": "Zahid Ullah Khan",
+      "party": "PTI",
+      "votes": "27,792"
+     },
+     "runnerUp": {
+      "name": "Sher Azam Khan",
+      "party": "JUI-F",
+      "votes": "27,253"
+     }
+    },
+    {
+     "constituency": "PK-100",
+     "name": "Bannu-II",
+     "winner": {
+      "name": "Pakhtoon Yar Khan",
+      "party": "PTI",
+      "votes": "30,925"
+     },
+     "runnerUp": {
+      "name": "Akram Khan Durrani",
+      "party": "JUI-F",
+      "votes": "23,909"
+     }
+    },
+    {
+     "constituency": "PK-101",
+     "name": "Bannu-III",
+     "winner": {
+      "name": "Adnan Wazir",
+      "party": "JUI-F",
+      "votes": "25,513"
+     },
+     "runnerUp": {
+      "name": "Shah Muhammad Khan",
+      "party": "PTI",
+      "votes": "21,369"
+     }
+    },
+    {
+     "constituency": "PK-102",
+     "name": "Bannu-IV",
+     "winner": {
+      "name": "Akram Khan Durrani",
+      "party": "JUI-F",
+      "votes": "39,061"
+     },
+     "runnerUp": {
+      "name": "Haji Malik Adnan Khan",
+      "party": "PTI",
+      "votes": "35,825"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Bannu District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Bannu_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-39_Bannu",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Charsadda District, Pakistan",
+   "division": "Peshawar",
+   "hq": "Charsadda",
+   "tehsils": [
+    "Charsadda Tehsil",
+    "Shabqadar Tehsil",
+    "Tangi Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Charsadda District, Pakistan — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-24",
+     "name": "Charsadda-I",
+     "winner": {
+      "name": "Malik Anwar Taj",
+      "party": "PTI",
+      "votes": "89,841",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Gohar Ali",
+      "party": "JUI-F",
+      "votes": "48,264"
+     }
+    },
+    {
+     "constituency": "NA-25",
+     "name": "Charsadda-II",
+     "winner": {
+      "name": "Fazal Muhammad Khan",
+      "party": "IND",
+      "votes": "100,742",
+      "ptiPtiBacked": true,
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Aimal Wali Khan",
+      "party": "ANP",
+      "votes": "68,019"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-62",
+     "name": "Charsadda-I",
+     "winner": {
+      "name": "Khalid Khan",
+      "party": "PTI",
+      "votes": "29,402"
+     },
+     "runnerUp": {
+      "name": "Sikandar Hayat Khan Sherpao",
+      "party": "QWP",
+      "votes": "17,310"
+     }
+    },
+    {
+     "constituency": "PK-63",
+     "name": "Charsadda-II",
+     "winner": {
+      "name": "Arshad Ali",
+      "party": "PTI",
+      "votes": "35,273"
+     },
+     "runnerUp": {
+      "name": "Shakeel Bashir Khan",
+      "party": "ANP",
+      "votes": "24,369"
+     }
+    },
+    {
+     "constituency": "PK-64",
+     "name": "Charsadda-III",
+     "winner": {
+      "name": "Iftikhar Ullah Jan",
+      "party": "PTI",
+      "votes": "39,538"
+     },
+     "runnerUp": {
+      "name": "Sultan Mohammad Khan",
+      "party": "ANP",
+      "votes": "19,022"
+     }
+    },
+    {
+     "constituency": "PK-65",
+     "name": "Charsadda-IV",
+     "winner": {
+      "name": "Fazle Shakoor Khan",
+      "party": "PTI",
+      "votes": "43,103"
+     },
+     "runnerUp": {
+      "name": "Muhammad Ahmad Khan",
+      "party": "JUI-F",
+      "votes": "18,266"
+     }
+    },
+    {
+     "constituency": "PK-66",
+     "name": "Charsadda-V",
+     "winner": {
+      "name": "Mohammad Arif",
+      "party": "PTI",
+      "votes": "33,155"
+     },
+     "runnerUp": {
+      "name": "Haji Zafar Ali Khan",
+      "party": "JUI-F",
+      "votes": "17,598"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Charsadda District, Pakistan (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Charsadda_District,_Pakistan",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-24_Charsadda-I ; https://en.wikipedia.org/wiki/NA-25_Charsadda-II",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Central Dir District",
+   "division": "Malakand }}",
+   "hq": "Wari, Central Dir",
+   "tehsils": [
+    "Lar Jam Tehsil",
+    "Wari Tehsil",
+    "Akhagram Karo",
+    "Nehag Dara",
+    "Sahib Abad"
+   ],
+   "tehsilSource": "Wikipedia: Central Dir District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "as of page retrieved 2026-12-19 (district created 2023)",
+   "na2024": null,
+   "pk2024": null,
+   "na2018": null,
+   "pk2018": null,
+   "notes": "District created Jan 2023 from Upper Dir. Tehsil names recorded verbatim from page table; some lack a \"Tehsil\" suffix in source.",
+   "sources": [
+    {
+     "src": "Wikipedia: Central Dir District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Central_Dir_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Dera Ismail Khan District",
+   "division": "Dera Ismail Khan",
+   "hq": "Dera Ismail Khan",
+   "tehsils": [
+    "Daraban Tehsil",
+    "Drazanda Tehsil",
+    "Dera Ismail Khan Tehsil",
+    "Kulachi Tehsil",
+    "Paroa Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Dera Ismail Khan District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-43",
+     "name": "Tank-cum-Dera Ismail Khan",
+     "winner": {
+      "name": "Dawar Khan Kundi",
+      "party": "PTI",
+      "votes": "64,575",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Asad Mehmood",
+      "party": "JUI-F",
+      "votes": "64,020"
+     },
+     "coverage": "partly (Paniala, Kulachi and part of Dera Ismail Khan tehsils)"
+    },
+    {
+     "constituency": "NA-44",
+     "name": "Dera Ismail Khan-I",
+     "winner": {
+      "name": "Ali Amin Gandapur",
+      "party": "PTI",
+      "votes": "92,161",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Fazal-ur-Rehman",
+      "party": "JUI-F",
+      "votes": "59,585"
+     },
+     "note": "Constituency region includes Paharpur Tehsil (upgraded to Paharpur District in 2025) per constituency infobox."
+    },
+    {
+     "constituency": "NA-45",
+     "name": "Dera Ismail Khan-II",
+     "winner": {
+      "name": "Fatehullah Khan Miankhel",
+      "party": "PPP",
+      "votes": "56,944"
+     },
+     "runnerUp": {
+      "name": "Obaid Ur Rehman",
+      "party": "JUI-F",
+      "votes": "48,361"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-111",
+     "name": "Dera Ismail Khan-I",
+     "winner": {
+      "name": "Makhdoom Zada Muhammad Aftab Haider",
+      "party": "JUI-F",
+      "votes": "41,052"
+     },
+     "runnerUp": {
+      "name": "Ehtesham Javed Akber Khan",
+      "party": "PTI-P",
+      "votes": "37,008"
+     }
+    },
+    {
+     "constituency": "PK-112",
+     "name": "Dera Ismail Khan-II",
+     "winner": {
+      "name": "Ahmad Kundi",
+      "party": "PPP",
+      "votes": "33,312"
+     },
+     "runnerUp": {
+      "name": "Samiullah",
+      "party": "JUI-F",
+      "votes": "25,360"
+     }
+    },
+    {
+     "constituency": "PK-113",
+     "name": "Dera Ismail Khan-III",
+     "winner": {
+      "name": "Ali Amin Gandapur",
+      "party": "PTI",
+      "votes": "35,454"
+     },
+     "runnerUp": {
+      "name": "Muhammad Kafeel Ahmad",
+      "party": "JUI-F",
+      "votes": "21,885"
+     }
+    },
+    {
+     "constituency": "PK-114",
+     "name": "Dera Ismail Khan-IV",
+     "winner": {
+      "name": "Maulana Lutfur Rehman",
+      "party": "JUI-F",
+      "votes": "30,291"
+     },
+     "runnerUp": {
+      "name": "Qaizar Khan",
+      "party": "PPP",
+      "votes": "27,606"
+     }
+    },
+    {
+     "constituency": "PK-115",
+     "name": "Dera Ismail Khan-V",
+     "winner": {
+      "name": "Ehsanullah Khan",
+      "party": "PPP",
+      "votes": "31,861"
+     },
+     "runnerUp": {
+      "name": "Aghaz Ikramullah Gandapur",
+      "party": "JUI-F",
+      "votes": "19,865"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": "NA-43 covers parts of this district (Paniala, Kulachi, part of DIK tehsil); Paharpur Tehsil area upgraded to separate district in 2025.",
+   "sources": [
+    {
+     "src": "Wikipedia: Dera Ismail Khan District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Dera_Ismail_Khan_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-43_Tank-cum-Dera_Ismail_Khan ; https://en.wikipedia.org/wiki/NA-44_Dera_Ismail_Khan-I ; https://en.wikipedia.org/wiki/NA-45_Dera_Ismail_Khan-II",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Hangu District, Pakistan",
+   "division": "Kohat",
+   "hq": "Hangu, Pakistan",
+   "tehsils": [
+    "Doaba Tehsil",
+    "Hangu Tehsil",
+    "Tall Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Hangu District, Pakistan — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-36",
+     "name": "Hangu-cum-Orakzai",
+     "winner": {
+      "name": "Yousuf Khan",
+      "party": "PTI",
+      "votes": "73,347",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Obaidullah",
+      "party": "JUI-F",
+      "votes": "35,178"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-93",
+     "name": "Hangu",
+     "winner": {
+      "name": "Shah Abu Tarab Khan Bangash",
+      "party": "PTI",
+      "votes": "31,136"
+     },
+     "runnerUp": {
+      "name": "Maulana Tehseenullah",
+      "party": "JUI-F",
+      "votes": "16,933"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Hangu District, Pakistan (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Hangu_District,_Pakistan",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-36_Hangu-cum-Orakzai",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Haripur District",
+   "division": "Hazara",
+   "hq": "Haripur, Pakistan",
+   "tehsils": [
+    "Ghazi Tehsil",
+    "Haripur Tehsil",
+    "Khanpur Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Haripur District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-18",
+     "name": "Haripur",
+     "winner": {
+      "name": "Omar Ayub",
+      "party": "IND",
+      "votes": "194,429",
+      "ptiPtiBacked": true,
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Babar Nawaz Khan",
+      "party": "PML-N",
+      "votes": "113,079"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-46",
+     "name": "Haripur-I",
+     "winner": {
+      "name": "Akbar Ayub Khan",
+      "party": "PTI",
+      "votes": "68,835"
+     },
+     "runnerUp": {
+      "name": "Qazi Muhammad Asad Khan",
+      "party": "IND",
+      "votes": "28,327"
+     }
+    },
+    {
+     "constituency": "PK-47",
+     "name": "Haripur-II",
+     "winner": {
+      "name": "Arshad Ayub Khan",
+      "party": "PTI",
+      "votes": "73,038"
+     },
+     "runnerUp": {
+      "name": "Raja Faisal Zaman",
+      "party": "PML-N",
+      "votes": "34,620"
+     }
+    },
+    {
+     "constituency": "PK-48",
+     "name": "Haripur-III",
+     "winner": {
+      "name": "Malik Adeel Iqbal",
+      "party": "PTI",
+      "votes": "41,777"
+     },
+     "runnerUp": {
+      "name": "Gohar Nawaz Khan",
+      "party": "IND",
+      "votes": "21,737"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Haripur District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Haripur_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-18_Haripur",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Khyber District",
+   "division": "Peshawar",
+   "hq": "Landi Kotal",
+   "tehsils": [
+    "Bagh Maidan Tehsil",
+    "Bara Tehsil",
+    "Bazar Zakha Khel Tehsil",
+    "Fort Salop Tehsil",
+    "Jamrud Tehsil",
+    "Landi Kotal Tehsil",
+    "Mula Gori Tehsil",
+    "Painda Cheena Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Khyber District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-27",
+     "name": "Khyber",
+     "winner": {
+      "name": "Mohammed Iqbal Khan Afridi",
+      "party": "IND",
+      "votes": "85,647",
+      "ptiPtiBacked": true,
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Shahjee Gul Afridi",
+      "party": "PML-N",
+      "votes": "18,979"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-69",
+     "name": "Khyber-I",
+     "winner": {
+      "name": "Muhammad Adnan Qadri",
+      "party": "PTI",
+      "votes": "25,596"
+     },
+     "runnerUp": {
+      "name": "Shafiq Sher Afridi",
+      "party": "PML-N",
+      "votes": "10,095"
+     }
+    },
+    {
+     "constituency": "PK-70",
+     "name": "Khyber-II",
+     "winner": {
+      "name": "Muhammad Sohail Afridi",
+      "party": "PTI",
+      "votes": "31,649"
+     },
+     "runnerUp": {
+      "name": "Bilawal Afridi",
+      "party": "PML-N",
+      "votes": "7,401"
+     }
+    },
+    {
+     "constituency": "PK-71",
+     "name": "Khyber-III",
+     "winner": {
+      "name": "Abdul Ghani",
+      "party": "PTI",
+      "votes": "15,061"
+     },
+     "runnerUp": {
+      "name": "Khan Wali",
+      "party": "JI",
+      "votes": "7,903"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": "Tehsil list includes \"Fort Salop\" as spelled in source.",
+   "sources": [
+    {
+     "src": "Wikipedia: Khyber District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Khyber_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-27_Khyber",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Karak District",
+   "division": "Kohat",
+   "hq": "Karak, Pakistan",
+   "tehsils": [
+    "Banda Daud Shah Tehsil",
+    "Karak Tehsil",
+    "Takht-e-Nasrati Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Karak District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-38",
+     "name": "Karak",
+     "winner": {
+      "name": "Shahid Ahmed Khattak",
+      "party": "PTI",
+      "votes": "117,998",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Shah Abdul Aziz",
+      "party": "JUI-F",
+      "votes": "40,949"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-97",
+     "name": "Karak-I",
+     "winner": {
+      "name": "Muhammad Khurshid",
+      "party": "PTI",
+      "votes": "51,994"
+     },
+     "runnerUp": {
+      "name": "Nisar Gul",
+      "party": "JUI-F",
+      "votes": "21,387"
+     }
+    },
+    {
+     "constituency": "PK-98",
+     "name": "Karak-II",
+     "winner": {
+      "name": "Muhammad Sajjad",
+      "party": "PTI",
+      "votes": "37,160"
+     },
+     "runnerUp": {
+      "name": "Malik Qasim Khan Khattak",
+      "party": "IND",
+      "votes": "31,853"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Karak District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Karak_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-38_Karak",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Kolai-Palas Kohistan District",
+   "division": "Hazara",
+   "hq": "Kolai",
+   "tehsils": [
+    "Bataira / Kolai",
+    "Palas"
+   ],
+   "tehsilSource": "Wikipedia: Kolai-Palas Kohistan District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-12",
+     "name": "Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan",
+     "winner": {
+      "name": "Malik Muhammad Idrees",
+      "party": "PML-N",
+      "votes": "28,010"
+     },
+     "runnerUp": {
+      "name": "Malak Salahuddin Khan",
+      "party": "JUI-F",
+      "votes": "23,014"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-33",
+     "name": "Kolai Palas",
+     "winner": {
+      "name": "Muhammad Riaz (Pakistani politician)",
+      "party": "PTI",
+      "votes": "7,118"
+     },
+     "runnerUp": {
+      "name": "Jamaluddin",
+      "party": "IND",
+      "votes": "3,657"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": "Page infobox has no headquarters field; HQ \"Kolai\" taken from List of districts in Khyber Pakhtunkhwa. Tehsil names recorded verbatim from table (\"Bataira / Kolai\", \"Palas\").",
+   "sources": [
+    {
+     "src": "Wikipedia: Kolai-Palas Kohistan District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Kolai-Palas_Kohistan_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Pallas_Kohistan",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Kohat District",
+   "division": "Kohat",
+   "hq": "Kohat",
+   "tehsils": [
+    "Dara Adam Khel Tehsil",
+    "Gumbat Tehsil",
+    "Kohat Tehsil",
+    "Lachi Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Kohat District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-35",
+     "name": "Kohat",
+     "winner": {
+      "name": "Shehryar Afridi",
+      "party": "PTI",
+      "votes": "128,594",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Abbas Khan Afridi",
+      "party": "PML-N",
+      "votes": "59,034"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-90",
+     "name": "Kohat-I",
+     "winner": {
+      "name": "Aftab Alam Afridi",
+      "party": "PTI",
+      "votes": "45,358"
+     },
+     "runnerUp": {
+      "name": "Amjad Khan Afridi",
+      "party": "PPP",
+      "votes": "34,354"
+     }
+    },
+    {
+     "constituency": "PK-91",
+     "name": "Kohat-II",
+     "winner": {
+      "name": "Daud Shah Afridi",
+      "party": "PTI",
+      "votes": "23,496"
+     },
+     "runnerUp": {
+      "name": "Imtiaz Shahid",
+      "party": "IPP",
+      "votes": "16,518"
+     }
+    },
+    {
+     "constituency": "PK-92",
+     "name": "Kohat-III",
+     "winner": {
+      "name": "Shafi Ullah Jan",
+      "party": "PTI",
+      "votes": "42,254"
+     },
+     "runnerUp": {
+      "name": "Zia Ullah Khan Bangash",
+      "party": "PTI-P",
+      "votes": "13,609"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Kohat District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Kohat_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-35_Kohat",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Kurram District",
+   "division": "Kohat",
+   "hq": "Parachinar",
+   "tehsils": [
+    "Central Kurram Tehsil",
+    "Lower Kurram Tehsil",
+    "Upper Kurram Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Kurram District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-37",
+     "name": "Kurram",
+     "winner": {
+      "name": "Hameed Hussain",
+      "party": "MWM",
+      "votes": "58,661"
+     },
+     "runnerUp": {
+      "name": "Sajid Hussain Turi",
+      "party": "PPP",
+      "votes": "54,792"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-95",
+     "name": "Kurram-I",
+     "winner": {
+      "name": "Muhammad Riaz Shaheen",
+      "party": "JUI-F",
+      "votes": "29,379"
+     },
+     "runnerUp": {
+      "name": "Imran Khan",
+      "party": "PTI",
+      "votes": "23,059"
+     }
+    },
+    {
+     "constituency": "PK-96",
+     "name": "Kurram-II",
+     "winner": {
+      "name": "Ali Hadi",
+      "party": "PTI",
+      "votes": "38,593"
+     },
+     "runnerUp": {
+      "name": "Wasi Syed Mian",
+      "party": "IND",
+      "votes": "24,874"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Kurram District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Kurram_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-37_Kurram",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Lakki Marwat District",
+   "division": "Bannu",
+   "hq": "Lakki Marwat",
+   "tehsils": [
+    "Bettani Tehsil",
+    "Ghazni Khel Tehsil",
+    "Lakki Marwat Tehsil",
+    "Sari Naurang Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Lakki Marwat District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-41",
+     "name": "Lakki Marwat",
+     "winner": {
+      "name": "Sher Afzal Marwat",
+      "party": "PTI",
+      "votes": "117,988"
+     },
+     "runnerUp": {
+      "name": "Asjad Mehmood",
+      "party": "JUI-F",
+      "votes": "68,303"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-105",
+     "name": "Lakki Marwat-I",
+     "winner": {
+      "name": "Johar Muhammad",
+      "party": "PTI",
+      "votes": "36,757"
+     },
+     "runnerUp": {
+      "name": "Munawar Khan",
+      "party": "JUI-F",
+      "votes": "26,122"
+     }
+    },
+    {
+     "constituency": "PK-106",
+     "name": "Lakki Marwat-II",
+     "winner": {
+      "name": "Hisham Inamullah Khan",
+      "party": "PML-N",
+      "votes": "32,268"
+     },
+     "runnerUp": {
+      "name": "Noor Saleem Malik",
+      "party": "PTI",
+      "votes": "26,900"
+     }
+    },
+    {
+     "constituency": "PK-107",
+     "name": "Lakki Marwat-III",
+     "winner": {
+      "name": "Tariq Saeed",
+      "party": "PTI",
+      "votes": "34,400"
+     },
+     "runnerUp": {
+      "name": "Muhammad Fawad Raza Zakori",
+      "party": "JUI-F",
+      "votes": "21,679"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Lakki Marwat District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Lakki_Marwat_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-41_Lakki_Marwat",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Lower Chitral District",
+   "division": "Malakand",
+   "hq": "Chitral",
+   "tehsils": [
+    "Chitral Tehsil",
+    "Drosh Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Lower Chitral District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-1",
+     "name": "Upper Chitral-cum-Lower Chitral",
+     "winner": {
+      "name": "Abdul Latif",
+      "party": "PTI",
+      "votes": "61,834",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Muhammad Talha Mahmood",
+      "party": "JUI-F",
+      "votes": "42,987"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-2",
+     "name": "Lower Chitral",
+     "winner": {
+      "name": "Fateh ul-Mulk Nasir",
+      "party": "PTI",
+      "votes": "28,510"
+     },
+     "runnerUp": {
+      "name": "Saleem Khan",
+      "party": "PPP",
+      "votes": "22,995"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Lower Chitral District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Lower_Chitral_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-1_Upper_Chitral-cum-Lower_Chitral",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Lower Dir District",
+   "division": "Malakand",
+   "hq": "Timergara",
+   "tehsils": [
+    "Adenzai Tehsil",
+    "Balambat Tehsil",
+    "Khal Tehsil",
+    "Lal Qilla Tehsil",
+    "Munda Tehsil",
+    "Samar Bagh Tehsil",
+    "Timergara Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Lower Dir District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-6",
+     "name": "Lower Dir-I",
+     "winner": {
+      "name": "Muhammad Bashir Khan",
+      "party": "PTI",
+      "votes": "81,229",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Siraj-ul-Haq",
+      "party": "JI",
+      "votes": "57,458"
+     }
+    },
+    {
+     "constituency": "NA-7",
+     "name": "Lower Dir-II",
+     "winner": {
+      "name": "Mehboob Shah",
+      "party": "PTI",
+      "votes": "84,670",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Muhammad Ismail",
+      "party": "JI",
+      "votes": "31,104"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-14",
+     "name": "Lower Dir-I",
+     "winner": {
+      "name": "Muhammad Azam Khan",
+      "party": "PTI",
+      "votes": "31,200"
+     },
+     "runnerUp": {
+      "name": "Sahibzada Muhammad Yaqoob",
+      "party": "JI",
+      "votes": "16,552"
+     }
+    },
+    {
+     "constituency": "PK-15",
+     "name": "Lower Dir-II",
+     "winner": {
+      "name": "Hamayun Khan",
+      "party": "PTI",
+      "votes": "31,246"
+     },
+     "runnerUp": {
+      "name": "Naeemullah",
+      "party": "PPP",
+      "votes": "14,691"
+     }
+    },
+    {
+     "constituency": "PK-16",
+     "name": "Lower Dir-III",
+     "winner": {
+      "name": "Shafi Ullah",
+      "party": "PTI",
+      "votes": "31,208"
+     },
+     "runnerUp": {
+      "name": "Shad Nawaz Khan",
+      "party": "JI",
+      "votes": "11,525"
+     }
+    },
+    {
+     "constituency": "PK-17",
+     "name": "Lower Dir-IV",
+     "winner": {
+      "name": "Ubaidur Rahman",
+      "party": "PTI",
+      "votes": "23,229"
+     },
+     "runnerUp": {
+      "name": "Izazul Mulk",
+      "party": "JI",
+      "votes": "19,990"
+     }
+    },
+    {
+     "constituency": "PK-18",
+     "name": "Lower Dir-V",
+     "winner": {
+      "name": "Liaqat Ali Khan",
+      "party": "PTI",
+      "votes": "24,625"
+     },
+     "runnerUp": {
+      "name": "Saeed Gul",
+      "party": "JI",
+      "votes": "16,059"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Lower Dir District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Lower_Dir_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-6_Lower_Dir-I ; https://en.wikipedia.org/wiki/NA-7_Lower_Dir-II",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Lower Kohistan District",
+   "division": "Hazara",
+   "hq": "Pattan, Khyber Pakhtunkhwa",
+   "tehsils": [
+    "Bankad Tehsil",
+    "Pattan Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Lower Kohistan District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-12",
+     "name": "Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan",
+     "winner": {
+      "name": "Malik Muhammad Idrees",
+      "party": "PML-N",
+      "votes": "28,010"
+     },
+     "runnerUp": {
+      "name": "Malak Salahuddin Khan",
+      "party": "JUI-F",
+      "votes": "23,014"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-32",
+     "name": "Kohistan Lower",
+     "winner": {
+      "name": "Sajjad Ullah",
+      "party": "JUI-F",
+      "votes": "13,826"
+     },
+     "runnerUp": {
+      "name": "Khan Member",
+      "party": "PTI",
+      "votes": "12,496"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Lower Kohistan District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Lower_Kohistan_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Pallas_Kohistan",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Lower South Waziristan District",
+   "division": "Dera Ismail Khan",
+   "hq": "Wana, Pakistan",
+   "tehsils": [
+    "Birmil Tehsil",
+    "Shakai Tehsil",
+    "Toi Khulla Tehsil",
+    "Wana Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Lower South Waziristan District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-42",
+     "name": "South Waziristan Upper-cum-South Waziristan Lower",
+     "winner": {
+      "name": "Zubair Khan Wazir",
+      "party": "PTI",
+      "votes": "20,240",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Ali Wazir",
+      "party": "IND",
+      "votes": "16,302"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-110",
+     "name": "Lower South Waziristan",
+     "winner": {
+      "name": "Ajab Gul",
+      "party": "PTI",
+      "votes": "12,525"
+     },
+     "runnerUp": {
+      "name": "Taj Muhammad",
+      "party": "IND",
+      "votes": "5,354"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Lower South Waziristan District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Lower_South_Waziristan_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-42_South_Waziristan_Upper-cum-South_Waziristan_Lower",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Malakand District",
+   "division": "Malakand",
+   "hq": "Batkhela",
+   "tehsils": [
+    "Sam Ranizai Tehsil",
+    "Swat Ranizai Tehsil",
+    "Thana Baizai Tehsil",
+    "Utman Khel Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Malakand District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-9",
+     "name": "Malakand",
+     "winner": {
+      "name": "Junaid Akbar",
+      "party": "PTI",
+      "votes": "113,545",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Syed Ahmad Ali Shah",
+      "party": "PPP",
+      "votes": "40,785"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-23",
+     "name": "Malakand-I",
+     "winner": {
+      "name": "Shakil Ahmad",
+      "party": "PTI",
+      "votes": "51,939"
+     },
+     "runnerUp": {
+      "name": "Hamayun Khan",
+      "party": "PPP",
+      "votes": "23,064"
+     }
+    },
+    {
+     "constituency": "PK-24",
+     "name": "Malakand-II",
+     "winner": {
+      "name": "Musavir Khan",
+      "party": "PTI",
+      "votes": "43,193"
+     },
+     "runnerUp": {
+      "name": "Syed Muhammad Ali Shah Bacha",
+      "party": "PPP",
+      "votes": "22,191"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Malakand District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Malakand_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-9_Malakand",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Mansehra District",
+   "division": "Hazara",
+   "hq": "Mansehra",
+   "tehsils": [
+    "Baffa Pakhal",
+    "Bala Kot Tehsil",
+    "Darband",
+    "Mansehra Tehsil",
+    "Oghi Tehsil",
+    "Tanawal Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Mansehra District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-14",
+     "name": "Mansehra",
+     "winner": {
+      "name": "Sardar Muhammad Yousuf",
+      "party": "PML-N",
+      "votes": "115,642"
+     },
+     "runnerUp": {
+      "name": "Muhammad Saleem Imran",
+      "party": "PTI",
+      "votes": "103,388"
+     }
+    },
+    {
+     "constituency": "NA-15",
+     "name": "Mansehra-cum-Torghar",
+     "winner": {
+      "name": "Shahzada Muhammad Gushtasap Khan",
+      "party": "PTI",
+      "votes": "105,259",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Nawaz Sharif",
+      "party": "PML-N",
+      "votes": "80,413"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-36",
+     "name": "Mansehra-I",
+     "winner": {
+      "name": "Munir Hussain",
+      "party": "PTI",
+      "votes": "35,074"
+     },
+     "runnerUp": {
+      "name": "Syed Junaid Al Qasim",
+      "party": "PML-N",
+      "votes": "30,414"
+     }
+    },
+    {
+     "constituency": "PK-37",
+     "name": "Mansehra-II",
+     "winner": {
+      "name": "Babar Saleem Swati",
+      "party": "PTI",
+      "votes": "35,213"
+     },
+     "runnerUp": {
+      "name": "Zahoor Ahmad",
+      "party": "PML-N",
+      "votes": "20,950"
+     }
+    },
+    {
+     "constituency": "PK-38",
+     "name": "Mansehra-III",
+     "winner": {
+      "name": "Zahid Chanzeb",
+      "party": "PTI",
+      "votes": "38,804"
+     },
+     "runnerUp": {
+      "name": "Naeem Sakhi Tanoli",
+      "party": "PML-N",
+      "votes": "26,601"
+     }
+    },
+    {
+     "constituency": "PK-39",
+     "name": "Mansehra-IV",
+     "winner": {
+      "name": "Ikram Ullah",
+      "party": "PTI",
+      "votes": "23,853"
+     },
+     "runnerUp": {
+      "name": "Muhammad Arif",
+      "party": "PML-N",
+      "votes": "19,331"
+     }
+    },
+    {
+     "constituency": "PK-40",
+     "name": "Mansehra-V",
+     "winner": {
+      "name": "Shahjahan Yousuf",
+      "party": "PML-N",
+      "votes": "44,012"
+     },
+     "runnerUp": {
+      "name": "Abdul Shakoor",
+      "party": "PTI",
+      "votes": "43,680"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Mansehra District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Mansehra_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-14_Mansehra ; https://en.wikipedia.org/wiki/NA-15_Mansehra-cum-Torghar",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Mardan District",
+   "division": "Mardan",
+   "hq": "Mardan",
+   "tehsils": [
+    "Ghari Kapura Tehsil",
+    "Katlang Tehsil",
+    "Mardan Tehsil",
+    "Rustam Tehsil",
+    "Takht Bhai Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Mardan District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-21",
+     "name": "Mardan-I",
+     "winner": {
+      "name": "Mujahid Ali",
+      "party": "PTI",
+      "votes": "119,068",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Azam Khan",
+      "party": "JUI-F",
+      "votes": "52,222"
+     }
+    },
+    {
+     "constituency": "NA-22",
+     "name": "Mardan-II",
+     "winner": {
+      "name": "Atif Khan",
+      "party": "PTI",
+      "votes": "115,935",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Haider Khan Hoti",
+      "party": "ANP",
+      "votes": "66,952"
+     }
+    },
+    {
+     "constituency": "NA-23",
+     "name": "Mardan-III",
+     "winner": {
+      "name": "Ali Muhammad Khan",
+      "party": "PTI",
+      "votes": "102,188",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Ahmad Khan",
+      "party": "ANP",
+      "votes": "33,922"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-54",
+     "name": "Mardan-I",
+     "winner": {
+      "name": "Zarshad Khan",
+      "party": "PTI",
+      "votes": "42,754"
+     },
+     "runnerUp": {
+      "name": "Gohar Ali Shah",
+      "party": "ANP",
+      "votes": "17,064"
+     }
+    },
+    {
+     "constituency": "PK-55",
+     "name": "Mardan-II",
+     "winner": {
+      "name": "Tufail Anjum",
+      "party": "PTI",
+      "votes": "41,084"
+     },
+     "runnerUp": {
+      "name": "Adnan Khan",
+      "party": "JUI-F",
+      "votes": "28,623"
+     }
+    },
+    {
+     "constituency": "PK-56",
+     "name": "Mardan-III",
+     "winner": {
+      "name": "Amir Farzand Khan",
+      "party": "PTI",
+      "votes": "33,430"
+     },
+     "runnerUp": {
+      "name": "Abdul Aziz",
+      "party": "ANP",
+      "votes": "16,823"
+     }
+    },
+    {
+     "constituency": "PK-57",
+     "name": "Mardan-IV",
+     "winner": {
+      "name": "Muhammad Zahir Shah",
+      "party": "PTI",
+      "votes": "34,437"
+     },
+     "runnerUp": {
+      "name": "Ahmed Khan Bahadur",
+      "party": "ANP",
+      "votes": "16,237"
+     }
+    },
+    {
+     "constituency": "PK-58",
+     "name": "Mardan-V",
+     "winner": {
+      "name": "Muhammad Abdul Salam",
+      "party": "PTI",
+      "votes": "38,126"
+     },
+     "runnerUp": {
+      "name": "Haider Khan Hoti",
+      "party": "ANP",
+      "votes": "26,497"
+     }
+    },
+    {
+     "constituency": "PK-59",
+     "name": "Mardan-VI",
+     "winner": {
+      "name": "Tariq Mehmood Aryani",
+      "party": "PTI",
+      "votes": "28,349"
+     },
+     "runnerUp": {
+      "name": "Muhammad Haroon Khan",
+      "party": "ANP",
+      "votes": "14,256"
+     }
+    },
+    {
+     "constituency": "PK-60",
+     "name": "Mardan-VII",
+     "winner": {
+      "name": "Iftikhar Ali Mushwani",
+      "party": "PTI",
+      "votes": "29,186"
+     },
+     "runnerUp": {
+      "name": "Sher Afghan Khan",
+      "party": "ANP",
+      "votes": "15,203"
+     }
+    },
+    {
+     "constituency": "PK-61",
+     "name": "Mardan-VIII",
+     "winner": {
+      "name": "Ihtisham Ali",
+      "party": "PTI",
+      "votes": "32,984"
+     },
+     "runnerUp": {
+      "name": "Jamshaid Khan Mohmand",
+      "party": "PML-N",
+      "votes": "20,645"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Mardan District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Mardan_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-21_Mardan-I ; https://en.wikipedia.org/wiki/NA-22_Mardan-II ; https://en.wikipedia.org/wiki/NA-23_Mardan-III",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Mohmand District",
+   "division": "Peshawar",
+   "hq": "Ghalanai",
+   "tehsils": [
+    "Ambar Utman Khel Tehsil",
+    "Halim Zai Tehsil",
+    "Pindiali Tehsil",
+    "Pran Ghar Tehsil",
+    "Safi Tehsil",
+    "Upper Mohmand",
+    "Yake Ghund Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Mohmand District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-26",
+     "name": "Mohmand",
+     "winner": {
+      "name": "Sajid Khan Mohmand",
+      "party": "IND",
+      "votes": "41,502",
+      "ptiPtiBacked": true,
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Muhammad Arif",
+      "party": "JUI-F",
+      "votes": "19,985"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-67",
+     "name": "Mohmand-I",
+     "winner": {
+      "name": "Mehboob Sher",
+      "party": "PTI",
+      "votes": "15,127"
+     },
+     "runnerUp": {
+      "name": "Nisar Mohmand",
+      "party": "ANP",
+      "votes": "7,413"
+     }
+    },
+    {
+     "constituency": "PK-68",
+     "name": "Mohmand-II",
+     "winner": {
+      "name": "Muhammad Israr",
+      "party": "PTI",
+      "votes": "20,690"
+     },
+     "runnerUp": {
+      "name": "Haneef Ul Zaman",
+      "party": "JUI-F",
+      "votes": "12,156"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Mohmand District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Mohmand_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-26_Mohmand",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "North Waziristan District",
+   "division": "Bannu",
+   "hq": "Miranshah",
+   "tehsils": [
+    "Datta Khel Tehsil",
+    "Dossali Tehsil",
+    "Gharyum Tehsil",
+    "Ghulam Khan Tehsil",
+    "Mir Ali Tehsil",
+    "Miran Shah Tehsil",
+    "Razmak Tehsil",
+    "Shewa Tehsil",
+    "Spinwam Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: North Waziristan District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-40",
+     "name": "North Waziristan",
+     "winner": {
+      "name": "Misbahuddin",
+      "party": "JUI-F",
+      "votes": "43,400"
+     },
+     "runnerUp": {
+      "name": "Aurang Zeb Khan",
+      "party": "PTI",
+      "votes": "33,799"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-103",
+     "name": "North Waziristan-I",
+     "winner": {
+      "name": "Muhammad Iqbal Wazir",
+      "party": "PTI-P",
+      "votes": "24,229"
+     },
+     "runnerUp": {
+      "name": "Asadullah",
+      "party": "JUI-F",
+      "votes": "17,723"
+     }
+    },
+    {
+     "constituency": "PK-104",
+     "name": "North Waziristan-II",
+     "winner": {
+      "name": "Nek Muhammad Khan",
+      "party": "PTI",
+      "votes": "11,281"
+     },
+     "runnerUp": {
+      "name": "Pir Muhammad Aql Shah",
+      "party": "JUI-F",
+      "votes": "10,422"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: North Waziristan District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/North_Waziristan_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-40_North_Waziristan",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Nowshera District",
+   "division": "Peshawar",
+   "hq": "Nowshera, Khyber Pakhtunkhwa",
+   "tehsils": [
+    "Jehangira Tehsil",
+    "Nowshera Tehsil",
+    "Pabbi Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Nowshera District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-33",
+     "name": "Nowshera-I",
+     "winner": {
+      "name": "Syed Shah Ahad Ali Shah",
+      "party": "PTI",
+      "votes": "93,474",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Pervez Khattak",
+      "party": "PTI-P",
+      "votes": "26,592"
+     }
+    },
+    {
+     "constituency": "NA-34",
+     "name": "Nowshera-II",
+     "winner": {
+      "name": "Zulfiqar Ali",
+      "party": "PTI",
+      "votes": "95,704",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Imran Khattak",
+      "party": "PTI-P",
+      "votes": "32,732"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-85",
+     "name": "Nowshera-I",
+     "winner": {
+      "name": "Zar Alam Khan",
+      "party": "PTI",
+      "votes": "32,075"
+     },
+     "runnerUp": {
+      "name": "Hamid Ali Khan",
+      "party": "ANP",
+      "votes": "11,056"
+     }
+    },
+    {
+     "constituency": "PK-86",
+     "name": "Nowshera-II",
+     "winner": {
+      "name": "Muhammad Idrees",
+      "party": "PTI",
+      "votes": "38,030"
+     },
+     "runnerUp": {
+      "name": "Masood Abbas Khattak",
+      "party": "ANP",
+      "votes": "12,860"
+     }
+    },
+    {
+     "constituency": "PK-87",
+     "name": "Nowshera-III",
+     "winner": {
+      "name": "Khaliq-ur-Rehman",
+      "party": "PTI",
+      "votes": "44,762"
+     },
+     "runnerUp": {
+      "name": "Pervez Khattak",
+      "party": "PTI-P",
+      "votes": "18,176"
+     }
+    },
+    {
+     "constituency": "PK-88",
+     "name": "Nowshera-IV",
+     "winner": {
+      "name": "Mian Muhammad Umar",
+      "party": "PTI",
+      "votes": "38,384"
+     },
+     "runnerUp": {
+      "name": "Ahad Khattak",
+      "party": "JUI-F",
+      "votes": "12,071"
+     }
+    },
+    {
+     "constituency": "PK-89",
+     "name": "Nowshera-V",
+     "winner": {
+      "name": "Ishfaq Ahmed",
+      "party": "PTI",
+      "votes": "30,416"
+     },
+     "runnerUp": {
+      "name": "Mian Iftikhar Hussain",
+      "party": "ANP",
+      "votes": "15,630"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Nowshera District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Nowshera_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-33_Nowshera-I ; https://en.wikipedia.org/wiki/NA-34_Nowshera-II",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Orakzai District",
+   "division": "Kohat",
+   "hq": "Ghiljo Bazar (Upper Orakzai) Kalaya (Lower Orakzai)",
+   "tehsils": [
+    "Central Orakzai Tehsil",
+    "Ismail Zai Tehsil",
+    "Lower Orakzai Tehsil",
+    "Upper Orakzai Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Orakzai District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-36",
+     "name": "Hangu-cum-Orakzai",
+     "winner": {
+      "name": "Yousuf Khan",
+      "party": "PTI",
+      "votes": "73,347",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Obaidullah",
+      "party": "JUI-F",
+      "votes": "35,178"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-94",
+     "name": "Orakzai",
+     "winner": {
+      "name": "Aurangzeb Khan",
+      "party": "PTI",
+      "votes": "18,648"
+     },
+     "runnerUp": {
+      "name": "Abdul Rehman",
+      "party": "JUI-F",
+      "votes": "8,274"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": "Infobox lists two headquarters: Ghiljo Bazar (Upper Orakzai) and Kalaya (Lower Orakzai); List of districts page lists Kalaya.",
+   "sources": [
+    {
+     "src": "Wikipedia: Orakzai District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Orakzai_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-36_Hangu-cum-Orakzai",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Paharpur District",
+   "division": "Dera Ismail Khan",
+   "hq": "Paharpur, Khyber Pakhtunkhwa",
+   "tehsils": [
+    "Paharpur Tehsil",
+    "Paniala Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Paharpur District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "as of page retrieved 2026-12-19 (district created 2025)",
+   "na2024": null,
+   "pk2024": null,
+   "na2018": null,
+   "pk2018": null,
+   "notes": "District created 2025 from Dera Ismail Khan District. No dedicated 2024 constituencies documented; its area (Paharpur Tehsil) was within NA-44 and PK-111..PK-115 per pre-split delimitation (NA-44 infobox region mentions Paharpur Tehsil).",
+   "sources": [
+    {
+     "src": "Wikipedia: Paharpur District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Paharpur_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Peshawar District",
+   "division": "Peshawar",
+   "hq": "Peshawar",
+   "tehsils": [
+    "Badbher Tehsil",
+    "Chamkani Tehsil",
+    "Hassan Khel Tehsil",
+    "Mathra Tehsil",
+    "Peshawar City Tehsil",
+    "Peshtakhara Tehsil",
+    "Shah Alam Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Peshawar District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-28",
+     "name": "Peshawar-I",
+     "winner": {
+      "name": "Noor Alam Khan",
+      "party": "JUI-F",
+      "votes": "138,389"
+     },
+     "runnerUp": {
+      "name": "Sajid Nawaz",
+      "party": "IND",
+      "votes": "65,119"
+     }
+    },
+    {
+     "constituency": "NA-29",
+     "name": "Peshawar-II",
+     "winner": {
+      "name": "Arbab Amir Ayub",
+      "party": "PTI",
+      "votes": "68,792",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Saqib Ullah Khan",
+      "party": "ANP",
+      "votes": "18,888"
+     }
+    },
+    {
+     "constituency": "NA-30",
+     "name": "Peshawar-III",
+     "winner": {
+      "name": "Shandana Gulzar",
+      "party": "PTI",
+      "votes": "78,971",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Nasir Khan Musazai",
+      "party": "JUI-F",
+      "votes": "20,950"
+     }
+    },
+    {
+     "constituency": "NA-31",
+     "name": "Peshawar-IV",
+     "winner": {
+      "name": "Sher Ali Arbab",
+      "party": "PTI",
+      "votes": "82,985",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Arbab Alamgir Khan",
+      "party": "PPP",
+      "votes": "22,543"
+     }
+    },
+    {
+     "constituency": "NA-32",
+     "name": "Peshawar-V",
+     "winner": {
+      "name": "Asif Khan",
+      "party": "PTI",
+      "votes": "122,792",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Ghulam Ahmad Bilour",
+      "party": "ANP",
+      "votes": "45,846"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-72",
+     "name": "Peshawar-I",
+     "winner": {
+      "name": "Kiramat Ullah Khan",
+      "party": "PPP",
+      "votes": "18,527"
+     },
+     "runnerUp": {
+      "name": "Mehmood Jan",
+      "party": "PTI",
+      "votes": "14,332"
+     }
+    },
+    {
+     "constituency": "PK-73",
+     "name": "Peshawar-II",
+     "winner": {
+      "name": "Arbab Muhammad Wasim Khan",
+      "party": "PTI-P",
+      "votes": "21,949"
+     },
+     "runnerUp": {
+      "name": "Abdul Haseeb",
+      "party": "JUI-F",
+      "votes": "14,752"
+     }
+    },
+    {
+     "constituency": "PK-74",
+     "name": "Peshawar-III",
+     "winner": {
+      "name": "Ijaz Muhammad",
+      "party": "JUI-F",
+      "votes": "45,959"
+     },
+     "runnerUp": {
+      "name": "Arbab Jahandad Khan",
+      "party": "PTI",
+      "votes": "21,817"
+     }
+    },
+    {
+     "constituency": "PK-75",
+     "name": "Peshawar-IV",
+     "winner": {
+      "name": "Arbab Muhammad Usman Khan",
+      "party": "ANP",
+      "votes": "44,564"
+     },
+     "runnerUp": {
+      "name": "Malik Shahab Hussain",
+      "party": "PTI",
+      "votes": "26,126"
+     }
+    },
+    {
+     "constituency": "PK-76",
+     "name": "Peshawar-V",
+     "winner": {
+      "name": "Samiullah Khan",
+      "party": "PTI",
+      "votes": "18,888"
+     },
+     "runnerUp": {
+      "name": "Khush Dil Khan",
+      "party": "ANP",
+      "votes": "12,986"
+     }
+    },
+    {
+     "constituency": "PK-77",
+     "name": "Peshawar-VI",
+     "winner": {
+      "name": "Sher Ali Afridi",
+      "party": "PTI",
+      "votes": "30,544"
+     },
+     "runnerUp": {
+      "name": "Sifatullah",
+      "party": "JUI-F",
+      "votes": "7,615"
+     }
+    },
+    {
+     "constituency": "PK-78",
+     "name": "Peshawar-VII",
+     "winner": {
+      "name": "Zahir Khan",
+      "party": "PML-N",
+      "votes": "22,559"
+     },
+     "runnerUp": {
+      "name": "Zahir Shah",
+      "party": "JUI-F",
+      "votes": "7,558"
+     }
+    },
+    {
+     "constituency": "PK-79",
+     "name": "Peshawar-VIII",
+     "winner": {
+      "name": "Jalal Khan",
+      "party": "PML-N",
+      "votes": "16,031"
+     },
+     "runnerUp": {
+      "name": "Taimur Khan Jhagra",
+      "party": "PTI",
+      "votes": "11,495"
+     }
+    },
+    {
+     "constituency": "PK-80",
+     "name": "Peshawar-IX",
+     "winner": {
+      "name": "Arbab Zarak Khan",
+      "party": "PPP",
+      "votes": "23,311"
+     },
+     "runnerUp": {
+      "name": "Hamid Ul Haq",
+      "party": "PTI",
+      "votes": "10,251"
+     }
+    },
+    {
+     "constituency": "PK-81",
+     "name": "Peshawar-X",
+     "winner": {
+      "name": "Syed Qasim Ali Shah",
+      "party": "PTI",
+      "votes": "44,310"
+     },
+     "runnerUp": {
+      "name": "Arslan Khan Nazim",
+      "party": "ANP",
+      "votes": "8,177"
+     }
+    },
+    {
+     "constituency": "PK-82",
+     "name": "Peshawar-XI",
+     "winner": {
+      "name": "Malik Tariq Awan",
+      "party": "PML-N",
+      "votes": "20,334"
+     },
+     "runnerUp": {
+      "name": "Kamran Khan Bangash",
+      "party": "PTI",
+      "votes": "14,030"
+     }
+    },
+    {
+     "constituency": "PK-83",
+     "name": "Peshawar-XII",
+     "winner": {
+      "name": "Meena Khan",
+      "party": "PTI",
+      "votes": "38,117"
+     },
+     "runnerUp": {
+      "name": "Samar Haroon Bilour",
+      "party": "ANP",
+      "votes": "33,500"
+     }
+    },
+    {
+     "constituency": "PK-84",
+     "name": "Peshawar-XIII",
+     "winner": {
+      "name": "Fazal Elahi",
+      "party": "PTI",
+      "votes": "14,829"
+     },
+     "runnerUp": {
+      "name": "Farhad Khan",
+      "party": "ANP",
+      "votes": "8,248"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Peshawar District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Peshawar_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-28_Peshawar-I ; https://en.wikipedia.org/wiki/NA-29_Peshawar-II ; https://en.wikipedia.org/wiki/NA-30_Peshawar-III ; https://en.wikipedia.org/wiki/NA-31_Peshawar-IV ; https://en.wikipedia.org/wiki/NA-32_Peshawar-V",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Shangla District",
+   "division": "Malakand",
+   "hq": "Alpuri",
+   "tehsils": [
+    "Alpuri Tehsil",
+    "Bisham Tehsil",
+    "Chakesar Tehsil",
+    "Martung Tehsil",
+    "Makhuzai Tehsil",
+    "Shahpur Tehsil",
+    "Puran Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Shangla District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-11",
+     "name": "Shangla",
+     "winner": {
+      "name": "Amir Muqam",
+      "party": "PML-N",
+      "votes": "61,204"
+     },
+     "runnerUp": {
+      "name": "Said Fareen",
+      "party": "PTI",
+      "votes": "55,312"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-28",
+     "name": "Shangla-I",
+     "winner": {
+      "name": "Muhammad Rashad Khan",
+      "party": "PML-N",
+      "votes": "17,172"
+     },
+     "runnerUp": {
+      "name": "Shaukat Ali Yousafzai",
+      "party": "PTI",
+      "votes": "11,873"
+     }
+    },
+    {
+     "constituency": "PK-29",
+     "name": "Shangla-II",
+     "winner": {
+      "name": "Abdul Munim",
+      "party": "PTI",
+      "votes": "14,255"
+     },
+     "runnerUp": {
+      "name": "Shaukat Ali",
+      "party": "JUI-F",
+      "votes": "13,160"
+     }
+    },
+    {
+     "constituency": "PK-30",
+     "name": "Shangla-III",
+     "winner": {
+      "name": "Ibadullah Khan",
+      "party": "PML-N",
+      "votes": "14,221"
+     },
+     "runnerUp": {
+      "name": "Sadar ur-Rehman",
+      "party": "PTI",
+      "votes": "13,863"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Shangla District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Shangla_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-11_Shangla",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Swabi District",
+   "division": "Mardan",
+   "hq": "Swabi",
+   "tehsils": [
+    "Lahor Tehsil",
+    "Razar Tehsil",
+    "Swabi Tehsil",
+    "Topi Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Swabi District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-19",
+     "name": "Swabi-I",
+     "winner": {
+      "name": "Asad Qaiser",
+      "party": "PTI",
+      "votes": "115,719",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Fazal Ali Haqqani",
+      "party": "JUI-F",
+      "votes": "45,764"
+     }
+    },
+    {
+     "constituency": "NA-20",
+     "name": "Swabi-II",
+     "winner": {
+      "name": "Shahram Khan Tarakai",
+      "party": "PTI",
+      "votes": "123,828",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Waris Khan",
+      "party": "ANP",
+      "votes": "48,286"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-49",
+     "name": "Swabi-I",
+     "winner": {
+      "name": "Rangez Ahmad",
+      "party": "PTI",
+      "votes": "36,692"
+     },
+     "runnerUp": {
+      "name": "Ghafoor Khan Jadoon",
+      "party": "JUI-F",
+      "votes": "15,312"
+     }
+    },
+    {
+     "constituency": "PK-50",
+     "name": "Swabi-II",
+     "winner": {
+      "name": "Aqibullah Khan",
+      "party": "PTI",
+      "votes": "40,870"
+     },
+     "runnerUp": {
+      "name": "Babar Khan",
+      "party": "PML-N",
+      "votes": "21,089"
+     }
+    },
+    {
+     "constituency": "PK-51",
+     "name": "Swabi-III",
+     "winner": {
+      "name": "Abdul Kareem",
+      "party": "PTI",
+      "votes": "39,653"
+     },
+     "runnerUp": {
+      "name": "Nawabzada",
+      "party": "PML-N",
+      "votes": "17,898"
+     }
+    },
+    {
+     "constituency": "PK-52",
+     "name": "Swabi-IV",
+     "winner": {
+      "name": "Faisal Khan",
+      "party": "PTI",
+      "votes": "42,269"
+     },
+     "runnerUp": {
+      "name": "Touseef Ijaz",
+      "party": "ANP",
+      "votes": "23,317"
+     }
+    },
+    {
+     "constituency": "PK-53",
+     "name": "Swabi-V",
+     "winner": {
+      "name": "Murtaza Khan",
+      "party": "PTI",
+      "votes": "40,825"
+     },
+     "runnerUp": {
+      "name": "Muhammad Zahid",
+      "party": "ANP",
+      "votes": "20,661"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Swabi District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Swabi_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-19_Swabi-I ; https://en.wikipedia.org/wiki/NA-20_Swabi-II",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Swat District",
+   "division": "Malakand",
+   "hq": "Saidu Sharif",
+   "tehsils": [
+    "Bahrain Tehsil",
+    "Matta Tehsil",
+    "Kabal Tehsil",
+    "Barikot Tehsil",
+    "Khwaza Khela Tehsil",
+    "Babuzai Tehsil",
+    "Charbagh Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Swat District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "pre-Oct-2025 bifurcation (7 tehsils of former Swat District)",
+   "na2024": [
+    {
+     "constituency": "NA-2",
+     "name": "Swat-I",
+     "winner": {
+      "name": "Amjad Ali Khan",
+      "party": "PTI",
+      "votes": "88,938",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Amir Muqam",
+      "party": "PML-N",
+      "votes": "37,764"
+     }
+    },
+    {
+     "constituency": "NA-3",
+     "name": "Swat-II",
+     "winner": {
+      "name": "Salim Rehman",
+      "party": "PTI",
+      "votes": "81,490",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Wajid Ali Khan",
+      "party": "PML-N",
+      "votes": "27,941"
+     }
+    },
+    {
+     "constituency": "NA-4",
+     "name": "Swat-III",
+     "winner": {
+      "name": "Sohail Sultan",
+      "party": "PTI",
+      "votes": "88,085",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Saleem Khan",
+      "party": "ANP",
+      "votes": "20,997"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-3",
+     "name": "Swat-I",
+     "winner": {
+      "name": "Sharafat Ali",
+      "party": "PTI",
+      "votes": "25,170"
+     },
+     "runnerUp": {
+      "name": "Jahangir",
+      "party": "PML-N",
+      "votes": "11,774"
+     }
+    },
+    {
+     "constituency": "PK-4",
+     "name": "Swat-II",
+     "winner": {
+      "name": "Ali Shah",
+      "party": "PTI",
+      "votes": "30,022"
+     },
+     "runnerUp": {
+      "name": "Sardar Khan",
+      "party": "PML-N",
+      "votes": "12,514"
+     }
+    },
+    {
+     "constituency": "PK-5",
+     "name": "Swat-III",
+     "winner": {
+      "name": "Akhtar Khan",
+      "party": "PTI",
+      "votes": "24,055"
+     },
+     "runnerUp": {
+      "name": "Sanaullah Khan",
+      "party": "JUI-F",
+      "votes": "15,462"
+     }
+    },
+    {
+     "constituency": "PK-6",
+     "name": "Swat-IV",
+     "winner": {
+      "name": "Fazal Hakim",
+      "party": "PTI",
+      "votes": "25,330"
+     },
+     "runnerUp": {
+      "name": "Iftikhar Ahmad",
+      "party": "PTI-P",
+      "votes": "19,422"
+     }
+    },
+    {
+     "constituency": "PK-7",
+     "name": "Swat-V",
+     "winner": {
+      "name": "Amjad Ali",
+      "party": "PTI",
+      "votes": "25,129"
+     },
+     "runnerUp": {
+      "name": "Habib Ali Shah",
+      "party": "PTI-P",
+      "votes": "13,917"
+     }
+    },
+    {
+     "constituency": "PK-8",
+     "name": "Swat-VI",
+     "winner": {
+      "name": "Hamid Ur Rahman",
+      "party": "PTI",
+      "votes": "33,152"
+     },
+     "runnerUp": {
+      "name": "Jalat",
+      "party": "PML-N",
+      "votes": "15,007"
+     }
+    },
+    {
+     "constituency": "PK-9",
+     "name": "Swat-VII",
+     "winner": {
+      "name": "Sultan e Rum",
+      "party": "PTI",
+      "votes": "28,525"
+     },
+     "runnerUp": {
+      "name": "Muhib Ullah Khan",
+      "party": "PTI-P",
+      "votes": "6,913"
+     }
+    },
+    {
+     "constituency": "PK-10",
+     "name": "Swat-VIII",
+     "winner": {
+      "name": "Muhammad Naeem Khan",
+      "party": "PTI",
+      "votes": "21,681"
+     },
+     "runnerUp": {
+      "name": "Mahmood Khan",
+      "party": "PTI-P",
+      "votes": "10,537"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": "Swat District was bifurcated in Oct 2025 into Upper Swat District and (remaining) Swat District. The tehsil table records the 7 tehsils of the PRE-split district; the post-split tehsil list for remaining Swat District is not documented on the page. The three northern tehsils (Bahrain, Matta, Khwazakhela) are in Upper Swat per Upper Swat District page.",
+   "sources": [
+    {
+     "src": "Wikipedia: Swat District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Swat_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-2_Swat-I ; https://en.wikipedia.org/wiki/NA-3_Swat-II ; https://en.wikipedia.org/wiki/NA-4_Swat-III",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Tank District",
+   "division": "Dera Ismail Khan",
+   "hq": "Tank (city)",
+   "tehsils": [
+    "Jandola Tehsil",
+    "Tank Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Tank District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-43",
+     "name": "Tank-cum-Dera Ismail Khan",
+     "winner": {
+      "name": "Dawar Khan Kundi",
+      "party": "PTI",
+      "votes": "64,575",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Asad Mehmood",
+      "party": "JUI-F",
+      "votes": "64,020"
+     },
+     "note": "Seat covers Tank District plus parts of Dera Ismail Khan District; some Wikipedia pages title it NA-42 Tank (redirects to NA-43 Tank-cum-Dera Ismail Khan)."
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-108",
+     "name": "Tank",
+     "winner": {
+      "name": "Muhammad Usman",
+      "party": "PTI",
+      "votes": "42,611"
+     },
+     "runnerUp": {
+      "name": "Mahmood Ahmad Khan",
+      "party": "JUI-F",
+      "votes": "30,770"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": "NA-43 Tank-cum-Dera Ismail Khan is Tank's NA seat; some Wikipedia pages title it NA-42 Tank.",
+   "sources": [
+    {
+     "src": "Wikipedia: Tank District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Tank_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-43_Tank-cum-Dera_Ismail_Khan",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Torghar District",
+   "division": "Hazara",
+   "hq": "Judba",
+   "tehsils": [
+    "Daur Maira Tehsil",
+    "Judba Tehsil",
+    "Khander Hassanzai Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Torghar District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-15",
+     "name": "Mansehra-cum-Torghar",
+     "winner": {
+      "name": "Shahzada Muhammad Gushtasap Khan",
+      "party": "PTI",
+      "votes": "105,259",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Nawaz Sharif",
+      "party": "PML-N",
+      "votes": "80,413"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-41",
+     "name": "Torghar",
+     "winner": {
+      "name": "Laiq Muhammad Khan",
+      "party": "PTI",
+      "votes": "11,059"
+     },
+     "runnerUp": {
+      "name": "Zareen Gul",
+      "party": "ANP",
+      "votes": "9,469"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Torghar District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Torghar_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-15_Mansehra-cum-Torghar",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Upper Chitral District",
+   "division": "Malakand",
+   "hq": "Buni",
+   "tehsils": [
+    "Buni Tehsil",
+    "Mulkoh Tehsil",
+    "Torkoh Tehsil",
+    "Mastuj Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Upper Chitral District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-1",
+     "name": "Upper Chitral-cum-Lower Chitral",
+     "winner": {
+      "name": "Abdul Latif",
+      "party": "PTI",
+      "votes": "61,834",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Muhammad Talha Mahmood",
+      "party": "JUI-F",
+      "votes": "42,987"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-1",
+     "name": "Upper Chitral",
+     "winner": {
+      "name": "Suraya Bibi",
+      "party": "PTI",
+      "votes": "18,914"
+     },
+     "runnerUp": {
+      "name": "Shakeel Ahmad",
+      "party": "JUI-F",
+      "votes": "10,533"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Upper Chitral District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Upper_Chitral_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-1_Upper_Chitral-cum-Lower_Chitral",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Upper Dir District",
+   "division": "Malakand",
+   "hq": "Dir (city)",
+   "tehsils": [
+    "Barawal Tehsil",
+    "Dir Tehsil",
+    "Kalkot Tehsil",
+    "Sharingal Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Upper Dir District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-5",
+     "name": "Upper Dir",
+     "winner": {
+      "name": "Sahibzada Sibghatullah",
+      "party": "PTI",
+      "votes": "91,165",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Sahabzada Tariq Ullah",
+      "party": "JI",
+      "votes": "49,066"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-11",
+     "name": "Upper Dir-I",
+     "winner": {
+      "name": "Gul Ibrahim Khan",
+      "party": "PTI",
+      "votes": "20,130"
+     },
+     "runnerUp": {
+      "name": "Muhammad Ali",
+      "party": "JI",
+      "votes": "14,533"
+     }
+    },
+    {
+     "constituency": "PK-12",
+     "name": "Upper Dir-II",
+     "winner": {
+      "name": "Muhammad Yamin",
+      "party": "PTI",
+      "votes": "23,915"
+     },
+     "runnerUp": {
+      "name": "Azam Khan",
+      "party": "JI",
+      "votes": "12,531"
+     }
+    },
+    {
+     "constituency": "PK-13",
+     "name": "Upper Dir-III",
+     "winner": {
+      "name": "Muhammad Anwar Khan",
+      "party": "PTI",
+      "votes": "32,043"
+     },
+     "runnerUp": {
+      "name": "Inayatullah Khan",
+      "party": "JI",
+      "votes": "22,457"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Upper Dir District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Upper_Dir_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-5_Upper_Dir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Upper Kohistan District",
+   "division": "Hazara",
+   "hq": "Dasu",
+   "tehsils": [
+    "Dassu Tehsil",
+    "Harban Basha Tehsil",
+    "Kandia Tehsil",
+    "Seo Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Upper Kohistan District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-12",
+     "name": "Kohistan-cum-Lower Kohistan-cum-Kolai Palas Kohistan",
+     "winner": {
+      "name": "Malik Muhammad Idrees",
+      "party": "PML-N",
+      "votes": "28,010"
+     },
+     "runnerUp": {
+      "name": "Malak Salahuddin Khan",
+      "party": "JUI-F",
+      "votes": "23,014"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-31",
+     "name": "Kohistan Upper",
+     "winner": {
+      "name": "Fazal-e Haq",
+      "party": "PTI",
+      "votes": "14,384"
+     },
+     "runnerUp": {
+      "name": "Satbar Khan",
+      "party": "IND",
+      "votes": "9,181"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": null,
+   "sources": [
+    {
+     "src": "Wikipedia: Upper Kohistan District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Upper_Kohistan_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-12_Kohistan-cum-Lower_Kohistan-cum-Kolai_Pallas_Kohistan",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Upper South Waziristan District",
+   "division": "Dera Ismail Khan",
+   "hq": "Spinkai",
+   "tehsils": [
+    "Ladha Tehsil",
+    "Makin Tehsil",
+    "Sararogha Tehsil",
+    "Sarwakai Tehsil",
+    "Shaktoi Tehsil",
+    "Shawal Tehsil",
+    "Tiarza Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Upper South Waziristan District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "2023 census-era tehsil list; page as retrieved 2026-12-19",
+   "na2024": [
+    {
+     "constituency": "NA-42",
+     "name": "South Waziristan Upper-cum-South Waziristan Lower",
+     "winner": {
+      "name": "Zubair Khan Wazir",
+      "party": "PTI",
+      "votes": "20,240",
+      "ranAsIndependent": true
+     },
+     "runnerUp": {
+      "name": "Ali Wazir",
+      "party": "IND",
+      "votes": "16,302"
+     }
+    }
+   ],
+   "pk2024": [
+    {
+     "constituency": "PK-109",
+     "name": "Upper South Waziristan",
+     "winner": {
+      "name": "Asif Khan",
+      "party": "PTI",
+      "votes": "11,519"
+     },
+     "runnerUp": {
+      "name": "Saeed Anwar",
+      "party": "IND",
+      "votes": "7,668"
+     }
+    }
+   ],
+   "na2018": null,
+   "pk2018": null,
+   "notes": "HQ given as Spinkai by both the district infobox and List of districts page. The NA-42 article has an internal election-box title typo (\"NA-44 Dera Ismail Khan-I\"); its infobox name/region confirm the seat is NA-42 South Waziristan Upper-cum-Lower.",
+   "sources": [
+    {
+     "src": "Wikipedia: Upper South Waziristan District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Upper_South_Waziristan_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2024 Khyber Pakhtunkhwa provincial election - Results by constituency table",
+     "url": "https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: NA constituency pages for this district (2024 election result boxes)",
+     "url": "https://en.wikipedia.org/wiki/NA-42_South_Waziristan_Upper-cum-South_Waziristan_Lower",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Upper Swat District",
+   "division": "Malakand",
+   "hq": "Matta, Swat",
+   "tehsils": [
+    "Behrain Tehsil",
+    "Matta Tehsil",
+    "Khwaza Khela Tehsil"
+   ],
+   "tehsilSource": "Wikipedia: Upper Swat District — Administration/Tehsils section (wikitable)",
+   "tehsilAsOf": "as of page retrieved 2026-12-19 (district created Dec 2025)",
+   "na2024": null,
+   "pk2024": null,
+   "na2018": null,
+   "pk2018": null,
+   "notes": "Created by cabinet approval on 19 Dec 2025 from northern Swat (HQ Matta). Tehsils: Bahrain, Matta, Khwazakhela (3). No dedicated 2024 constituencies documented; its area voted in the pre-split Swat seats (NA-2/3/4, PK-3..PK-10 range per pre-split delimitation) - mapping pending verification. Spelling: Upper Swat page writes \"Bahrain Tehsil\"; Swat District page writes \"Behrain Tehsil\".",
+   "sources": [
+    {
+     "src": "Wikipedia: Upper Swat District (tehsils/Administration section)",
+     "url": "https://en.wikipedia.org/wiki/Upper_Swat_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of districts in Khyber Pakhtunkhwa (division & headquarters cross-check)",
+     "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Khyber_Pakhtunkhwa",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "naSeatCount": "45 general NA seats (NA-1 to NA-45) allotted to KP in the 2024 delimitation; verified against List of members of the 16th National Assembly of Pakistan (KP section, rowspan=45) and individual NA constituency pages. https://en.wikipedia.org/wiki/List_of_members_of_the_16th_National_Assembly_of_Pakistan",
+  "pkSeatCount": "115 general PK seats (PK-1 to PK-115) in the 2024 Khyber Pakhtunkhwa provincial election; verified against the Results by constituency table on the 2024 Khyber Pakhtunkhwa provincial election page (PK-1..PK-115 all present with winners). https://en.wikipedia.org/wiki/2024_Khyber_Pakhtunkhwa_provincial_election",
+  "counts": {
+   "districts": 40,
+   "tehsilEntries": 174,
+   "na2024Winners": 45,
+   "pk2024Winners": 115,
+   "na2024Entries": 52,
+   "na2024UniqueSeats": 45,
+   "pk2024Entries": 115,
+   "pk2024UniqueSeats": 115,
+   "districtsWithNaWinners": 36,
+   "districtsWithPkWinners": 36,
+   "districtsWithTehsilLists": 40
+  },
+  "caveats": [
+   "2024 nuance: PTI candidates were barred from contesting under the party symbol; most PTI-backed winners ran as independents. NA constituency pages typically list winner party as PTI with an explicit note (\"Filed nomination papers as PTI candidate but ECP allowed him to run as an Independent\"); such entries carry ranAsIndependent=true. Winners the source lists as Independent carry party IND and ptiPtiBacked=true where the source notes PTI backing. PK results table lists winners as PTI/PML(N)/etc. exactly as the source table does.",
+   "Party affiliation of many 2024 winners later changed (e.g. PTI-backed independents joining Sunni Ittehad Council; NA-1 seat later vacant per 16th NA list). This file records the 2024 election result as documented on the constituency pages, not later affiliations.",
+   "NA-8 Bajaur: 2024 general election was postponed (candidate Rehan Zeb Khan assassinated) and the seat was filled by a by-election on 21 April 2024 (winner Mubarak Zeb Khan, listed as Independent).",
+   "New districts (Allai 2022, Central Dir 2023, Paharpur 2025, Upper Swat Dec 2025; Swat bifurcated Oct 2025) post-date or straddle the 2024 delimitation: no dedicated 2024 NA/PK seats are documented for them; their areas voted in the pre-split parent-district constituencies (exact mapping pending verification).",
+   "Wikipedia tehsil lists mostly reflect the 2023-census-era organization and may lag the 2023-2025 district/tehsil reorganizations; each district records tehsilAsOf.",
+   "Buner: page prose says 6 tehsils but table names only 5; 6th tehsil name not given in source.",
+   "Kolai Palas: tehsil names recorded verbatim (\"Bataira / Kolai\", \"Palas\"); HQ from List of districts page.",
+   "NA-42 (South Waziristan Upper-cum-Lower) article has an internal election-box title typo reading \"NA-44 Dera Ismail Khan-I\"; the infobox name and region confirm it is NA-42.",
+   "Torghar/Upper South Waziristan HQ values (Judba/Spinkai) recorded as given by Wikipedia; other sources may differ.",
+   "2018 election results (na2018/pk2018) were optional and NOT collected (stored null).",
+   "Spelling variant note: the Swat District page spells the tehsil \"Behrain\" while the Upper Swat District page spells it \"Bahrain\"; same tehsil (verbatim from respective sources)."
+  ]
+ }
+}

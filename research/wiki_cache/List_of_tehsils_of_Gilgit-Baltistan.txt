@@ -1,0 +1,122 @@
+###PAGE:List of tehsils of Gilgit-Baltistan
+{{short description|Administrative subdivisions of Gilgit-Baltistan in Pakistan}}
+{{Use Pakistani English|date=August 2024}}{{Use dmy dates|date=August 2024}}
+
+In [[Pakistan]], a [[tehsil]] is an administrative sub-division of a [[Districts of Pakistan|district]], sub-divided into [[Union Councils of Pakistan|union councils]]. Following is a list of 34 tehsils of [[Gilgit-Baltistan]] in northern Pakistan as of 2023.<ref name=":0">{{Cite web |title=EMIS GB |url=https://emis.gilgitbaltistan.gov.pk/dashboard/schools/details |access-date=2026-02-15 |website=emis.gilgitbaltistan.gov.pk}}</ref>
+
+==List of the Tehsils==
+{{static row numbers}}
+{| class="wikitable sortable static-row-numbers static-row-header-hash"
+!Tehsil<ref name=":0" />
+!Districts<ref name=":0" />
+!Division
+|-
+|Daghoni Tehsil
+| rowspan="6" |[[Ghanche District]]
+| rowspan="13" |[[Baltistan Division]]
+|-
+|[[Khaplu|Khaplu Tehsil]]
+|-
+|Mashabrum Tehsil
+|-
+|[[Chorbat Valley|Chorbat Tehsil]]
+|-
+|[[Keris Valley|Keris Tehsil]]
+|-
+|[[Haldi, Baltistan|Haldi Tehsil]] (Ghowari Tehsil)
+|-
+|[[Shigar|Shigar Tehsil]]
+| rowspan="2" |[[Shigar District]]
+|-
+|Gulabpur Tehsil
+|-
+|[[Gultari Valley|Gultari Tehsil]]
+| rowspan="4" |[[Skardu District]]
+|-
+|[[Roundu Valley|Roundu Tehsil]]
+|-
+|[[Skardu Tehsil]]
+|-
+|Gamba Tehsil
+|-
+|[[Kharmang Valley|Kharmang Tehsil]]
+|[[Kharmang District]]
+|-
+|[[Astore (city)|Astore Tehsil]]
+| rowspan="2" |[[Astore District]]
+| rowspan="7" |[[Diamer Division]]
+|-
+|Shounter Tehsil
+|-
+|Babusar Tehsil
+| rowspan="5" |[[Diamir District]]
+|-
+|[[Darel District|Darel Tehsil]]
+|-
+|[[Tangir District|Tangir Tehsil]]
+|-
+|[[Chilas Tehsil]]
+|-
+|[[Goharabad, Gilgit-Baltistan|Goharabad Tehsil]]
+|-
+|[[Punial Tehsil]]
+| rowspan="5" |[[Ghizer District (2019–)|Ghizer District]]
+| rowspan="14" |[[Gilgit Division]]
+|-
+|[[Gupis Tehsil]]
+|-
+|[[Yasin Tehsil]]
+|-
+|[[Phander Tehsil]]
+|-
+|[[Ishkoman Tehsil]]
+|-
+|[[Danyor Tehsil]]
+| rowspan="3" |[[Gilgit District]]
+|-
+|[[Gilgit Tehsil]]
+|-
+|[[Juglot Tehsil|Jaglot Tehsil]]
+|-
+|[[Aliabad Tehsil]]
+| rowspan="3" |[[Hunza District]]
+|-
+|[[Gojal Tehsil]]
+|-
+|Shinaki Tehsil
+|-
+|Nagar-I Tehsil
+| rowspan="3" |[[Nagar District]]
+|-
+|Sikandarabad Nagar-II Tehsil
+|-
+|Chalt Tehsil
+|}
+[[File:Northern_Areas_Pakistan.svg|thumb|right|270px|The tehsil map of Gilgit-Baltistan, circa 2008]]
+== See also ==
+
+* [[List of tehsils in Pakistan]]
+
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa, Pakistan]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+** [[List of districts in Gilgit-Baltistan|Districts of Gilgit-Baltistan]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Balochistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+** [[Divisions of Punjab, Pakistan|Divisions of Punjab]]
+** [[Divisions of Sindh]]
+** [[Divisions of Azad Kashmir]]
+** [[Divisions of Gilgit-Baltistan]]
+
+==References==
+{{reflist}}
+
+{{Tehsils of Gilgit-Baltistan}}
+
+[[Category:Tehsils of Gilgit-Baltistan| ]]
+[[Category:Geography of Gilgit-Baltistan|Tehsils]]
+[[Category:Tehsils of Pakistan|Gilgit]]

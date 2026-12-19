@@ -1,0 +1,3 @@
+module.exports=[347577,a=>{"use strict";var b=a.i(907997);function c(){return(0,b.jsxs)("div",{className:"space-y-6","aria-busy":"true","aria-label":"Loading exam controller portal",children:[(0,b.jsx)("div",{className:"cms-frame h-40 animate-pulse p-6"}),(0,b.jsx)("div",{className:"grid gap-4 sm:grid-cols-2 xl:grid-cols-3",children:Array.from({length:6}).map((a,c)=>(0,b.jsx)("div",{className:"cms-frame h-36 animate-pulse p-6"},c))}),(0,b.jsxs)("div",{className:"grid gap-4 lg:grid-cols-2",children:[(0,b.jsx)("div",{className:"cms-frame h-80 animate-pulse p-6"}),(0,b.jsx)("div",{className:"cms-frame h-80 animate-pulse p-6"})]})]})}a.s(["default",()=>c])}];
+
+//# sourceMappingURL=src_app_exam-controller_loading_tsx_e794c56d._.js.map

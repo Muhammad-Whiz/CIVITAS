@@ -1,0 +1,148 @@
+[
+  {
+    "num": 1,
+    "cname": "Gilgit-I",
+    "winnerName": "Amjad Hussain Azar",
+    "party": "Pakistan Peoples Party"
+  },
+  {
+    "num": 2,
+    "cname": "Gilgit-II",
+    "winnerName": "Fatehullah Khan",
+    "party": "Pakistan Tehreek-e-Insaf"
+  },
+  {
+    "num": 3,
+    "cname": "Gilgit-III",
+    "winnerName": "Syed Sohail Abbas Shah",
+    "party": "Pakistan Tehreek-e-Insaf"
+  },
+  {
+    "num": 4,
+    "cname": "Nagar-I",
+    "winnerName": "Amjad Hussain Azar",
+    "party": "Pakistan Peoples Party"
+  },
+  {
+    "num": 5,
+    "cname": "Nagar-II",
+    "winnerName": "Javed Ali Manwa",
+    "party": "Independent"
+  },
+  {
+    "num": 6,
+    "cname": "Hunza",
+    "winnerName": "Abaid Ullah Baig",
+    "party": "Pakistan Tehreek-e-Insaf"
+  },
+  {
+    "num": 7,
+    "cname": "Skardu-I",
+    "winnerName": "Raja Muhammad Zakaria Khan Maqpoon",
+    "party": "Pakistan Tehreek-e-Insaf"
+  },
+  {
+    "num": 8,
+    "cname": "Skardu-II",
+    "winnerName": "Muhammad Kazim Maisam",
+    "party": "Majlis Wahdat-e-Muslimeen"
+  },
+  {
+    "num": 9,
+    "cname": "Skardu-III",
+    "winnerName": "Wazir Muhammad Saleem",
+    "party": "Independent"
+  },
+  {
+    "num": 10,
+    "cname": "Skardu-IV",
+    "winnerName": "Raja Nasir Ali Khan Maqpoon",
+    "party": "Independent"
+  },
+  {
+    "num": 11,
+    "cname": "Kharmang",
+    "winnerName": "Syed Amjad Ali Zaidi",
+    "party": "Pakistan Tehreek-e-Insaf"
+  },
+  {
+    "num": 12,
+    "cname": "Shigar",
+    "winnerName": "Raja Azam Khan Amacha",
+    "party": "Pakistan Tehreek-e-Insaf"
+  },
+  {
+    "num": 13,
+    "cname": "Astore-I",
+    "winnerName": "Muhammad Khalid Khurshid Khan",
+    "party": "Pakistan Tehreek-e-Insaf"
+  },
+  {
+    "num": 14,
+    "cname": "Astore-II",
+    "winnerName": "Shamsul Haq Lone",
+    "party": "Pakistan Tehreek-e-Insaf",
+    "winnerAlt": "Shamsul Haq Lone"
+  },
+  {
+    "num": 15,
+    "cname": "Diamer-I",
+    "winnerName": "Shah Baig",
+    "party": "Independent"
+  },
+  {
+    "num": 16,
+    "cname": "Diamer-II",
+    "winnerName": "Muhammad Anwar",
+    "party": "Pakistan Muslim League (N)"
+  },
+  {
+    "num": 17,
+    "cname": "Diamer-III",
+    "winnerName": "Rehmat Khaliq",
+    "party": "Jamiat Ulema-e-Islam (F)"
+  },
+  {
+    "num": 18,
+    "cname": "Diamer-IV",
+    "winnerName": "Gulbar Khan",
+    "party": "Pakistan Tehreek-e-Insaf"
+  },
+  {
+    "num": 19,
+    "cname": "Ghizer-I",
+    "winnerName": "Nawaz Khan Naji",
+    "party": "Balawaristan National Front (Naji)"
+  },
+  {
+    "num": 20,
+    "cname": "Ghizer-II",
+    "winnerName": "Nazir Ahmed",
+    "party": "Pakistan Tehreek-e-Insaf"
+  },
+  {
+    "num": 21,
+    "cname": "Ghizer-III",
+    "winnerName": "Ghulam Muhammad",
+    "party": "Pakistan Muslim League (N)"
+  },
+  {
+    "num": 22,
+    "cname": "Ghanche-I",
+    "winnerName": "Mushtaq Hussain",
+    "party": "Independent"
+  },
+  {
+    "num": 23,
+    "cname": "Ghanche-II",
+    "winnerName": "Abdul Hameed",
+    "party": "Independent"
+  },
+  {
+    "num": 24,
+    "cname": "Ghanche-III",
+    "winnerName": "Engr Mohammad Ismail",
+    "party": "Pakistan Peoples Party",
+    "winnerAlt": "Muhammad Ismail (Pakistani politician)"
+  }
+]

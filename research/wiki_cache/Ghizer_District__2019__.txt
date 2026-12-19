@@ -1,0 +1,134 @@
+###PAGE:Ghizer District
+{{about|the current Ghizer District of Gilgit-Baltistan|the former Ghizer district|Ghizer District (1974–2019)}}
+{{use dmy dates|date=July 2025}}
+{{Infobox settlement
+| name = Ghizer District
+| official_name = 
+| native_name = {{nq|ضلع غذر}}
+| native_name_lang = ur
+| type = [[Districts of Gilgit-Baltistan|District of Gilgit-Baltistan]] administered by Pakistan<ref name=tertiary-kashmir/>
+| image = Ishkoman, Gilgit Baltistan.JPG
+| image_blank_emblem = 
+| blank_emblem_type = 
+| image_size = 
+| alt = Pakistan
+| caption = Ishkoman Valley
+| image_map1 = Kashmir region. LOC 2003626427 - showing sub-regions administered by different countries.jpg
+| map_caption1 = A map showing Pakistani-administered [[Gilgit-Baltistan]] (shaded in [[sage (color)|sage]] green) in the disputed [[Kashmir]] region<ref name=tertiary-kashmir/>
+| coordinates = {{coord|36|10|25|N|73|46|0|E|type:adm2nd_region:PK_dim:50000|display=inline,title}}
+| mapframe = yes
+| mapframe-zoom = 4
+| mapframe-marker = district
+| coor_pinpoint = Gahkuch
+| subdivision_type = Administering country
+| subdivision_name = [[Pakistan]]
+| subdivision_type1 = [[Administrative units of Pakistan|Territory]]
+| subdivision_name1 = [[Gilgit-Baltistan]]
+| subdivision_type2 = [[Divisions of Pakistan|Division]]
+| subdivision_name2 = [[Gilgit Division]]
+| founder = 
+| seat_type = Headquarters
+| seat = [[Gahkuch]]
+| government_type = District Administration
+| leader_party = 
+| leader_title = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name = N/A
+| leader_title1 = District Police Officer
+| leader_name1 = N/A
+| leader_title2 = District Health Officer
+| leader_name2 = N/A
+| area_total_km2 = 12,381
+| area_footnotes = <ref name="Area43" />
+| population_as_of = 2023
+| population_total = 200,069<ref name="Area43" />
+| population_density_km2 = auto
+| custom_label_sec1 = Number of [[List of tehsils of Gilgit-Baltistan|tehsils]]
+| custom_data_sec1 = 2
+}}
+
+'''Ghizer District''' ({{langx|ur|{{Nastaliq|ضلع غذر}}}}) is a district of the Pakistan-administered [[Azad Kashmir|Gilgit-Baltistan]] region in the [[Kashmir#Dispute|disputed]] [[Kashmir]] region.<ref name="tertiary-kashmir">The application of the term "administered" to the various regions of [[Kashmir]] and a mention of the Kashmir dispute is supported by the [[Wikipedia:TERTIARY|tertiary sources]] (a) through (e), reflecting [[Wikipedia:DUE|due weight]] in the coverage. Although "controlled" and "held" are also applied neutrally to the names of the disputants or to the regions administered by them, as evidenced in sources (h) through (i) below, "held" is also considered politicized usage, as is the term "occupied," (see (j) below). <br />
+(a) {{citation |title=Kashmir, region Indian subcontinent |url=https://www.britannica.com/place/Kashmir-region-Indian-subcontinent |access-date=15 August 2019 |publisher=Encyclopaedia Britannica}} (subscription required) Quote: "Kashmir, region of the northwestern Indian subcontinent ... has been the subject of dispute between India and Pakistan since the partition of the Indian subcontinent in 1947. The northern and western portions are administered by Pakistan and comprise three areas: Azad Kashmir, Gilgit, and Baltistan, the last two being part of a territory called the Northern Areas. Administered by India are the southern and southeastern portions, which constitute the state of Jammu and Kashmir but are slated to be split into two union territories.";<br /> (b) {{citation |last1=Pletcher |first1=Kenneth |title=Aksai Chin, Plateau Region, Asia |url=https://www.britannica.com/place/Aksai-Chin |access-date=16 August 2019 |publisher=Encyclopaedia Britannica}} (subscription required) Quote: "Aksai Chin, Chinese (Pinyin) Aksayqin, portion of the Kashmir region, at the northernmost extent of the Indian subcontinent in south-central Asia. It constitutes nearly all the territory of the Chinese-administered sector of Kashmir that is claimed by India to be part of the Ladakh area of Jammu and Kashmir state."; <br /> (c) {{citation |title=Encyclopedia Americana |page=328 |year=2006 |url=https://books.google.com/books?id=l_cWAQAAMAAJ&pg=PA328 |chapter=Kashmir |publisher=Scholastic Library Publishing |isbn=978-0-7172-0139-6}} C. E Bosworth, University of Manchester Quote: "KASHMIR, kash'mer, the northernmost region of the Indian subcontinent, administered partlv by India, partly by Pakistan, and partly by China. The region has been the subject of a bitter dispute between India and Pakistan since they became independent in 1947"; <br /> (d) {{citation |last1=Osmańczyk |first1=Edmund Jan |title=Encyclopedia of the United Nations and International Agreements: G to M |pages=1191– |year=2003 |url=https://books.google.com/books?id=fSIMXHMdfkkC&pg=PA1191 |publisher=Taylor & Francis |isbn=978-0-415-93922-5}} Quote: "Jammu and Kashmir: Territory in northwestern India, subject to a dispute between India and Pakistan. It has borders with Pakistan and China." <br />(e) {{citation |last=Talbot |first=Ian |title=A History of Modern South Asia: Politics, States, Diasporas |pages=28–29 |year=2016 |url=https://books.google.com/books?id=eNg_CwAAQBAJ&pg=PA28 |publisher=Yale University Press |isbn=978-0-300-19694-8}} Quote: "We move from a disputed international border to a dotted line on the map that represents a military border not recognized in international law. The line of control separates the Indian and Pakistani administered areas of the former Princely State of Jammu and Kashmir.";  <br /> (f) {{citation |last=Skutsch |first=Carl |title=Encyclopedia of Conflicts Since World War II |page=573 |year=2015 |editor-last=Ciment |editor-first=James |chapter=China: Border War with India, 1962 |edition=2nd |location=London and New York |publisher=Routledge |isbn=978-0-7656-8005-1 |quote=The situation between the two nations was complicated by the 1957–1959 uprising by Tibetans against Chinese rule.  Refugees poured across the Indian border, and the Indian public was outraged.  Any compromise with China on the border issue became impossible.  Similarly, China was offended that India had given political asylum to the Dalai Lama when he fled across the border in March 1959.  In late 1959, there were shots fired between border patrols operating along both the ill-defined McMahon Line and in the Aksai Chin. |orig-year=2007}}<br />  (g) {{citation |last=Clary |first=Christopher |title=The Difficult Politics of Peace: Rivalry in Modern South Asia |page=109 |location=Oxford and New York |publisher=Oxford University Press |isbn=9780197638408 |quote=Territorial Dispute: The situation along the Sino-Indian frontier continued to worsen.  In late July (1959), an Indian reconnaissance patrol was blocked, "apprehended," and eventually expelled after three weeks in custody at the hands of a larger Chinese force near Khurnak Fort in Aksai Chin.  ... Circumstances worsened further in October 1959, when a major class at Kongka Pass in eastern Ladakh led to nine dead and ten captured Indian border personnel, making it by far the most serious Sino-Indian class since India's independence.}} <br /> (h) {{citation |last=Bose |first=Sumantra |title=Kashmir: Roots of Conflict, Paths to Peace |pages=294, 291, 293 |year=2009 |url=https://books.google.com/books?id=3ACMe9WBdNAC&pg=PA294 |publisher=Harvard University Press |isbn=978-0-674-02855-5}} Quote: "J&K: Jammu and Kashmir. The former princely state that is the subject of the Kashmir dispute. Besides IJK (Indian-controlled Jammu and Kashmir. The larger and more populous part of the former princely state. It has a population of slightly over 10 million, and comprises three regions: Kashmir Valley, Jammu, and Ladakh.) and AJK ('Azad" (Free) Jammu and Kashmir. The more populous part of Pakistani-controlled J&K, with a population of approximately 2.5 million.), it includes the sparsely populated "Northern Areas" of Gilgit and Baltistan, remote mountainous regions which are directly administered, unlike AJK, by the Pakistani central authorities, and some high-altitude uninhabitable tracts under Chinese control." <br /> (i) {{citation |last=Fisher |first=Michael H. |title=An Environmental History of India: From Earliest Times to the Twenty-First Century |page=166 |year=2018 |url=https://books.google.com/books?id=kZVuDwAAQBAJ&pg=PA166 |publisher=Cambridge University Press |isbn=978-1-107-11162-2}} Quote: "Kashmir’s identity remains hotly disputed with a UN-supervised “Line of Control” still separating Pakistani-held Azad (“Free”) Kashmir from Indian-held Kashmir."; <br /> (j) {{citation |last=Snedden |first=Christopher |title=Understanding Kashmir and Kashmiris |page=10 |year=2015 |url=https://books.google.com/books?id=5amKCwAAQBAJ&pg=PA10 |publisher=Oxford University Press |isbn=978-1-84904-621-3}} Quote:"Some politicised terms also are used to describe parts of J&K. These terms include the words 'occupied' and 'held'."  
+</ref> Less than 13.5% of the district consists of [[alpine pasture]]s, with over 83%<ref>{{Cite web |last=Bot |first=Pak |date=May 2012 |title=ECOLOGICAL RANKING OF DISTRICTS OF PAKISTAN: A GEOSPATIAL APPROACH |url=https://www.pakbs.org/pjbot/PDFs/44(SI2)/35.pdf}}</ref> of remaining area being barren or permanently snow covered.<ref>{{Cite web |last=Shah |first=Imran |title=Shigar District |url=https://www.birdsofgilgit.com/districts/shigar.html |access-date=April 9, 2025 |website=Birds of Gilgit-Baltistan}}</ref>
+
+==Geography==
+{{Unreferenced|section|date=May 2026}}
+The Ghizer District is bounded on the north by the [[Upper Chitral District]] of [[Khyber Pakhtunkhwa Province]] and the [[Wakhan District]] of [[Afghanistan]]'s [[Badakhshan Province]], on the east by the [[Hunza District]], the [[Nagar District]], and the [[Gilgit District]].
+
+[[File:Map of ghizer.jpg |thumb|center| Map of the Ghizer District]]
+
+The highest peak of Ghizer District is [[Koyo Zom]] (6,871 m) in [[Hindu Kush|Hindu Kush Range]] range, which lies on the boundary between Ghizer District and Chitral.
+
+Some of the main places in the district are Koh-i-Ghizer, [[Ishkoman]] and [[Yasin Valley|Yasin]] valleys. Other places include [[Gupis]], Chatorkhand, Imit, [[Pingal]], [[Shahmaran]] and Utz.
+
+Some of the passes in the district are:
+
+* [[Bichhar Pass]] (on the boundary of Ghizer and Gilgit Districts)
+* [[Chillinji Pass|Chillingi Pass]]
+* [[Hayal Pass]] and [[Naltar Pass]] (on the boundary of Ghizer and Gilgit Districts)
+* [[Kalandar Pass]]
+*Thui Pass between Yasin and Yarkhun Valley
+*Darkot Pass that connects Broghil Valley to Yasin in the Ghizer Valley
+There are several more Passes like Attar Pass, Punji Pass, Korumbar Pass, Assumbar Pass, Chumakhand Pass, Nazbar and Zagar Passes they connect Mastuj to Ghizer Valley. These are trekking routes with camping sites and views of the Hindukush and Hindu Raj Mountains.
+
+The main river in the district is the [[Gilgit River]]. The other tributaries include the Qurumbar River, Phakora River, Hayal River, Singul River and Yasin River, Phander River tributary which also joins the main stream at different points.
+
+==Demographics==
+In 1991 total population of Ghizer district tehsil was 95,329.<ref name="Kreutzmann2005-1" /> In 2023 district's total population was 200,069.<ref name="Area43" />
+
+===Language===
+{{Pie chart
+|caption = 1991 linguistic survey (Ghizer district<ref name="Kreutzmann2005-1">{{Cite journal |last=Kreutzmann |first=Hermann |date=2005-12-15 |title=Linguistic Diversity in Space and Time: A survey in the Eastern Hindukush and Karakoram |url=https://escholarship.org/uc/item/6c46r149 |journal=Himalayan Linguistics |volume=4 |issue=1 |pages=10 |doi=10.5070/H94022918 |doi-access=free |issn=1544-7502}}</ref>)
+| value1 = 42.0
+| label1 = [[Shina language|Shina]]
+| color1 = green
+| value2 = 28.7
+| label2 = [[Khowar language |Khowar]]
+| color2 = skyblue
+| value3 = 21.0
+| label3 = [[Brushaski]]
+| color3 = pink
+| value4 = 3.8
+| label4 = [[Wakhi language|Wakhi]]
+| color4 = red
+| value5 = 3.0
+| label5 = [[Gujari]]
+| color5 = purple 
+| value6 = 0.7
+| label6 = [[Pashto]]
+| color6 = orange
+| value7 = 0.5
+| label7 = [[Domaaki]]
+| color7 = tomato 
+| value8 = 0.2
+| label8 = [[Kohistani languages|Kohistani]]
+| color8 = yellow
+| value9 = 0.2
+| label9 = [[Uyguir language|Uyguir]]
+| color9 = Brown
+|}}
+According to 1991 linguistic survey [[Shina language|Shina]] is spoken by 42.0%, [[Khowar]] 28.7% Wakhi 3.8, and [[Gujari]] 3.0%. Other spoken languages include Pashto 0.7%, [[Domaaki]] 0.5%, Kohistani 0.2% and [[Uyguir language|Uyguir]] 0.2%.<ref name="Kreutzmann2005-1" />
+
+==Administration==
+
+The present Ghizer District consists of four [[tehsil]]s:
+
+* [[Ishkoman Valley|Ishkoman Tehsil]]
+* [[Punial|Punial Tehsil]]
+*[[Yasin Tehsil]]
+*[[Gupis Tehsil]]
+
+The district headquarters is the town of [[Gahkuch]]. The former Ghizer District that existed from 1974 to 2019 spanned the entire upper [[Gilgit River|Gilgit River Valley]] (also known as the Ghizer River Valley). In 2019, the former district was announced to have been divided into the [[Gupis-Yasin District]] in the west and the present, smaller Ghizer District in the east.<ref>{{cite web |date=20 April 2019 |title=GB cabinet decides to upgrade Dareal, Tangir,Gupis Yasin and Roundu as districts |url=http://www.radio.gov.pk/20-04-2019/gb-cabinet-decides-to-upgrade-dareal-tangirgupis-yasin-and-roundu-as-districts |access-date=19 June 2019 |publisher=Radio Pakistan |language=en |archive-date=19 June 2019 |archive-url=https://web.archive.org/web/20190619154942/http://www.radio.gov.pk/20-04-2019/gb-cabinet-decides-to-upgrade-dareal-tangirgupis-yasin-and-roundu-as-districts |url-status=dead }}</ref> However, as of 2024, it has not yet been established.<ref name="Area43">{{Cite web |date=June 2025|title=Gilgit Baltistan at a Glance 2024|url=https://portal.pnd.gog.pk/Content/Files/Reports/GB%20at%20a%20Glance%202024_250354808.pdf|access-date=15 February 2026|website=Planning & Development Department Statistical & Research Cell (SRC), Government of Gilgit-Baltistan.}}</ref>
+
+== Education ==
+According to the Alif Ailaan Pakistan District Education Rankings of 2015, Ghizer was ranked 10 out of 148 districts in terms of education. For facilities and infrastructure, the district was ranked 17 out of 148. The biggest contribution in the region in education is "Aga Khan Education Service Pakistan"(AKESP).<ref>{{cite web |title=Individual district profile link, 2015 |url=http://www.data.com.pk/edurankings/district.php?distid=20005&proid=19&yearid=3 |url-status=dead |archive-url=https://web.archive.org/web/20151117020708/http://www.data.com.pk/edurankings/district.php?distid=20005&proid=19&yearid=3 |archive-date=2015-11-17 |publisher=Alif Ailaan |access-date=2015-05-07}}</ref>
+
+==References==
+{{reflist}}
+
+{{Districts of Gilgit-Baltistan|state=collapsed}}
+
+{{DEFAULTSORT:Ghizer District}}
+[[Category:Ghizer District| ]]
+[[Category:Districts of Gilgit-Baltistan]]
+[[Category:2019 establishments in Pakistan]]
+[[Category:States and territories established in 2019]]

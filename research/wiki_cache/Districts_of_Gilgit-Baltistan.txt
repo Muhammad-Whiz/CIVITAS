@@ -1,0 +1,184 @@
+###PAGE:List of districts in Gilgit-Baltistan
+{{use dmy dates|date=July 2023}}
+{{Short description|Districts of Pakistani-administered Kashmir}}
+{{Infobox subdivision type
+| name = Districts of Gilgit-Baltistan
+| alt_name = 
+| alt_name1 = 
+| alt_name2 = 
+| alt_name3 = 
+| alt_name4 = 
+| map = File:Gilgit Baltistan Administrative divisions and districts.png
+| caption = Map of the districts of Gilgit-Baltistan
+| alt = 
+| category = 
+| territory = [[Gilgit-Baltistan]]
+| upper_unit = 
+| start_date = 
+| start_date1 = 
+| start_date2 = 
+| start_date3 = 
+| start_date4 = 
+| legislation_begin = 
+| legislation_begin1 = 
+| legislation_begin2 = 
+| legislation_begin3 = 
+| legislation_begin4 = 
+| legislation_end = 
+| legislation_end1 = 
+| legislation_end2 = 
+| legislation_end3 = 
+| legislation_end4 = 
+| end_date = 
+| end_date1 = 
+| end_date2 = 
+| end_date3 = 
+| end_date4 = 
+| current_number = 10
+| number_date = 2024
+| type = 
+| type1 = 
+| type2 = 
+| type3 = 
+| type4 = 
+| status = 
+| status1 = 
+| status2 = 
+| status3 = 
+| status4 = 
+| exofficio = 
+| exofficio1 = 
+| exofficio2 = 
+| exofficio3 = 
+| exofficio4 = 
+| population_range = 337,329 ([[Diamer District]]) – 61,304 ([[Kharmang District]])
+| area_range = {{Convert|12,381|km2|sqmi|abbr=on}} ([[Ghizer district|Ghizer District]]) – {{Convert|4,137|km2|sqmi|abbr=on}} ([[Nagar District]])
+| government = [[Local government in Pakistan#District|District Government]]
+| government1 = [[Local government in Pakistan#District|City District Government]]
+| government2 = [[Local government in Pakistan#District|Zilla Council]]
+| government3 = 
+| government4 = 
+| subdivision = [[List of tehsils of Gilgit-Baltistan|Tehsils]]
+| subdivision1 = 
+| subdivision2 = 
+| subdivision3 = 
+| subdivision4 = 
+}}
+
+As of 2024, the [[Pakistan|Pakistani]]-administered [[Gilgit–Baltistan]] in the [[Kashmir conflict|disputed]] [[Kashmir]] region consists of 10 [[The Gazette of Pakistan|notified]] [[Districts of Pakistan|districts]]. The ten districts are divided among three divisions: four in [[Baltistan Division]], four in [[Gilgit Division]], and two in [[Diamer Division]].<ref name="Area43">{{Cite web |date=June 2025 |title=Gilgit Baltistan at a Glance 2024 |url=https://portal.pnd.gog.pk/Content/Files/Reports/GB%20at%20a%20Glance%202024_250354808.pdf |access-date=15 February 2026 |website=Planning & Development Department Statistical & Research Cell (SRC), Government of Gilgit-Baltistan.}}</ref> Each district is further divided into [[tehsil]]s and [[Union councils of Pakistan|union councils]].<ref name=":0">{{Cite web |title=Gilgit-Baltistan: Districts & Places - Population Statistics, Maps, Charts, Weather and Web Information |url=https://www.citypopulation.de/en/pakistan/cities/gilgitbaltistan/ |access-date=2025-04-06 |website=www.citypopulation.de}}</ref><ref name=":2">{{cite web |date=2013-03-24 |title=Kharmang now GB district |url=http://pakobserver.net/201303/24/detailnews.asp?id=201427 |url-status=dead |archive-url=https://web.archive.org/web/20151124220156/http://pakobserver.net/201303/24/detailnews.asp?id=201427 |archive-date=24 November 2015 |access-date=2015-12-12 |work=Pakistan Observer}}</ref>
+
+== Background ==
+After the formation of Northern Areas in 1972, three districts, Gilgit, Diamer and Baltistan were created. In 1974 [[Ghizer District (1974–2019)|Ghizer District]] was carved out of Gilgit and [[Ghanche District]] out of Baltistan (renamed Skardu), but both were abolished sometimes later, being re-established only in 1989. In 2004, a sixth district, Astore, was created from Diamer,<ref>{{Cite web |title=Wrangling over new Astore district headquarters |url=https://www.dawn.com/news/150319/wrangling-over-new-astore-district-headquarters |access-date=2026-03-01 |website=Dawn |language=en}}</ref> followed by [[Hunza–Nagar District|Hunza-Nagar District]] from Gilgit in 2008.<ref>{{Cite web |date=2008-09-16 |title=People of Hunza feel strongly against job discrimination |url=https://www.dawn.com/news/321379/people-of-hunza-feel-strongly-against-job-discrimination |access-date=2026-03-01 |website=Dawn |language=en}}</ref> In 2015, Hunza-Nagar was bifurcated into Hunza and Nagar districts while Kharmang and Shigar districts were carved out from Skardu District. Thus, the number rose from seven to ten after the addition of 2 districts in Baltistan Division and the bifurcation of the Hunza-Nagar district in Gilgit Division.<ref>{{Cite web |date=25 July 2015 |title=Dividing governance: Three new districts notified in G-B - The Express Tribune |url=http://tribune.com.pk/story/926380/dividing-governance-three-new-districts-notified-in-g-b/ |access-date=2016-04-07 |website=The Express Tribune |language=en-US}}</ref> In 2019, four new districts, [[Darel District|Darel]], [[Tangir District|Tangir]], [[Gupis-Yasin District|Gupis–Yasin]] and [[Roundu District|Roundu]] were announced,<ref>{{Cite web |date=2012-01-31 |title=Gilgit-Baltistan divided into three divisions |url=https://tribune.com.pk/story/330126/gilgit-baltistan-divided-into-three-divisions |access-date=2024-04-13 |website=The Express Tribune |language=en}}</ref><ref>{{cite web |date=20 April 2019 |title=Four new districts set up in GB |url=https://www.dawn.com/news/1488851 |accessdate=19 June 2019 |language=en |newspaper=Dawn}}</ref> but as of 2024, have not been established.<ref name="Area43" />
+
+==List ==
+The figures for area and population are according to the statistics issued by the Planning and Development Department of the [[Government of Gilgit-Baltistan]].<ref name="Area43" /> 
+{| class="sortable wikitable"
+!Division
+!District
+!Area (km<sup>2</sup>)<ref name="Area43" />
+!Capital
+!Number of Tehsils
+!Population (2023)<ref name="Area43" />
+!Divisional Capital
+|-
+| rowspan="4" |'''Baltistan'''
+|[[Ghanche District|Ghanche]]
+| align="right" |8,531
+|[[Khaplu]]
+|6
+|157,822
+| rowspan="4" |'''Skardu'''
+|-
+|[[Shigar District|Shigar]]
+| align="right" |4,173
+|[[Shigar]]
+|2
+|84,608
+|-
+|[[Kharmang District|Kharmang]]
+| align="right" |6,144
+|[[Kharmang]]
+|1
+|61,304
+|-
+|[[Skardu District|Skardu]]
+| align="right" |10,168
+|[[Skardu]]
+|4
+|278,885
+|-
+| rowspan="4" |'''Gilgit'''
+|[[Gilgit District|Gilgit]]
+| align="right" |4,208
+|[[Gilgit]]
+|3
+|324,552
+| rowspan="4" |'''Gilgit'''
+|-
+|[[Ghizer District (2019–)|Ghizer]]
+| align="right" |12,381
+|[[Gahkuch]]
+|5
+|200,069
+|-
+|[[Hunza District|Hunza]]
+| align="right" |10,109
+|[[Aliabad (Hunza)|Aliabad]]
+|3
+|65,497
+|-
+|[[Nagar District|Nagar]]
+| align="right" |4,137
+|[[Nagar, Pakistan|Nagar]]
+|3
+|87,410
+|-
+| rowspan="2" |'''Diamer'''
+|[[Diamer District|Diamer]]
+| align="right" |7,234
+|[[Chilas]]
+|5
+|337,329
+| rowspan="2" |'''Chilas'''
+|-
+|[[Astore District|Astore]]
+| align="right" |5,411
+|[[Eidghah]]
+|2
+|111,573
+|-
+|'''Total'''
+|
+| align="right" |'''72,496'''
+|
+|'''34'''
+|'''1,709,049'''
+|
+|}
+==See also==
+* [[List of tehsils of Gilgit-Baltistan]]
+
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa, Pakistan]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Balochistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+** [[Divisions of Punjab, Pakistan|Divisions of Punjab]]
+** [[Divisions of Sindh]]
+** [[Divisions of Azad Kashmir]]
+** [[Divisions of Gilgit-Baltistan]]
+
+* [[List of districts of Ladakh]], in Indian-administered Jammu and Kashmir
+* [[List of districts of Jammu and Kashmir]], in Indian-administered Jammu and Kashmir
+
+==References==
+{{Reflist}}
+
+{{Districts of Gilgit-Baltistan|state=expanded}}
+{{DEFAULTSORT:Districts of Gilgit-Baltistan}}
+[[Category:Districts of Gilgit-Baltistan| ]]
+[[Category:Districts of Pakistan|Gilgit-Baltistan]]

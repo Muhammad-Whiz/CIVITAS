@@ -1,0 +1,11 @@
+# Cloudflare Workers static assets — long-lived caching.
+# Hashed build output and immutable media live for a year; browsers and the
+# edge stop re-fetching them, which is the single biggest repeat-visit win.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/real-assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/videos/*
+  Cache-Control: public, max-age=31536000, immutable

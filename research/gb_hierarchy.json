@@ -1,0 +1,1499 @@
+{
+  "region": "GB",
+  "retrieved": "2026-12-19",
+  "task": "3-b: GB administrative hierarchy + GBLA representatives mapped to districts",
+  "divisions": [
+    {
+      "name": "Baltistan Division",
+      "divisionalCapital": "Skardu",
+      "districts": [
+        "Ghanche",
+        "Shigar",
+        "Kharmang",
+        "Skardu"
+      ],
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Divisions of Pakistan (Divisions of Gilgit-Baltistan table)",
+          "url": "https://en.wikipedia.org/wiki/Divisions_of_Pakistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Gilgit Division",
+      "divisionalCapital": "Gilgit",
+      "districts": [
+        "Gilgit",
+        "Ghizer",
+        "Hunza",
+        "Nagar"
+      ],
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Divisions of Pakistan (Divisions of Gilgit-Baltistan table)",
+          "url": "https://en.wikipedia.org/wiki/Divisions_of_Pakistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Diamer Division",
+      "divisionalCapital": "Chilas",
+      "districts": [
+        "Diamer",
+        "Astore"
+      ],
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Divisions of Pakistan (Divisions of Gilgit-Baltistan table)",
+          "url": "https://en.wikipedia.org/wiki/Divisions_of_Pakistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    }
+  ],
+  "districts": [
+    {
+      "name": "Ghanche",
+      "division": "Baltistan Division",
+      "hq": "Khaplu",
+      "tehsils": [
+        "Khaplu",
+        "Daghoni",
+        "Masherbrum",
+        "Chorbat",
+        "Ghowari",
+        "Keris"
+      ],
+      "tehsilSource": "Wikipedia: Ghanche District (Administration section, 6 tehsils); matches count in List of districts in Gilgit-Baltistan (6) and List of tehsils of Gilgit-Baltistan (spells \"Mashabrum\" and \"Haldi (Ghowari)\")",
+      "gbla": [
+        {
+          "constituency": "GBLA-22",
+          "name": "Ghanche-I",
+          "winner": {
+            "name": "Mushtaq Hussain",
+            "party": "Independent",
+            "partyCode": "IND",
+            "note": "Elected as independent; joined PTI after the election (Wikipedia notelist: \"Six MLAs were elected as independents, but joined PTI after the election\", citing Dawn 20-21 Nov 2020)."
+          }
+        },
+        {
+          "constituency": "GBLA-23",
+          "name": "Ghanche-II",
+          "winner": {
+            "name": "Abdul Hameed",
+            "party": "Independent",
+            "partyCode": "IND",
+            "note": "Elected as independent; joined PTI after the election (Wikipedia notelist: \"Six MLAs were elected as independents, but joined PTI after the election\", citing Dawn 20-21 Nov 2020)."
+          }
+        },
+        {
+          "constituency": "GBLA-24",
+          "name": "Ghanche-III",
+          "winner": {
+            "name": "Muhammad Ismail",
+            "party": "Pakistan Peoples Party",
+            "partyCode": "PPP",
+            "note": "Shown as \"Engr Mohammad Ismail\" in the Wikipedia table; linked article is Muhammad Ismail (Pakistani politician)."
+          }
+        }
+      ],
+      "electionYear": "2020",
+      "2026Results": {
+        "electionYear": "2026",
+        "seats": [
+          {
+            "constituency": "GBLA-22",
+            "name": "Ghanche-I",
+            "winner": {
+              "name": "Muhammad Ibrahim Sanai",
+              "party": "Pakistan Muslim League (N)",
+              "partyCode": "PML-N",
+              "votes": 10136
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-23",
+            "name": "Ghanche-II",
+            "winner": {
+              "name": "Anwar Ali",
+              "party": "Independent (joined IPP)",
+              "partyCode": "IND-IPP",
+              "votes": 13161,
+              "note": "One of five independents who joined IPP after the election."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-24",
+            "name": "Ghanche-III",
+            "winner": {
+              "name": "Asad Shafiq",
+              "party": "Independent (joined IPP)",
+              "partyCode": "IND-IPP",
+              "votes": 7763,
+              "note": "One of five independents who joined IPP after the election."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          }
+        ]
+      },
+      "notes": "2020 winners: GBLA-22/23 were independents who joined PTI; GBLA-24 PPP.",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Ghanche District",
+          "url": "https://en.wikipedia.org/wiki/Ghanche_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2020 Gilgit-Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2020_Gilgit-Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Shigar",
+      "division": "Baltistan Division",
+      "hq": "Shigar",
+      "tehsils": [
+        "Shigar",
+        "Gulabpur"
+      ],
+      "tehsilSource": "Wikipedia: List of tehsils of Gilgit-Baltistan (Shigar District: 2 tehsils); List of districts in Gilgit-Baltistan also lists 2. NOTE: Shigar District infobox says 1 — conflict recorded",
+      "gbla": [
+        {
+          "constituency": "GBLA-12",
+          "name": "Shigar",
+          "winner": {
+            "name": "Raja Azam Khan Amacha",
+            "party": "Pakistan Tehreek-e-Insaf",
+            "partyCode": "PTI"
+          }
+        }
+      ],
+      "electionYear": "2020",
+      "2026Results": {
+        "electionYear": "2026",
+        "seats": [
+          {
+            "constituency": "GBLA-12",
+            "name": "Shigar",
+            "winner": {
+              "name": "Imran Nadeem",
+              "party": "Pakistan Peoples Party",
+              "partyCode": "PPP",
+              "votes": 13222,
+              "note": "Speaker of the 4th Assembly (elected 22 June 2026)."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          }
+        ]
+      },
+      "notes": "Carved out of Skardu District in 2015. District page infobox tehsil count (1) conflicts with list pages (2).",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Shigar District",
+          "url": "https://en.wikipedia.org/wiki/Shigar_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2020 Gilgit-Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2020_Gilgit-Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Kharmang",
+      "division": "Baltistan Division",
+      "hq": "Tolti",
+      "tehsils": [
+        "Kharmang"
+      ],
+      "tehsilSource": "Wikipedia: List of tehsils of Gilgit-Baltistan (Kharmang District: 1 tehsil); List of districts in Gilgit-Baltistan also lists 1. NOTE: Kharmang District infobox says 3 — conflict recorded",
+      "gbla": [
+        {
+          "constituency": "GBLA-11",
+          "name": "Kharmang",
+          "winner": {
+            "name": "Syed Amjad Ali Zaidi",
+            "party": "Pakistan Tehreek-e-Insaf",
+            "partyCode": "PTI"
+          }
+        }
+      ],
+      "electionYear": "2020",
+      "2026Results": {
+        "electionYear": "2026",
+        "seats": [
+          {
+            "constituency": "GBLA-11",
+            "name": "Kharmang",
+            "winner": {
+              "name": "Iqbal Hassan",
+              "party": "Pakistan Peoples Party",
+              "partyCode": "PPP",
+              "votes": 6143
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          }
+        ]
+      },
+      "notes": "Carved out of Skardu District in 2015. District page infobox tehsil count (3) conflicts with list pages (1). Districts-list page gives capital as \"Kharmang\"; district infobox seat is Tolti.",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Kharmang District",
+          "url": "https://en.wikipedia.org/wiki/Kharmang_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2020 Gilgit-Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2020_Gilgit-Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Skardu",
+      "division": "Baltistan Division",
+      "hq": "Skardu",
+      "tehsils": [
+        "Skardu",
+        "Gultari",
+        "Roundu",
+        "Gamba"
+      ],
+      "tehsilSource": "Wikipedia: List of tehsils of Gilgit-Baltistan (Skardu District: 4 tehsils, incl. Roundu Tehsil); district infobox count (4) matches; district article prose does not name them",
+      "gbla": [
+        {
+          "constituency": "GBLA-7",
+          "name": "Skardu-I",
+          "winner": {
+            "name": "Raja Muhammad Zakaria Khan Maqpoon",
+            "party": "Pakistan Tehreek-e-Insaf",
+            "partyCode": "PTI"
+          }
+        },
+        {
+          "constituency": "GBLA-8",
+          "name": "Skardu-II",
+          "winner": {
+            "name": "Muhammad Kazim Maisam",
+            "party": "Majlis Wahdat-e-Muslimeen",
+            "partyCode": "MWM"
+          }
+        },
+        {
+          "constituency": "GBLA-9",
+          "name": "Skardu-III",
+          "winner": {
+            "name": "Wazir Muhammad Saleem",
+            "party": "Independent",
+            "partyCode": "IND",
+            "note": "Elected as independent; joined PTI after the election (Wikipedia notelist: \"Six MLAs were elected as independents, but joined PTI after the election\", citing Dawn 20-21 Nov 2020)."
+          }
+        },
+        {
+          "constituency": "GBLA-10",
+          "name": "Skardu-IV",
+          "winner": {
+            "name": "Raja Nasir Ali Khan Maqpoon",
+            "party": "Independent",
+            "partyCode": "IND",
+            "note": "Elected as independent; joined PTI after the election (Wikipedia notelist: \"Six MLAs were elected as independents, but joined PTI after the election\", citing Dawn 20-21 Nov 2020)."
+          }
+        }
+      ],
+      "electionYear": "2020",
+      "2026Results": {
+        "electionYear": "2026",
+        "seats": [
+          {
+            "constituency": "GBLA-7",
+            "name": "Skardu-I",
+            "winner": {
+              "name": "Syed Tauqeer Mehdi",
+              "party": "Pakistan Peoples Party",
+              "partyCode": "PPP",
+              "votes": 4622
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-8",
+            "name": "Skardu-II",
+            "winner": {
+              "name": "Muhammad Kazim Maisam",
+              "party": "Majlis Wahdat-e-Muslimeen",
+              "partyCode": "MWM",
+              "votes": 10816
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-9",
+            "name": "Skardu-III",
+            "winner": {
+              "name": "Fida Muhammad Nashad",
+              "party": "Pakistan Peoples Party",
+              "partyCode": "PPP",
+              "votes": 6578,
+              "note": "Disqualified by Supreme Appellate Court GB on 9 July 2026, before being sworn in, for concealing assets (Dawn 10 July 2026)."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-10",
+            "name": "Skardu-IV",
+            "winner": {
+              "name": "Raja Nasir Ali Khan Maqpoon",
+              "party": "Pakistan Peoples Party",
+              "partyCode": "PPP",
+              "votes": 6773,
+              "note": "Table display name \"Raja Nasir Ali Khan\"."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          }
+        ]
+      },
+      "notes": "Divisional capital of Baltistan Division. 2020: GBLA-9/10 elected as independents, joined PTI. 2026: GBLA-9 winner (Fida Muhammad Nashad, PPP) disqualified 9 July 2026 before swearing-in — seat outcome pending; GBLA-10 winner Raja Nasir Ali Khan Maqpoon was 2020 independent-joined-PTI, won 2026 on PPP ticket.",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Skardu District",
+          "url": "https://en.wikipedia.org/wiki/Skardu_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2020 Gilgit-Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2020_Gilgit-Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Gilgit",
+      "division": "Gilgit Division",
+      "hq": "Gilgit",
+      "tehsils": [
+        "Danyor",
+        "Gilgit",
+        "Juglot"
+      ],
+      "tehsilSource": "Wikipedia: Gilgit District (Administration section, 3 tehsils); List of tehsils of Gilgit-Baltistan spells the third \"Jaglot\"",
+      "gbla": [
+        {
+          "constituency": "GBLA-1",
+          "name": "Gilgit-I",
+          "winner": {
+            "name": "Amjad Hussain Azar",
+            "party": "Pakistan Peoples Party",
+            "partyCode": "PPP"
+          }
+        },
+        {
+          "constituency": "GBLA-2",
+          "name": "Gilgit-II",
+          "winner": {
+            "name": "Fatehullah Khan",
+            "party": "Pakistan Tehreek-e-Insaf",
+            "partyCode": "PTI"
+          }
+        },
+        {
+          "constituency": "GBLA-3",
+          "name": "Gilgit-III",
+          "winner": {
+            "name": "Syed Sohail Abbas Shah",
+            "party": "Pakistan Tehreek-e-Insaf",
+            "partyCode": "PTI"
+          }
+        }
+      ],
+      "electionYear": "2020",
+      "2026Results": {
+        "electionYear": "2026",
+        "seats": [
+          {
+            "constituency": "GBLA-1",
+            "name": "Gilgit-I",
+            "winner": {
+              "name": "Amjad Hussain Azar",
+              "party": "Pakistan Peoples Party",
+              "partyCode": "PPP",
+              "votes": 11287,
+              "note": "Table display name \"Amjad Hussain\"; linked article Amjad Hussain Azar. Chief Minister from 22 June 2026 (oath 6 July 2026)."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-2",
+            "name": "Gilgit-II",
+            "winner": {
+              "name": "Hafiz Hafeezur Rehman",
+              "party": "Pakistan Muslim League (N)",
+              "partyCode": "PML-N",
+              "votes": 14788,
+              "note": "Table display name \"Hafeezur Rehman\". Leader of the Opposition."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-3",
+            "name": "Gilgit-III",
+            "winner": {
+              "name": "Syed Sohail Abbas Shah",
+              "party": "Pakistan Tehreek-e-Insaf (PTI-aligned independent)",
+              "partyCode": "PTI-IND",
+              "votes": 8060,
+              "note": "PTI election symbol barred by ECGB; PTI members ran as independents. Sole PTI-aligned independent in the 4th Assembly."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          }
+        ]
+      },
+      "notes": "Territorial capital of GB. Danyor is a tehsil of Gilgit District — NOT a district (task-list query resolved). 2020 & 2026: GBLA-1 won by Amjad Hussain Azar (2020 PPP; 2026 PPP, Chief Minister).",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Gilgit District",
+          "url": "https://en.wikipedia.org/wiki/Gilgit_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2020 Gilgit-Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2020_Gilgit-Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Ghizer",
+      "division": "Gilgit Division",
+      "hq": "Gahkuch",
+      "tehsils": [
+        "Ishkoman",
+        "Punial",
+        "Yasin",
+        "Gupis"
+      ],
+      "tehsilSource": "Wikipedia: Ghizer District (Administration section, 4 tehsils). CONFLICT: List of tehsils of Gilgit-Baltistan lists 5 (adds Phander Tehsil); district infobox count says 2",
+      "gbla": [
+        {
+          "constituency": "GBLA-19",
+          "name": "Ghizer-I",
+          "winner": {
+            "name": "Nawaz Khan Naji",
+            "party": "Balawaristan National Front (Naji)",
+            "partyCode": "BNF-N",
+            "note": "Table lists party as BNF(N); page notelist states Naji leader Nawaz Khan Naji ran as an independent in 2020."
+          }
+        },
+        {
+          "constituency": "GBLA-20",
+          "name": "Ghizer-II",
+          "winner": {
+            "name": "Nazir Ahmed",
+            "party": "Pakistan Tehreek-e-Insaf",
+            "partyCode": "PTI"
+          }
+        },
+        {
+          "constituency": "GBLA-21",
+          "name": "Ghizer-III",
+          "winner": {
+            "name": "Ghulam Muhammad",
+            "party": "Pakistan Muslim League (N)",
+            "partyCode": "PML-N"
+          }
+        }
+      ],
+      "electionYear": "2020",
+      "2026Results": {
+        "electionYear": "2026",
+        "seats": [
+          {
+            "constituency": "GBLA-19",
+            "name": "Ghizer-I",
+            "winner": {
+              "name": "Syed Jalal Ali Shah",
+              "party": "Pakistan Peoples Party",
+              "partyCode": "PPP",
+              "votes": 9331
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-20",
+            "name": "Ghizer-II",
+            "winner": {
+              "name": "Abdul Jahan",
+              "party": "Pakistan Muslim League (N)",
+              "partyCode": "PML-N",
+              "votes": 7153
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-21",
+            "name": "Ghizer-III",
+            "winner": {
+              "name": "Aman Ali",
+              "party": "Independent (joined IPP)",
+              "partyCode": "IND-IPP",
+              "votes": 9978,
+              "note": "One of five independents who joined IPP after the election."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          }
+        ]
+      },
+      "notes": "Current (smaller) Ghizer District created 2019 when the former Ghizer District was split into Ghizer + Gupis-Yasin; Gupis-Yasin itself not established as of 2024 (P&D GB stats cited by Wikipedia), so Phander Tehsil still appears under Ghizer in the tehsils list. Ishkoman is a tehsil — no separate \"Ishkoman district\" found on Wikipedia (task-list query resolved). GBLA-19: Nawaz Khan Naji (BNF-N leader) won 2020 (ran as independent per notelist) and lost 2026 to Syed Jalal Ali Shah (PPP).",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Ghizer District (2019–)",
+          "url": "https://en.wikipedia.org/wiki/Ghizer_District_(2019%E2%80%93)",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2020 Gilgit-Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2020_Gilgit-Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Hunza",
+      "division": "Gilgit Division",
+      "hq": "Karimabad",
+      "tehsils": [
+        "Shinaki",
+        "Aliabad",
+        "Gojal"
+      ],
+      "tehsilSource": "Wikipedia: Hunza District (Administration section, 3 tehsils); List of tehsils of Gilgit-Baltistan agrees (Aliabad, Gojal, Shinaki)",
+      "gbla": [
+        {
+          "constituency": "GBLA-6",
+          "name": "Hunza",
+          "winner": {
+            "name": "Abaid Ullah Baig",
+            "party": "Pakistan Tehreek-e-Insaf",
+            "partyCode": "PTI"
+          }
+        }
+      ],
+      "electionYear": "2020",
+      "2026Results": {
+        "electionYear": "2026",
+        "seats": [
+          {
+            "constituency": "GBLA-6",
+            "name": "Hunza",
+            "winner": {
+              "name": "Naik Nam Karim",
+              "party": "Pakistan Tehreek-e-Insaf (PTI-aligned independent)",
+              "partyCode": "PTI-IND",
+              "votes": 6429,
+              "note": "Joined PPP after the election (Dawn 19 June 2026, cited by Wikipedia)."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          }
+        ]
+      },
+      "notes": "Districts-list table gives capital Aliabad; district infobox seat is Karimabad — both recorded. No \"Hunza Division\" found on Wikipedia; Hunza District is in Gilgit Division (task-list query resolved). 2026: winner Naik Nam Karim was a PTI-aligned independent who joined PPP after the election.",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Hunza District",
+          "url": "https://en.wikipedia.org/wiki/Hunza_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2020 Gilgit-Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2020_Gilgit-Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Nagar",
+      "division": "Gilgit Division",
+      "hq": "Harespo",
+      "tehsils": [
+        "Nagar-I",
+        "Nagar-II",
+        "Shenbar/Chalt"
+      ],
+      "tehsilSource": "Wikipedia: Nagar District (Administration section: Tehsil Nagar-I, Tehsil Nagar-II, Tehsil Shenbar/Chalt); List of tehsils of Gilgit-Baltistan lists \"Nagar-I\", \"Sikandarabad Nagar-II\", \"Chalt\"",
+      "gbla": [
+        {
+          "constituency": "GBLA-4",
+          "name": "Nagar-I",
+          "winner": {
+            "name": "Amjad Hussain Azar",
+            "party": "Pakistan Peoples Party",
+            "partyCode": "PPP"
+          }
+        },
+        {
+          "constituency": "GBLA-5",
+          "name": "Nagar-II",
+          "winner": {
+            "name": "Javed Ali Manwa",
+            "party": "Independent",
+            "partyCode": "IND",
+            "note": "Elected as independent; joined PTI after the election (Wikipedia notelist: \"Six MLAs were elected as independents, but joined PTI after the election\", citing Dawn 20-21 Nov 2020)."
+          }
+        }
+      ],
+      "electionYear": "2020",
+      "2026Results": {
+        "electionYear": "2026",
+        "seats": [
+          {
+            "constituency": "GBLA-4",
+            "name": "Nagar-I",
+            "winner": {
+              "name": "Muhammad Ali Akhtar",
+              "party": "Pakistan Peoples Party",
+              "partyCode": "PPP",
+              "votes": 7973
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-5",
+            "name": "Nagar-II",
+            "winner": {
+              "name": "Zulfiqar Ali Murad",
+              "party": "Pakistan Peoples Party",
+              "partyCode": "PPP",
+              "votes": 2780
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          }
+        ]
+      },
+      "notes": "Districts-list table gives capital \"Nagar (Nagar, Pakistan)\"; district infobox seat is Harespo. INCONSISTENCY INSIDE WIKIPEDIA: Nagar District article maps GBLA-4 to Nagar-II and GBLA-5 to Nagar-I, while both election articles label GBLA-4 \"Nagar-I\" and GBLA-5 \"Nagar-II\"; election-article labelling retained here. 2020: both seats won by Amjad Hussain Azar (GBLA-1 also).",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Nagar District",
+          "url": "https://en.wikipedia.org/wiki/Nagar_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2020 Gilgit-Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2020_Gilgit-Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Diamer",
+      "division": "Diamer Division",
+      "hq": "Chilas",
+      "tehsils": [
+        "Chilas",
+        "Darel",
+        "Tangir",
+        "Babusar",
+        "Goharabad"
+      ],
+      "tehsilSource": "Wikipedia: List of tehsils of Gilgit-Baltistan (Diamer District: 5 tehsils, incl. Darel and Tangir Tehsils). CONFLICT: Diamer District infobox count says 2 and article prose does not name tehsils",
+      "gbla": [
+        {
+          "constituency": "GBLA-15",
+          "name": "Diamer-I",
+          "winner": {
+            "name": "Shah Baig",
+            "party": "Independent",
+            "partyCode": "IND",
+            "note": "Elected as independent; joined PTI after the election (Wikipedia notelist: \"Six MLAs were elected as independents, but joined PTI after the election\", citing Dawn 20-21 Nov 2020)."
+          }
+        },
+        {
+          "constituency": "GBLA-16",
+          "name": "Diamer-II",
+          "winner": {
+            "name": "Muhammad Anwar",
+            "party": "Pakistan Muslim League (N)",
+            "partyCode": "PML-N"
+          }
+        },
+        {
+          "constituency": "GBLA-17",
+          "name": "Diamer-III",
+          "winner": {
+            "name": "Rehmat Khaliq",
+            "party": "Jamiat Ulema-e-Islam (F)",
+            "partyCode": "JUI-F"
+          }
+        },
+        {
+          "constituency": "GBLA-18",
+          "name": "Diamer-IV",
+          "winner": {
+            "name": "Gulbar Khan",
+            "party": "Pakistan Tehreek-e-Insaf",
+            "partyCode": "PTI"
+          }
+        }
+      ],
+      "electionYear": "2020",
+      "2026Results": {
+        "electionYear": "2026",
+        "seats": [
+          {
+            "constituency": "GBLA-15",
+            "name": "Diamer-I",
+            "winner": {
+              "name": "Muhammad Dilpazir",
+              "party": "Independent (joined IPP)",
+              "partyCode": "IND-IPP",
+              "votes": 6033,
+              "note": "Re-poll at one polling station on 12 July 2026; retained seat. One of five independents who joined Istehkam-e-Pakistan Party (IPP)."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-16",
+            "name": "Diamer-II",
+            "winner": {
+              "name": "Ataullah",
+              "party": "Pakistan Peoples Party",
+              "partyCode": "PPP",
+              "votes": 6320,
+              "note": "Result disputed — PPP supporters blocked Karakoram Highway alleging illegal GBA-16 result (Dawn 20 June 2026); decided on Form 47."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-17",
+            "name": "Diamer-III",
+            "winner": {
+              "name": "Muhammad Naseem",
+              "party": "Pakistan Peoples Party",
+              "partyCode": "PPP",
+              "votes": 10716,
+              "note": "Re-poll at eight polling stations on 12 July 2026; PPP retained seat."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-18",
+            "name": "Diamer-IV",
+            "winner": {
+              "name": "Malik Kifayatur Rehman",
+              "party": "Pakistan Muslim League (N)",
+              "partyCode": "PML-N",
+              "votes": 6081,
+              "note": "Defeated incumbent CM Gulbar Khan (IPP). Deputy Speaker of the 4th Assembly."
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          }
+        ]
+      },
+      "notes": "Darel & Tangir tehsils were upgraded to (announced) districts in 2019 but per P&D GB 2024 statistics are not established — tehsils of Diamer retained here. 2020: GBLA-15 Shah Baig (IND, joined PTI). 2026: GBLA-15 & GBA-17 went to 12 July 2026 re-polls; GBA-16 result disputed.",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Diamer District",
+          "url": "https://en.wikipedia.org/wiki/Diamer_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2020 Gilgit-Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2020_Gilgit-Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Astore",
+      "division": "Diamer Division",
+      "hq": "Eidgah",
+      "tehsils": [
+        "Astore",
+        "Shounter"
+      ],
+      "tehsilSource": "Wikipedia: List of tehsils of Gilgit-Baltistan (Astore District: 2 tehsils); Astore District infobox count (2) matches",
+      "gbla": [
+        {
+          "constituency": "GBLA-13",
+          "name": "Astore-I",
+          "winner": {
+            "name": "Muhammad Khalid Khurshid Khan",
+            "party": "Pakistan Tehreek-e-Insaf",
+            "partyCode": "PTI"
+          }
+        },
+        {
+          "constituency": "GBLA-14",
+          "name": "Astore-II",
+          "winner": {
+            "name": "Shamsul Haq",
+            "party": "Pakistan Tehreek-e-Insaf",
+            "partyCode": "PTI",
+            "note": "Shown as \"Shamsul Haq\" in the Wikipedia table; linked article is Shamsul Haq Lone."
+          }
+        }
+      ],
+      "electionYear": "2020",
+      "2026Results": {
+        "electionYear": "2026",
+        "seats": [
+          {
+            "constituency": "GBLA-13",
+            "name": "Astore-I",
+            "winner": {
+              "name": "Rana Farman Ali",
+              "party": "Pakistan Muslim League (N)",
+              "partyCode": "PML-N",
+              "votes": 8058
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          },
+          {
+            "constituency": "GBLA-14",
+            "name": "Astore-II",
+            "winner": {
+              "name": "Rana Muhammad Farooq",
+              "party": "Pakistan Muslim League (N)",
+              "partyCode": "PML-N",
+              "votes": 7058
+            },
+            "source": {
+              "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+              "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+              "retrieved": "2026-12-19",
+              "grade": "B"
+            }
+          }
+        ]
+      },
+      "notes": "Carved from Diamer District in 2004. Created from Diamer; districts-list spells HQ \"Eidghah\", district infobox \"Eidgah (Eidgah, Astore)\".",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Astore District",
+          "url": "https://en.wikipedia.org/wiki/Astore_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2020 Gilgit-Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2020_Gilgit-Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    }
+  ],
+  "announcedDistricts": [
+    {
+      "name": "Roundu (Rondu)",
+      "division": "Baltistan Division",
+      "hq": "Thowar",
+      "tehsils": null,
+      "tehsilSource": "Wikipedia: Rondu District infobox \"Number of tehsils: 0\" — no tehsils listed",
+      "gbla": null,
+      "electionYear": null,
+      "2026Results": null,
+      "notes": "Announced/upgraded by GB cabinet April 2019 (Radio Pakistan) and notified June 2019 (Pakistan Today); carved from Skardu District (Roundu/Rondu tehsil). As of 2024 NOT established per \"Gilgit Baltistan at a Glance 2024\" (P&D Dept, GB govt) cited by List of districts page — still counted within Skardu District (Roundu Tehsil). No GBLA constituency assigned (area inside Skardu constituencies). Population 39,490 per UNOSAT 2023 (article infobox).",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Rondu District (Roundu)",
+          "url": "https://en.wikipedia.org/wiki/Rondu_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Skardu District",
+          "url": "https://en.wikipedia.org/wiki/Skardu_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Gupis-Yasin",
+      "division": "Gilgit Division",
+      "hq": "Phander",
+      "tehsils": [
+        "Gupis",
+        "Phander",
+        "Yasin"
+      ],
+      "tehsilSource": "Wikipedia: Gupis-Yasin District (Administration section, 3 tehsils)",
+      "gbla": null,
+      "electionYear": null,
+      "2026Results": null,
+      "notes": "Announced 2019 as split of former Ghizer District (Radio Pakistan, Dawn). Ghizer District article states: as of 2024 not yet established (P&D GB stats). Tehsils Gupis/Yasin/Phander still listed under Ghizer District in tehsils list. No GBLA constituency assigned (area inside Ghizer constituencies). Population 95,575 per UNOSAT 2023 (article infobox).",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Gupis-Yasin District",
+          "url": "https://en.wikipedia.org/wiki/Gupis-Yasin_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Ghizer District (2019–)",
+          "url": "https://en.wikipedia.org/wiki/Ghizer_District_(2019%E2%80%93)",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Darel",
+      "division": "Diamer Division",
+      "hq": "Darel",
+      "tehsils": null,
+      "tehsilSource": "Wikipedia: Darel District infobox \"Number of tehsils: 1\" (tehsil name not listed in prose)",
+      "gbla": null,
+      "electionYear": null,
+      "2026Results": null,
+      "notes": "Prior to 2019 a tehsil of Diamer District (article, citing Dawn). Announced as district April/June 2019; as of 2024 not established per P&D GB stats cited by districts list — Darel Tehsil still under Diamer. No GBLA constituency assigned (area inside Diamer constituencies). Population 54,348 per UNOSAT 2023 (article infobox).",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Darel District",
+          "url": "https://en.wikipedia.org/wiki/Darel_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Diamer District",
+          "url": "https://en.wikipedia.org/wiki/Diamer_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    {
+      "name": "Tangir",
+      "division": "Diamer Division",
+      "hq": "Tangir",
+      "tehsils": null,
+      "tehsilSource": "Wikipedia: Tangir District infobox \"Number of tehsils: 1\" (tehsil name not listed in prose)",
+      "gbla": null,
+      "electionYear": null,
+      "2026Results": null,
+      "notes": "Prior to 2019 a tehsil of Diamer District. Announced as district April/June 2019 (Pakistan Today: \"GB notifies four more districts, total number of districts now 14\"); as of 2024 not established per P&D GB stats cited by districts list — Tangir Tehsil still under Diamer. Article notes the Wikipedia GB map mislabels Tangir/Darel. No GBLA constituency assigned. Population 31,257 per UNOSAT 2023 (article infobox).",
+      "sources": [
+        {
+          "src": "Wikipedia: List of districts in Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_districts_in_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Tangir District",
+          "url": "https://en.wikipedia.org/wiki/Tangir_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: Diamer District",
+          "url": "https://en.wikipedia.org/wiki/Diamer_District",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: List of tehsils of Gilgit-Baltistan",
+          "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Gilgit-Baltistan",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    }
+  ],
+  "assembly": {
+    "house": "Gilgit-Baltistan Assembly (GBLA / GBA)",
+    "totalSeats": 33,
+    "generalSeats": 24,
+    "womenReserved": 6,
+    "technocratReserved": 3,
+    "currentAssembly": {
+      "number": "4th Gilgit-Baltistan Assembly",
+      "electionDate": "2026-06-07",
+      "membersSworn": "2026-06-22 (30 members sworn; results for three general seats pending at that date)",
+      "chiefMinister": {
+        "name": "Amjad Hussain Azar",
+        "party": "Pakistan Peoples Party",
+        "partyCode": "PPP",
+        "elected": "2026-06-22 (unopposed)",
+        "tookOath": "2026-07-06"
+      },
+      "speaker": {
+        "name": "Imran Nadeem",
+        "party": "PPP",
+        "elected": "2026-06-22"
+      },
+      "deputySpeaker": {
+        "name": "Malik Kifayatur Rehman",
+        "party": "PML(N)",
+        "elected": "2026-06-22"
+      },
+      "compositionAfterReservedAndRepolls": {
+        "PPP": 15,
+        "PML(N)": 9,
+        "IPP": 7,
+        "MWM": 1,
+        "PTI-aligned independent": 1
+      },
+      "compositionNote": "Per Wikipedia 2026 election article: after reserved-seat allotment and re-polling, standings PPP 15, PML(N) 9, IPP 7, MWM 1, PTI-supported independent 1. Assembly infobox (later) shows Government (22): PPP 16 + IPP 6; Opposition (11): PML(N) 9, MWM 1, IND 1 — slight variation between the two pages, both recorded.",
+      "sources": [
+        {
+          "src": "Wikipedia: Gilgit-Baltistan Assembly",
+          "url": "https://en.wikipedia.org/wiki/Gilgit-Baltistan_Assembly",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        },
+        {
+          "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+          "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+          "retrieved": "2026-12-19",
+          "grade": "B"
+        }
+      ]
+    },
+    "reservedSeats2026": {
+      "women": [
+        {
+          "name": "Kulsoom Jahangir",
+          "party": "PPP"
+        },
+        {
+          "name": "Sadia Danish",
+          "party": "PPP"
+        },
+        {
+          "name": "Sobia Jabeen",
+          "party": "PPP"
+        },
+        {
+          "name": "Sajida Begum",
+          "party": "PML(N)"
+        },
+        {
+          "name": "Jennifer Bahadur",
+          "party": "PML(N)"
+        },
+        {
+          "name": "Dilshad Bano",
+          "party": "IPP"
+        }
+      ],
+      "technocrats": [
+        {
+          "name": "Muhammad Sharif",
+          "party": "PPP"
+        },
+        {
+          "name": "Sahib Khan",
+          "party": "PML(N)"
+        },
+        {
+          "name": "Muhammad Ali",
+          "party": "IPP"
+        }
+      ],
+      "source": {
+        "src": "Wikipedia: 2026 Gilgit Baltistan Assembly election",
+        "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+        "retrieved": "2026-12-19",
+        "grade": "B"
+      }
+    }
+  },
+  "meta": {
+    "districtCount": 10,
+    "districtCountBasis": "10 notified districts as of 2024 per Wikipedia \"List of districts in Gilgit-Baltistan\" citing GB Government P&D \"Gilgit Baltistan at a Glance 2024\" (portal.pnd.gog.pk PDF). Four further districts (Darel, Tangir, Gupis-Yasin, Roundu) were announced/notified in 2019 raising the number to 14, but are recorded by that 2024 source as not yet established; see announcedDistricts. Whether they became operational in 2025-2026 could NOT be verified on Wikipedia as of retrieval date — pending verification.",
+    "gblaSeatCount": 24,
+    "gblaSeatCount2026": 24,
+    "tehsilTotalListPage": 34,
+    "tehsilTotalSummedHere": 33,
+    "caveats": [
+      "CANONICAL DISTRICT LIST: The 14-district list in the task brief was NOT confirmed as operational. Wikipedia (as of retrieval) documents 10 notified districts + 4 announced-but-not-established (Darel, Tangir, Gupis-Yasin, Roundu). Verify against a 2025/2026 official GB notification before surfacing 14 districts in the UI.",
+      "DIVISIONS: Exactly three divisions verified (Baltistan, Gilgit, Diamer). No \"Hunza Division\" found on Wikipedia.",
+      "TEHSIL CONFLICTS: Shigar District infobox says 1 tehsil vs 2 on list pages; Kharmang District infobox says 3 vs 1 on list pages; Ghizer District article says 4 vs 5 on the tehsils list (Phander); Diamer District infobox says 2 vs 5 on the tehsils list. List-of-tehsils page (sourced to GB Education EMIS) agreed with the districts-list table on counts (34 total), so list-page values are primary in this file and conflicts are flagged per district.",
+      "TEHSIL SPELLING VARIANTS: Masherbrum/Mashabrum; Ghowari/Haldi (Ghowari); Juglot/Jaglot; Diamer/Diamir.",
+      "2020 GBLA: Six independents (GBLA-5, 9, 10, 15, 22, 23) joined PTI after the November 2020 election; party field records the party elected under, joiners noted per seat.",
+      "2026 GBLA: Per-constituency results (24 seats, Form 49/Form 47 citations to archive.org) ARE available on Wikipedia and are included under 2026Results. Caveats: PTI symbol barred, PTI members ran as independents; 5 independents joined IPP; GBLA-6 winner joined PPP; GBLA-9 winner (Fida Muhammad Nashad, PPP) disqualified 9 Jul 2026 before swearing-in (seat outcome pending — not found on Wikipedia); GBLA-15 & GBLA-17 re-polled 12 Jul 2026; GBLA-16 result disputed (Form 47). House totals after reserved seats + re-polls: PPP 15, PML(N) 9, IPP 7, MWM 1, PTI-IND 1.",
+      "PLATFORM RECORD CHECK: Platform note \"4th Assembly sworn July 2026, PPP 15/33\" is consistent with Wikipedia (30 members sworn 22 Jun 2026; CM oath 6 Jul 2026; PPP 15/33 after reserved seats and re-polls). Assembly infobox separately shows PPP 16 / IPP 6 in a 22-member government bloc — variation noted.",
+      "NAGAR GBLA LABELLING: Nagar District article swaps GBLA-4/GBLA-5 vs the election articles; election-article labels retained.",
+      "HQ CONFLICTS: Hunza (Karimabad infobox vs Aliabad districts-table), Nagar (Harespo vs Nagar), Kharmang (Tolti vs Kharmang), Astore (Eidgah vs Eidghah spelling).",
+      "SOURCES GRADE: All sources retrieved are Wikipedia (grade B, secondary/tertiary). The GB P&D \"at a Glance 2024\" PDF and ECGB Form 49 documents were NOT retrieved directly — they are cited by the Wikipedia pages.",
+      "Overpass API blocked; no OSM ground-truthing performed. All 24 GBLA-2020 winners and 24 GBLA-2026 winners parsed programmatically from the cached wikitext tables (wiki_cache/)."
+    ]
+  }
+}

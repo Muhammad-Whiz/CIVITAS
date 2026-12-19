@@ -1,0 +1,13 @@
+.next
+.vercel
+node_modules
+db
+.localpg
+tool-results
+download
+upload
+humaneos-site/.next
+humaneos-site/node_modules
+humaneos-site/db
+examples
+mini-services

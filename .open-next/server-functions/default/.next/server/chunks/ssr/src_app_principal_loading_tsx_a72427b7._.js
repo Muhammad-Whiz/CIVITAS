@@ -1,0 +1,3 @@
+module.exports=[90346,a=>{"use strict";var b=a.i(907997);function c(){return(0,b.jsxs)("div",{className:"space-y-6","aria-busy":"true","aria-label":"Loading principal portal",children:[(0,b.jsx)("div",{className:"cms-frame h-40 animate-pulse p-6"}),(0,b.jsx)("div",{className:"grid gap-4 sm:grid-cols-2 xl:grid-cols-4",children:Array.from({length:8}).map((a,c)=>(0,b.jsx)("div",{className:"cms-frame h-32 animate-pulse p-5"},c))}),(0,b.jsx)("div",{className:"cms-frame h-72 animate-pulse p-6"})]})}a.s(["default",()=>c])}];
+
+//# sourceMappingURL=src_app_principal_loading_tsx_a72427b7._.js.map

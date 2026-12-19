@@ -1,0 +1,144 @@
+###PAGE:Gilgit District
+{{Infobox settlement
+| name               = Gilgit District
+| official_name      = 
+| native_name        = {{lang|ur|{{nq|ضلع گلگت}}}}<br>{{lang|scl|{{nq|گلیٗت ضلع}}}}
+| native_name_lang   = ur
+| type    = [[Districts of Gilgit-Baltistan|District of Gilgit-Baltistan]]
+| image      = District Gilgit.JPG
+| image_size          = 
+| alt          = 
+| image_map1         = Kashmir region. LOC 2003626427 - showing sub-regions administered by different countries.jpg
+| map_alt            = 
+| map_caption1       = A map showing Pakistani-administered [[Gilgit-Baltistan]] (shaded in [[sage (color)|sage]] green) in the disputed [[Kashmir]] region<ref name=tertiary-kashmir/>
+| coordinates        = {{coord|35|57|N|74|28|E|type:adm2nd_region:PK_dim:100000|display=inline,title}}
+| mapframe = yes
+| mapframe-zoom = 4
+| mapframe-marker = district
+| subdivision_type   = Administering country
+| subdivision_name   = [[Pakistan]]
+| subdivision_type1  = [[Administrative units of Pakistan|Territory]]
+| subdivision_name1  = [[Gilgit-Baltistan]]
+| subdivision_type2  = [[Divisions of Pakistan|Division]]
+| subdivision_name2  = [[Gilgit Division]]
+| seat_type          = District Headquarters
+| seat               = [[Gilgit]]
+| government_type    = District Administration
+| leader_party       = 
+| leader_title       = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name        = Ameer Azam Hamza (DMS)
+| leader_title1      = District Police Officer
+| leader_name1       = Ahmad Shah (PSP)
+| leader_title2      = District Health Officer
+| leader_name2       = N/A
+| area_total_km2     = 4,208
+| area_footnotes     = <ref name="Area43" />
+| population_as_of   = 2023
+| population_total   = 324,552<ref name="Area43" />
+| population_density_km2 = auto
+| custom_label_sec1    = Number of [[List of tehsils of Gilgit-Baltistan|tehsils]]
+| custom_data_sec1    = 3
+| custom_label1_sec1   = 
+| custom_data1_sec1   = 
+| demographics1_title1 = Main language(s)
+| demographics1_info1 = [[Urdu]] (national)<br>[[Pakistani English|English]] (national)<br>[[Pushto language|Pashto]] (regional)<br><br>[[Shina language|Burushaski]]<br>[[Balti language|Balti Tibetan]]<br>[[Wakhi language|Wakhi]]<br>[[Khajuna]]<br>[[Khowar]]
+| website            = 
+}}
+The '''Gilgit District''' ({{langx|ur|{{nq|ضلع گلگت}}}}) is a district in Pakistan-administered territory of [[Gilgit-Baltistan]] in the disputed [[Kashmir]] region.<ref name=tertiary-kashmir>The application of the term "administered" to the various regions of [[Kashmir]] and a mention of the Kashmir dispute is supported by the [[WP:TERTIARY|tertiary sources]] (a) through (d), reflecting [[WP:DUE|due weight]] in the coverage. Although "controlled" and "held" are also applied neutrally to the names of the disputants or to the regions administered by them, as evidenced in sources (f) through (h) below, "held" is also considered politicized usage, as is the term "occupied," (see (i) below). <br/>
+(a) {{citation|title=Kashmir, region Indian subcontinent|publisher=Encyclopaedia Britannica|url=https://www.britannica.com/place/Kashmir-region-Indian-subcontinent |accessdate=15 August 2019}} (subscription required) Quote: "Kashmir, region of the northwestern Indian subcontinent ... has been the subject of dispute between India and Pakistan since the partition of the Indian subcontinent in 1947. The northern and western portions are administered by Pakistan and comprise three areas: Azad Kashmir, Gilgit, and Baltistan, the last two being part of a territory called the Northern Areas. Administered by India are the southern and southeastern portions, which constitute the state of Jammu and Kashmir but are slated to be split into two union territories.";<br/> (b) {{citation|last1=Pletcher|first1=Kenneth|title=Aksai Chin, Plateau Region, Asia|publisher=Encyclopaedia Britannica|url=https://www.britannica.com/place/Aksai-Chin |accessdate=16 August 2019}} (subscription required) Quote: "Aksai Chin, Chinese (Pinyin) Aksayqin, portion of the Kashmir region, at the northernmost extent of the Indian subcontinent in south-central Asia. It constitutes nearly all the territory of the Chinese-administered sector of Kashmir that is claimed by India to be part of the Ladakh area of Jammu and Kashmir state."; <br/> (c) {{citation|chapter=Kashmir|title=Encyclopedia Americana|publisher=Scholastic Library Publishing|url=https://books.google.com/books?id=l_cWAQAAMAAJ&pg=PA328|year=2006|isbn=978-0-7172-0139-6|page=328}} C. E Bosworth, University of Manchester Quote: "KASHMIR, kash'mer, the northernmost region of the Indian subcontinent, administered partlv by India, partly by Pakistan, and partly by China. The region has been the subject of a bitter dispute between India and Pakistan since they became independent in 1947"; <br/> (d) {{citation|last1=Osmańczyk|first1=Edmund Jan|title=Encyclopedia of the United Nations and International Agreements: G to M|url=https://books.google.com/books?id=fSIMXHMdfkkC&pg=PA1191|year=2003|publisher=Taylor & Francis|isbn=978-0-415-93922-5|pages=1191–}} Quote: "Jammu and Kashmir: Territory in northwestern India, subject to a dispute betw een India and Pakistan. It has borders with Pakistan and China." <br/>(e) {{citation|last=Talbot|first=Ian|title=A History of Modern South Asia: Politics, States, Diasporas|url=https://books.google.com/books?id=eNg_CwAAQBAJ&pg=PA28|year=2016|publisher=Yale University Press|isbn=978-0-300-19694-8|pages=28–29}} Quote: "We move from a disputed international border to a dotted line on the map that represents a military border not recognized in international law. The line of control separates the Indian and Pakistani administered areas of the former Princely State of Jammu and Kashmir."; <br/>  (f) {{citation|title=Kashmir, region Indian subcontinent|publisher=Encyclopaedia Britannica|url=https://www.britannica.com/place/Kashmir-region-Indian-subcontinent |accessdate=15 August 2019}} (subscription required) Quote: "... China became active in the eastern area of Kashmir in the 1950s and has controlled the northeastern part of Ladakh (the easternmost portion of the region) since 1962."; <br/> (g) {{citation|last=Bose|first=Sumantra|title=Kashmir: Roots of Conflict, Paths to Peace|url=https://books.google.com/books?id=3ACMe9WBdNAC&pg=PA294|year=2009|publisher=Harvard University Press|isbn=978-0-674-02855-5|pages=294, 291, 293}} Quote: "J&K: Jammu and Kashmir. The former princely state that is the subject of the Kashmir dispute. Besides IJK (Indian-controlled Jammu and Kashmir. The larger and more populous part of the former princely state. It has a population of slightly over 10 million, and comprises three regions: Kashmir Valley, Jammu, and Ladakh.) and AJK ('Azad" (Free) Jammu and Kashmir. The more populous part of Pakistani-controlled J&K, with a population of approximately 2.5 million. AJK has six districts: Muzaffarabad, Mirpur, Bagh, Kodi, Rawalakot, and Poonch. Its capital is the town of Muzaffarabad. AJK has its own institutions, but its political life is heavily controlled by Pakistani authorities, especially the military), it includes the sparsely populated "Northern Areas" of Gilgit and Baltistan, remote mountainous regions which are directly administered, unlike AJK, by the Pakistani central authorities, and some high-altitude uninhabitable tracts under Chinese control." <br/> (h) {{citation|last=Fisher|first=Michael H.|title=An Environmental History of India: From Earliest Times to the Twenty-First Century|url=https://books.google.com/books?id=kZVuDwAAQBAJ&pg=PA166|year=2018|publisher=Cambridge University Press|isbn=978-1-107-11162-2|page=166}} Quote: "Kashmir’s identity remains hotly disputed with a UN-supervised “Line of Control” still separating Pakistani-held Azad (“Free”) Kashmir from Indian-held Kashmir."; <br/> (i) {{citation|last=Snedden|first=Christopher|title=Understanding Kashmir and Kashmiris|url=https://books.google.com/books?id=5amKCwAAQBAJ&pg=PA10|year=2015|publisher=Oxford University Press|isbn=978-1-84904-621-3|page=10}} Quote:"Some politicised terms also are used to describe parts of J&K. These terms include the words 'occupied' and 'held'."  
+</ref> The headquarters of the district is the town of [[Gilgit]]. The district includes the [[Bagrot Valley]], [[Juglot]], [[Danyor]]e, [[Sultanabad, Gilgit-Baltistan|Sultanabad]], [[Naltar Valley]], and the [[Nomal Valley]]. The highest peak in the district is [[Distaghil Sar]] {{convert|7885|m}}, which is the [[List of mountains in Pakistan|seventh-highest peak in Pakistan]] and 19th highest in the world.
+
+==Geography==
+{{more citations needed section|date=April 2025}}
+[[File:Pakistan - Gilgit-Baltistan - Gilgit.svg|300px|thumb|right|Map of Gilgit–Baltistan with the Gilgit District highlighted in red]]
+
+Gilgit District is bounded on the north by the [[Nagar District]], on the east by the [[Shigar District]] and the [[Rondu District]], on the south by the [[Tangir District]], the [[Diamer District]], and the [[Astore District]], and on the west by the [[Ghizer District (2019–)|Ghizer District]]. Less than 26% of the district consists of [[alpine pasture]]s, with over 65% of remaining area being barren or permanently snow covered.<ref>{{Cite web |last=Shah |first=Imran |title=Gilgit District |url=https://www.birdsofgilgit.com/districts/gilgit.html |access-date=April 9, 2025 |website=Birds of Gilgit-Baltistan}}</ref>
+
+===Rivers===
+The main rivers in the district are:
+* [[Astore River]]
+* [[Gilgit River]], enters the Gilgit District from the west, south of the [[Bichhar Pass]] ([[Naltar Valley]]) and flows west through the town of [[Gilgit]]
+* .[[Hunza River]], flows further south and joins the [[Gilgit River]] northeast of the town of [[Gilgit]]
+* [[Indus River]], enters the Gilgit District from the [[Shigar District]] about six kilometers north of [[Jaglot]], where the [[Gilgit River]] joins the [[Indus River]] and flows south along the Karakoram Highway.
+
+===Lakes===
+* Borit Lake
+* [[Naltar Lake]]
+* Nomal Lake
+* Pahote Lake
+* [[Rush Lake (Pakistan)|Rush Lake]]
+
+== Demographics ==
+===Population===
+In 1991 total population of Gilgit district was 1,08,809.<ref name="Kreutzmann2005-1" />
+At the time of [[2023 Pakistani census|2023 Census]], Gilgit District had a population of 324,552.<ref name="Area43">{{Cite web |date=June 2025|title=Gilgit Baltistan at a Glance 2024|url=https://portal.pnd.gog.pk/Content/Files/Reports/GB%20at%20a%20Glance%202024_250354808.pdf|access-date=15 February 2026|website=Planning & Development Department Statistical & Research Cell (SRC), Government of Gilgit-Baltistan.}}</ref>
+===Language===
+{{Pie chart
+|caption = 1991 linguistic survey (Gilgit district<ref name="Kreutzmann2005-1">{{Cite journal |last=Kreutzmann |first=Hermann |date=2005-12-15 |title=Linguistic Diversity in Space and Time: A survey in the Eastern Hindukush and Karakoram |url=https://escholarship.org/uc/item/6c46r149 |journal=Himalayan Linguistics |volume=4 |issue=1 |pages=10 |doi=10.5070/H94022918 |doi-access=free |issn=1544-7502}}</ref>)
+| value1 = 71.8
+| label1 = [[Shina language|Shina]]
+| color1 = skyblue 
+| value2 = 20.7
+| label2 = [[Brushaski]]
+| color2 = pink 
+| value3 = 3.2
+| label3 = [[Gujari]]
+| color3 = red
+| value4 = 1.5
+| label4 = [[Wakhi language|Wakhi]]
+| color4 = green
+| value5 = 1.1
+| label5 = [[Kohistani language|Kohistani]]
+| color5 = yellow
+| value6 = 0.9
+| label6 = [[Uyghur language|Uigur]]
+| color6 = tomato  
+| value7 = 0.4
+| label7 = [[Domaaki]]
+| color7 = purple 
+| value8 = 0.4
+| label8 = [[Pashto]]
+| color8 = brown 
+|}}
+According to 1991 linguistic survey 
+[[Burushaski]] is spoken by 71.8%, [[Shina language|Shina]] 20.7%, [[Gujari]] 3.2% and [[Kohistani languages|Kohistani]] 1.1%. Other spoken languages include 0.9% [[Uyghur language|Uigur]], 0.4% [[Domaaki]] and Pashto 0.4%.<ref name="Kreutzmann2005-1" />
+===Religion===
+In the 1941 census, the Gilgit District (then a tehsil) had a population of 22,495, distributed in 46 villages divided further into 12 subdivisions.  Roughly 50% of the population followed [[Shia Islam]] and 49% other forms of Islam ([[Sunni Islam|Sunni]]).<ref>{{citation |title=Census of India, 1941, Volume XXII – Jammu and Kashmir, Part III |publisher=The Ranbir Government Press |year=1943 |url=https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/37335/GIPE-CENSUS41014.pdf?sequence=3&isAllowed=y |pages=522–525}}</ref> According to scholar Martin Sökefeld, the Sunni missionaries came from the south, Shia from the east and Ismaili from the north.<ref>{{citation |last=Sökefeld |first=Martin |title=Spaces of Conflict in Everyday Life: Perspectives across Asia |url=https://books.google.com/books?id=NmKzCwAAQBAJ&pg=PA14 |year=2015 |publisher=transcript Verlag |isbn=978-3-8394-3024-8 |pages=14–15}}</ref>
+
+== Education ==
+According to the Alif Ailaan Pakistan District Education Rankings of 2015, the Gilgit District was ranked 35th out of 148 districts of Pakistan in terms of education. In terms of facilities and infrastructure, the district was ranked 67 out of 148.<ref>{{cite web|url=http://www.data.com.pk/edurankings/district.php?distid=20002&proid=19&yearid=3|title=Individual district profile link, 2015|publisher=Alif Ailaan|access-date=2015-05-07|archive-url=https://web.archive.org/web/20160817110705/http://www.data.com.pk/edurankings/district.php?distid=20002&proid=19&yearid=3|archive-date=2016-08-17|url-status=dead}}</ref>
+
+==Administration==
+Gilgit District is divided into three tehsils:
+* [[Danyor|Danyor Tehsil]]
+* [[Gilgit Tehsil]]
+* [[Juglot|Juglot Tehsil]]
+
+== See also ==
+
+* [[Districts of Pakistan]]
+** [[List of districts in Khyber Pakhtunkhwa|Districts of Khyber Pakhtunkhwa, Pakistan]]
+** [[List of districts in Punjab, Pakistan|Districts of Punjab, Pakistan]]
+** [[List of districts in Balochistan|Districts of Balochistan, Pakistan]]
+** [[List of districts in Sindh|Districts of Sindh, Pakistan]]
+** [[List of districts in Azad Kashmir|Districts of Azad Kashmir]]
+** [[List of districts in Gilgit-Baltistan|Districts of Gilgit-Baltistan]]
+* [[Divisions of Pakistan]]
+** [[Divisions of Balochistan]]
+** [[Divisions of Khyber Pakhtunkhwa]]
+** [[Divisions of Punjab, Pakistan|Divisions of Punjab]]
+** [[Divisions of Sindh]]
+** [[Divisions of Azad Kashmir]]
+** [[Divisions of Gilgit-Baltistan]]
+*[[1988 Gilgit massacre]]
+
+==References==
+{{Commons category|Gilgit District}}
+{{Reflist}}
+
+{{Districts of Gilgit-Baltistan|state=collapsed}}
+{{Gilgit–Baltistan}}
+{{Authority control}}
+
+[[Category:Gilgit District| ]]
+[[Category:Districts of Gilgit-Baltistan]]

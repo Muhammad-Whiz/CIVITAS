@@ -1,0 +1,61 @@
+###PAGE:Tangir District
+{{Use Pakistani English|date=August 2020}}
+{{Infobox settlement
+| name                   = Tangir District
+| native_name            = {{nq|ضلع تانگیر}}
+| native_name_lang       = ur
+| type        = [[Districts of Gilgit-Baltistan|District of Gilgit-Baltistan]]
+| image          = 
+| image_size              = 
+| alt              = 
+| caption          = 
+| image_map              = Gilgit-Baltistan map with tehsils labelled.png
+| map_caption            = District map of Gilgit-Baltistan{{efn|On the map, the Tangir District is incorrectly shown as Darel and vice versa.}}
+| subdivision_type       = Administering country
+| subdivision_name       =[[Pakistan]]
+| subdivision_type1      = [[Administrative units of Pakistan|Territory]]
+| subdivision_name1      = [[Gilgit-Baltistan]]
+| subdivision_type2      = [[Divisions of Pakistan|Division]]
+| subdivision_name2      = [[Diamer Division]]
+| seat_type              = Headquarters
+| seat                   = [[Tangir (city)|Tangir]]
+| government_type        = District Administration
+| leader_party           = 
+| leader_title           = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name            = N/A
+| leader_title1          = District Police Officer
+| leader_name1           = N/A
+| leader_title2          = District Health Officer
+| leader_name2           = N/A
+| area_total_km2         = 1,106
+| area_footnotes     = <br> (per [[UNOSAT]])<ref name=unosat>{{Cite web |title=Satellite detected water extents between 26 and 30 July 2023 over Pakistan |url=https://unosat.org/static/unosat_filesystem/3649/Satellite%20detected%20water%20extents%20between%2026%20and%2030%20July%202023%20over%20Pakistan.xlsx |access-date=April 6, 2025 |website=United Nations Satellite Centre (UNOSAT)}}</ref>
+| population_as_of       = 2023, per UNOSAT<ref name=unosat/>
+| population_total       =  31,257  
+| population_density_km2 = auto
+| custom_label_sec1        = Number of [[List of tehsils of Gilgit-Baltistan|tehsils]]
+| custom_data_sec1        = 1
+| demographics_type1     = Languages
+| demographics1_title1   = Official language
+| demographics1_info1    = [[Urdu]]
+| footnotes              =  
+}}
+
+'''Tangir District''' ([[Urdu]]: {{nq|ضلع تانگیر}}) is a district in the [[Pakistan]]i-administered territory of [[Gilgit-Baltistan]] in the disputed [[Kashmir]] region. It lies 67&nbsp;km from [[Chilas]].<ref>
+{{cite web|url=https://www.pakistantoday.com.pk/2019/06/17/gb-notifies-four-more-districts-total-number-of-districts-now-14/amp/|website=pakistantoday.com|title=GB notifies four more districts, total number of districts now 14}}</ref><ref>{{cite web |url=https://pamirtimes.net/2019/06/18/administrative-reforms-gilgit-baltistan-govt-issues-notification-of-four-new-districts/|website=pamirtimes.net |title=Administrative Reforms: Gilgit-Baltistan govt issues notification of four new districts}}</ref> Its population lives mainly in the valley of the Tangir River, a right tributary of the [[Indus River]].<ref>[https://www.openstreetmap.org/relation/13706613#map=9/35.7618/73.5406&layers=C Tangir River], OpenStreetMap, retrieved 22 January 2022.</ref>
+
+== History ==
+Prior to 2019, the Tangir District was a tehsil of the [[Diamer District]], along with Darel and Chilas.
+
+== Geography ==
+The Tangir District is bounded on the north by the [[Gupis-Yasin District]], on the north-east by the [[Ghizer District (2019–)|Ghizer District]], on the east by the [[Darel District]], and on the south and west by the [[Upper Kohistan District]] of Pakistan's [[Khyber Pakhtunkhwa Province]].
+
+== Notes ==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Districts of Gilgit-Baltistan|state=collapsed}}
+{{Gilgit-Baltistan topics|state=collapsed}}
+
+[[Category:Districts of Gilgit-Baltistan]]

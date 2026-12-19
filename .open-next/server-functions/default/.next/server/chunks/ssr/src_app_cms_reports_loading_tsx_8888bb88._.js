@@ -1,0 +1,3 @@
+module.exports=[136019,a=>{"use strict";var b=a.i(907997);function c(){return(0,b.jsxs)("div",{className:"p-8",children:[(0,b.jsxs)("div",{className:"mb-8",children:[(0,b.jsx)("div",{className:"mb-2 h-3 w-20 animate-pulse rounded bg-white/[0.06]"}),(0,b.jsx)("div",{className:"h-8 w-56 animate-pulse rounded bg-white/[0.04]"})]}),(0,b.jsx)("div",{className:"mb-6 h-12 w-full animate-pulse rounded-lg border border-amber-500/10 bg-white/[0.03]"}),(0,b.jsx)("div",{className:"space-y-2",children:Array.from({length:8}).map((a,c)=>(0,b.jsx)("div",{className:"h-14 animate-pulse rounded-lg border border-amber-500/10 bg-white/[0.03]",style:{animationDelay:`${60*c}ms`}},c))})]})}a.s(["default",()=>c])}];
+
+//# sourceMappingURL=src_app_cms_reports_loading_tsx_8888bb88._.js.map

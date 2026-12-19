@@ -1,0 +1,1154 @@
+{
+ "meta": {
+  "title": "Figure portraits — public-domain/CC photographs (Wikipedia REST lead images; Wikidata P18 where resolved)",
+  "updated": "2026-12-19",
+  "policy": "Portraits are shown only where the Wikipedia page is a standard (non-disambiguation) biographical page about a person plausibly related to Pakistani public life, or the Wikidata entity passed the exact-label + human + description guards with a P18 image. Everything else falls back to the letter monogram. No image is ever invented; no private photographs are used.",
+  "counts": {
+   "requested": 632,
+   "resolved": 113,
+   "pageMissing": 451,
+   "guardRefused": 68
+  },
+  "topUp": {
+   "at": "2026-12-19",
+   "added": 0
+  }
+ },
+ "photos": {
+  "ameer haider khan hoti": {
+   "name": "Ameer Haider Khan Hoti",
+   "page": "Haider Khan Hoti",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ameer_Haider_Khan_Hoti_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ameer_Haider_Khan_Hoti_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Haider Khan Hoti)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "pervez khattak": {
+   "name": "Pervez Khattak",
+   "page": "Pervez Khattak",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Pervez_Khattak_portrait.jpg/330px-Pervez_Khattak_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Pervez_Khattak_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Pervez Khattak)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician (born 1950)"
+  },
+  "mahmood khan": {
+   "name": "Mahmood Khan",
+   "page": "Mahmood Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/CM_KPK_Mahmood_Khan_2.jpg/330px-CM_KPK_Mahmood_Khan_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/CM_KPK_Mahmood_Khan_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Mahmood Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Chief Minister Of Khyber Pakhtunkhwa"
+  },
+  "sardar ali amin khan gandapur": {
+   "name": "Sardar Ali Amin Khan Gandapur",
+   "page": "Ali Amin Gandapur",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ali_Amin_Gandapur%2C_22_April_2024%2C_Chief_Minister_KP_Ali_Amin_Gandapur_Press_Conference_in_Peshawar.png/330px-Ali_Amin_Gandapur%2C_22_April_2024%2C_Chief_Minister_KP_Ali_Amin_Gandapur_Press_Conference_in_Peshawar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Ali_Amin_Gandapur%2C_22_April_2024%2C_Chief_Minister_KP_Ali_Amin_Gandapur_Press_Conference_in_Peshawar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Ali Amin Gandapur)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "faisal karim kundi": {
+   "name": "Faisal Karim Kundi",
+   "page": "Faisal Kundi",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Governor_Khyber_Pakhtunkhwa%2C_Faisal_Karim_Kundi.jpg/330px-Governor_Khyber_Pakhtunkhwa%2C_Faisal_Karim_Kundi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Governor_Khyber_Pakhtunkhwa%2C_Faisal_Karim_Kundi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Faisal Kundi)",
+   "retrieved": "2026-12-19",
+   "description": "Governor of Khyber Pakhtunkhwa since 2025"
+  },
+  "asfandyar wali khan": {
+   "name": "Asfandyar Wali Khan",
+   "page": "Asfandyar Wali Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Asfandyar_Wali_Khan.jpg/330px-Asfandyar_Wali_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Asfandyar_Wali_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Asfandyar Wali Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician (born 1949)"
+  },
+  "aimal wali khan": {
+   "name": "Aimal Wali Khan",
+   "page": "Aimal Wali Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Aimal_wali_khan.jpg/330px-Aimal_wali_khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Aimal_wali_khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Aimal Wali Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician (born 1986)"
+  },
+  "maulana fazal ur rehman": {
+   "name": "Maulana Fazal-ur-Rehman",
+   "page": "Fazal-ur-Rehman (politician, born 1953)",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Fazl-ur-Rehman_%2830287690872%29_%28cropped%29.jpg/330px-Fazl-ur-Rehman_%2830287690872%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fazl-ur-Rehman_%2830287690872%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Fazal-ur-Rehman (politician, born 1953))",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "aftab ahmad khan sherpao": {
+   "name": "Aftab Ahmad Khan Sherpao",
+   "page": "Aftab Ahmad Khan Sherpao",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Aftab_Ahmad_Sherpao.jpg/330px-Aftab_Ahmad_Sherpao.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Aftab_Ahmad_Sherpao.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Aftab Ahmad Khan Sherpao)",
+   "retrieved": "2026-12-19",
+   "description": "Governor Of Khyber Pakhtunkhwa"
+  },
+  "syed mehdi shah": {
+   "name": "Syed Mehdi Shah",
+   "page": "Syed Mehdi Shah",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/State_emblem_of_Pakistan.svg/330px-State_emblem_of_Pakistan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/State_emblem_of_Pakistan.svg/960px-State_emblem_of_Pakistan.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Syed Mehdi Shah)",
+   "retrieved": "2026-12-19",
+   "description": "Chief Minister of Gilgit Baltistan"
+  },
+  "mir ghazanfar ali khan": {
+   "name": "Mir Ghazanfar Ali Khan",
+   "page": "Mir Ghazanfar Ali Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Mir_of_Hunza_240624.jpg/330px-Mir_of_Hunza_240624.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Mir_of_Hunza_240624.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Mir Ghazanfar Ali Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "hafiz hafeezur rehman": {
+   "name": "Hafiz Hafeezur Rehman",
+   "page": "Hafiz Hafeezur Rehman",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Hafiz_Hafeezur_Rehman.jpg/330px-Hafiz_Hafeezur_Rehman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Hafiz_Hafeezur_Rehman.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Hafiz Hafeezur Rehman)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician (born 1969)"
+  },
+  "sardar attique ahmed khan": {
+   "name": "Sardar Attique Ahmed Khan",
+   "page": "Attique Ahmed Khan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Attique_Ahmed_Khan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Attique_Ahmed_Khan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Attique Ahmed Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "chaudhry abdul majid": {
+   "name": "Chaudhry Abdul Majid",
+   "page": "Chaudhry Abdul Majid",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Chaudhry_Abdul_Majid_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Chaudhry_Abdul_Majid_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Chaudhry Abdul Majid)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "imran ahmed khan niazi": {
+   "name": "Imran Ahmed Khan Niazi",
+   "page": "Imran Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Prime_Minister_Imran_Khan_Adresses_the_Forum_01.jpg/330px-Prime_Minister_Imran_Khan_Adresses_the_Forum_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Prime_Minister_Imran_Khan_Adresses_the_Forum_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Imran Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Prime Minister of Pakistan (2018–2022)"
+  },
+  "mian muhammad nawaz sharif": {
+   "name": "Mian Muhammad Nawaz Sharif",
+   "page": "Nawaz Sharif",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/PrimeMinisterNawazSharif.jpg/330px-PrimeMinisterNawazSharif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/PrimeMinisterNawazSharif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Nawaz Sharif)",
+   "retrieved": "2026-12-19",
+   "description": "Prime Minister of Pakistan (1990–1993; 1997–1999; 2013–2017)"
+  },
+  "mian muhammad shehbaz sharif": {
+   "name": "Mian Muhammad Shehbaz Sharif",
+   "page": "Shehbaz Sharif",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Economic_Cooperation_Organization_July_2025_-_1751655083_%28cropped%29.jpg/330px-Economic_Cooperation_Organization_July_2025_-_1751655083_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Economic_Cooperation_Organization_July_2025_-_1751655083_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shehbaz Sharif)",
+   "retrieved": "2026-12-19",
+   "description": "Prime Minister of Pakistan (2022–2023; 2024–present)"
+  },
+  "shaukat aziz": {
+   "name": "Shaukat Aziz",
+   "page": "Shaukat Aziz",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Shaukat_Aziz.jpg/330px-Shaukat_Aziz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Shaukat_Aziz.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shaukat Aziz)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani banker and politician (born 1949)"
+  },
+  "yousaf raza gilani": {
+   "name": "Yousaf Raza Gilani",
+   "page": "Yousaf Raza Gillani",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Delegation_from_the_Islamic_Republic_of_Pakistan_-_28_January_%2854291952937%29_%28cropped%29_%28b%29.jpg/330px-Delegation_from_the_Islamic_Republic_of_Pakistan_-_28_January_%2854291952937%29_%28cropped%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Delegation_from_the_Islamic_Republic_of_Pakistan_-_28_January_%2854291952937%29_%28cropped%29_%28b%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Yousaf Raza Gillani)",
+   "retrieved": "2026-12-19",
+   "description": "Prime Minister of Pakistan, 2008–2012"
+  },
+  "nawaz sharif": {
+   "name": "Nawaz Sharif",
+   "page": "Nawaz Sharif",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/PrimeMinisterNawazSharif.jpg/330px-PrimeMinisterNawazSharif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/PrimeMinisterNawazSharif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Nawaz Sharif)",
+   "retrieved": "2026-12-19",
+   "description": "Prime Minister of Pakistan (1990–1993; 1997–1999; 2013–2017)"
+  },
+  "shahid khaqan abbasi": {
+   "name": "Shahid Khaqan Abbasi",
+   "page": "Shahid Khaqan Abbasi",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Shahid_Khaqan_Abbasi_%28cropped%29.jpg/330px-Shahid_Khaqan_Abbasi_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Shahid_Khaqan_Abbasi_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shahid Khaqan Abbasi)",
+   "retrieved": "2026-12-19",
+   "description": "Prime Minister of Pakistan from 2017 to 2018"
+  },
+  "nasirul mulk": {
+   "name": "Nasirul Mulk",
+   "page": "Nasirul Mulk",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Supreme_Court_of_Pakistan%2C_Islamabad_by_Usman_Ghani.jpg/330px-Supreme_Court_of_Pakistan%2C_Islamabad_by_Usman_Ghani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Supreme_Court_of_Pakistan%2C_Islamabad_by_Usman_Ghani.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Nasirul Mulk)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani jurist and politician (born 1950)"
+  },
+  "imran khan": {
+   "name": "Imran Khan",
+   "page": "Imran Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Prime_Minister_Imran_Khan_Adresses_the_Forum_01.jpg/330px-Prime_Minister_Imran_Khan_Adresses_the_Forum_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Prime_Minister_Imran_Khan_Adresses_the_Forum_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Imran Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Prime Minister of Pakistan (2018–2022)"
+  },
+  "shehbaz sharif": {
+   "name": "Shehbaz Sharif",
+   "page": "Shehbaz Sharif",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Economic_Cooperation_Organization_July_2025_-_1751655083_%28cropped%29.jpg/330px-Economic_Cooperation_Organization_July_2025_-_1751655083_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Economic_Cooperation_Organization_July_2025_-_1751655083_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shehbaz Sharif)",
+   "retrieved": "2026-12-19",
+   "description": "Prime Minister of Pakistan (2022–2023; 2024–present)"
+  },
+  "anwaar ul haq kakar": {
+   "name": "Anwaar-ul-Haq Kakar",
+   "page": "Anwaar ul Haq Kakar",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ilham_Aliyev_met_with_caretaker_Prime_Minister_of_Pakistan_in_Tashkent_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Ilham_Aliyev_met_with_caretaker_Prime_Minister_of_Pakistan_in_Tashkent_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Anwaar ul Haq Kakar)",
+   "retrieved": "2026-12-19",
+   "description": "Caretaker Prime Minister of Pakistan (born 1971)"
+  },
+  "ali amin khan gandapur": {
+   "name": "Ali Amin Khan Gandapur",
+   "page": "Ali Amin Gandapur",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ali_Amin_Gandapur%2C_22_April_2024%2C_Chief_Minister_KP_Ali_Amin_Gandapur_Press_Conference_in_Peshawar.png/330px-Ali_Amin_Gandapur%2C_22_April_2024%2C_Chief_Minister_KP_Ali_Amin_Gandapur_Press_Conference_in_Peshawar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Ali_Amin_Gandapur%2C_22_April_2024%2C_Chief_Minister_KP_Ali_Amin_Gandapur_Press_Conference_in_Peshawar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Ali Amin Gandapur)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "mushtaq ahmed ghani": {
+   "name": "Mushtaq Ahmed Ghani",
+   "page": "Mushtaq Ahmed Ghani",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mushtaq_Ahmed_Ghani_-_Speaker_Khyber_Pakhtunkhwa_Assembly.jpg/330px-Mushtaq_Ahmed_Ghani_-_Speaker_Khyber_Pakhtunkhwa_Assembly.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mushtaq_Ahmed_Ghani_-_Speaker_Khyber_Pakhtunkhwa_Assembly.jpg/3840px-Mushtaq_Ahmed_Ghani_-_Speaker_Khyber_Pakhtunkhwa_Assembly.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Mushtaq Ahmed Ghani)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "battagram": {
+   "name": "Battagram",
+   "page": "Battagram",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Battagram_City1.JPG/330px-Battagram_City1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Battagram_City1.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Battagram)",
+   "retrieved": "2026-12-19",
+   "description": "City in Khyber Pakhtunkhwa, Pakistan"
+  },
+  "buner": {
+   "name": "Buner",
+   "page": "Buner District",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Buner_3.jpg/330px-Buner_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Buner_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Buner District)",
+   "retrieved": "2026-12-19",
+   "description": "District of Khyber Pakhtunkhwa in Pakistan"
+  },
+  "gohar ali khan": {
+   "name": "Gohar Ali Khan",
+   "page": "Gohar Ali Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Gohar_Ali_Khan_July_2024.jpg/330px-Gohar_Ali_Khan_July_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Gohar_Ali_Khan_July_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Gohar Ali Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician (born 1971)"
+  },
+  "sardar hussain babak": {
+   "name": "Sardar Hussain Babak",
+   "page": "Sardar Hussain Babak",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sardar_Hussain_Babak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sardar_Hussain_Babak_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Sardar Hussain Babak)",
+   "retrieved": "2026-12-19",
+   "description": "Politician in Pakistan"
+  },
+  "bajaur": {
+   "name": "Bajaur",
+   "page": "Bajaur District",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Bajaur_Agency.jpg/330px-Bajaur_Agency.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Bajaur_Agency.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Bajaur District)",
+   "retrieved": "2026-12-19",
+   "description": "District in Khyber Pakhtunkhwa, Pakistan"
+  },
+  "anwar zeb khan": {
+   "name": "Anwar Zeb Khan",
+   "page": "Anwar Zeb Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Anwar_Zeb_Khan_%28cropped%29.jpg/330px-Anwar_Zeb_Khan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Anwar_Zeb_Khan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Anwar Zeb Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "najibullah khan": {
+   "name": "Najibullah Khan",
+   "page": "Mohammad Najibullah",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Mohammad_Najibullah_1986.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Mohammad_Najibullah_1986.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Mohammad Najibullah)",
+   "retrieved": "2026-12-19",
+   "description": "Leader of Afghanistan from 1987 to 1992"
+  },
+  "bannu": {
+   "name": "Bannu",
+   "page": "Bannu",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bannu%2C_Pakistan.jpg/330px-Bannu%2C_Pakistan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Bannu%2C_Pakistan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Bannu)",
+   "retrieved": "2026-12-19",
+   "description": "City in Khyber Pakhtunkhwa, Pakistan"
+  },
+  "pakhtoon yar khan": {
+   "name": "Pakhtoon Yar Khan",
+   "page": "Pakhtoon Yar Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pakhtoon_Yar_Khan.jpg/330px-Pakhtoon_Yar_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Pakhtoon_Yar_Khan.jpg/3840px-Pakhtoon_Yar_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Pakhtoon Yar Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "fazal muhammad khan": {
+   "name": "Fazal Muhammad Khan",
+   "page": "Fazal Muhammad Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Fazal_Muhammad_Khan_%28cropped%29.jpg/330px-Fazal_Muhammad_Khan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Fazal_Muhammad_Khan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Fazal Muhammad Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "sultan mohammad khan": {
+   "name": "Sultan Mohammad Khan",
+   "page": "Sultan Mohammad Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Sultan_Mohammad_Khan._Watercolour_by_a_Company_artist%2C_Punjab%2C_ca.1865.jpg/330px-Sultan_Mohammad_Khan._Watercolour_by_a_Company_artist%2C_Punjab%2C_ca.1865.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sultan_Mohammad_Khan._Watercolour_by_a_Company_artist%2C_Punjab%2C_ca.1865.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Sultan Mohammad Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Regent of Kabul from 1823 to 1826"
+  },
+  "ali amin gandapur": {
+   "name": "Ali Amin Gandapur",
+   "page": "Ali Amin Gandapur",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ali_Amin_Gandapur%2C_22_April_2024%2C_Chief_Minister_KP_Ali_Amin_Gandapur_Press_Conference_in_Peshawar.png/330px-Ali_Amin_Gandapur%2C_22_April_2024%2C_Chief_Minister_KP_Ali_Amin_Gandapur_Press_Conference_in_Peshawar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Ali_Amin_Gandapur%2C_22_April_2024%2C_Chief_Minister_KP_Ali_Amin_Gandapur_Press_Conference_in_Peshawar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Ali Amin Gandapur)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "fatehullah khan miankhel": {
+   "name": "Fatehullah Khan Miankhel",
+   "page": "Fatehullah Khan Miankhel",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Fatehullahkhanmiankhel.jpg/330px-Fatehullahkhanmiankhel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Fatehullahkhanmiankhel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Fatehullah Khan Miankhel)",
+   "retrieved": "2026-12-19",
+   "description": "Member of the National Assembly of Pakistan from Dera Ismail Khan (2024–2029)"
+  },
+  "omar ayub": {
+   "name": "Omar Ayub",
+   "page": "Omar Ayub",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Omar_Ayub_Khan_in_National_Assembly.jpg/330px-Omar_Ayub_Khan_in_National_Assembly.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Omar_Ayub_Khan_in_National_Assembly.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Omar Ayub)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician (born 1970)"
+  },
+  "akbar ayub khan": {
+   "name": "Akbar Ayub Khan",
+   "page": "Akbar Ayub Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/694699_3969306_akbar-ayub-khan_akhbar.webp/330px-694699_3969306_akbar-ayub-khan_akhbar.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/694699_3969306_akbar-ayub-khan_akhbar.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Akbar Ayub Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "arshad ayub khan": {
+   "name": "Arshad Ayub Khan",
+   "page": "Arshad Ayub Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Arshad_Ayub_Khan.jpg/330px-Arshad_Ayub_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Arshad_Ayub_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Arshad Ayub Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician and businessman"
+  },
+  "shahjee gul afridi": {
+   "name": "Shahjee Gul Afridi",
+   "page": "Shahjee Gul Afridi",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Shahjee_Gul_Afridi.jpg/330px-Shahjee_Gul_Afridi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Shahjee_Gul_Afridi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shahjee Gul Afridi)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "muhammad sohail afridi": {
+   "name": "Muhammad Sohail Afridi",
+   "page": "Sohail Afridi",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sohail_afridi_in_a_pti_youtube_channel_video_giving_a_briefing_regarding_the_CM_change_process_going_on.jpg/330px-Sohail_afridi_in_a_pti_youtube_channel_video_giving_a_briefing_regarding_the_CM_change_process_going_on.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sohail_afridi_in_a_pti_youtube_channel_video_giving_a_briefing_regarding_the_CM_change_process_going_on.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Sohail Afridi)",
+   "retrieved": "2026-12-19",
+   "description": "Chief Minister Of Khyber Pakhtunkhwa from 2025 to 2026"
+  },
+  "kohat": {
+   "name": "Kohat",
+   "page": "Kohat",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Ghamkol_Shareef_Kohat%2C_KPK_Pakistan.jpg/330px-Ghamkol_Shareef_Kohat%2C_KPK_Pakistan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Ghamkol_Shareef_Kohat%2C_KPK_Pakistan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Kohat)",
+   "retrieved": "2026-12-19",
+   "description": "City in Khyber Pakhtunkhwa, Pakistan"
+  },
+  "shehryar afridi": {
+   "name": "Shehryar Afridi",
+   "page": "Shehryar Afridi",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Shehryar_Khan_Afridi.jpg/330px-Shehryar_Khan_Afridi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Shehryar_Khan_Afridi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shehryar Afridi)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "lakki marwat": {
+   "name": "Lakki Marwat",
+   "page": "Lakki Marwat",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sweet_Khyber_Pakhtunkhwa%2C_Pakistan.jpg/330px-Sweet_Khyber_Pakhtunkhwa%2C_Pakistan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Sweet_Khyber_Pakhtunkhwa%2C_Pakistan.jpg/3840px-Sweet_Khyber_Pakhtunkhwa%2C_Pakistan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Lakki Marwat)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani town"
+  },
+  "sher afzal marwat": {
+   "name": "Sher Afzal Marwat",
+   "page": "Sher Afzal Marwat",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Sher_Afzal_Marwat.jpg/330px-Sher_Afzal_Marwat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Sher_Afzal_Marwat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Sher Afzal Marwat)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani lawyer and politician"
+  },
+  "lower chitral": {
+   "name": "Lower Chitral",
+   "page": "Lower Chitral District",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_City_of_Chitral_and_Tirich_Mir.jpg/330px-The_City_of_Chitral_and_Tirich_Mir.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_City_of_Chitral_and_Tirich_Mir.jpg/3840px-The_City_of_Chitral_and_Tirich_Mir.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Lower Chitral District)",
+   "retrieved": "2026-12-19",
+   "description": "District in Pakistan"
+  },
+  "siraj ul haq": {
+   "name": "Siraj-ul-Haq",
+   "page": "Siraj-ul-Haq",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Siraj_ul_Haq.png/330px-Siraj_ul_Haq.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Siraj_ul_Haq.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Siraj-ul-Haq)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "ubaidur rahman": {
+   "name": "Ubaidur Rahman",
+   "page": "Ubaidur Rahman",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/PTV_Inauguration_1964.png/330px-PTV_Inauguration_1964.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/PTV_Inauguration_1964.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Ubaidur Rahman)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani electrical engineer and broadcaster"
+  },
+  "liaqat ali khan": {
+   "name": "Liaqat Ali Khan",
+   "page": "Liaquat Ali Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Liaquat_Ali_Khan_1945.jpg/330px-Liaquat_Ali_Khan_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Liaquat_Ali_Khan_1945.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Liaquat Ali Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Prime Minister of Pakistan from 1947 to 1951"
+  },
+  "ali wazir": {
+   "name": "Ali Wazir",
+   "page": "Ali Wazir",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Muhammad_Ali_Wazir.jpg/330px-Muhammad_Ali_Wazir.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Muhammad_Ali_Wazir.jpg/3840px-Muhammad_Ali_Wazir.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Ali Wazir)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician and activist"
+  },
+  "ajab gul": {
+   "name": "Ajab Gul",
+   "page": "Ajab Gul",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Ajab-gul.jpg/330px-Ajab-gul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ajab-gul.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Ajab Gul)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani actor and film director (born 1964)"
+  },
+  "junaid akbar": {
+   "name": "Junaid Akbar",
+   "page": "Junaid Akbar",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Junaid_Akbar.jpg/330px-Junaid_Akbar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Junaid_Akbar.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Junaid Akbar)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician (born 1977)"
+  },
+  "musavir khan": {
+   "name": "Musavir Khan",
+   "page": "Musavir Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Pir_Musavir_Khan_Ghazi.jpg/330px-Pir_Musavir_Khan_Ghazi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Pir_Musavir_Khan_Ghazi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Musavir Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "mansehra": {
+   "name": "Mansehra",
+   "page": "Mansehra",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Mansehra_Snow_fall.jpg/330px-Mansehra_Snow_fall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Mansehra_Snow_fall.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Mansehra)",
+   "retrieved": "2026-12-19",
+   "description": "City in Khyber Pakhtunkhwa, Pakistan"
+  },
+  "babar saleem swati": {
+   "name": "Babar Saleem Swati",
+   "page": "Babar Saleem Swati",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Babar_Saleem_Swati.jpg/330px-Babar_Saleem_Swati.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/64/Babar_Saleem_Swati.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Babar Saleem Swati)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "abdul shakoor": {
+   "name": "Abdul Shakoor",
+   "page": "Abdul Shakoor",
+   "url": "https://upload.wikimedia.org/wikipedia/en/8/8b/Abdul_Shakoor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/en/8/8b/Abdul_Shakoor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Abdul Shakoor)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician (1968–2023)"
+  },
+  "haider khan hoti": {
+   "name": "Haider Khan Hoti",
+   "page": "Haider Khan Hoti",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ameer_Haider_Khan_Hoti_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ameer_Haider_Khan_Hoti_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Haider Khan Hoti)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "ali muhammad khan": {
+   "name": "Ali Muhammad Khan",
+   "page": "Ali Muhammad Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ali_Muhammad_Khan.jpg/330px-Ali_Muhammad_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Ali_Muhammad_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Ali Muhammad Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "north waziristan": {
+   "name": "North Waziristan",
+   "page": "North Waziristan District",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Shawall_Bush_Irea_15_-_panoramio.jpg/330px-Shawall_Bush_Irea_15_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Shawall_Bush_Irea_15_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: North Waziristan District)",
+   "retrieved": "2026-12-19",
+   "description": "Third-tier administrative unit of Pakistan"
+  },
+  "muhammad idrees": {
+   "name": "Muhammad Idrees",
+   "page": "Muhammad Idrees",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Muhammad_idrees_1.jpg/330px-Muhammad_idrees_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Muhammad_idrees_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Muhammad Idrees)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "sohail afridi": {
+   "name": "Sohail Afridi",
+   "page": "Sohail Afridi",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sohail_afridi_in_a_pti_youtube_channel_video_giving_a_briefing_regarding_the_CM_change_process_going_on.jpg/330px-Sohail_afridi_in_a_pti_youtube_channel_video_giving_a_briefing_regarding_the_CM_change_process_going_on.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sohail_afridi_in_a_pti_youtube_channel_video_giving_a_briefing_regarding_the_CM_change_process_going_on.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Sohail Afridi)",
+   "retrieved": "2026-12-19",
+   "description": "Chief Minister Of Khyber Pakhtunkhwa from 2025 to 2026"
+  },
+  "shandana gulzar": {
+   "name": "Shandana Gulzar",
+   "page": "Shandana Gulzar",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Shandana_Gulzar_Khan.jpg/330px-Shandana_Gulzar_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Shandana_Gulzar_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shandana Gulzar)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "arbab alamgir khan": {
+   "name": "Arbab Alamgir Khan",
+   "page": "Arbab Alamgir Khan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Arbab_Alamgir_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Arbab_Alamgir_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Arbab Alamgir Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "zahir khan": {
+   "name": "Zahir Khan",
+   "page": "Zaheer Khan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Zaheer_Khan_at_the_CPAA_show_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Zaheer_Khan_at_the_CPAA_show_2018_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Zaheer Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Indian cricketer"
+  },
+  "taimur khan jhagra": {
+   "name": "Taimur Khan Jhagra",
+   "page": "Taimur Khan Jhagra",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taimur_Khan_Jhaghra.jpg/330px-Taimur_Khan_Jhaghra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Taimur_Khan_Jhaghra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Taimur Khan Jhagra)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "arbab zarak khan": {
+   "name": "Arbab Zarak Khan",
+   "page": "Arbab Zarak Khan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Arbab_Zarak_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Arbab_Zarak_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Arbab Zarak Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "syed qasim ali shah": {
+   "name": "Syed Qasim Ali Shah",
+   "page": "Syed Qasim Ali Shah",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Syed_Qasim_Ali_Shah.jpg/330px-Syed_Qasim_Ali_Shah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Syed_Qasim_Ali_Shah.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Syed Qasim Ali Shah)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "kamran khan bangash": {
+   "name": "Kamran Khan Bangash",
+   "page": "Kamran Khan Bangash",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kamran_Khan_Bangash_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Kamran_Khan_Bangash_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Kamran Khan Bangash)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "fazal elahi": {
+   "name": "Fazal Elahi",
+   "page": "Fazal Elahi Chaudhry",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Fazal_E_Ch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Fazal_E_Ch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Fazal Elahi Chaudhry)",
+   "retrieved": "2026-12-19",
+   "description": "President of Pakistan from 1973 to 1978"
+  },
+  "shangla": {
+   "name": "Shangla",
+   "page": "Shangla District",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Shangla_%2811%29.JPG/330px-Shangla_%2811%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Shangla_%2811%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shangla District)",
+   "retrieved": "2026-12-19",
+   "description": "District of Khyber Pakhtunkhwa in Pakistan"
+  },
+  "amir muqam": {
+   "name": "Amir Muqam",
+   "page": "Amir Muqam",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Amir_Muqam_%28cropped%29.jpg/330px-Amir_Muqam_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Amir_Muqam_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Amir Muqam)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "asad qaiser": {
+   "name": "Asad Qaiser",
+   "page": "Asad Qaiser",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Asad_Qaiser_Speaking.jpg/330px-Asad_Qaiser_Speaking.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Asad_Qaiser_Speaking.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Asad Qaiser)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician (born 1969)"
+  },
+  "shahram khan tarakai": {
+   "name": "Shahram Khan Tarakai",
+   "page": "Shahram Khan Tarakai",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Shahram_Khan_Tarrakai_%28cropped%29.jpg/330px-Shahram_Khan_Tarrakai_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Shahram_Khan_Tarrakai_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shahram Khan Tarakai)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician & Member National Assembly Of Pakistan From District Swabi"
+  },
+  "malala yousafzai": {
+   "name": "Malala Yousafzai",
+   "page": "Malala Yousafzai",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Malala_at_the_2026_Nobel_Peace_Prize_Ceremony_%28cropped%29.jpg/330px-Malala_at_the_2026_Nobel_Peace_Prize_Ceremony_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Malala_at_the_2026_Nobel_Peace_Prize_Ceremony_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Malala Yousafzai)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani education activist (born 1997)"
+  },
+  "torghar": {
+   "name": "Torghar",
+   "page": "Torghar District",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Barndo.JPG/330px-Barndo.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Barndo.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Torghar District)",
+   "retrieved": "2026-12-19",
+   "description": "District in Khyber Pakhtunkhwa, Pakistan"
+  },
+  "upper chitral": {
+   "name": "Upper Chitral",
+   "page": "Upper Chitral District",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Sunrise_in_QL.jpg/330px-Sunrise_in_QL.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Sunrise_in_QL.jpg/3840px-Sunrise_in_QL.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Upper Chitral District)",
+   "retrieved": "2026-12-19",
+   "description": "District in Pakistan"
+  },
+  "shakeel ahmad": {
+   "name": "Shakeel Ahmad",
+   "page": "Shakeel Ahmad",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Shri_Shaqeel_Ahmed_in_his_office_after_taking_over_the_charge_as_the_Minister_of_State_for_Communications_%26_Information_Technology_in_New_Delhi_on_May_24%2C_2004.jpg/330px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Shri_Shaqeel_Ahmed_in_his_office_after_taking_over_the_charge_as_the_Minister_of_State_for_Communications_%26_Information_Technology_in_New_Delhi_on_May_24%2C_2004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shakeel Ahmad)",
+   "retrieved": "2026-12-19",
+   "description": "Indian politician"
+  },
+  "upper dir": {
+   "name": "Upper Dir",
+   "page": "Upper Dir District",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jazz_banda_dir.jpg/330px-Jazz_banda_dir.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Jazz_banda_dir.jpg/3840px-Jazz_banda_dir.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Upper Dir District)",
+   "retrieved": "2026-12-19",
+   "description": "District in Khyber Pakhtunkhwa, Pakistan"
+  },
+  "muhammad ali": {
+   "name": "Muhammad Ali",
+   "page": "Muhammad Ali",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Muhammad_Ali_NYWTS.jpg/330px-Muhammad_Ali_NYWTS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Muhammad_Ali_NYWTS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Muhammad Ali)",
+   "retrieved": "2026-12-19",
+   "description": "American boxer and activist (1942–2016)"
+  },
+  "muhammad yamin": {
+   "name": "Muhammad Yamin",
+   "page": "Mohammad Yamin",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mohammad_Yamin%2C_Kami_Perkenalkan_%281954%29%2C_p31.jpg/330px-Mohammad_Yamin%2C_Kami_Perkenalkan_%281954%29%2C_p31.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Mohammad_Yamin%2C_Kami_Perkenalkan_%281954%29%2C_p31.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Mohammad Yamin)",
+   "retrieved": "2026-12-19",
+   "description": "Indonesian poet, revolutionary, and politician (1903–1962)"
+  },
+  "muhammad anwar khan": {
+   "name": "Muhammad Anwar Khan",
+   "page": "Muhammad Anwar Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/General_Anwar_Khan.jpg/330px-General_Anwar_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/General_Anwar_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Muhammad Anwar Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani general (1915–2005)"
+  },
+  "saeed anwar": {
+   "name": "Saeed Anwar",
+   "page": "Saeed Anwar",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Saeed_Anwar_%28Jan%2C_2023%29.jpg/330px-Saeed_Anwar_%28Jan%2C_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Saeed_Anwar_%28Jan%2C_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Saeed Anwar)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani cricketer"
+  },
+  "asad shafiq": {
+   "name": "Asad Shafiq",
+   "page": "Asad Shafiq",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Asad_Shafiq.png/330px-Asad_Shafiq.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Asad_Shafiq.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Asad Shafiq)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani cricketer"
+  },
+  "shigar": {
+   "name": "Shigar",
+   "page": "Shigar",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Shigar%2C_Skardu.jpg/330px-Shigar%2C_Skardu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Shigar%2C_Skardu.jpg/3840px-Shigar%2C_Skardu.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shigar)",
+   "retrieved": "2026-12-19",
+   "description": "Town in Gilgit–Baltistan, Pakistan"
+  },
+  "kharmang": {
+   "name": "Kharmang",
+   "page": "Kharmang Valley",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Tolti_Kusuru.JPG/330px-Tolti_Kusuru.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Tolti_Kusuru.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Kharmang Valley)",
+   "retrieved": "2026-12-19",
+   "description": "Valley in Gilgit–Baltistan, Pakistan"
+  },
+  "iqbal hassan": {
+   "name": "Iqbal Hassan",
+   "page": "Iqbal Hassan",
+   "url": "https://upload.wikimedia.org/wikipedia/en/b/b4/Iqbal_Hassan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/en/b/b4/Iqbal_Hassan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Iqbal Hassan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani film actor (1942–1984)"
+  },
+  "abaid ullah baig": {
+   "name": "Abaid Ullah Baig",
+   "page": "Abaid Ullah Baig",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Col_Abaid_Ullah_Baig.jpg/330px-Col_Abaid_Ullah_Baig.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Col_Abaid_Ullah_Baig.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Abaid Ullah Baig)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician from Gilgit-Baltistan"
+  },
+  "shamsul haq": {
+   "name": "Shamsul Haq",
+   "page": "Shamsul Haq",
+   "url": "https://upload.wikimedia.org/wikipedia/en/c/c0/Shamsul_Haq.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/en/c/c0/Shamsul_Haq.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Shamsul Haq)",
+   "retrieved": "2026-12-19",
+   "description": "Bangladeshi politician (1927–1998)"
+  },
+  "raja farooq haider": {
+   "name": "Raja Farooq Haider",
+   "page": "Raja Farooq Haider Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Raja_Farooq_Haider_Khan.jpg/330px-Raja_Farooq_Haider_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Raja_Farooq_Haider_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Raja Farooq Haider Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Kashmiri politician"
+  },
+  "raja farooq haider khan": {
+   "name": "Raja Farooq Haider Khan",
+   "page": "Raja Farooq Haider Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Raja_Farooq_Haider_Khan.jpg/330px-Raja_Farooq_Haider_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Raja_Farooq_Haider_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Raja Farooq Haider Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Kashmiri politician"
+  },
+  "attique ahmed khan": {
+   "name": "Attique Ahmed Khan",
+   "page": "Attique Ahmed Khan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Attique_Ahmed_Khan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Attique_Ahmed_Khan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Attique Ahmed Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician"
+  },
+  "sardar muhammad yaqoob khan": {
+   "name": "Sardar Muhammad Yaqoob Khan",
+   "page": "Muhammad Yaqoob Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Sardar_Yaqoob_Khan_President_AJK.jpg/330px-Sardar_Yaqoob_Khan_President_AJK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Sardar_Yaqoob_Khan_President_AJK.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Muhammad Yaqoob Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani businessman and politician"
+  },
+  "ali asghar khan": {
+   "name": "Ali Asghar Khan",
+   "qid": "Q4724670",
+   "file": "Ali Asghar Khan Tehreek Insaf PTI Aman Ittehad Hazara Abbottabad4.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ali%20Asghar%20Khan%20Tehreek%20Insaf%20PTI%20Aman%20Ittehad%20Hazara%20Abbottabad4.jpg?width=480",
+   "license": "See Commons file page (public domain / CC licensed)",
+   "source": "Wikidata P18 (Q4724670) via Wikimedia Commons Special:FilePath",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician",
+   "_from": "wikidata-p18-run1"
+  },
+  "fazal ur rehman": {
+   "name": "Fazal-ur-Rehman",
+   "qid": "Q3067725",
+   "file": "Fazl-ur-Rehman (30287690872) (cropped).jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fazl-ur-Rehman%20(30287690872)%20(cropped).jpg?width=480",
+   "license": "See Commons file page (public domain / CC licensed)",
+   "source": "Wikidata P18 (Q3067725) via Wikimedia Commons Special:FilePath",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician",
+   "_from": "wikidata-p18-run1"
+  },
+  "tariq saeed": {
+   "name": "Tariq Saeed",
+   "qid": "Q124517852",
+   "file": "PK-107-Tariq-Saeed.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PK-107-Tariq-Saeed.jpg?width=480",
+   "license": "See Commons file page (public domain / CC licensed)",
+   "source": "Wikidata P18 (Q124517852) via Wikimedia Commons Special:FilePath",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician",
+   "_from": "wikidata-p18-run1"
+  },
+  "azam khan": {
+   "name": "Azam Khan",
+   "qid": "Q4832168",
+   "file": "Mohammad Azam Khan 1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mohammad%20Azam%20Khan%201.jpg?width=480",
+   "license": "See Commons file page (public domain / CC licensed)",
+   "source": "Wikidata P18 (Q4832168) via Wikimedia Commons Special:FilePath",
+   "retrieved": "2026-12-19",
+   "description": "politician from UP, India",
+   "_from": "wikidata-p18-run1"
+  },
+  "nazir ahmed": {
+   "name": "Nazir Ahmed",
+   "qid": "Q11181251",
+   "file": "Nazir-Ahmed-Queen-Elizabeth.jpg",
+   "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nazir-Ahmed-Queen-Elizabeth.jpg?width=480",
+   "license": "See Commons file page (public domain / CC licensed)",
+   "source": "Wikidata P18 (Q11181251) via Wikimedia Commons Special:FilePath",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani experimental physicist (1898–1973)",
+   "_from": "wikidata-p18-run1"
+  },
+  "muhammad sohail khan afridi": {
+   "name": "Muhammad Sohail Khan Afridi",
+   "page": "Sohail Afridi",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sohail_afridi_in_a_pti_youtube_channel_video_giving_a_briefing_regarding_the_CM_change_process_going_on.jpg/330px-Sohail_afridi_in_a_pti_youtube_channel_video_giving_a_briefing_regarding_the_CM_change_process_going_on.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sohail_afridi_in_a_pti_youtube_channel_video_giving_a_briefing_regarding_the_CM_change_process_going_on.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Sohail Afridi)",
+   "retrieved": "2026-12-19",
+   "description": "Chief Minister Of Khyber Pakhtunkhwa from 2025 to 2026"
+  },
+  "sardar sikandar hayat khan": {
+   "name": "Sardar Sikandar Hayat Khan",
+   "page": "Sikandar Hayat Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Sir_Sikandar_Hayat_Khan.png/330px-Sir_Sikandar_Hayat_Khan.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Sir_Sikandar_Hayat_Khan.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Sikandar Hayat Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Indian politician and statesman (1892–1942)"
+  },
+  "raja muhammad farooq haider khan": {
+   "name": "Raja Muhammad Farooq Haider Khan",
+   "page": "Raja Farooq Haider Khan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Raja_Farooq_Haider_Khan.jpg/330px-Raja_Farooq_Haider_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Raja_Farooq_Haider_Khan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Raja Farooq Haider Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Kashmiri politician"
+  },
+  "governor faisal karim kundi": {
+   "name": "Governor Faisal Karim Kundi",
+   "page": "Faisal Kundi",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Governor_Khyber_Pakhtunkhwa%2C_Faisal_Karim_Kundi.jpg/330px-Governor_Khyber_Pakhtunkhwa%2C_Faisal_Karim_Kundi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Governor_Khyber_Pakhtunkhwa%2C_Faisal_Karim_Kundi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Faisal Kundi)",
+   "retrieved": "2026-12-19",
+   "description": "Governor of Khyber Pakhtunkhwa since 2025"
+  },
+  "pml government": {
+   "name": "PML government",
+   "page": "Pakistan Muslim League – Nawaz",
+   "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Pakistan_Muslim_League_Nawaz_logo.svg/330px-Pakistan_Muslim_League_Nawaz_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/41/Pakistan_Muslim_League_Nawaz_logo.svg/330px-Pakistan_Muslim_League_Nawaz_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Pakistan Muslim League – Nawaz)",
+   "retrieved": "2026-12-19",
+   "description": "Political party in Pakistan"
+  },
+  "kp s hazara division pti bench": {
+   "name": "KP's Hazara division PTI bench",
+   "page": "2024 Khyber Pakhtunkhwa provincial election",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2024_Khyber_Pakthunkhwa_provincial_election_result.svg/330px-2024_Khyber_Pakthunkhwa_provincial_election_result.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2024_Khyber_Pakthunkhwa_provincial_election_result.svg/1920px-2024_Khyber_Pakthunkhwa_provincial_election_result.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: 2024 Khyber Pakhtunkhwa provincial election)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani provincial election"
+  },
+  "asfandyar wali khan aimal wali khan": {
+   "name": "Asfandyar Wali Khan / Aimal Wali Khan",
+   "page": "Abdul Wali Khan",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Abdul_Wali_Khan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Abdul_Wali_Khan_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Abdul Wali Khan)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani politician (1917–2006)"
+  },
+  "kohat s pti backed 2024 winners": {
+   "name": "Kohat's PTI-backed 2024 winners",
+   "page": "2024 Pakistani general election",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2024_Pakistani_general_election_-_Results.svg/330px-2024_Pakistani_general_election_-_Results.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2024_Pakistani_general_election_-_Results.svg/960px-2024_Pakistani_general_election_-_Results.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: 2024 Pakistani general election)",
+   "retrieved": "2026-12-19",
+   "description": ""
+  },
+  "kurram s 2024 jui f and independent winners": {
+   "name": "Kurram's 2024 JUI-F and independent winners",
+   "page": "2024 Khyber Pakhtunkhwa provincial election",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2024_Khyber_Pakthunkhwa_provincial_election_result.svg/330px-2024_Khyber_Pakthunkhwa_provincial_election_result.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/2024_Khyber_Pakthunkhwa_provincial_election_result.svg/1920px-2024_Khyber_Pakthunkhwa_provincial_election_result.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: 2024 Khyber Pakhtunkhwa provincial election)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani provincial election"
+  },
+  "chitral s single seat pti backed mna mpa bloc": {
+   "name": "Chitral's single-seat PTI-backed MNA/MPA bloc",
+   "page": "2024 Pakistani general election",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2024_Pakistani_general_election_-_Results.svg/330px-2024_Pakistani_general_election_-_Results.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2024_Pakistani_general_election_-_Results.svg/960px-2024_Pakistani_general_election_-_Results.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: 2024 Pakistani general election)",
+   "retrieved": "2026-12-19",
+   "description": ""
+  },
+  "diamer s gb assembly delegation": {
+   "name": "Diamer's GB Assembly delegation",
+   "page": "Gilgit-Baltistan",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Trekkers_along_with_porters_towards_Snow_Lake%2C_over_Biafo_Glacier_61Km.jpg/330px-Trekkers_along_with_porters_towards_Snow_Lake%2C_over_Biafo_Glacier_61Km.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Trekkers_along_with_porters_towards_Snow_Lake%2C_over_Biafo_Glacier_61Km.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: Gilgit-Baltistan)",
+   "retrieved": "2026-12-19",
+   "description": "Region administered by Pakistan"
+  },
+  "poonch s postponed 2026 constituency": {
+   "name": "Poonch's postponed 2026 constituency",
+   "page": "2026 Azad Kashmiri general election",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2026_Azad_Kashmiri_general_election_results.svg/330px-2026_Azad_Kashmiri_general_election_results.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2026_Azad_Kashmiri_general_election_results.svg/1920px-2026_Azad_Kashmiri_general_election_results.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Commons lead image via Wikipedia REST summary — see file page for license",
+   "source": "en.wikipedia.org REST summary (page: 2026 Azad Kashmiri general election)",
+   "retrieved": "2026-12-19",
+   "description": "Pakistani regional election"
+  }
+ }
+}

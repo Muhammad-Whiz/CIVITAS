@@ -1,0 +1,3216 @@
+{
+ "type": "FeatureCollection",
+ "meta": {
+  "title": "CIVITAS tehsil register — verified tehsil HQ coordinates",
+  "generated": "2026-12-19",
+  "source": "Wikidata SPARQL exact-label lookup; containment verified against UN OCHA HDX COD-AB district polygons",
+  "honesty": "Only tehsils with verified coordinates appear here; unresolved tehsils are listed in meta.unresolved (unknown, not invented). Tehsil lists themselves may lag 2025 reorganizations (see admin_hierarchy.json tehsilAsOf).",
+  "counts": {
+   "tehsilsTotal": 246,
+   "resolved": 122,
+   "unresolved": 124
+  },
+  "unresolved": [
+   {
+    "tehsil": "Lower Tanawal",
+    "district": "Abbottabad",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Allai",
+    "district": "Allai",
+    "region": "KP",
+    "candidates": [
+     "Q30022139:Allai"
+    ]
+   },
+   {
+    "tehsil": "Gadezai",
+    "district": "Buner",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Mandanr",
+    "district": "Buner",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Utman Khel",
+    "district": "Bajaur",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Lar Jam",
+    "district": "Central Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Wari",
+    "district": "Central Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Akhagram Karo",
+    "district": "Central Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Nehag Dara",
+    "district": "Central Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Sahib Abad",
+    "district": "Central Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Tall",
+    "district": "Hangu",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Bagh Maidan",
+    "district": "Khyber",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Bara",
+    "district": "Khyber",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Bazar Zakha Khel",
+    "district": "Khyber",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Fort Salop",
+    "district": "Khyber",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Jamrud",
+    "district": "Khyber",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Mula Gori",
+    "district": "Khyber",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Painda Cheena",
+    "district": "Khyber",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Takht-e-Nasrati",
+    "district": "Karak",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Bataira / Kolai",
+    "district": "Kolai Palas",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Dara Adam Khel",
+    "district": "Kohat",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Gumbat",
+    "district": "Kohat",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Bettani",
+    "district": "Lakki Marwat",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Lakki Marwat",
+    "district": "Lakki Marwat",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Sari Naurang",
+    "district": "Lakki Marwat",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Adenzai",
+    "district": "Lower Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Khal",
+    "district": "Lower Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Lal Qilla",
+    "district": "Lower Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Munda",
+    "district": "Lower Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Samar Bagh",
+    "district": "Lower Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Birmil",
+    "district": "Lower South Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Shakai",
+    "district": "Lower South Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Toi Khulla",
+    "district": "Lower South Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Sam Ranizai",
+    "district": "Malakand",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Swat Ranizai",
+    "district": "Malakand",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Thana Baizai",
+    "district": "Malakand",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Utman Khel",
+    "district": "Malakand",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Bala Kot",
+    "district": "Mansehra",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Ghari Kapura",
+    "district": "Mardan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Takht Bhai",
+    "district": "Mardan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Ambar Utman Khel",
+    "district": "Mohmand",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Halim Zai",
+    "district": "Mohmand",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Pindiali",
+    "district": "Mohmand",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Pran Ghar",
+    "district": "Mohmand",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Safi",
+    "district": "Mohmand",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Upper Mohmand",
+    "district": "Mohmand",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Yake Ghund",
+    "district": "Mohmand",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Dossali",
+    "district": "North Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Gharyum",
+    "district": "North Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Ghulam Khan",
+    "district": "North Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Miran Shah",
+    "district": "North Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Shewa",
+    "district": "North Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Spinwam",
+    "district": "North Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Jehangira",
+    "district": "Nowshera",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Central Orakzai",
+    "district": "Orakzai",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Ismail Zai",
+    "district": "Orakzai",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Lower Orakzai",
+    "district": "Orakzai",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Upper Orakzai",
+    "district": "Orakzai",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Paharpur",
+    "district": "Paharpur",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Paniala",
+    "district": "Paharpur",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Badbher",
+    "district": "Peshawar",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Hassan Khel",
+    "district": "Peshawar",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Peshawar City",
+    "district": "Peshawar",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Peshtakhara",
+    "district": "Peshawar",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Shah Alam",
+    "district": "Peshawar",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Makhuzai",
+    "district": "Shangla",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Shahpur",
+    "district": "Shangla",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Puran",
+    "district": "Shangla",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Razar",
+    "district": "Swabi",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Topi",
+    "district": "Swabi",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Khwaza Khela",
+    "district": "Swat",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Babuzai",
+    "district": "Swat",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Daur Maira",
+    "district": "Torghar",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Khander Hassanzai",
+    "district": "Torghar",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Buni",
+    "district": "Upper Chitral",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Mulkoh",
+    "district": "Upper Chitral",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Torkoh",
+    "district": "Upper Chitral",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Barawal",
+    "district": "Upper Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Kalkot",
+    "district": "Upper Dir",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Dassu",
+    "district": "Upper Kohistan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Harban Basha",
+    "district": "Upper Kohistan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Kandia",
+    "district": "Upper Kohistan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Ladha",
+    "district": "Upper South Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Makin",
+    "district": "Upper South Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Sararogha",
+    "district": "Upper South Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Sarwakai",
+    "district": "Upper South Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Shaktoi",
+    "district": "Upper South Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Shawal",
+    "district": "Upper South Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Tiarza",
+    "district": "Upper South Waziristan",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Behrain",
+    "district": "Upper Swat",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Matta",
+    "district": "Upper Swat",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Khwaza Khela",
+    "district": "Upper Swat",
+    "region": "KP",
+    "candidates": []
+   },
+   {
+    "tehsil": "Daghoni",
+    "district": "Ghanche",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Masherbrum",
+    "district": "Ghanche",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Chorbat",
+    "district": "Ghanche",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Ghowari",
+    "district": "Ghanche",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Keris",
+    "district": "Ghanche",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Gulabpur",
+    "district": "Shigar",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Gultari",
+    "district": "Skardu",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Roundu",
+    "district": "Skardu",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Gamba",
+    "district": "Skardu",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Ishkoman",
+    "district": "Ghizer",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Yasin",
+    "district": "Ghizer",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Gupis",
+    "district": "Ghizer",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Shinaki",
+    "district": "Hunza",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Shenbar/Chalt",
+    "district": "Nagar",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Darel",
+    "district": "Diamer",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Tangir",
+    "district": "Diamer",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Babusar",
+    "district": "Diamer",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Goharabad",
+    "district": "Diamer",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Shounter",
+    "district": "Astore",
+    "region": "GB",
+    "candidates": []
+   },
+   {
+    "tehsil": "Nasirabad",
+    "district": "Muzaffarabad",
+    "region": "AJK",
+    "candidates": [
+     "Q25653127:Nasirabad Tehsil"
+    ]
+   },
+   {
+    "tehsil": "Hari Ghel",
+    "district": "Bagh",
+    "region": "AJK",
+    "candidates": []
+   },
+   {
+    "tehsil": "Rera",
+    "district": "Bagh",
+    "region": "AJK",
+    "candidates": []
+   },
+   {
+    "tehsil": "Haveli",
+    "district": "Haveli",
+    "region": "AJK",
+    "candidates": []
+   },
+   {
+    "tehsil": "Khurshidabad",
+    "district": "Haveli",
+    "region": "AJK",
+    "candidates": []
+   },
+   {
+    "tehsil": "Mumtazabad",
+    "district": "Haveli",
+    "region": "AJK",
+    "candidates": []
+   },
+   {
+    "tehsil": "Baloch",
+    "district": "Sudhnoti",
+    "region": "AJK",
+    "candidates": []
+   },
+   {
+    "tehsil": "Mang",
+    "district": "Sudhnoti",
+    "region": "AJK",
+    "candidates": []
+   },
+   {
+    "tehsil": "Pallandri",
+    "district": "Sudhnoti",
+    "region": "AJK",
+    "candidates": []
+   },
+   {
+    "tehsil": "Trarkhel",
+    "district": "Sudhnoti",
+    "region": "AJK",
+    "candidates": []
+   },
+   {
+    "tehsil": "Fatehpur Thakiala",
+    "district": "Kotli",
+    "region": "AJK",
+    "candidates": []
+   },
+   {
+    "tehsil": "Duliah Jattan",
+    "district": "Kotli",
+    "region": "AJK",
+    "candidates": []
+   },
+   {
+    "tehsil": "Barnala",
+    "district": "Bhimber",
+    "region": "AJK",
+    "candidates": []
+   }
+  ],
+  "rejected": [
+   "Bara (Khyber): 4 candidates, none inside polygon",
+   "Lakki Marwat (Lakki Marwat): 2 candidates, none inside polygon",
+   "Ghulam Khan (North Waziristan): 2 candidates, none inside polygon",
+   "Shewa (North Waziristan): 2 candidates, none inside polygon",
+   "Sarwakai (Upper South Waziristan): 4 candidates, none inside polygon",
+   "Matta (Upper Swat): 4 candidates, none inside polygon"
+  ],
+  "note2": "Pass 2 resolved tehsils via Wikidata P131 located-in chain from district items (retrieved 2026-12-19).",
+  "note3": "Pass 3 matched unresolved tehsils against the bulk Wikidata tehsil-of-Pakistan (Q18670606) index (retrieved 2026-12-19)."
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.216666666,
+     34.15
+    ]
+   },
+   "properties": {
+    "name": "Abbottabad",
+    "district": "Abbottabad",
+    "region": "KP",
+    "wikidataId": "Q170315",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q170315 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.153333333,
+     34.053055555
+    ]
+   },
+   "properties": {
+    "name": "Havelian",
+    "district": "Abbottabad",
+    "region": "KP",
+    "wikidataId": "Q2659092",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2659092 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.283333333,
+     33.883333333
+    ]
+   },
+   "properties": {
+    "name": "Lora",
+    "district": "Abbottabad",
+    "region": "KP",
+    "wikidataId": "Q6678706",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6678706 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.026299,
+     34.679637
+    ]
+   },
+   "properties": {
+    "name": "Battagram",
+    "district": "Battagram",
+    "region": "KP",
+    "wikidataId": "Q3248338",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q3248338 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.483888888,
+     34.511388888
+    ]
+   },
+   "properties": {
+    "name": "Daggar",
+    "district": "Buner",
+    "region": "KP",
+    "wikidataId": "Q3695610",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q3695610 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.5386,
+     34.47505
+    ]
+   },
+   "properties": {
+    "name": "Gagra",
+    "district": "Buner",
+    "region": "KP",
+    "wikidataId": "Q49699739",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q49699739 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.5,
+     34.2
+    ]
+   },
+   "properties": {
+    "name": "Khudu Khel",
+    "district": "Buner",
+    "region": "KP",
+    "wikidataId": "Q25048511",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q25048511 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.2026085,
+     34.72873
+    ]
+   },
+   "properties": {
+    "name": "Bar Chamarkand",
+    "district": "Bajaur",
+    "region": "KP",
+    "wikidataId": "Q125292355",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q125292355 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.6188,
+     34.6225
+    ]
+   },
+   "properties": {
+    "name": "Barang",
+    "district": "Bajaur",
+    "region": "KP",
+    "wikidataId": "Q55604881",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q55604881 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.4952,
+     34.7227
+    ]
+   },
+   "properties": {
+    "name": "Khar Bajaur",
+    "district": "Bajaur",
+    "region": "KP",
+    "wikidataId": "Q55615907",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q55615907 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.4112,
+     34.7948
+    ]
+   },
+   "properties": {
+    "name": "Mamund",
+    "district": "Bajaur",
+    "region": "KP",
+    "wikidataId": "Q55621953",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q55621953 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.53,
+     34.74
+    ]
+   },
+   "properties": {
+    "name": "Nawagai",
+    "district": "Bajaur",
+    "region": "KP",
+    "wikidataId": "Q6982829",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6982829 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.57104,
+     34.76552
+    ]
+   },
+   "properties": {
+    "name": "Salarzai",
+    "district": "Bajaur",
+    "region": "KP",
+    "wikidataId": "Q55632384",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q55632384 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.505,
+     32.955277777
+    ]
+   },
+   "properties": {
+    "name": "Baka Khel",
+    "district": "Bannu",
+    "region": "KP",
+    "wikidataId": "Q125067066",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q125067066 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.605555555,
+     32.988888888
+    ]
+   },
+   "properties": {
+    "name": "Bannu",
+    "district": "Bannu",
+    "region": "KP",
+    "wikidataId": "Q806916",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q806916 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.772777777,
+     33.028055555
+    ]
+   },
+   "properties": {
+    "name": "Domel",
+    "district": "Bannu",
+    "region": "KP",
+    "wikidataId": "Q5290031",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5290031 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.67,
+     32.869722222
+    ]
+   },
+   "properties": {
+    "name": "Kakki",
+    "district": "Bannu",
+    "region": "KP",
+    "wikidataId": "Q6349527",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6349527 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.5593,
+     32.9042
+    ]
+   },
+   "properties": {
+    "name": "Miryan",
+    "district": "Bannu",
+    "region": "KP",
+    "wikidataId": "Q125067799",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q125067799 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.505,
+     32.955277777
+    ]
+   },
+   "properties": {
+    "name": "Wazir",
+    "district": "Bannu",
+    "region": "KP",
+    "wikidataId": "Q2594879",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2594879 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.730833333,
+     34.145277777
+    ]
+   },
+   "properties": {
+    "name": "Charsadda",
+    "district": "Charsadda",
+    "region": "KP",
+    "wikidataId": "Q1642808",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q1642808 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.55523,
+     34.2139
+    ]
+   },
+   "properties": {
+    "name": "Shabqadar",
+    "district": "Charsadda",
+    "region": "KP",
+    "wikidataId": "Q4519132",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q4519132 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.653888888,
+     34.3
+    ]
+   },
+   "properties": {
+    "name": "Tangi",
+    "district": "Charsadda",
+    "region": "KP",
+    "wikidataId": "Q10378074",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q10378074 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.336388888,
+     31.734166666
+    ]
+   },
+   "properties": {
+    "name": "Daraban",
+    "district": "Dera Ismail Khan",
+    "region": "KP",
+    "wikidataId": "Q5222018",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5222018 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.135163,
+     31.706926
+    ]
+   },
+   "properties": {
+    "name": "Drazanda",
+    "district": "Dera Ismail Khan",
+    "region": "KP",
+    "wikidataId": "Q5306150",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5306150 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.916666666,
+     31.816666666
+    ]
+   },
+   "properties": {
+    "name": "Dera Ismail Khan",
+    "district": "Dera Ismail Khan",
+    "region": "KP",
+    "wikidataId": "Q1249888",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q1249888 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.459166666,
+     31.928611111
+    ]
+   },
+   "properties": {
+    "name": "Kulachi",
+    "district": "Dera Ismail Khan",
+    "region": "KP",
+    "wikidataId": "Q6442723",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6442723 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.75888889,
+     31.55694444
+    ]
+   },
+   "properties": {
+    "name": "Paroa",
+    "district": "Dera Ismail Khan",
+    "region": "KP",
+    "wikidataId": "Q15265499",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q15265499 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.736388888,
+     33.423611111
+    ]
+   },
+   "properties": {
+    "name": "Doaba",
+    "district": "Hangu",
+    "region": "KP",
+    "wikidataId": "Q10267747",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q10267747 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.057222222,
+     33.528055555
+    ]
+   },
+   "properties": {
+    "name": "Hangu",
+    "district": "Hangu",
+    "region": "KP",
+    "wikidataId": "Q1575544",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q1575544 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.651,
+     34.0179
+    ]
+   },
+   "properties": {
+    "name": "Ghazi",
+    "district": "Haripur",
+    "region": "KP",
+    "wikidataId": "Q5556048",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5556048 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.933333333,
+     33.994166666
+    ]
+   },
+   "properties": {
+    "name": "Haripur",
+    "district": "Haripur",
+    "region": "KP",
+    "wikidataId": "Q520821",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q520821 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.911111111,
+     33.804444444
+    ]
+   },
+   "properties": {
+    "name": "Khanpur",
+    "district": "Haripur",
+    "region": "KP",
+    "wikidataId": "Q6400377",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6400377 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.145555555,
+     34.101111111
+    ]
+   },
+   "properties": {
+    "name": "Landi Kotal",
+    "district": "Khyber",
+    "region": "KP",
+    "wikidataId": "Q1803018",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q1803018 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.18333333,
+     33.26666667
+    ]
+   },
+   "properties": {
+    "name": "Banda Daud Shah",
+    "district": "Karak",
+    "region": "KP",
+    "wikidataId": "Q4854288",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q4854288 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.083333333,
+     33.116666666
+    ]
+   },
+   "properties": {
+    "name": "Karak",
+    "district": "Karak",
+    "region": "KP",
+    "wikidataId": "Q2579936",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2579936 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73,
+     35.1
+    ]
+   },
+   "properties": {
+    "name": "Palas",
+    "district": "Kolai Palas",
+    "region": "KP",
+    "wikidataId": "Q7126741",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q7126741 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.439722222,
+     33.59
+    ]
+   },
+   "properties": {
+    "name": "Kohat",
+    "district": "Kohat",
+    "region": "KP",
+    "wikidataId": "Q1195983",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q1195983 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.3389135,
+     33.3895218
+    ]
+   },
+   "properties": {
+    "name": "Lachi",
+    "district": "Kohat",
+    "region": "KP",
+    "wikidataId": "Q10315194",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q10315194 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.48,
+     33.67972222
+    ]
+   },
+   "properties": {
+    "name": "Central Kurram",
+    "district": "Kurram",
+    "region": "KP",
+    "wikidataId": "Q55606833",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q55606833 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.29,
+     33.56
+    ]
+   },
+   "properties": {
+    "name": "Lower Kurram",
+    "district": "Kurram",
+    "region": "KP",
+    "wikidataId": "Q55621380",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q55621380 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.09972222,
+     33.86972222
+    ]
+   },
+   "properties": {
+    "name": "Upper Kurram",
+    "district": "Kurram",
+    "region": "KP",
+    "wikidataId": "Q55636752",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q55636752 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.739444444,
+     32.558333333
+    ]
+   },
+   "properties": {
+    "name": "Ghazni Khel",
+    "district": "Lakki Marwat",
+    "region": "KP",
+    "wikidataId": "Q5556121",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5556121 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.788888888,
+     35.851111111
+    ]
+   },
+   "properties": {
+    "name": "Chitral",
+    "district": "Lower Chitral",
+    "region": "KP",
+    "wikidataId": "Q12126543",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q12126543 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.797,
+     35.563
+    ]
+   },
+   "properties": {
+    "name": "Drosh",
+    "district": "Lower Chitral",
+    "region": "KP",
+    "wikidataId": "Q5308573",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5308573 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.83333333,
+     34.83333333
+    ]
+   },
+   "properties": {
+    "name": "Balambat",
+    "district": "Lower Dir",
+    "region": "KP",
+    "wikidataId": "Q19457052",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q19457052 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.840833333,
+     34.828055555
+    ]
+   },
+   "properties": {
+    "name": "Timergara",
+    "district": "Lower Dir",
+    "region": "KP",
+    "wikidataId": "Q2583846",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2583846 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.940277777,
+     35.041111111
+    ]
+   },
+   "properties": {
+    "name": "Bankad",
+    "district": "Lower Kohistan",
+    "region": "KP",
+    "wikidataId": "Q32444827",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q32444827 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.005277777,
+     35.110555555
+    ]
+   },
+   "properties": {
+    "name": "Pattan",
+    "district": "Lower Kohistan",
+    "region": "KP",
+    "wikidataId": "Q101168667",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q101168667 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.588888888,
+     32.305
+    ]
+   },
+   "properties": {
+    "name": "Wana",
+    "district": "Lower South Waziristan",
+    "region": "KP",
+    "wikidataId": "Q1026635",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q1026635 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.216666666,
+     34.441666666
+    ]
+   },
+   "properties": {
+    "name": "Baffa Pakhal",
+    "district": "Mansehra",
+    "region": "KP",
+    "wikidataId": "Q48799462",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q48799462 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.86666667,
+     34.31666667
+    ]
+   },
+   "properties": {
+    "name": "Darband",
+    "district": "Mansehra",
+    "region": "KP",
+    "wikidataId": "Q5222154",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5222154 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.2,
+     34.333333333
+    ]
+   },
+   "properties": {
+    "name": "Mansehra",
+    "district": "Mansehra",
+    "region": "KP",
+    "wikidataId": "Q2662991",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2662991 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.014166666,
+     34.498333333
+    ]
+   },
+   "properties": {
+    "name": "Oghi",
+    "district": "Mansehra",
+    "region": "KP",
+    "wikidataId": "Q62923",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q62923 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.0226,
+     34.3086
+    ]
+   },
+   "properties": {
+    "name": "Tanawal",
+    "district": "Mansehra",
+    "region": "KP",
+    "wikidataId": "Q115943438",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q115943438 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.08333333,
+     34.35
+    ]
+   },
+   "properties": {
+    "name": "Katlang",
+    "district": "Mardan",
+    "region": "KP",
+    "wikidataId": "Q6377687",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6377687 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.044722222,
+     34.195833333
+    ]
+   },
+   "properties": {
+    "name": "Mardan",
+    "district": "Mardan",
+    "region": "KP",
+    "wikidataId": "Q993859",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q993859 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.283333333,
+     34.35
+    ]
+   },
+   "properties": {
+    "name": "Rustam",
+    "district": "Mardan",
+    "region": "KP",
+    "wikidataId": "Q7382422",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q7382422 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.748888888,
+     32.905277777
+    ]
+   },
+   "properties": {
+    "name": "Datta Khel",
+    "district": "North Waziristan",
+    "region": "KP",
+    "wikidataId": "Q1172701",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q1172701 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.276666666,
+     32.97
+    ]
+   },
+   "properties": {
+    "name": "Mir Ali",
+    "district": "North Waziristan",
+    "region": "KP",
+    "wikidataId": "Q3308053",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q3308053 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     69.83,
+     32.689722222
+    ]
+   },
+   "properties": {
+    "name": "Razmak",
+    "district": "North Waziristan",
+    "region": "KP",
+    "wikidataId": "Q7299593",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q7299593 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.974722222,
+     34.015277777
+    ]
+   },
+   "properties": {
+    "name": "Nowshera",
+    "district": "Nowshera",
+    "region": "KP",
+    "wikidataId": "Q2003745",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2003745 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.7975,
+     34.01
+    ]
+   },
+   "properties": {
+    "name": "Pabbi",
+    "district": "Nowshera",
+    "region": "KP",
+    "wikidataId": "Q3045006",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q3045006 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.65,
+     34
+    ]
+   },
+   "properties": {
+    "name": "Chamkani",
+    "district": "Peshawar",
+    "region": "KP",
+    "wikidataId": "Q5069812",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5069812 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.478739,
+     34.106446
+    ]
+   },
+   "properties": {
+    "name": "Mathra",
+    "district": "Peshawar",
+    "region": "KP",
+    "wikidataId": "Q6787314",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6787314 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.6325567,
+     34.9204318
+    ]
+   },
+   "properties": {
+    "name": "Alpuri",
+    "district": "Shangla",
+    "region": "KP",
+    "wikidataId": "Q3305883",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q3305883 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.894444444,
+     34.879722222
+    ]
+   },
+   "properties": {
+    "name": "Bisham",
+    "district": "Shangla",
+    "region": "KP",
+    "wikidataId": "Q55605520",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q55605520 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.766913,
+     34.783778
+    ]
+   },
+   "properties": {
+    "name": "Chakesar",
+    "district": "Shangla",
+    "region": "KP",
+    "wikidataId": "Q5068321",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5068321 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.745,
+     34.67888889
+    ]
+   },
+   "properties": {
+    "name": "Martung",
+    "district": "Shangla",
+    "region": "KP",
+    "wikidataId": "Q6777341",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6777341 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.36558333,
+     34.04847222
+    ]
+   },
+   "properties": {
+    "name": "Lahor",
+    "district": "Swabi",
+    "region": "KP",
+    "wikidataId": "Q6473319",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6473319 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.466666666,
+     34.116666666
+    ]
+   },
+   "properties": {
+    "name": "Swabi",
+    "district": "Swabi",
+    "region": "KP",
+    "wikidataId": "Q2665241",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2665241 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.548333333,
+     35.207777777
+    ]
+   },
+   "properties": {
+    "name": "Bahrain",
+    "district": "Swat",
+    "region": "KP",
+    "wikidataId": "Q3249151",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q3249151 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.414166666,
+     34.933611111
+    ]
+   },
+   "properties": {
+    "name": "Matta",
+    "district": "Swat",
+    "region": "KP",
+    "wikidataId": "Q6789583",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6789583 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.283333333,
+     34.783333333
+    ]
+   },
+   "properties": {
+    "name": "Kabal",
+    "district": "Swat",
+    "region": "KP",
+    "wikidataId": "Q6343989",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6343989 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.221666666,
+     34.673888888
+    ]
+   },
+   "properties": {
+    "name": "Barikot",
+    "district": "Swat",
+    "region": "KP",
+    "wikidataId": "Q3634988",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q3634988 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.441666666,
+     34.833333333
+    ]
+   },
+   "properties": {
+    "name": "Charbagh",
+    "district": "Swat",
+    "region": "KP",
+    "wikidataId": "Q5074140",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5074140 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.11444444,
+     32.33305556
+    ]
+   },
+   "properties": {
+    "name": "Jandola",
+    "district": "Tank",
+    "region": "KP",
+    "wikidataId": "Q15229312",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q15229312 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.383333333,
+     32.216666666
+    ]
+   },
+   "properties": {
+    "name": "Tank",
+    "district": "Tank",
+    "region": "KP",
+    "wikidataId": "Q2605521",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2605521 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.7882,
+     34.613573
+    ]
+   },
+   "properties": {
+    "name": "Judba",
+    "district": "Torghar",
+    "region": "KP",
+    "wikidataId": "Q28223668",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q28223668 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.516666666,
+     36.116666666
+    ]
+   },
+   "properties": {
+    "name": "Mastuj",
+    "district": "Upper Chitral",
+    "region": "KP",
+    "wikidataId": "Q115805204",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q115805204 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     71.875555555,
+     35.205833333
+    ]
+   },
+   "properties": {
+    "name": "Dir",
+    "district": "Upper Dir",
+    "region": "KP",
+    "wikidataId": "Q654483",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q654483 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72,
+     35.283333333
+    ]
+   },
+   "properties": {
+    "name": "Sharingal",
+    "district": "Upper Dir",
+    "region": "KP",
+    "wikidataId": "Q55633016",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q55633016 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.23333333,
+     35.31666667
+    ]
+   },
+   "properties": {
+    "name": "Seo",
+    "district": "Upper Kohistan",
+    "region": "KP",
+    "wikidataId": "Q21283275",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q21283275 (SPARQL exact-label, verified KP district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.344722222,
+     35.163611111
+    ]
+   },
+   "properties": {
+    "name": "Khaplu",
+    "district": "Ghanche",
+    "region": "GB",
+    "wikidataId": "Q1740561",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q1740561 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.738888888,
+     35.423611111
+    ]
+   },
+   "properties": {
+    "name": "Shigar",
+    "district": "Shigar",
+    "region": "GB",
+    "wikidataId": "Q7496305",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q7496305 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     76.209722222,
+     34.966666666
+    ]
+   },
+   "properties": {
+    "name": "Kharmang",
+    "district": "Kharmang",
+    "region": "GB",
+    "wikidataId": "Q13958895",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q13958895 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     75.616666666,
+     35.3
+    ]
+   },
+   "properties": {
+    "name": "Skardu",
+    "district": "Skardu",
+    "region": "GB",
+    "wikidataId": "Q976955",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q976955 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.378333333,
+     35.920555555
+    ]
+   },
+   "properties": {
+    "name": "Danyor",
+    "district": "Gilgit",
+    "region": "GB",
+    "wikidataId": "Q18111544",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q18111544 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.314444444,
+     35.920833333
+    ]
+   },
+   "properties": {
+    "name": "Gilgit",
+    "district": "Gilgit",
+    "region": "GB",
+    "wikidataId": "Q609024",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q609024 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.628888888,
+     35.686944444
+    ]
+   },
+   "properties": {
+    "name": "Juglot",
+    "district": "Gilgit",
+    "region": "GB",
+    "wikidataId": "Q1711444",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q1711444 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.041,
+     36.0852
+    ]
+   },
+   "properties": {
+    "name": "Punial",
+    "district": "Ghizer",
+    "region": "GB",
+    "wikidataId": "Q7260194",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q7260194 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.617777777,
+     36.307777777
+    ]
+   },
+   "properties": {
+    "name": "Aliabad",
+    "district": "Hunza",
+    "region": "GB",
+    "wikidataId": "Q3611632",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q3611632 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.865411,
+     36.389174
+    ]
+   },
+   "properties": {
+    "name": "Gojal",
+    "district": "Hunza",
+    "region": "GB",
+    "wikidataId": "Q12858369",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q12858369 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.72,
+     36.28
+    ]
+   },
+   "properties": {
+    "name": "Nagar-I",
+    "district": "Nagar",
+    "region": "GB",
+    "wikidataId": "Q125422908",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q125422908 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.38,
+     36.24
+    ]
+   },
+   "properties": {
+    "name": "Nagar-II",
+    "district": "Nagar",
+    "region": "GB",
+    "wikidataId": "Q125422959",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q125422959 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.096666666,
+     35.420555555
+    ]
+   },
+   "properties": {
+    "name": "Chilas",
+    "district": "Diamer",
+    "region": "GB",
+    "wikidataId": "Q2414959",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2414959 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.857222222,
+     35.3575
+    ]
+   },
+   "properties": {
+    "name": "Astore",
+    "district": "Astore",
+    "region": "GB",
+    "wikidataId": "Q4811085",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q4811085 (SPARQL exact-label, verified GB district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.471111111,
+     34.37
+    ]
+   },
+   "properties": {
+    "name": "Muzaffarabad",
+    "district": "Muzaffarabad",
+    "region": "AJK",
+    "wikidataId": "Q461307",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q461307 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.912777777,
+     34.588333333
+    ]
+   },
+   "properties": {
+    "name": "Athmuqam",
+    "district": "Neelum",
+    "region": "AJK",
+    "wikidataId": "Q4815616",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q4815616 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.18861111,
+     34.79305556
+    ]
+   },
+   "properties": {
+    "name": "Sharda",
+    "district": "Neelum",
+    "region": "AJK",
+    "wikidataId": "Q7489457",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q7489457 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7432,
+     34.1691
+    ]
+   },
+   "properties": {
+    "name": "Hattian Bala",
+    "district": "Hattian Bala",
+    "region": "AJK",
+    "wikidataId": "Q15223303",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q15223303 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.6755,
+     34.1489
+    ]
+   },
+   "properties": {
+    "name": "Chikkar",
+    "district": "Hattian Bala",
+    "region": "AJK",
+    "wikidataId": "Q5097381",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5097381 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8878,
+     34.3034
+    ]
+   },
+   "properties": {
+    "name": "Leepa",
+    "district": "Hattian Bala",
+    "region": "AJK",
+    "wikidataId": "Q15242190",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q15242190 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.774722222,
+     33.980277777
+    ]
+   },
+   "properties": {
+    "name": "Bagh",
+    "district": "Bagh",
+    "region": "AJK",
+    "wikidataId": "Q3321319",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q3321319 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.576944444,
+     34.039166666
+    ]
+   },
+   "properties": {
+    "name": "Dhirkot",
+    "district": "Bagh",
+    "region": "AJK",
+    "wikidataId": "Q5269617",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5269617 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.75,
+     34.05
+    ]
+   },
+   "properties": {
+    "name": "Birpani",
+    "district": "Bagh",
+    "region": "AJK",
+    "wikidataId": "Q4916934",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q4916934 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.977777777,
+     33.813888888
+    ]
+   },
+   "properties": {
+    "name": "Abbaspur",
+    "district": "Poonch (AJK)",
+    "region": "AJK",
+    "wikidataId": "Q59162",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q59162 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.8961,
+     33.7717
+    ]
+   },
+   "properties": {
+    "name": "Hajira",
+    "district": "Poonch (AJK)",
+    "region": "AJK",
+    "wikidataId": "Q13430389",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q13430389 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.766666666,
+     33.866666666
+    ]
+   },
+   "properties": {
+    "name": "Rawalakot",
+    "district": "Poonch (AJK)",
+    "region": "AJK",
+    "wikidataId": "Q2985170",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2985170 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.65,
+     33.85
+    ]
+   },
+   "properties": {
+    "name": "Thorar",
+    "district": "Poonch (AJK)",
+    "region": "AJK",
+    "wikidataId": "Q7796152",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q7796152 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.901944444,
+     33.515555555
+    ]
+   },
+   "properties": {
+    "name": "Kotli",
+    "district": "Kotli",
+    "region": "AJK",
+    "wikidataId": "Q2586558",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2586558 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.027,
+     33.36
+    ]
+   },
+   "properties": {
+    "name": "Khuiratta",
+    "district": "Kotli",
+    "region": "AJK",
+    "wikidataId": "Q6402869",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q6402869 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.7556233,
+     33.51365
+    ]
+   },
+   "properties": {
+    "name": "Sehnsa",
+    "district": "Kotli",
+    "region": "AJK",
+    "wikidataId": "Q7446525",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q7446525 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.954,
+     33.301
+    ]
+   },
+   "properties": {
+    "name": "Charhoi",
+    "district": "Kotli",
+    "region": "AJK",
+    "wikidataId": "Q61072525",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q61072525 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.748548,
+     33.149015
+    ]
+   },
+   "properties": {
+    "name": "Mirpur",
+    "district": "Mirpur",
+    "region": "AJK",
+    "wikidataId": "Q2579925",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q2579925 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.69191,
+     33.34392
+    ]
+   },
+   "properties": {
+    "name": "Dadyal",
+    "district": "Mirpur",
+    "region": "AJK",
+    "wikidataId": "Q5208131",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q5208131 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.836,
+     33.1918
+    ]
+   },
+   "properties": {
+    "name": "Islamgarh",
+    "district": "Mirpur",
+    "region": "AJK",
+    "wikidataId": "Q12060801",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q12060801 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.075833333,
+     32.975
+    ]
+   },
+   "properties": {
+    "name": "Bhimber",
+    "district": "Bhimber",
+    "region": "AJK",
+    "wikidataId": "Q3631249",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q3631249 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.134722222,
+     33.088611111
+    ]
+   },
+   "properties": {
+    "name": "Samahni",
+    "district": "Bhimber",
+    "region": "AJK",
+    "wikidataId": "Q129760446",
+    "matchVia": "polygon-hit",
+    "coordSource": "Wikidata Q129760446 (SPARQL exact-label, verified AJK district containment)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     70.066666666,
+     33
+    ]
+   },
+   "properties": {
+    "name": "Miran Shah",
+    "district": "North Waziristan",
+    "region": "KP",
+    "wikidataId": "Q124385",
+    "matchVia": "p131-polygon-hit",
+    "coordSource": "Wikidata Q124385 via P131 located-in chain from district item",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.20665,
+     34.8127
+    ]
+   },
+   "properties": {
+    "name": "Allai",
+    "district": "Allai",
+    "region": "KP",
+    "wikidataId": "Q3695573",
+    "matchVia": "bulk-type-single-polyless",
+    "coordSource": "Wikidata Q3695573 (tehsil-of-Pakistan type, bulk index match)",
+    "retrieved": "2026-12-19",
+    "confidence": "medium"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     73.666666666,
+     34.883333333
+    ]
+   },
+   "properties": {
+    "name": "Bala Kot",
+    "district": "Mansehra",
+    "region": "KP",
+    "wikidataId": "Q4849885",
+    "matchVia": "bulk-type-polygon-hit",
+    "coordSource": "Wikidata Q4849885 (tehsil-of-Pakistan type, bulk index match)",
+    "retrieved": "2026-12-19",
+    "confidence": "high"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.4075101,
+     34.9266674
+    ]
+   },
+   "properties": {
+    "name": "Matta",
+    "district": "Upper Swat",
+    "region": "KP",
+    "wikidataId": "Q20707614",
+    "matchVia": "bulk-type-single-polyless",
+    "coordSource": "Wikidata Q20707614 (tehsil-of-Pakistan type, bulk index match)",
+    "retrieved": "2026-12-19",
+    "confidence": "medium"
+   }
+  }
+ ]
+}

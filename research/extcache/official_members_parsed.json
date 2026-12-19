@@ -1,0 +1,1025 @@
+{
+ "2001 to 2006": [
+  {
+   "sno": "1",
+   "name": "Muhammad Masaud Khalid",
+   "const": "LA-I Mirpur-1"
+  },
+  {
+   "sno": "2",
+   "name": "Abdul Majeed Ch.",
+   "const": "LA-II Mirpur-1I"
+  },
+  {
+   "sno": "3",
+   "name": "Barrister Sultan Mahmood Chaudhry",
+   "const": "LA-III Mirpur-1II"
+  },
+  {
+   "sno": "4",
+   "name": "Ch. Arshad Hussain",
+   "const": "LA-IV Mirpur-IV"
+  },
+  {
+   "sno": "5",
+   "name": "Ch. Perveiz Ashraf",
+   "const": "LA-V Bhimber-I"
+  },
+  {
+   "sno": "6",
+   "name": "Ch. Muhammad Rasheed",
+   "const": "LA-VI Bhimber-II"
+  },
+  {
+   "sno": "7",
+   "name": "Ch. Tariq Farooq",
+   "const": "LA-VII Bhimber-III"
+  },
+  {
+   "sno": "8",
+   "name": "Malik Muhammad Nawaz",
+   "const": "LA-VIII Kotli-I"
+  },
+  {
+   "sno": "9",
+   "name": "Sardar Sikandar Hayat Khan",
+   "const": "LA-IX Kotli-II"
+  },
+  {
+   "sno": "10",
+   "name": "Raja Muhammad Naseer",
+   "const": "LA-X Kotli-III"
+  },
+  {
+   "sno": "11",
+   "name": "Ch. Muhammad Ameen",
+   "const": "LA-XI Kotli-IV"
+  },
+  {
+   "sno": "12",
+   "name": "Raja Nisar Ahmad Khan",
+   "const": "LA-XII Kotli-V"
+  },
+  {
+   "sno": "13",
+   "name": "Sardar Muhammad Abdul Qayyum Khan",
+   "const": "LA-XIII Bagh-I"
+  },
+  {
+   "sno": "14",
+   "name": "Raja Muhammad Sabeel Khan",
+   "const": "LA-XIV Bagh-II"
+  },
+  {
+   "sno": "15",
+   "name": "Mir Akbar Khan",
+   "const": "LA-XV Bagh-III"
+  },
+  {
+   "sno": "16",
+   "name": "Muhammad Aziz",
+   "const": "LA-XVI Bagh-IV"
+  },
+  {
+   "sno": "17",
+   "name": "Muhammad Yasin Gulshan",
+   "const": "LA-XVII Sudhnoti & Poonch-I"
+  },
+  {
+   "sno": "18",
+   "name": "Ghulam Sadiq Khan",
+   "const": "LA-XVIII Sudhnoti & Poonch-II"
+  },
+  {
+   "sno": "19",
+   "name": "Sardar Muhammad Yaqoob Khan",
+   "const": "LA-XIX Sudhnoti & Poonch-III"
+  },
+  {
+   "sno": "20",
+   "name": "Sardar Siab Khalid",
+   "const": "LA-XX Sudhnoti & Poonch-IV"
+  },
+  {
+   "sno": "21",
+   "name": "Sardar Muhammad Hussain Khan",
+   "const": "LA-XXI Sudhnoti & Poonch-V"
+  },
+  {
+   "sno": "22",
+   "name": "Sardar Akhtar Hussain Rabbani",
+   "const": "LA-XXII Sudhnoti & Poonch-VI"
+  },
+  {
+   "sno": "23",
+   "name": "Mufti Mansoor – Ur- Rehman",
+   "const": "LA XXIII Muzaffarabad-I"
+  },
+  {
+   "sno": "24",
+   "name": "Mir Ali Akbar",
+   "const": "LA XXIV Muzaffarabad-II"
+  },
+  {
+   "sno": "25",
+   "name": "Syed Mumtaz Ali Gillani",
+   "const": "LA XXV Muzaffarabad-III"
+  },
+  {
+   "sno": "26",
+   "name": "Abdul Qayyum Khan",
+   "const": "LA XXVI Muzaffarabad-IV"
+  },
+  {
+   "sno": "27",
+   "name": "Sahibzada Muhammad Ishaque Zafar",
+   "const": "LA XXVII Muzaffarabad-V"
+  },
+  {
+   "sno": "28",
+   "name": "Muhammad Munir Awan",
+   "const": "LA XXVIII Muzaffarabad-VI"
+  },
+  {
+   "sno": "29",
+   "name": "Sardar Atique Ahmad Khan",
+   "const": "LA-XXIX Jammu & Others –I"
+  },
+  {
+   "sno": "30",
+   "name": "Chaudhry Muhammad Maqbool",
+   "const": "LA-XXX Jammu & Others –II"
+  },
+  {
+   "sno": "31",
+   "name": "Hamid Raza",
+   "const": "LA-XXXI Jammu & Others –III"
+  },
+  {
+   "sno": "32",
+   "name": "Shamim Akhtar",
+   "const": "LA-XXXII Jammu & Others-IV"
+  },
+  {
+   "sno": "33",
+   "name": "Ch. Javed Akhtar",
+   "const": "LA-XXXIII Jammu & Others –V"
+  },
+  {
+   "sno": "34",
+   "name": "Mujahid Khan",
+   "const": "LA-XXXIV Jammu & Others –VI"
+  },
+  {
+   "sno": "35",
+   "name": "Amir Ghaffar Lone",
+   "const": "LA-XXXV Kashmir Valley-I"
+  },
+  {
+   "sno": "36",
+   "name": "Ghulam Mohy-ud-Din Dewan",
+   "const": "LA-XXXVI Kashmir Valley-II"
+  },
+  {
+   "sno": "37",
+   "name": "Syed Shoukat Ali Shah",
+   "const": "LA-XXXVII Kashmir Valley-III"
+  },
+  {
+   "sno": "38",
+   "name": "Shah Ghulam Qadir",
+   "const": "LA-XXXVIII Kashmir Valley-IV"
+  },
+  {
+   "sno": "39",
+   "name": "Muhammad Sana Ullah Qadri",
+   "const": "LA-XXXIX Kashmir Valley-V"
+  },
+  {
+   "sno": "40",
+   "name": "Abdul Waheed Khan",
+   "const": "LA-XL Kashmir Valley-VI"
+  },
+  {
+   "sno": "41",
+   "name": "Shehzada Kuaser Gillani",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "42",
+   "name": "Shereen Waheed",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "43",
+   "name": "Gulzar Fatima",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "44",
+   "name": "Naheed Tariq",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "45",
+   "name": "Naureen Arif",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "46",
+   "name": "Chaudhry Muhammad Khan",
+   "const": "Jammu & Kashmir State Subjects residing aborad"
+  },
+  {
+   "sno": "47",
+   "name": "Tahir Anwar",
+   "const": "Technocrats & other professional"
+  },
+  {
+   "sno": "48",
+   "name": "Sahibzada Attique – Ur-Rahman",
+   "const": "Ulema-e-Din or Mushaikh"
+  },
+  {
+   "sno": "49",
+   "name": "Divan Ali Khan Chaugtai",
+   "const": "LA- XXVIII Muzaffarabad – VI (By Election)"
+  },
+  {
+   "sno": "50",
+   "name": "Raja Muhammad Yaseen Khan",
+   "const": "LA- XIV Bagh- II (By Election)"
+  },
+  {
+   "sno": "51",
+   "name": "Shamim Ali (Shamim Malik)",
+   "const": "Reserved Seats for women (By Election)"
+  },
+  {
+   "sno": "52",
+   "name": "Syed Murtaza Gillani",
+   "const": "LA XXV Muzaffarabad-III (BY Election)"
+  }
+ ],
+ "2006 to 2011": [
+  {
+   "sno": "1",
+   "name": "Chaudhry Muhammad Yousaf",
+   "const": "LA-I Mirpur-1"
+  },
+  {
+   "sno": "2",
+   "name": "Abdul Majeed Ch.",
+   "const": "LA-II Mirpur-1I"
+  },
+  {
+   "sno": "3",
+   "name": "Barrister Sultan Mahmood Chaudhry",
+   "const": "LA-III Mirpur-1II"
+  },
+  {
+   "sno": "4",
+   "name": "Ch. Rukhsar",
+   "const": "LA-IV Mirpur-IV"
+  },
+  {
+   "sno": "5",
+   "name": "Muhammad Shafique Jarral",
+   "const": "LA-V Bhimber-I"
+  },
+  {
+   "sno": "6",
+   "name": "Ali Shan Chaudhry",
+   "const": "LA-VI Bhimber-II"
+  },
+  {
+   "sno": "7",
+   "name": "Chaudhry Anwar-ul-Haq",
+   "const": "LA-VII Bhimber-III"
+  },
+  {
+   "sno": "8",
+   "name": "Malik Muhammad Nawaz",
+   "const": "LA-VIII Kotli-I"
+  },
+  {
+   "sno": "9",
+   "name": "Muhammad Naeem Khan",
+   "const": "LA-IX Kotli-II"
+  },
+  {
+   "sno": "10",
+   "name": "Raja Muhammad Naseer",
+   "const": "LA-X Kotli-III"
+  },
+  {
+   "sno": "11",
+   "name": "Maj® Munsaf Dad Khan",
+   "const": "LA-XI Kotli-IV"
+  },
+  {
+   "sno": "12",
+   "name": "Raja Nisar Ahmad Khan",
+   "const": "LA-XII Kotli-V"
+  },
+  {
+   "sno": "13",
+   "name": "Sardar Attique Ahmed Khan",
+   "const": "LA-XIII Bagh-I"
+  },
+  {
+   "sno": "14",
+   "name": "Raja Muhammad Nasim Khan",
+   "const": "LA-XIV Bagh-II"
+  },
+  {
+   "sno": "15",
+   "name": "Sardar Qamar-uz-Zaman Khan",
+   "const": "LA-XV Bagh-III"
+  },
+  {
+   "sno": "16",
+   "name": "Muhammad Aziz",
+   "const": "LA-XVI Bagh-IV"
+  },
+  {
+   "sno": "17",
+   "name": "Sardar Abdul Qayyum",
+   "const": "LA-XVII Sudhnoti & Poonch-I"
+  },
+  {
+   "sno": "18",
+   "name": "Ghulam Sadiq Khan",
+   "const": "LA-XVIII Sudhnoti & Poonch-II"
+  },
+  {
+   "sno": "19",
+   "name": "Sardar Muhammad Yaqoob Khan",
+   "const": "LA-XIX Sudhnoti & Poonch-III"
+  },
+  {
+   "sno": "20",
+   "name": "Sardar Siab Khalid",
+   "const": "LA-XX Sudhnoti & Poonch-IV"
+  },
+  {
+   "sno": "21",
+   "name": "Dr. Muhammad Najeeb Naqi Khan",
+   "const": "LA-XXI Sudhnoti & Poonch-V"
+  },
+  {
+   "sno": "22",
+   "name": "Sardar Farooq Ahmad Tahir",
+   "const": "LA-XXII Sudhnoti & Poonch-VI"
+  },
+  {
+   "sno": "23",
+   "name": "Abdul Waheed",
+   "const": "LA XXIII Neelum-I"
+  },
+  {
+   "sno": "24",
+   "name": "Begum Noreen Arif",
+   "const": "LA XXIV Muzaffarabad-I"
+  },
+  {
+   "sno": "25",
+   "name": "Syed Ghulam Murtaza Gillani",
+   "const": "LA XXV Muzaffarabad-II"
+  },
+  {
+   "sno": "26",
+   "name": "Muhammad Hanif Awan",
+   "const": "LA XXVI Muzaffarabad-III"
+  },
+  {
+   "sno": "27",
+   "name": "Chaudhry Latif Akbar",
+   "const": "LA XXVII Muzaffarabad-IV"
+  },
+  {
+   "sno": "28",
+   "name": "Sahibzada Muhammad Ishaque Zafar",
+   "const": "LA XXVIII Muzaffarabad-V"
+  },
+  {
+   "sno": "",
+   "name": "Raja Muhammad Farooq Haider Khan",
+   "const": "LA XXVIII Muzaffarabad-V (By Election)"
+  },
+  {
+   "sno": "29",
+   "name": "Muhammad Rasheed",
+   "const": "LA-XXIX Muzaffarabad-VI"
+  },
+  {
+   "sno": "30",
+   "name": "Muhammad Tahir Khokhar",
+   "const": "LA-XXX Jammu & Others –I"
+  },
+  {
+   "sno": "31",
+   "name": "Chaudhry Muhammad Ismail",
+   "const": "LA-XXXI Jammu & Others –II"
+  },
+  {
+   "sno": "32",
+   "name": "Hamid Raza",
+   "const": "LA-XXXII Jammu & Others –III"
+  },
+  {
+   "sno": "33",
+   "name": "Chaudhry Muhammad Saddique",
+   "const": "LA-XXXIII Jammu & Others-IV"
+  },
+  {
+   "sno": "34",
+   "name": "Muhammad Akbar Chaudhry",
+   "const": "LA-XXXIV Jammu & Others –V"
+  },
+  {
+   "sno": "35",
+   "name": "Raja Muhammad Siddique",
+   "const": "LA-XXXV Jammu & Others –VI"
+  },
+  {
+   "sno": "36",
+   "name": "Muhammad Saleem Butt",
+   "const": "LA-XXXVI Kashmir Valley-I"
+  },
+  {
+   "sno": "37",
+   "name": "Ghulam Mohy-ud-Din Dewan",
+   "const": "LA-XXXVII Kashmir Valley-II"
+  },
+  {
+   "sno": "38",
+   "name": "Syed Shoukat Ali Shah",
+   "const": "LA-XXXVIII Kashmir Valley-III"
+  },
+  {
+   "sno": "39",
+   "name": "Shah Ghulam Qadir",
+   "const": "LA-XXXIX Kashmir Valley-IV"
+  },
+  {
+   "sno": "40",
+   "name": "Muhammad Sana Ullah Qadri",
+   "const": "LA-XL Kashmir Valley-V"
+  },
+  {
+   "sno": "41",
+   "name": "Ahmed Raza Qadri",
+   "const": "LA-XL Kashmir Valley-V (By Election)"
+  },
+  {
+   "sno": "42",
+   "name": "Abdul Majid Khan",
+   "const": "LA-XLI Kashmir Valley-VI"
+  },
+  {
+   "sno": "43",
+   "name": "Miss. Shazia Khatoon",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "44",
+   "name": "Mrs. Shamim Ali",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "45",
+   "name": "Mrs. Naheed Tariq",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "46",
+   "name": "Mrs. Mehr-un- Nissa",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "47",
+   "name": "Mrs. Nasreen Rani",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "48",
+   "name": "Mr. Mahmood Riaz",
+   "const": "Jammu & Kashmir State Subjects residing aborad"
+  },
+  {
+   "sno": "49",
+   "name": "Mr. Abdul Rasheed Abbasi",
+   "const": "Technocrats & other professional"
+  },
+  {
+   "sno": "50",
+   "name": "Mr. Pir Muhammad Atiq- Ur- Rahman",
+   "const": "Ulema-e-Din or Mushaikh"
+  }
+ ],
+ "2011 to 2016": [
+  {
+   "sno": "1",
+   "name": "Muhammad Afsar Shahid",
+   "const": "LA-I Mirpur-1"
+  },
+  {
+   "sno": "2",
+   "name": "Abdul Majeed Ch.",
+   "const": "LA-II Mirpur-1I"
+  },
+  {
+   "sno": "3",
+   "name": "Barrister Sultan Mahmood Chaudhry",
+   "const": "LA-III Mirpur-1II"
+  },
+  {
+   "sno": "4",
+   "name": "Ch.Arshid Hussain",
+   "const": "LA-IV Mirpur-IV"
+  },
+  {
+   "sno": "5",
+   "name": "Ch. Pervaiz Ashraf",
+   "const": "LA-V Bhimber-I"
+  },
+  {
+   "sno": "6",
+   "name": "Ali Shan Chaudhry",
+   "const": "LA-VI Bhimber-II"
+  },
+  {
+   "sno": "7",
+   "name": "Ch. Tariq Farooq",
+   "const": "LA-VII Bhimber-III"
+  },
+  {
+   "sno": "8",
+   "name": "Malik Muhammad Nawaz",
+   "const": "LA-VIII Kotli-I"
+  },
+  {
+   "sno": "9",
+   "name": "Javed Iqbal Badhanvi",
+   "const": "LA-IX Kotli-II"
+  },
+  {
+   "sno": "10",
+   "name": "Raja Muhammad Naseer",
+   "const": "LA-X Kotli-III"
+  },
+  {
+   "sno": "11",
+   "name": "Ch. Muhammad Yaseen",
+   "const": "LA-XI Kotli-IV"
+  },
+  {
+   "sno": "12",
+   "name": "Muhammad Matloob Inqalabi",
+   "const": "LA-XII Kotli-V"
+  },
+  {
+   "sno": "13",
+   "name": "Sardar Attique Ahmed Khan",
+   "const": "LA-XIII Bagh-I"
+  },
+  {
+   "sno": "14",
+   "name": "Sardar Qamar-uz-Zaman Khan",
+   "const": "LA-XIV Bagh-II"
+  },
+  {
+   "sno": "15",
+   "name": "Sardar Mir Akbar Khan",
+   "const": "LA-XV Bagh-III"
+  },
+  {
+   "sno": "16",
+   "name": "Faisal Mumtaz Rathore",
+   "const": "LA-XVI Bagh-IV"
+  },
+  {
+   "sno": "17",
+   "name": "Ch. Muhammad Yasin Gulshan",
+   "const": "LA-XVII Sudhnoti & Poonch-I"
+  },
+  {
+   "sno": "18",
+   "name": "Ghulam Sadiq Khan",
+   "const": "LA-XVIII Sudhnoti & Poonch-II"
+  },
+  {
+   "sno": "19",
+   "name": "Farzana Ahmed",
+   "const": "LA-XIX Sudhnoti & Poonch-III"
+  },
+  {
+   "sno": "20",
+   "name": "Sardar Siab Khalid",
+   "const": "LA-XX Sudhnoti & Poonch-IV"
+  },
+  {
+   "sno": "21",
+   "name": "Dr. Muhammad Najeeb Naqi Khan",
+   "const": "LA-XXI Sudhnoti & Poonch-V"
+  },
+  {
+   "sno": "22",
+   "name": "Sardar Farooq Ahmad Tahir",
+   "const": "LA-XXII Sudhnoti & Poonch-VI"
+  },
+  {
+   "sno": "23",
+   "name": "Abdul Waheed",
+   "const": "LA XXIII Neelum-I"
+  },
+  {
+   "sno": "24",
+   "name": "Sardar Muhammad Javed",
+   "const": "LA XXIV Muzaffarabad-I"
+  },
+  {
+   "sno": "25",
+   "name": "Syed Bazal Ali Naqvi",
+   "const": "LA XXV Muzaffarabad-II"
+  },
+  {
+   "sno": "26",
+   "name": "Syed Iftakhar Ali Gillani",
+   "const": "LA XXVI Muzaffarabad-III"
+  },
+  {
+   "sno": "27",
+   "name": "Chaudhry Latif Akbar",
+   "const": "LA XXVII Muzaffarabad-IV"
+  },
+  {
+   "sno": "28",
+   "name": "Raja Muhammad Farooq Haider Khan",
+   "const": "LA XXVIII Muzaffarabad-V"
+  },
+  {
+   "sno": "29",
+   "name": "Muhammad Rasheed",
+   "const": "LA-XXIX Muzaffarabad-VI"
+  },
+  {
+   "sno": "30",
+   "name": "Muhammad Tahir Khokhar",
+   "const": "LA-XXX Jammu & Others –I"
+  },
+  {
+   "sno": "31",
+   "name": "Chaudhry Muhammad Ismail",
+   "const": "LA-XXXI Jammu & Others –II"
+  },
+  {
+   "sno": "32",
+   "name": "Muhammad Ishaq",
+   "const": "LA-XXXII Jammu & Others –III"
+  },
+  {
+   "sno": "33",
+   "name": "Ch. Muhammad Hussain",
+   "const": "LA-XXXIII Jammu & Others-IV"
+  },
+  {
+   "sno": "34",
+   "name": "Muhammad Akbar Chaudhry",
+   "const": "LA-XXXIV Jammu & Others –V"
+  },
+  {
+   "sno": "35",
+   "name": "Raja Muhammad Siddique",
+   "const": "LA-XXXV Jammu & Others –VI"
+  },
+  {
+   "sno": "36",
+   "name": "Muhammad Saleem Butt",
+   "const": "LA-XXXVI Kashmir Valley-I"
+  },
+  {
+   "sno": "37",
+   "name": "",
+   "const": "LA-XXXVII Kashmir Valley-II"
+  },
+  {
+   "sno": "38",
+   "name": "Syed Shoukat Ali Shah",
+   "const": "LA-XXXVIII Kashmir Valley-III"
+  },
+  {
+   "sno": "39",
+   "name": "Syed Azhar Hussain Gilani",
+   "const": "LA-XXXIX Kashmir Valley-IV"
+  },
+  {
+   "sno": "40",
+   "name": "Abdul Salam Butt",
+   "const": "LA-XL Kashmir Valley-V"
+  },
+  {
+   "sno": "41",
+   "name": "Abdul Majid Khan",
+   "const": "LA-XLI Kashmir Valley-VI"
+  },
+  {
+   "sno": "42",
+   "name": "Miss. Shazia Khatoon",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "43",
+   "name": "Sadaf Shaikh",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "44",
+   "name": "Shamshad Aziz",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "45",
+   "name": "Mrs. Mehr-un- Nissa",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "46",
+   "name": "Shaheen Kausar Dar",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "47",
+   "name": "Raja Wajid-ur-Rehman",
+   "const": "Jammu & Kashmir State Subjects residing aborad"
+  },
+  {
+   "sno": "48",
+   "name": "Muhammad Abid Khan",
+   "const": "Technocrats & other professional"
+  },
+  {
+   "sno": "49",
+   "name": "Mr. Pir Muhammad Atiq- Ur- Rahman",
+   "const": "Ulema-e-Din or Mushaikh"
+  }
+ ],
+ "2016 to 2021": [
+  {
+   "sno": "1",
+   "name": "Masood Khalid Khalid",
+   "const": "LA-I Mirpur-1"
+  },
+  {
+   "sno": "2",
+   "name": "Chaudhry Abdul Majeed",
+   "const": "LA-II Mirpur-1I"
+  },
+  {
+   "sno": "3",
+   "name": "Ch. Muhammad Saeed",
+   "const": "LA-III Mirpur-1II"
+  },
+  {
+   "sno": "4",
+   "name": "Rukhsar Ahmed",
+   "const": "LA-IV Mirpur-IV"
+  },
+  {
+   "sno": "5",
+   "name": "Waqar Ahmed Noor",
+   "const": "LA-V Bhimber-I"
+  },
+  {
+   "sno": "6",
+   "name": "Ali Shan Chaudhry",
+   "const": "LA-VI Bhimber-II"
+  },
+  {
+   "sno": "7",
+   "name": "Ch. Tariq Farooq",
+   "const": "LA-VII Bhimber-III"
+  },
+  {
+   "sno": "8",
+   "name": "Malik Muhammad Nawaz Khan",
+   "const": "LA-VIII Kotli-I"
+  },
+  {
+   "sno": "9",
+   "name": "Farooq Sikandar Khan",
+   "const": "LA-IX Kotli-II"
+  },
+  {
+   "sno": "­10",
+   "name": "Raja Naseer Ahmad Khan",
+   "const": "LA-X Kotli-III"
+  },
+  {
+   "sno": "11",
+   "name": "Choudhary Muhammad Yasin",
+   "const": "LA-XI Kotli-IV"
+  },
+  {
+   "sno": "12",
+   "name": "Raja Nisar Ahmed Khan",
+   "const": "LA-XII Kotli-V"
+  },
+  {
+   "sno": "13",
+   "name": "Sardar Attique Ahmed Khan",
+   "const": "LA-XIII Bagh-I"
+  },
+  {
+   "sno": "14",
+   "name": "Mushtaq Ahmed Minhas",
+   "const": "LA-XIV Bagh-II"
+  },
+  {
+   "sno": "15",
+   "name": "Sardar Mir Akbar Khan",
+   "const": "LA-XV Bagh-III"
+  },
+  {
+   "sno": "16",
+   "name": "Ch. Muhammad Aziz",
+   "const": "LA-XVI Bagh-IV"
+  },
+  {
+   "sno": "17",
+   "name": "Ch. Muhammad Yasin Gulshan",
+   "const": "LA-XVII Sudhnoti & Poonch-I"
+  },
+  {
+   "sno": "18",
+   "name": "Sardar Amir Altaf",
+   "const": "LA-XVIII Sudhnoti & Poonch-II"
+  },
+  {
+   "sno": "19",
+   "name": "Sardar Khalid Ibrahem",
+   "const": "LA-XIX Sudhnoti & Poonch-III"
+  },
+  {
+   "sno": "20",
+   "name": "Muhammad Saghir Khan",
+   "const": "LA-XX Sudhnoti & Poonch-IV"
+  },
+  {
+   "sno": "21",
+   "name": "Dr. Muhammad Najeeb Naqi Khan",
+   "const": "LA-XXI Sudhnoti & Poonch-V"
+  },
+  {
+   "sno": "22",
+   "name": "Sardar Farooq Ahmed Tahir",
+   "const": "LA-XXII Sudhnoti & Poonch-VI"
+  },
+  {
+   "sno": "23",
+   "name": "Shah Ghulam Qadir",
+   "const": "LA XXIII Neelum-I"
+  },
+  {
+   "sno": "24",
+   "name": "Noreen Arif",
+   "const": "LA XXIV Muzaffarabad-I"
+  },
+  {
+   "sno": "25",
+   "name": "Chaudhry Shazad Mehmood",
+   "const": "LA XXV Muzaffarabad-II"
+  },
+  {
+   "sno": "26",
+   "name": "Syed Iftakhar Ali Gillani",
+   "const": "LA XXVI Muzaffarabad-III"
+  },
+  {
+   "sno": "27",
+   "name": "Raja Abdul Qayyum Khan",
+   "const": "LA XXVII Muzaffarabad-IV"
+  },
+  {
+   "sno": "28",
+   "name": "Raja Muhammad Farooq Haider Khan",
+   "const": "LA XXVIII Muzaffarabad-V"
+  },
+  {
+   "sno": "29",
+   "name": "Mustafa Bashir Abbasi",
+   "const": "LA-XXIX Muzaffarabad-VI"
+  },
+  {
+   "sno": "30",
+   "name": "Nasir Hussain Dar",
+   "const": "LA-XXX Jammu & Others –I"
+  },
+  {
+   "sno": "31",
+   "name": "Chaudhry Muhammad Ismail",
+   "const": "LA-XXXI Jammu & Others –II"
+  },
+  {
+   "sno": "32",
+   "name": "Muhammad Ishaq",
+   "const": "LA-XXXII Jammu & Others –III"
+  },
+  {
+   "sno": "33",
+   "name": "Mian Muhammad Yasir Rasheed",
+   "const": "LA-XXXIII Jammu & Others-IV"
+  },
+  {
+   "sno": "34",
+   "name": "Chaudhry Javed Akhtar",
+   "const": "LA-XXXIV Jammu & Others –V"
+  },
+  {
+   "sno": "35",
+   "name": "Raja Muhammad Siddique",
+   "const": "LA-XXXV Jammu & Others –VI"
+  },
+  {
+   "sno": "36",
+   "name": "Amir Abdul Ghaffar",
+   "const": "LA-XXXVI Kashmir Valley-I"
+  },
+  {
+   "sno": "37",
+   "name": "Ghulam Mohhi ud Din Dewan",
+   "const": "LA-XXXVII Kashmir Valley-II"
+  },
+  {
+   "sno": "38",
+   "name": "Syed Shoukat Ali Shah",
+   "const": "LA-XXXVIII Kashmir Valley-III"
+  },
+  {
+   "sno": "39",
+   "name": "Asad Aleem Shah",
+   "const": "LA-XXXIX Kashmir Valley-IV"
+  },
+  {
+   "sno": "40",
+   "name": "Muhammad Ahmed Raza Qadri",
+   "const": "LA-XL Kashmir Valley-V"
+  },
+  {
+   "sno": "41",
+   "name": "Abdul Majid Khan",
+   "const": "LA-XLI Kashmir Valley-VI"
+  },
+  {
+   "sno": "42",
+   "name": "Mrs.Riffat Aziz",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "43",
+   "name": "Mrs. Sehrish Qamar",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "44",
+   "name": "Mrs.Shazia Akbar Ch.",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "45",
+   "name": "Mrs. Faiza Imtiaz",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "46",
+   "name": "Mrs.Naseema Khatoon",
+   "const": "Reserved Seats for women"
+  },
+  {
+   "sno": "47",
+   "name": "Syed Muhammad Ali Raza Bukhari",
+   "const": "Ulema-e-Din or Mushaikh"
+  },
+  {
+   "sno": "48",
+   "name": "Javed Iqbal",
+   "const": "Jammu & Kashmir State Subjects residing aborad"
+  },
+  {
+   "sno": "49",
+   "name": "Abdul Rashid Turabi",
+   "const": "Technocrats & other professional"
+  },
+  {
+   "sno": "50",
+   "name": "Sultan Mahmood Ch.",
+   "const": "LA-III Mirpur-1II (By Election)"
+  },
+  {
+   "sno": "51",
+   "name": "Sardar Hassan Ibrahem",
+   "const": "LA-XIX Sudhnoti & Poonch-III (By Election)"
+  }
+ ]
+}

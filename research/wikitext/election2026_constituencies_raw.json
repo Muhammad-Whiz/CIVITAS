@@ -1,0 +1,476 @@
+[
+ {
+  "constituency": "LA-1",
+  "seatName": "Mirpur-I",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Mirpur",
+  "status": "decided",
+  "winner": {
+   "name": "Chaudhry Azhar Sadiq",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-2",
+  "seatName": "Mirpur-II",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Mirpur",
+  "status": "decided",
+  "winner": {
+   "name": "Chaudhry Qasim Majeed",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-3",
+  "seatName": "Mirpur-III",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Mirpur",
+  "status": "decided",
+  "winner": {
+   "name": "Chaudhry Yasir Sultan",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-4",
+  "seatName": "Mirpur-IV",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Mirpur",
+  "status": "decided",
+  "winner": {
+   "name": "Chaudhry Rukhsar Ahmed",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-5",
+  "seatName": "Bhimber-I",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Bhimber",
+  "status": "decided",
+  "winner": {
+   "name": "Waqar Ahmed Noor",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-6",
+  "seatName": "Bhimber-II",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Bhimber",
+  "status": "decided",
+  "winner": {
+   "name": "Chaudhry Muhammad Razzaq",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-7",
+  "seatName": "Bhimber-III",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Bhimber",
+  "status": "decided",
+  "winner": {
+   "name": "Chaudhry Tariq Farooq",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-8",
+  "seatName": "Kotli-I",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Kotli",
+  "status": "decided",
+  "winner": {
+   "name": "Zafar Iqbal Malik",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-9",
+  "seatName": "Kotli-II",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Kotli",
+  "status": "decided",
+  "winner": {
+   "name": "Umair Naeem",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-10",
+  "seatName": "Kotli-III",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Kotli",
+  "status": "decided",
+  "winner": {
+   "name": "Chaudhry Muhammad Yasin",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-11",
+  "seatName": "Kotli-IV",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Kotli",
+  "status": "decided",
+  "winner": {
+   "name": "Raja Muhammad Asif Khan",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-12",
+  "seatName": "Kotli-V",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Kotli",
+  "status": "decided",
+  "winner": {
+   "name": "Raja Muhammad Riasat Khan",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-13",
+  "seatName": "Kotli-VI",
+  "phase": "Phase I (Mirpur Division)",
+  "district": "Kotli",
+  "status": "decided",
+  "winner": {
+   "name": "Raja Ayaz Ahmed Khan",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-25",
+  "seatName": "Neelum-I",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Neelum",
+  "status": "decided",
+  "winner": {
+   "name": "Shah Ghulam Qadir",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-26",
+  "seatName": "Neelum-II",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Neelum",
+  "status": "decided",
+  "winner": {
+   "name": "Mian Abdul Waheed",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-27",
+  "seatName": "Muzaffarabad-I",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Muzaffarabad",
+  "status": "decided",
+  "winner": {
+   "name": "Noreen Arif",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-28",
+  "seatName": "Muzaffarabad-II",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Muzaffarabad",
+  "status": "decided",
+  "winner": {
+   "name": "Syed Bazil Ali Naqvi",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-29",
+  "seatName": "Muzaffarabad-III",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Muzaffarabad",
+  "status": "decided",
+  "winner": {
+   "name": "Mukhtar Ahmad Khan Abbasi",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-30",
+  "seatName": "Muzaffarabad-IV",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Muzaffarabad",
+  "status": "decided",
+  "winner": {
+   "name": "Mustafa Bashir Abbasi",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-31",
+  "seatName": "Muzaffarabad-V",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Muzaffarabad",
+  "status": "decided",
+  "winner": {
+   "name": "Saqib Majeed Raja",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-32",
+  "seatName": "Muzaffarabad-VI",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Muzaffarabad",
+  "status": "decided",
+  "winner": {
+   "name": "Raja Farooq Haider Khan",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-33",
+  "seatName": "Muzaffarabad-VII",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Muzaffarabad",
+  "status": "decided",
+  "winner": {
+   "name": "Dewan Ali Khan Chughtai",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-34",
+  "seatName": "Jammu and Others-I",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Jammu",
+  "status": "decided",
+  "winner": {
+   "name": "Nasir Hussain Dar",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-35",
+  "seatName": "Jammu and Others-II",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Jammu",
+  "status": "decided",
+  "winner": {
+   "name": "Chaudhry Muhammad Ismail Gujjar",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-36",
+  "seatName": "Jammu and Others-III",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Jammu",
+  "status": "decided",
+  "winner": {
+   "name": "Muhammad Ahsan Raza",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-37",
+  "seatName": "Jammu and Others-IV",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Jammu",
+  "status": "decided",
+  "winner": {
+   "name": "Maryam Javed",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-38",
+  "seatName": "Jammu and Others-V",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Jammu",
+  "status": "decided",
+  "winner": {
+   "name": "Choudhary Zeeshan Younas Tanda",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-39",
+  "seatName": "Jammu and Others-VI",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Jammu",
+  "status": "decided",
+  "winner": {
+   "name": "Raja Muhammad Siddique Khan",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-40",
+  "seatName": "Kashmir Valley-I",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Kashmir Valley",
+  "status": "decided",
+  "winner": {
+   "name": "Amir Abdul Ghaffar Lone",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-41",
+  "seatName": "Kashmir Valley-II",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Kashmir Valley",
+  "status": "decided",
+  "winner": {
+   "name": "Syed Muhammad Amir Shah",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-42",
+  "seatName": "Kashmir Valley-III",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Kashmir Valley",
+  "status": "decided",
+  "winner": {
+   "name": "Syed Shaukat Ali Shah",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-43",
+  "seatName": "Kashmir Valley-IV",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Kashmir Valley",
+  "status": "decided",
+  "winner": {
+   "name": "Muhammad Yasin Lone",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-44",
+  "seatName": "Kashmir Valley-V",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Kashmir Valley",
+  "status": "decided",
+  "winner": {
+   "name": "Muhammad Ahmed Raza Qadri",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-45",
+  "seatName": "Kashmir Valley-VI",
+  "phase": "Phase II (Muzaffarabad Division & Refugee Seats",
+  "district": "Kashmir Valley",
+  "status": "decided",
+  "winner": {
+   "name": "Abdul Majid Khan",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-14",
+  "seatName": "Bagh-I",
+  "phase": "Phase III (Poonch Division)",
+  "district": "Bagh",
+  "status": "decided",
+  "winner": {
+   "name": "Sajid Iqbal Abbasi",
+   "party": "Jammu and Kashmir Awami Dast-o-Bazu"
+  }
+ },
+ {
+  "constituency": "LA-15",
+  "seatName": "Bagh-II",
+  "phase": "Phase III (Poonch Division)",
+  "district": "Bagh",
+  "status": "decided",
+  "winner": {
+   "name": "Ziaul Qamar",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-16",
+  "seatName": "Bagh-III",
+  "phase": "Phase III (Poonch Division)",
+  "district": "Bagh",
+  "status": "decided",
+  "winner": {
+   "name": "Mir Akbar Khan",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-17",
+  "seatName": "Bagh-IV",
+  "phase": "Phase III (Poonch Division)",
+  "district": "Bagh",
+  "status": "decided",
+  "winner": {
+   "name": "Faisal Mumtaz Rathore",
+   "party": "Pakistan Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-18",
+  "seatName": "Poonch & Sudhnoti-I",
+  "phase": "Phase III (Poonch Division)",
+  "district": "Poonch",
+  "status": "postponed",
+  "winner": null
+ },
+ {
+  "constituency": "LA-19",
+  "seatName": "Poonch & Sudhnoti-II",
+  "phase": "Phase III (Poonch Division)",
+  "district": "Poonch",
+  "status": "postponed",
+  "winner": null
+ },
+ {
+  "constituency": "LA-20",
+  "seatName": "Poonch & Sudhnoti-III",
+  "phase": "Phase III (Poonch Division)",
+  "district": "Poonch",
+  "status": "postponed",
+  "winner": null
+ },
+ {
+  "constituency": "LA-21",
+  "seatName": "Poonch & Sudhnoti-IV",
+  "phase": "Phase III (Poonch Division)",
+  "district": "Poonch",
+  "status": "postponed",
+  "winner": null
+ },
+ {
+  "constituency": "LA-22",
+  "seatName": "Poonch & Sudhnoti-V",
+  "phase": "Phase III (Poonch Division)",
+  "district": "Poonch",
+  "status": "postponed",
+  "winner": null
+ },
+ {
+  "constituency": "LA-23",
+  "seatName": "Poonch & Sudhnoti-VI",
+  "phase": "Phase III (Poonch Division)",
+  "district": "Sudhnoti",
+  "status": "postponed",
+  "winner": null
+ },
+ {
+  "constituency": "LA-24",
+  "seatName": "Poonch & Sudhnoti-VII",
+  "phase": "Phase III (Poonch Division)",
+  "district": "Sudhnoti",
+  "status": "postponed",
+  "winner": null
+ }
+]

@@ -1,0 +1,113 @@
+###PAGE:Hunza District
+{{Short description|District in Pakistan-administered Gilgit-Baltistan}}
+{{Infobox settlement
+| name = Hunza District
+| official_name = 
+| native_name = {{nq|ضلع ہنزہ}}<br>{{script/Arabic|ہُنزݳ ضِلع}}
+| native_name_lang = ur
+| type = [[Districts of Gilgit-Baltistan|District of Gilgit-Baltistan]] administered by Pakistan<ref name=tertiary-kashmir/>
+| image = Hussaini Village, Gojal, Upper Hunza, Gilgit-Baltistan.jpg
+| image_size = 
+| alt = 
+| caption = Hussaini Village in [[Gojal]] (Upper Hunza)
+| image_map1 = Kashmir region. LOC 2003626427 - showing sub-regions administered by different countries.jpg
+| map_caption1 = A map showing Pakistani-administered [[Gilgit-Baltistan]] (shaded in [[sage (color)|sage]] green) in the disputed [[Kashmir]] region<ref name=tertiary-kashmir/>
+| coordinates = {{coord|36|34|N|75|06|E|type:adm2nd_region:PK_dim:100000|display=inline,title}}
+| mapframe = yes
+| mapframe-zoom = 4
+| mapframe-marker = district
+| coor_pinpoint = Karimabad, Gilgit=Baltistan
+| subdivision_type = Administering country
+| subdivision_name = [[Pakistan]]
+| subdivision_type1 = [[Administrative units of Pakistan|Territory]]
+| subdivision_name1 = [[Gilgit-Baltistan]]
+| subdivision_type2 = [[Divisions of Pakistan|Division]]
+| subdivision_name2 = [[Gilgit Division]]
+| established_title = Established
+| established_date = 2015
+| seat_type = Headquarters
+| seat = [[Karimabad, Gilgit-Baltistan|Karimabad]]
+| government_type = District Administration
+| leader_party = 
+| leader_title = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name = 
+| leader_title1 = District Police Officer
+| leader_name1 = 
+| leader_title2 = District Health Officer
+| leader_name2 = 
+| area_total_km2 = 10,109
+| area_footnotes = <ref name="Area4" />
+| population_as_of = 2023
+| population_total = 65,497<ref name="Area4" />
+| population_density_km2 = auto
+| demographics1_title1 = Main language(s)
+| custom_label_sec1 = Number of [[List of tehsils of Gilgit-Baltistan|tehsils]]
+| custom_data_sec1 = 3
+| custom_label1_sec1 = 
+| custom_data1_sec1 = 
+| website = 
+| demographics1_info1 = <br>[[Burushaski]]<br>[[Shina language|Shina]]<br>[[Wakhi language|Wakhi]]
+}}
+
+'''Hunza District''' ({{ipa|ur|ɦʊnza|ipa}}, {{langx|ur|{{nq|ضلع ہنزہ}}}}, {{langx|bsk|{{script/Arabic|ہُنزݳ ضِلع}}}}) is a district of Pakistan-administered [[Gilgit-Baltistan]] in the [[Kashmir#Dispute|disputed]] [[Kashmir]] region.<ref name="tertiary-kashmir">The application of the term "administered" to the various regions of [[Kashmir]] and a mention of the Kashmir dispute is supported by the [[WP:TERTIARY|tertiary sources]] (a) through (e), reflecting [[WP:DUE|due weight]] in the coverage. Although "controlled" and "held" are also applied neutrally to the names of the disputants or to the regions administered by them, as evidenced in sources (h) through (i) below, "held" is also considered politicized usage, as is the term "occupied," (see (j) below). <br />
+(a) {{citation|title=Kashmir, region Indian subcontinent|publisher=Encyclopaedia Britannica|url=https://www.britannica.com/place/Kashmir-region-Indian-subcontinent |accessdate=15 August 2019}} (subscription required) Quote: "Kashmir, region of the northwestern Indian subcontinent ... has been the subject of dispute between India and Pakistan since the partition of the Indian subcontinent in 1947. The northern and western portions are administered by Pakistan and comprise three areas: Azad Kashmir, Gilgit, and Baltistan, the last two being part of a territory called the Northern Areas. Administered by India are the southern and southeastern portions, which constitute the state of Jammu and Kashmir but are slated to be split into two union territories.";<br /> (b) {{citation|last1=Pletcher|first1=Kenneth|title=Aksai Chin, Plateau Region, Asia|publisher=Encyclopaedia Britannica|url=https://www.britannica.com/place/Aksai-Chin |accessdate=16 August 2019}} (subscription required) Quote: "Aksai Chin, Chinese (Pinyin) Aksayqin, portion of the Kashmir region, at the northernmost extent of the Indian subcontinent in south-central Asia. It constitutes nearly all the territory of the Chinese-administered sector of Kashmir that is claimed by India to be part of the Ladakh area of Jammu and Kashmir state."; <br /> (c) {{citation|chapter=Kashmir|title=Encyclopedia Americana|publisher=Scholastic Library Publishing|url=https://books.google.com/books?id=l_cWAQAAMAAJ&pg=PA328|year=2006|isbn=978-0-7172-0139-6|page=328}} C. E Bosworth, University of Manchester Quote: "KASHMIR, kash'mer, the northernmost region of the Indian subcontinent, administered partlv by India, partly by Pakistan, and partly by China. The region has been the subject of a bitter dispute between India and Pakistan since they became independent in 1947"; <br /> (d) {{citation|last1=Osmańczyk|first1=Edmund Jan|title=Encyclopedia of the United Nations and International Agreements: G to M|url=https://books.google.com/books?id=fSIMXHMdfkkC&pg=PA1191|year=2003|publisher=Taylor & Francis|isbn=978-0-415-93922-5|pages=1191–}} Quote: "Jammu and Kashmir: Territory in northwestern India, subject to a dispute between India and Pakistan. It has borders with Pakistan and China." <br />(e) {{citation|last=Talbot|first=Ian|title=A History of Modern South Asia: Politics, States, Diasporas|url=https://books.google.com/books?id=eNg_CwAAQBAJ&pg=PA28|year=2016|publisher=Yale University Press|isbn=978-0-300-19694-8|pages=28–29}} Quote: "We move from a disputed international border to a dotted line on the map that represents a military border not recognized in international law. The line of control separates the Indian and Pakistani administered areas of the former Princely State of Jammu and Kashmir.";  <br /> (f) {{citation|last=Skutsch|first=Carl|editor-last=Ciment|editor-first=James|title=Encyclopedia of Conflicts Since World War II|edition=2nd|year=2015|orig-year=2007|isbn=978-0-7656-8005-1|chapter=China: Border War with India, 1962|location=London and New York|publisher=Routledge|page=573|quote=The situation between the two nations was complicated by the 1957–1959 uprising by Tibetans against Chinese rule.  Refugees poured across the Indian border, and the Indian public was outraged.  Any compromise with China on the border issue became impossible.  Similarly, China was offended that India had given political asylum to the Dalai Lama when he fled across the border in March 1959.  In late 1959, there were shots fired between border patrols operating along both the ill-defined McMahon Line and in the Aksai Chin.}}<br />  (g) {{citation|last=Clary|first=Christopher|title=The Difficult Politics of Peace: Rivalry in Modern South Asia|date=2022 |publisher=Oxford University Press|location = Oxford and New York|isbn=9780197638408|page=109|quote=Territorial Dispute: The situation along the Sino-Indian frontier continued to worsen.  In late July (1959), an Indian reconnaissance patrol was blocked, "apprehended," and eventually expelled after three weeks in custody at the hands of a larger Chinese force near Khurnak Fort in Aksai Chin.  ... Circumstances worsened further in October 1959, when a major class at Kongka Pass in eastern Ladakh led to nine dead and ten captured Indian border personnel, making it by far the most serious Sino-Indian class since India's independence.}} <br /> (h) {{citation|last=Bose|first=Sumantra|title=Kashmir: Roots of Conflict, Paths to Peace|url=https://books.google.com/books?id=3ACMe9WBdNAC&pg=PA294|year=2009|publisher=Harvard University Press|isbn=978-0-674-02855-5|pages=294, 291, 293}} Quote: "J&K: Jammu and Kashmir. The former princely state that is the subject of the Kashmir dispute. Besides IJK (Indian-controlled Jammu and Kashmir. The larger and more populous part of the former princely state. It has a population of slightly over 10 million, and comprises three regions: Kashmir Valley, Jammu, and Ladakh.) and AJK ('Azad" (Free) Jammu and Kashmir. The more populous part of Pakistani-controlled J&K, with a population of approximately 2.5 million.), it includes the sparsely populated "Northern Areas" of Gilgit and Baltistan, remote mountainous regions which are directly administered, unlike AJK, by the Pakistani central authorities, and some high-altitude uninhabitable tracts under Chinese control." <br /> (i) {{citation|last=Fisher|first=Michael H.|title=An Environmental History of India: From Earliest Times to the Twenty-First Century|url=https://books.google.com/books?id=kZVuDwAAQBAJ&pg=PA166|year=2018|publisher=Cambridge University Press|isbn=978-1-107-11162-2|page=166}} Quote: "Kashmir’s identity remains hotly disputed with a UN-supervised “Line of Control” still separating Pakistani-held Azad (“Free”) Kashmir from Indian-held Kashmir."; <br /> (j) {{citation|last=Snedden|first=Christopher|title=Understanding Kashmir and Kashmiris|url=https://books.google.com/books?id=5amKCwAAQBAJ&pg=PA10|year=2015|publisher=Oxford University Press|isbn=978-1-84904-621-3|page=10}} Quote:"Some politicised terms also are used to describe parts of J&K. These terms include the words 'occupied' and 'held'."  
+</ref> It was established in 2015 by the division of the [[Hunza–Nagar District]] in accordance with a government decision for administrative reforms in Gilgit-Baltistan.<ref>{{Cite web|url=http://tribune.com.pk/story/926380/dividing-governance-three-new-districts-notified-in-g-b/|title=Dividing governance: Three new districts notified in G-B - The Express Tribune|website=The Express Tribune|date=25 July 2015|language=en-US|access-date=2016-03-10}}</ref> The district headquarters is the town of Baltit, officially known as [[Karimabad, Gilgit-Baltistan|Karimabad]].
+
+== Geography ==
+
+The Hunza District largely coincides with the [[Hunza Valley]]. It is bounded on the north and east by the [[Kashgar Prefecture]] of [[China]]'s [[Xinjiang Uyghur Autonomous Region]], on the south by the [[Nagar District]] and the [[Shigar District]], on the west by the [[Ghizer District (2019–)|Ghizer District]], and on the north-west by the [[Wakhan District]] of [[Afghanistan]]'s [[Badakhshan Province]]. It cover an area of 10,109 kilometers square.<ref name="Area4">{{Cite web |date=June 2025 |title=Gilgit Baltistan at a Glance 2024 |url=https://portal.pnd.gog.pk/Content/Files/Reports/GB%20at%20a%20Glance%202024_250354808.pdf |access-date=15 February 2026 |website=Planning & Development Department Statistical & Research Cell (SRC), Government of Gilgit-Baltistan.}}</ref>
+
+Hunza is home to the historic passes through the [[Karakoram]] Mountains (the [[Kilik Pass|Killik]], [[Mintaka Pass|Mintaka]], [[Khunjerab Pass|Khunjerab]], and [[Shimshal Pass|Shimshal]] passes) through which trade and religion passed between Central Asia, China, and India for centuries. The present-day [[Karakoram Highway]] passes through the Khunjerab Pass to enter China's Xinjiang Uyghur Autonomous Region. Less than 3% of the district consists of [[alpine pasture]]s, with over 96% of remaining area being permanently snow-covered.<ref>{{Cite web |last=Shah |first=Imran |title=Hunza District |url=https://www.birdsofgilgit.com/districts/hunza.html |access-date=April 9, 2025 |website=Birds of Gilgit-Baltistan}}</ref>
+
+== History ==
+{{Main|Hunza Valley#History|Hunza (princely state)}}
+For over 900 years Hunza was an [[Hunza (princely state)|independent principality]], ruled by the Ayasho dynasty. Hunza became a subject to the [[British Raj]] in 1891 after [[Anglo-Brusho war]]. It also paid tribute to China and the maharaja of [[Jammu and Kashmir (princely state)|Jammu and Kashmir]], and received subsidiaries from all three powers. Thus Hunza was in the anomalous position of being subject to two sovereign powers at the same time, immensely complicating the relations between [[British India]] and the Chinese empire. The practice of tribute to China was eventually stopped in 1930s.{{sfn|Mehra, An "agreed" frontier|1992|pp=1–14}} After the [[partition of India]] into the present-day India and Pakistan in 1947, the Maharaja of Jammu and Kashmir acceded his state to India in order to defend it against an invasion by Pakistani tribesmen. A [[1947 Gilgit rebellion|rebellion in Gilgit]] then overthrew the Maharaja's authority. The Mir of Hunza subsequently acceded his state to Pakistan, but the accession was never formally accepted, due to the [[UN mediation of Kashmir|Kashmir dispute]] in the United Nations.
+
+The Hunza state was abolished in 1974, after which it became a subdivision of [[Gilgit District]]. Hunza-Nagar District was established in 2008, which was later bifurcated into present-day Hunza and Nagar districts in 2015.
+
+==Demographics ==
+===Population===
+In 1991 total population of Hunza district was 34,607.<ref name="Kreutzmann2005-1" /> As of 2023, the total population of Hunza District was 65,497.{{Cn|date=November 2026}}
+
+===Ethnicity===
+Hunza is ethnically very diverse. Ethni groups like [[Burusho people|Burusho]], [[Yashkuns|Yashkun]], [[Shina people|Shina]], [[Gurjars in Kashmir|Gujjar]], [[Wakhi people|Wakhi]], and [[Mughal people|Mughal]] are mainly found in Hunza district.<ref>{{Cite book |last=R. |first=Chandrashekhar |url=https://cenjows.in/wp-content/uploads/2025/12/Gilgit-Baltinstan-Political-Control-by-Shri-R-Chandrashekhar.pdf |title=THE GILGIT AND BALTISTAN REGIONS OF JAMMU AND KASHMIR STATE |date=2017 |publisher=Centre for Joint Warfare Studies Kashmir House, Rajaji Marg, New Delhi |isbn=978-93-84492-36-6 |pages=22 |quote=Hunza district Ethnic Groups. Brusho, Yashkun, Sheen, Mughal, Gujar, Wakhi.}}</ref>
+
+===Language===
+{{Pie chart
+| caption = 1991 linguistic survey (Hunza district<ref name="Kreutzmann2005-1">{{Cite journal |last=Kreutzmann |first=Hermann |date=2005-12-15 |title=Linguistic Diversity in Space and Time: A survey in the Eastern Hindukush and Karakoram |url=https://escholarship.org/uc/item/6c46r149 |journal=Himalayan Linguistics |volume=4 |issue=1 |pages=10 |doi=10.5070/H94022918 |doi-access=free |issn=1544-7502}}</ref>)
+| value1 = 67.9
+| label1 = [[Brushaski]]
+| color1 = skyblue
+| value2 = 18.4
+| label2 = [[Wakhi language|Wakhi]]
+| color2 = pink
+| value3 = 12.3
+| label3 = [[Shina language|Shina]]
+| color3 = red
+| value4 = 1.4
+| label4 = [[Domaaki]]
+| color4 = green
+}}
+According to 1991 linguistic survey Burushaski is spoken by 67.9%, Wakhi 12.3%, Shina 12.3% and [[Domaaki]] 1.4%.<ref name="Kreutzmann2005-1" />
+===Religion===
+The population is predominantly [[Muslim]], with the majority being [[Nizari Isma'ilism|Nizari Isma'ili]]. Followers of [[Twelver Shi'ism]] and [[Sunnism]] also inhabit Hunza.{{citation needed|date=August 2023}}
+
+== Administration ==
+[[File:Pakistan_-_Gilgit-Baltistan_-_Hunza.svg|right|thumb|300x300px|Map of Gilgit–Baltistan with the Hunza District highlighted in red]]
+Administratively, the Hunza District comprises three tehsils, [[Shinaki]], [[Aliabad Tehsil|Aliabad]], and [[Gojal Tehsil]]. The villages of lower Hunza and central Hunza are located in the Aliabad Tehsil, whereas the villages from the [[Attabad Lake]] up to the Khunjerab Pass are located in the Gojal Tehsil. In lower Hunza, [[Shina language|Shina]] is the main language, whereas in central Hunza, the dominant language is [[Burushaski]], and in upper Hunza, [[Wakhi language|Wakhi]] is the main language. District administration is exercised by the Deputy Commissioner (DC), with the assistance of an assistant commissioner. The Hunza police force is commanded by the Superintendent of Police (SP).
+
+==References==
+{{Reflist}}
+
+== Bibliography ==
+* {{citation |first=Ahmad Hasan |last=Dani |authorlink=Ahmad Hasan Dani |chapter=The Western Himalayan States |editor1=M. S. Asimov |editor2=C. E. Bosworth |title=History of Civilizations of Central Asia, Vol. IV, Part 1 — The age of achievement: A.D. 750 to the end of the fifteenth century — The historical, social and economic setting |chapter-url=http://unesdoc.unesco.org/images/0011/001116/111664eo.pdf |date=1998 |publisher=UNESCO |isbn=978-92-3-103467-1 |pages=215–225}}
+* {{citation |last=Harmatta |first=János |authorlink=János Harmatta |title=History of Civilizations of Central Asia, Volume II: The development of sedentary and nomadic civilizations: 700 B.C. to AD> 250 |publisher=UNESCO Publishing |year=1996 |isbn=978-92-3-102846-5 |url=http://unesdoc.unesco.org/images/0010/001057/105703eo.pdf}}
+* {{citation |last=Mehra |first=Parshotam |title=An "agreed" frontier: Ladakh and India's northernmost borders, 1846-1947 |url=https://books.google.com/books?id=mIduAAAAMAAJ |year=1992 |publisher=Oxford University Press |isbn=978-0-19-562758-9 |ref={{sfnref|Mehra, An "agreed" frontier|1992}}}}
+* {{citation |first1=H. S. |last1=Pirumshoev |first2=Ahmad Hasan |last2=Dani |authorlink2=Ahmad Hasan Dani |chapter=The Pamirs, Badakhshan and the Trans-Pamir States |editor1=Chahryar Adle |editor2=Irfan Habib |title=History of Civilizations of Central Asia, Vol. V — Development in contrast: From the sixteenth to the mid-nineteenth century |chapter-url=http://unesdoc.unesco.org/images/0013/001302/130205e.pdf |date=2003 |publisher=UNESCO |isbn=978-92-3-103876-1 |pages=225–246}}
+* {{citation |last=Puri |first=B. N. |chapter=The Sakas and Indo-Parthians |editor=János Harmatta |editor-link=János Harmatta |title=History of Civilizations of Central Asia, Volume II: The development of sedentary and nomadic civilizations: 700 B.C. to AD> 250 |publisher=UNESCO Publishing |year=1996 |isbn=978-92-3-102846-5 |chapter-url=http://unesdoc.unesco.org/images/0010/001057/105703eo.pdf |pages=184–201}}
+
+{{Districts of Gilgit-Baltistan|state=collapsed}}
+{{Authority control}}
+
+[[Category:Hunza District| ]]
+[[Category:Districts of Gilgit-Baltistan]]

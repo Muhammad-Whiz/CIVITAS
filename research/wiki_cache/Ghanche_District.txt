@@ -1,0 +1,210 @@
+###PAGE:Ghanche District
+{{Infobox settlement
+| name = Ghanche District
+| official_name = 
+| native_name = {{nq|ضلع گانچھے}}
+| native_name_lang = بلتی
+| type = [[Districts of Gilgit-Baltistan|District of Gilgit-Baltistan]] administered by Pakistan<ref name=tertiary-kashmir/>
+| image = Ghanche.jpg
+| image_size = 
+| alt = 
+| caption = View from Dongsa Rock at Kuro, Ghanche
+| image_map1 = Kashmir region. LOC 2003626427 - showing sub-regions administered by different countries.jpg
+| map_alt = 
+| map_caption1 = Map showing Pakistani-administered [[Gilgit-Baltistan]] (shaded in [[sage (color)|sage]] green) in the disputed [[Kashmir]] region<ref name=tertiary-kashmir/>
+| coordinates = {{coord|35|10|N|76|20|E|type:adm2nd_region:PK_dim:100000|display=inline,title}}
+| mapframe = yes
+| mapframe-zoom = 4
+| mapframe-marker = district
+| subdivision_type1 = [[Administrative units of Pakistan|Territory]]
+| subdivision_name1 = [[Gilgit-Baltistan]]
+| subdivision_type2 = [[Divisions of Pakistan|Division]]
+| subdivision_name2 = [[Baltistan Division]]
+| founder = 
+| seat_type = Headquarters
+| seat = [[Khaplu]]
+| government_footnote = 
+| government_type = District Administration
+| leader_party = 
+| leader_title = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name = Umer Viqar ([[Pakistan Administrative Service|BPS-18 PAS]])
+| leader_title1 = District Police Officer
+| leader_name1 = Nasir Ali Khan ([[Police Service of Pakistan|BPS-18 PSP]])
+| leader_title2 = District Health Officer
+| leader_name2 = 
+| unit_pref = Metric<!-- or US or UK -->
+| area_total_km2 = 8,531
+| area_footnotes = <ref name="Area4">{{Cite web |date=June 2025 |title=Gilgit Baltistan at a Glance 2024 |url=https://portal.pnd.gog.pk/Content/Files/Reports/GB%20at%20a%20Glance%202024_250354808.pdf |access-date=15 February 2026 |website=Planning & Development Department Statistical & Research Cell (SRC), Government of Gilgit-Baltistan.}}</ref>
+| population_as_of = 2023<ref name="Area4"/>
+| population_total = 157,822
+| population_density_km2 = auto
+| custom_label_sec1 = Number of [[List of tehsils of Gilgit-Baltistan|Tehsils]]
+| custom_data_sec1 = 6
+| custom_label1_sec1 = 
+| custom_data1_sec1 = 
+| demographics1_title1 = Main language(s)
+| demographics1_info1 = [[Balti (language)]]<nowiki>|Balti]]</nowiki>
+}}
+
+'''Ghanche District''' ({{langx|ur|{{nq|ضلع گانچھے}}}}; [[Balti language|Balti]]: {{nq|ضلع گنگچھے}}, {{bo-textonly|གངས་ཆེ}}) is a district of Pakistan-administered [[Gilgit-Baltistan]] in the [[Kashmir#Dispute|disputed]] [[Kashmir]] region.<ref name=tertiary-kashmir>The application of the term "administered" to the various regions of [[Kashmir]] and a mention of the Kashmir dispute is supported by the [[WP:TERTIARY|tertiary sources]] (a) through (e), reflecting [[WP:DUE|due weight]] in the coverage. Although "controlled" and "held" are also applied neutrally to the names of the disputants or to the regions administered by them, as evidenced in sources (h) through (i) below, "held" is also considered politicized usage, as is the term "occupied," (see (j) below). <br/>
+(a) {{citation|title=Kashmir, region Indian subcontinent|publisher=Encyclopaedia Britannica|url=https://www.britannica.com/place/Kashmir-region-Indian-subcontinent |accessdate=15 August 2019}} (subscription required) Quote: "Kashmir, region of the northwestern Indian subcontinent ... has been the subject of dispute between India and Pakistan since the partition of the Indian subcontinent in 1947. The northern and western portions are administered by Pakistan and comprise three areas: Azad Kashmir, Gilgit, and Baltistan, the last two being part of a territory called the Northern Areas. Administered by India are the southern and southeastern portions, which constitute the state of Jammu and Kashmir but are slated to be split into two union territories.";<br/> (b) {{citation|last1=Pletcher|first1=Kenneth|title=Aksai Chin, Plateau Region, Asia|publisher=Encyclopaedia Britannica|url=https://www.britannica.com/place/Aksai-Chin |accessdate=16 August 2019}} (subscription required) Quote: "Aksai Chin, Chinese (Pinyin) Aksayqin, portion of the Kashmir region, at the northernmost extent of the Indian subcontinent in south-central Asia. It constitutes nearly all the territory of the Chinese-administered sector of Kashmir that is claimed by India to be part of the Ladakh area of Jammu and Kashmir state."; <br/> (c) {{citation|chapter=Kashmir|title=Encyclopedia Americana|publisher=Scholastic Library Publishing|url=https://books.google.com/books?id=l_cWAQAAMAAJ&pg=PA328|year=2006|isbn=978-0-7172-0139-6|page=328}} C. E Bosworth, University of Manchester Quote: "KASHMIR, kash'mer, the northernmost region of the Indian subcontinent, administered partlv by India, partly by Pakistan, and partly by China. The region has been the subject of a bitter dispute between India and Pakistan since they became independent in 1947"; <br/> (d) {{citation|last1=Osmańczyk|first1=Edmund Jan|title=Encyclopedia of the United Nations and International Agreements: G to M|url=https://books.google.com/books?id=fSIMXHMdfkkC&pg=PA1191|year=2003|publisher=Taylor & Francis|isbn=978-0-415-93922-5|pages=1191–}} Quote: "Jammu and Kashmir: Territory in northwestern India, subject to a dispute between India and Pakistan. It has borders with Pakistan and China." <br/>(e) {{citation|last=Talbot|first=Ian|title=A History of Modern South Asia: Politics, States, Diasporas|url=https://books.google.com/books?id=eNg_CwAAQBAJ&pg=PA28|year=2016|publisher=Yale University Press|isbn=978-0-300-19694-8|pages=28–29}} Quote: "We move from a disputed international border to a dotted line on the map that represents a military border not recognized in international law. The line of control separates the Indian and Pakistani administered areas of the former Princely State of Jammu and Kashmir.";  <br/> (f) {{citation|last=Skutsch|first=Carl|editor-last=Ciment|editor-first=James|title=Encyclopedia of Conflicts Since World War II|edition=2nd|year=2015|orig-year=2007|isbn=978-0-7656-8005-1|chapter=China: Border War with India, 1962|location=London and New York|publisher=Routledge|page=573|quote=The situation between the two nations was complicated by the 1957–1959 uprising by Tibetans against Chinese rule.  Refugees poured across the Indian border, and the Indian public was outraged.  Any compromise with China on the border issue became impossible.  Similarly, China was offended that India had given political asylum to the Dalai Lama when he fled across the border in March 1959.  In late 1959, there were shots fired between border patrols operating along both the ill-defined McMahon Line and in the Aksai Chin.}}<br/>  (g) {{citation|last=Clary|first=Christopher|title=The Difficult Politics of Peace: Rivalry in Modern South Asia|date=2022 |publisher=Oxford University Press|location = Oxford and New York|isbn=9780197638408|page=109|quote=Territorial Dispute: The situation along the Sino-Indian frontier continued to worsen.  In late July (1959), an Indian reconnaissance patrol was blocked, "apprehended," and eventually expelled after three weeks in custody at the hands of a larger Chinese force near Khurnak Fort in Aksai Chin.  ... Circumstances worsened further in October 1959, when a major class at Kongka Pass in eastern Ladakh led to nine dead and ten captured Indian border personnel, making it by far the most serious Sino-Indian class since India's independence.}} <br/> (h) {{citation|last=Bose|first=Sumantra|title=Kashmir: Roots of Conflict, Paths to Peace|url=https://books.google.com/books?id=3ACMe9WBdNAC&pg=PA294|year=2009|publisher=Harvard University Press|isbn=978-0-674-02855-5|pages=294, 291, 293}} Quote: "J&K: Jammu and Kashmir. The former princely state that is the subject of the Kashmir dispute. Besides IJK (Indian-controlled Jammu and Kashmir. The larger and more populous part of the former princely state. It has a population of slightly over 10 million, and comprises three regions: Kashmir Valley, Jammu, and Ladakh.) and AJK ('Azad" (Free) Jammu and Kashmir. The more populous part of Pakistani-controlled J&K, with a population of approximately 2.5 million.), it includes the sparsely populated "Northern Areas" of Gilgit and Baltistan, remote mountainous regions which are directly administered, unlike AJK, by the Pakistani central authorities, and some high-altitude uninhabitable tracts under Chinese control." <br/> (i) {{citation|last=Fisher|first=Michael H.|title=An Environmental History of India: From Earliest Times to the Twenty-First Century|url=https://books.google.com/books?id=kZVuDwAAQBAJ&pg=PA166|year=2018|publisher=Cambridge University Press|isbn=978-1-107-11162-2|page=166}} Quote: "Kashmir’s identity remains hotly disputed with a UN-supervised “Line of Control” still separating Pakistani-held Azad (“Free”) Kashmir from Indian-held Kashmir."; <br/> (j) {{citation|last=Snedden|first=Christopher|title=Understanding Kashmir and Kashmiris|url=https://books.google.com/books?id=5amKCwAAQBAJ&pg=PA10|year=2015|publisher=Oxford University Press|isbn=978-1-84904-621-3|page=10}} Quote:"Some politicised terms also are used to describe parts of J&K. These terms include the words 'occupied' and 'held'."  
+</ref><ref>{{Cite web|url=http://www.dawn.com/news/1176091|title=The serenity of Ghanche: Of mountains, rivers and valleys|first=Syed Mehdi|last=Bukhari|date=April 18, 2015|website=DAWN.COM}}</ref><ref>{{Cite web|url=http://www.dawn.com/news/1182722|title=Mapping education in Pakistan 2015|date=May 21, 2015|website=DAWN.COM}}</ref><ref>{{Cite web|url=https://tribune.com.pk/story/743930/rifts-within-nurbakhshiyas-dozens-arrested-after-clashes-in-ghanche-valley|title=Rifts within Nurbakhshiyas: Dozens arrested after clashes in Ghanche Valley|date=August 3, 2014|website=The Express Tribune}}</ref>
+
+== Etymology ==
+The word "gang" in the [[Balti language]] means [[glacier]], and '"che" is used as a superlative term to indicate an abundance. The term is used by the residents of the [[Khaplu Valley]] for the Ghanche Nallah, a seasonal stream which flows through the town of [[Khaplu]] during the summer season. When the Pakistani government elevated the status of the Ghanche Tehsil to that of a district, the people of the valley selected the name "Ghanche".<ref>''Arz-e-Shimal'' by Alhaj Muhammad Ibrahim Zair</ref>
+
+==Geography==
+[[File:Pakistan - Gilgit-Baltistan - Ghanche.svg|300px|thumb|right|Map of Gilgit–Baltistan with the Ghanche District highlighted in red]]
+It is the eastern-most district of Gilgit-Baltistan. It is the coldest place within Pakistan as it is situated on the so-called "third pole", with temperatures reaching below -20&nbsp;°C in the winter. [[Shyok River]] flows through the Ghanche District. The Khaplu Valley and the [[Hushe|Hushe Valley]] form the gateway for the great [[Baltoro Muztagh]], the subrange of the [[Karakoram Mountains]]<ref>Balghari, Sajjad H:"Sayyid Muhammad Nurbakhsh Qahistani", Monthly Nawa-i-Sufia, Islamabad, Issoue No.12, 1995</ref> that includes the high peaks of [[K2]] (8,611 m), [[Broad Peak]] (8,047 m), the [[Gasherbrum]]s (8,000+ m) and [[Masherbrum]] (7,821 m).<ref>{{cite web |title=History of Ganche and places to see |url=http://baltistaan.wordpress.com/2009/11/20/history-of-ganche-and-places-to-see/ |url-status=dead |archive-url=https://web.archive.org/web/20130618062557/http://baltistaan.wordpress.com/2009/11/20/history-of-ganche-and-places-to-see/ |archive-date=2013-06-18 }}</ref> Overall less than half the area of district is covered by forests, and a major portion is permanently snow covered.<ref>{{Cite web |last=Shah |first=Imran |title=Ghanche District |url=https://www.birdsofgilgit.com/districts/ghanche.html |access-date=2025-04-06 |website=Birds of Gilgit-Baltistan}}</ref>
+
+== History ==
+[[File:Machlu_Village,_Khaplu_Ghizer_GB_(Pakistan).jpg|thumb|A mosque built in the typical style of the [[Baltistan]] in the village of Machlu]]
+Until 1820 Ghanche was ruled by Yabghu dynasty, which had close relations with the Maqpon dynasty of Skardu. That year, Ahmad Shah of Skardu invaded and annexed Ghanche. In 1840, the [[Dogra dynasty|Dogras]] invaded and conquer Ghanche. In the [[princely state of Jammu and Kashmir]], established under British suzerainty in 1846, Ghanche was a part of Skardu [[tehsil]] of [[Ladakh Wazarat]]. Following 1947 [[1947 Gilgit rebellion|Gilgit Rebellion]] it became a part of Pakistan along with rest of [[Baltistan]]. The Ghanche District was first established in 1974, but it was abolished sometimes later. It remained a part of Skardu District until 1989, when it was recreated and given District status.
+
+==Demographics==
+In 1991 total population of Yasin tehsil was 135,403.<ref name="Kreutzmann2005-1" />
+===Language===
+{{Pie chart
+|caption= 1991 linguistic survey (Ganche district<ref name="Kreutzmann2005-1">{{Cite journal |last=Kreutzmann |first=Hermann |date=2005-12-15 |title=Linguistic Diversity in Space and Time: A survey in the Eastern Hindukush and Karakoram |url=https://escholarship.org/uc/item/6c46r149 |journal=Himalayan Linguistics |volume=4 |issue=1 |pages=10 |doi=10.5070/H94022918 |doi-access=free |issn=1544-7502}}</ref>)
+| value1 = 96.6
+| label1 = [[Balti language|Balti]]
+| color1 = green
+| value2 = 3.4
+| label2 = [[Shina language |Shina]]
+| color2 = red
+|}}
+According to 1991 linguistic survey [[Balti language|Balti]] is spoken by 96.6% and [[Shina language|Shina]] 3.4%.<ref name="Kreutzmann2005-1" />
+
+== Administration ==
+[[File:Kuro Ghanche mountain valley.jpg|thumb|Kuro Valley near Khaplu]]
+The Ghanche District is divided into six tehsils:
+
+* Khaplu Tehsil
+* Daghoni Tehsil
+* Masherbrum Tehsil
+* Chorbat Tehsil
+* Ghowari Tehsil
+* Keris Tehsil
+
+The six tehsils are divided into 56 union councils, with each council containing several villages. Four villages of the [[Chorbat Valley]] were lost in the [[Indo-Pakistani War of 1971]].<ref>{{cite web|url=https://thewire.in/123835/turtuk-story-of-a-promise-land/|title=Turtuk, a Promised Land Between Two Hostile Neighbours}}</ref><ref>{{Cite web|url=http://scroll.in/article/815863/an-encounter-with-the-king-of-turtuk-a-border-village-near-gilgit-baltistan|title=An encounter with the 'king' of Turtuk, a border village near Gilgit-Baltistan|first=qz com|last=Rajrishi Singhal|date=September 10, 2016|website=Scroll.in}}</ref> Those were the villages of [[Chalunka]], Thang, [[Turtuk]], and [[Tyakshi]].<ref>{{Cite web|url=http://www.mybaltistan.com/History/History%20of%20Baltistan/Urdu/6.htm|title=geography of baltistan|access-date=2013-04-16|archive-date=2020-02-23|archive-url=https://web.archive.org/web/20200223040757/http://www.mybaltistan.com/History/History%20of%20Baltistan/Urdu/6.htm|url-status=dead}}</ref> Some of them are given in the chart below.
+
+{| class="wikitable sortable mw-collapsible mw-collapsed"
+|+
+|-
+! Name of Village/Town<ref>''[http://talon-ncihppak-primary.cluster2.hgsitebuilder.com/structure/district-ghanche-gilgit-baltistan District Body Ghanche]''</ref>!! Muhallahs in the Village/Town
+|-
+|'''[[Keris Valley|Keris]]'''
+|Oroba, Sumalsa, Kashiba, Sadat Colony, Barchong, Khargrong, Dangah, Youljuk, Charathang, Ural Gone, Banpa, Mustafaabad, Shagaran, Barchong
+|-
+|Gone
+|Gongma Grong, Gamba Grong
+|-
+|'''[[Kuro, Pakistan|Kuro]]'''||Farool, Bahadurabad, Braqthoq, Khankah Grong, Gulshen Town Sato, Banigala, Gharaqpi Gond, Katchurdas, Khuramabad, Ldamxong, Airot
+|-
+|'''[[Ghawari|Ghowari]]'''||Ghulu Khor, Manjar, Sain (Hill Town), Chogo Grong, Shahoba, Zangi Ba,  Manowa, Sobi Gon, Rahinpi Khor, Mala Abdul pi Khor, Mayokhor, Duskhor, Soq, Gintha
+|-
+|'''[[Yugo, Baltistan|Yugo]]'''||Baqir Colony, Yogo
+|-
+|'''[[Daghoni]]'''||Malagrong, Baleeva, kharmang, Thagna, Shigalgrong, Chogogrong, Baktawa, Haiderabad
+|-
+|'''[[Kharkoo]]'''||Mandik, Arapa, Malayar, Thana Gamba Trangzong, Gongma Trangzong, Garbong, Youlskil, Piyara, Shopacholi, Lahar, Sogha
+|-
+|'''[[Balghar]]'''||Soq, Yompoya, Loda, Khankha Groing, Marmung, Gon, Chan Gon, Ungbo, Gongmayar, Bazawa, Khodakha, Garieppa, Kharwathaing, Khashou, Gamba Bardas
+|-
+|'''[[Barah Valley|Barah]]'''||'''Gumba Bara''' (Hilfiyuoq, Kharfiyouq, Bara Gond, BrouqPa, Thupori), '''Gungma Bara''' (Spinpa, Sampa, MantholPa, Khanka, Pandiva, Darussalam, Mirikpa, Shourova, MominPa, QadeerPa, Tatous)
+|-
+|'''[[Khaplu|Khaplu Pain]]'''||Kraming, Malaliwa, Ansoq, Kongbozang, Gongmayar, Baqerpi Gund. Mekxerpi, Goqpi Mirpiser, Thaskong, Ghares, Morgoto, Helam Groung, Braqchan, Chaqchan, Mongrong, Beadenday, Hipi, Askari Gond, Chilabatigond, Kowakhong, Stronpi, Konowa, Khsergroung, Garboung
+|-
+|'''[[Khaplu|Khaplu Bala]]'''|| Mouldomar, Sargaib, Stodkhoor (Braqchansar, Khansar, Banpi, Hundili Gharalti, Laxar), Khanqah,  Naqzigroung, Gamba Bathong, Goma Bathong, Goma Staqji (Muhsinabad), Langkhong (Islamabad), Hatchhe Khar, Hatchhe, Dinis (Faizbaksh Sector), Gamba Bngriya, Goma Bngriya, Doqsa Garbochung
+|-
+|'''[[Saling, Pakistan|Saling]]'''|| Banpi Gabkhore, Doqbar, Biliggrong, Sotol, Gond
+|-
+|'''[[Haldi, Baltistan|Haldi]]'''||
+|-
+|'''[[Thagas]]'''||* Newti Chan, Olday Groung, Garbi Groung, Kharat, Arif Abad, Chansoq, Farol, Baqmacho, Kharkhor, Bandy Groung, Arappi Groung, Ool, Tholdi, Dung, Lhangkhani Groung
+|-
+ 
+|'''[[Chorbat Valley|Chorbat]]'''|| [[Siksa, Chorbat|Siksa]] (Kalan, Sokhmos), Chowar, Siari, Piun, [[Hassanabad, Pakistan|Hassanabad]], Ameerabad, Dawoo, Marcha, Partook, Thoqmus, [[Frano, Gilgit-Baltistan|Frano]]
+|-
+|'''[[Gulshan-e-Kabir]]'''|| Tranzong, Gonpon, Kharkhor (Kharkhor & Bongri), Farol (Gapkhor & Yarol)
+|-
+|'''[[Dumsum]]'''|| Mallon, Gabser, Mongron, Khachepa, Yarkhor, Oling, Skoungoa, Barngmalla,
+|-
+|'''[[Ghursay ]]'''||
+|-
+|'''[[Sino, Pakistan|Sino]]'''||Sino
+|-
+|'''[[Talis, Pakistan|Talis]]'''|| Nima Bazar, Hussani Chock,
+|-
+|'''[[Saltoro Valley|Saltoro]]'''|| Mandik, Saith, Ghaglu and Goma
+|-
+|'''[[Surmo]]'''|| Choghogrong, Tarkari, Tishari, Gond, Khar
+|-
+|'''[[Kundos]]'''|| Karmanding, Gubla, Choghogrong, Telcho, bagey, shakhma, Lachat, Thang, Hano, Khorkondo, Farol,
+|-
+|'''[[Machulu]]'''|| Ashurpi, Malikpi, Manthalpi, Khadi, Badawa, Hilbi, Mallon, Teshari, Marin, Bongri, Baqdurpi
+|-
+|'''[[Hushe]]'''
+|
+|-
+|'''[[Marzi Gon]]'''||
+|-
+|'''[[Thalay]]'''||[[Haltagari]] Baltoro, Daltir, Yarkhor, Taso, Harangus, Parangus, Chundu, Khasomik, Bordas, Gaworic, lodas.
+|-
+|}
+
+== Religion ==
+[[File:Side view of Chaqchan Mosque.jpg|thumb|The [[Chaqchan Mosque]], which dates to 1370 C.E., around the time that the district's inhabitants converted to [[Islam]]]]
+The majority of the people living in Ghanche District belong to [[Noorbakshia Islam|Noorbakshia sect]], with the rest belonging to the [[Sunni Islam|Sunni]] and [[Shia Islam|Shia]] sects. A religious leader locally called a "bowa" has a very important place in Ghanche society.
+
+== Tourism ==
+Ghanche is one of the most visited tourist destination in Pakistan. Famous places to visit in Ghanche are:<ref>{{cite web |title=Ghanche District |date=5 June 2016 |url=https://www.skardu.pk/ghanche-district/ |access-date=28 March 2021}}</ref>
+* [[Barah Valley|Barah valley]]
+* [[Chaqchan Mosque]]
+* [[Hushe Valley]] (K2 Gateway)
+* [[Thalay|Thalay valley]]
+* [[Yabgo palace]] Keris
+{{Cleanup list|section|date=September 2024}}
+* [[Aastana Mir Mukhtar Keris]] (Tomb)
+* [[Balghar Ranga]]
+* [[Crystal Lake Soga]]
+* [[Dongsa Rock View Point Kuro]] 
+* [[Frano, Gilgit-Baltistan|Frano]] (Last village on the LOC)
+* [[Gyari Yadgar e Shuhada]]
+* [[Haldi Coneas]]
+* [[Dumsum Valley]]
+* [[Dumsum WaterFall]]
+* [[Dumsum Rock Carving l]]
+* [[Hot Spring Kondus]]
+* [[Jerba So Keris]] (Lake)
+* [[Keris Valley View Point]] (Chanma)
+* [[Khashal Agri Tourism Park]] Ghowari
+* [[Machulu Valley]]
+* [[Mashbrum View Point]]
+* [[Saling Spangtoq]] (Trout Fish)
+* [[Thoqsi Khar Khaplu]]
+* [[Yabgo Palace Khaplu]] (Sereena Palace)
+
+== Education ==
+
+According to the Alif Ailaan Pakistan District Education Rankings 2017, Ghanche is ranked 29th out of 141 districts in terms of education. For facilities and infrastructure, the district is ranked 118th out of 155.<ref>{{cite web|url=https://elections.alifailaan.pk/wp-includes/file/DER17.pdf|title=Pakistan District Education Rankings 2017|publisher=Alif Ailaan|access-date=2019-08-16|archive-date=2018-07-30|archive-url=https://web.archive.org/web/20180730105939/https://elections.alifailaan.pk/wp-includes/file/DER17.pdf|url-status=dead}}</ref>
+
+==See also==
+{{Portal|Pakistan}}
+*[[Districts of Gilgit–Baltistan]]
+*[[Constituency GBLA-24]]
+*[[2012 Gayari Sector avalanche]]
+*[[Sofia Imamia Noorbakshia|Noorbakhshia]]
+*[[Saltoro Ridge]]
+
+==References==
+{{Notelist}}
+<references />
+
+{{Sister project links}}
+{{Ghanche District}}
+{{Districts of Gilgit-Baltistan|state=collapsed}}
+{{Gilgit–Baltistan}}
+
+[[Category:Ghanche District| ]]
+[[Category:Districts of Gilgit-Baltistan]]

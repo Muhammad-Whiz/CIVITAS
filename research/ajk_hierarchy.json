@@ -1,0 +1,1485 @@
+{
+ "region": "AJK",
+ "retrieved": "2026-12-19",
+ "divisions": [
+  {
+   "name": "Mirpur Division",
+   "districts": [
+    "Mirpur",
+    "Kotli",
+    "Bhimber"
+   ],
+   "source": {
+    "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+    "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+    "retrieved": "2026-12-19",
+    "grade": "B"
+   }
+  },
+  {
+   "name": "Muzaffarabad Division",
+   "districts": [
+    "Muzaffarabad",
+    "Hattian Bala",
+    "Neelum"
+   ],
+   "source": {
+    "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+    "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+    "retrieved": "2026-12-19",
+    "grade": "B"
+   }
+  },
+  {
+   "name": "Poonch Division",
+   "districts": [
+    "Poonch",
+    "Bagh",
+    "Haveli",
+    "Sudhanoti"
+   ],
+   "source": {
+    "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+    "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+    "retrieved": "2026-12-19",
+    "grade": "B"
+   }
+  }
+ ],
+ "districts": [
+  {
+   "name": "Muzaffarabad",
+   "division": "Muzaffarabad Division",
+   "hq": "Muzaffarabad",
+   "tehsils": [
+    "Muzaffarabad",
+    "Nasirabad"
+   ],
+   "tehsilSource": "Wikipedia: List of tehsils of Azad Kashmir",
+   "la": [
+    {
+     "constituency": "LA-27",
+     "name": "Muzaffarabad-I",
+     "winner": {
+      "name": "Sardar Muhammad Javed",
+      "party": "Pakistan People's Party"
+     }
+    },
+    {
+     "constituency": "LA-28",
+     "name": "Muzaffarabad-II",
+     "winner": {
+      "name": "Syed Bazil Ali Naqvi",
+      "party": "Pakistan People's Party"
+     }
+    },
+    {
+     "constituency": "LA-29",
+     "name": "Muzaffarabad-III",
+     "winner": {
+      "name": "Khawaja Farooq Ahmed",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    },
+    {
+     "constituency": "LA-30",
+     "name": "Muzaffarabad-IV",
+     "winner": {
+      "name": "Chaudhry Muhammad Rasheed",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    },
+    {
+     "constituency": "LA-31",
+     "name": "Muzaffarabad-V",
+     "winner": {
+      "name": "Chaudhry Latif Akbar",
+      "party": "Pakistan People's Party"
+     }
+    }
+   ],
+   "2026Results": {
+    "electionYear": "2026",
+    "source": {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    "seats": [
+     {
+      "constituency": "LA-27",
+      "name": "Muzaffarabad-I",
+      "status": "decided",
+      "winner": {
+       "name": "Noreen Arif",
+       "party": "Pakistan Muslim League (N)"
+      }
+     },
+     {
+      "constituency": "LA-28",
+      "name": "Muzaffarabad-II",
+      "status": "decided",
+      "winner": {
+       "name": "Syed Bazil Ali Naqvi",
+       "party": "Pakistan Peoples Party"
+      }
+     },
+     {
+      "constituency": "LA-29",
+      "name": "Muzaffarabad-III",
+      "status": "decided",
+      "winner": {
+       "name": "Mukhtar Ahmad Khan Abbasi",
+       "party": "Pakistan Peoples Party"
+      }
+     },
+     {
+      "constituency": "LA-30",
+      "name": "Muzaffarabad-IV",
+      "status": "decided",
+      "winner": {
+       "name": "Mustafa Bashir Abbasi",
+       "party": "Pakistan Muslim League (N)"
+      }
+     },
+     {
+      "constituency": "LA-31",
+      "name": "Muzaffarabad-V",
+      "status": "decided",
+      "winner": {
+       "name": "Saqib Majeed Raja",
+       "party": "Pakistan Muslim League (N)"
+      }
+     }
+    ]
+   },
+   "notes": "District page \"Administrative divisions\" section is contradictory: infobox states 3 tehsils; prose lists an outdated pre-2009/2015 three-tehsil arrangement (Muzaffarabad, Hattian, Authmaqam — Hattian Bala and Neelum are now separate districts) and a bullet list adding \"Pattika Tehsil\". Canonical tehsil list taken from List of tehsils of Azad Kashmir (Muzaffarabad, Nasirabad).",
+   "sources": [
+    {
+     "src": "Wikipedia: Muzaffarabad District",
+     "url": "https://en.wikipedia.org/wiki/Muzaffarabad_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Districts of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/Districts_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+     "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of tehsils of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Neelum",
+   "division": "Muzaffarabad Division",
+   "hq": "Athmuqam",
+   "tehsils": [
+    "Athmuqam",
+    "Sharda"
+   ],
+   "tehsilSource": "Wikipedia: Neelum District (cross-checked with List of tehsils of Azad Kashmir)",
+   "la": [
+    {
+     "constituency": "LA-25",
+     "name": "Neelum-I",
+     "winner": {
+      "name": "Shah Ghulam Qadir",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-26",
+     "name": "Neelum-II",
+     "winner": {
+      "name": "Mian Abdul Waheed",
+      "party": "Pakistan People's Party"
+     }
+    }
+   ],
+   "2026Results": {
+    "electionYear": "2026",
+    "source": {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    "seats": [
+     {
+      "constituency": "LA-25",
+      "name": "Neelum-I",
+      "status": "decided",
+      "winner": {
+       "name": "Shah Ghulam Qadir",
+       "party": "Pakistan Muslim League (N)"
+      }
+     },
+     {
+      "constituency": "LA-26",
+      "name": "Neelum-II",
+      "status": "decided",
+      "winner": {
+       "name": "Mian Abdul Waheed",
+       "party": "Pakistan Peoples Party"
+      }
+     }
+    ]
+   },
+   "notes": "District page states the district is made up of two tehsils (Athmuqam — where the district headquarters is located — and Sharda), citing ajk.gov.pk; consistent with the List of tehsils of Azad Kashmir. Districts-of-AJK page uses the display name \"Neelam Valley\"; constituencies are named Neelum-I/II.",
+   "sources": [
+    {
+     "src": "Wikipedia: Neelum District",
+     "url": "https://en.wikipedia.org/wiki/Neelum_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Districts of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/Districts_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+     "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of tehsils of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Hattian Bala",
+   "division": "Muzaffarabad Division",
+   "hq": "Hattian Bala",
+   "tehsils": [
+    "Hattian Bala",
+    "Chikkar",
+    "Leepa"
+   ],
+   "tehsilSource": "Wikipedia: Hattian Bala District (cross-checked with List of tehsils of Azad Kashmir)",
+   "la": [
+    {
+     "constituency": "LA-32",
+     "name": "Muzaffarabad-VI",
+     "winner": {
+      "name": "Raja Farooq Haider",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-33",
+     "name": "Muzaffarabad-VII",
+     "winner": {
+      "name": "Dewan Ali Khan Chughtai",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    }
+   ],
+   "2026Results": {
+    "electionYear": "2026",
+    "source": {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    "seats": [
+     {
+      "constituency": "LA-32",
+      "name": "Muzaffarabad-VI",
+      "status": "decided",
+      "winner": {
+       "name": "Raja Farooq Haider Khan",
+       "party": "Pakistan Muslim League (N)"
+      }
+     },
+     {
+      "constituency": "LA-33",
+      "name": "Muzaffarabad-VII",
+      "status": "decided",
+      "winner": {
+       "name": "Dewan Ali Khan Chughtai",
+       "party": "Pakistan Peoples Party"
+      }
+     }
+    ]
+   },
+   "notes": "LA-32 \"Muzaffarabad-VI\" and LA-33 \"Muzaffarabad-VII\" carry historical Muzaffarabad name prefixes (pre-2009 delimitation). The 2021 election page maps both to Hattian Bala District; the 2026 election page Phase II table groups LA-27..33 under a Muzaffarabad district rowspan — treated here as a table simplification, Hattian Bala attribution (2021 page, matching actual geography) retained.",
+   "sources": [
+    {
+     "src": "Wikipedia: Hattian Bala District",
+     "url": "https://en.wikipedia.org/wiki/Hattian_Bala_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Districts of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/Districts_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+     "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of tehsils of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Bagh",
+   "division": "Poonch Division",
+   "hq": "Bagh",
+   "tehsils": [
+    "Bagh",
+    "Dhirkot",
+    "Hari Ghel",
+    "Rera",
+    "Birpani"
+   ],
+   "tehsilSource": "Wikipedia: List of tehsils of Azad Kashmir",
+   "la": [
+    {
+     "constituency": "LA-14",
+     "name": "Bagh-I",
+     "winner": {
+      "name": "Attique Ahmed Khan",
+      "party": "All Jammu and Kashmir Muslim Conference"
+     }
+    },
+    {
+     "constituency": "LA-15",
+     "name": "Bagh-II",
+     "winner": {
+      "name": "Sardar Tanveer Ilyas",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    },
+    {
+     "constituency": "LA-16",
+     "name": "Bagh-III",
+     "winner": {
+      "name": "Mir Akbar Khan",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    },
+    {
+     "constituency": "LA-17",
+     "name": "Bagh-IV",
+     "winner": {
+      "name": "Faisal Mumtaz Rathore",
+      "party": "Pakistan People's Party"
+     }
+    }
+   ],
+   "2026Results": {
+    "electionYear": "2026",
+    "source": {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    "seats": [
+     {
+      "constituency": "LA-14",
+      "name": "Bagh-I",
+      "status": "decided",
+      "winner": {
+       "name": "Sajid Iqbal Abbasi",
+       "party": "Jammu and Kashmir Awami Dast-o-Bazu"
+      }
+     },
+     {
+      "constituency": "LA-15",
+      "name": "Bagh-II",
+      "status": "decided",
+      "winner": {
+       "name": "Ziaul Qamar",
+       "party": "Pakistan Peoples Party"
+      }
+     },
+     {
+      "constituency": "LA-16",
+      "name": "Bagh-III",
+      "status": "decided",
+      "winner": {
+       "name": "Mir Akbar Khan",
+       "party": "Pakistan Muslim League (N)"
+      }
+     },
+     {
+      "constituency": "LA-17",
+      "name": "Bagh-IV",
+      "status": "decided",
+      "winner": {
+       "name": "Faisal Mumtaz Rathore",
+       "party": "Pakistan Peoples Party"
+      }
+     }
+    ]
+   },
+   "notes": "Conflict: district page says Bagh is subdivided into 3 tehsils (Bagh, Dhirkot, Haveli) — outdated, as Haveli Tehsil now belongs to Haveli District (carved out of Bagh area administration per Haveli District page: Haveli was promoted from Bagh). List of tehsils of Azad Kashmir lists 5 tehsils (adding Hari Ghel, Rera, Birpani); the 5-tehsil list is used.",
+   "sources": [
+    {
+     "src": "Wikipedia: Bagh District",
+     "url": "https://en.wikipedia.org/wiki/Bagh_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Districts of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/Districts_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+     "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of tehsils of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Haveli",
+   "division": "Poonch Division",
+   "hq": "Forward Kahuta",
+   "tehsils": [
+    "Haveli",
+    "Khurshidabad",
+    "Mumtazabad"
+   ],
+   "tehsilSource": "Wikipedia: Haveli District (cross-checked with List of tehsils of Azad Kashmir)",
+   "la": [],
+   "2026Results": null,
+   "2026ResultsNote": "No LA general constituency is assigned to Haveli District in the Wikipedia constituency tables (LA-1..LA-33); Haveli was only promoted to district status in 2009 and its area votes within neighbouring constituencies. 2026Results null here reflects absence of mapped constituencies, not missing election data.",
+   "notes": "District page: previously a tehsil of Bagh District, promoted to district status on 1 July 2009. District page and List of tehsils both give three tehsils (Haveli, Khurshidabad, Mumtazabad). No AJK territorial LA constituency maps to this district on Wikipedia; verify against Election Commission AJK delimitation (pending).",
+   "sources": [
+    {
+     "src": "Wikipedia: Haveli District",
+     "url": "https://en.wikipedia.org/wiki/Haveli_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Districts of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/Districts_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+     "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of tehsils of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Poonch",
+   "division": "Poonch Division",
+   "hq": "Rawalakot",
+   "tehsils": [
+    "Abbaspur",
+    "Hajira",
+    "Rawalakot",
+    "Thorar"
+   ],
+   "tehsilSource": "Wikipedia: Poonch District, Pakistan (cross-checked with List of tehsils of Azad Kashmir)",
+   "la": [
+    {
+     "constituency": "LA-18",
+     "name": "Poonch & Sudhnoti-I",
+     "winner": {
+      "name": "Abdul Qayyum Khan Niazi",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    },
+    {
+     "constituency": "LA-19",
+     "name": "Poonch & Sudhnoti-II",
+     "winner": {
+      "name": "Sardar Aamir Altaf Khan",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-20",
+     "name": "Poonch & Sudhnoti-III",
+     "winner": {
+      "name": "Sardar Muhammad Yaqoob Khan",
+      "party": "Pakistan People's Party"
+     }
+    },
+    {
+     "constituency": "LA-21",
+     "name": "Poonch & Sudhnoti-IV",
+     "winner": {
+      "name": "Hassan Ibrahim Khan",
+      "party": "Jammu Kashmir Peoples Party"
+     }
+    },
+    {
+     "constituency": "LA-22",
+     "name": "Poonch & Sudhnoti-V",
+     "winner": {
+      "name": "Shahida Saghir",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    }
+   ],
+   "2026Results": {
+    "electionYear": "2026",
+    "source": {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    "seats": [
+     {
+      "constituency": "LA-18",
+      "name": "Poonch & Sudhnoti-I",
+      "status": "postponed",
+      "winner": null
+     },
+     {
+      "constituency": "LA-19",
+      "name": "Poonch & Sudhnoti-II",
+      "status": "postponed",
+      "winner": null
+     },
+     {
+      "constituency": "LA-20",
+      "name": "Poonch & Sudhnoti-III",
+      "status": "postponed",
+      "winner": null
+     },
+     {
+      "constituency": "LA-21",
+      "name": "Poonch & Sudhnoti-IV",
+      "status": "postponed",
+      "winner": null
+     },
+     {
+      "constituency": "LA-22",
+      "name": "Poonch & Sudhnoti-V",
+      "status": "postponed",
+      "winner": null
+     }
+    ]
+   },
+   "notes": "Constituencies carry the joint name \"Poonch & Sudhnoti-I..V\" (LA-18..LA-22) although the election pages map them to Poonch District. 2026: polling in all five Poonch constituencies was postponed over security concerns (Express Tribune, 2026-08-07, cited on election page) — winners null pending rescheduled polls.",
+   "sources": [
+    {
+     "src": "Wikipedia: Poonch District, Pakistan",
+     "url": "https://en.wikipedia.org/wiki/Poonch_District,_Pakistan",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Districts of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/Districts_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+     "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of tehsils of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Sudhanoti",
+   "division": "Poonch Division",
+   "hq": "Pallandri",
+   "tehsils": [
+    "Baloch",
+    "Mang",
+    "Pallandri",
+    "Trarkhel"
+   ],
+   "tehsilSource": "Wikipedia: Sudhnoti District (cross-checked with List of tehsils of Azad Kashmir)",
+   "la": [
+    {
+     "constituency": "LA-23",
+     "name": "Poonch & Sudhnoti-VI",
+     "winner": {
+      "name": "Sardar Muhammad Hussain Khan",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    },
+    {
+     "constituency": "LA-24",
+     "name": "Poonch & Sudhnoti-VII",
+     "winner": {
+      "name": "Sardar Faheem Akhtar",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    }
+   ],
+   "2026Results": {
+    "electionYear": "2026",
+    "source": {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    "seats": [
+     {
+      "constituency": "LA-23",
+      "name": "Poonch & Sudhnoti-VI",
+      "status": "postponed",
+      "winner": null
+     },
+     {
+      "constituency": "LA-24",
+      "name": "Poonch & Sudhnoti-VII",
+      "status": "postponed",
+      "winner": null
+     }
+    ]
+   },
+   "notes": "Spelling variants across Wikipedia: district name Sudhnoti/Sudhanoti; tehsils Baloch/Balouch, Trarkhel/Tarar Khel; HQ Pallandri (district infobox) vs Pallandari (Districts of AJK page). Constituencies LA-23/24 carry joint name \"Poonch & Sudhnoti-VI/VII\". 2026: both constituencies postponed over security concerns — winners null pending rescheduled polls.",
+   "sources": [
+    {
+     "src": "Wikipedia: Sudhnoti District",
+     "url": "https://en.wikipedia.org/wiki/Sudhnoti_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Districts of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/Districts_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+     "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of tehsils of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Kotli",
+   "division": "Mirpur Division",
+   "hq": "Kotli",
+   "tehsils": [
+    "Kotli",
+    "Khuiratta",
+    "Fatehpur Thakiala",
+    "Sehnsa",
+    "Charhoi",
+    "Duliah Jattan"
+   ],
+   "tehsilSource": "Wikipedia: List of tehsils of Azad Kashmir",
+   "la": [
+    {
+     "constituency": "LA-8",
+     "name": "Kotli-I",
+     "winner": {
+      "name": "Zafar Iqbal Malik",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    },
+    {
+     "constituency": "LA-9",
+     "name": "Kotli-II",
+     "winner": {
+      "name": "Chaudhry Javed Iqbal Budhanvi",
+      "party": "Pakistan People's Party"
+     }
+    },
+    {
+     "constituency": "LA-10",
+     "name": "Kotli-III",
+     "winner": {
+      "name": "Chaudhry Muhammad Yasin",
+      "party": "Pakistan People's Party"
+     }
+    },
+    {
+     "constituency": "LA-11",
+     "name": "Kotli-IV",
+     "winner": {
+      "name": "Chaudhry Muhammad Ikhlaq",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    },
+    {
+     "constituency": "LA-12",
+     "name": "Kotli-V",
+     "winner": {
+      "name": "Chaudhry Muhammad Yasin",
+      "party": "Pakistan People's Party"
+     }
+    },
+    {
+     "constituency": "LA-13",
+     "name": "Kotli-VI",
+     "winner": {
+      "name": "Nisar Ansar",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    }
+   ],
+   "2026Results": {
+    "electionYear": "2026",
+    "source": {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    "seats": [
+     {
+      "constituency": "LA-8",
+      "name": "Kotli-I",
+      "status": "decided",
+      "winner": {
+       "name": "Zafar Iqbal Malik",
+       "party": "Pakistan Peoples Party"
+      }
+     },
+     {
+      "constituency": "LA-9",
+      "name": "Kotli-II",
+      "status": "decided",
+      "winner": {
+       "name": "Umair Naeem",
+       "party": "Pakistan Muslim League (N)"
+      }
+     },
+     {
+      "constituency": "LA-10",
+      "name": "Kotli-III",
+      "status": "decided",
+      "winner": {
+       "name": "Chaudhry Muhammad Yasin",
+       "party": "Pakistan Peoples Party"
+      }
+     },
+     {
+      "constituency": "LA-11",
+      "name": "Kotli-IV",
+      "status": "decided",
+      "winner": {
+       "name": "Raja Muhammad Asif Khan",
+       "party": "Pakistan Muslim League (N)"
+      }
+     },
+     {
+      "constituency": "LA-12",
+      "name": "Kotli-V",
+      "status": "decided",
+      "winner": {
+       "name": "Raja Muhammad Riasat Khan",
+       "party": "Pakistan Muslim League (N)"
+      }
+     },
+     {
+      "constituency": "LA-13",
+      "name": "Kotli-VI",
+      "status": "decided",
+      "winner": {
+       "name": "Raja Ayaz Ahmed Khan",
+       "party": "Pakistan Muslim League (N)"
+      }
+     }
+    ]
+   },
+   "notes": "Conflict: district page prose says \"divided into six tehsils\" but lists only four (Kotli, Charhoi, Sehnsa, Khuiratta) and its infobox count field says 4; List of tehsils of Azad Kashmir lists six (adding Fatehpur Thakiala, Duliah Jattan). Six-tehsil list used.",
+   "sources": [
+    {
+     "src": "Wikipedia: Kotli District",
+     "url": "https://en.wikipedia.org/wiki/Kotli_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Districts of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/Districts_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+     "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of tehsils of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Mirpur",
+   "division": "Mirpur Division",
+   "hq": "Mirpur",
+   "tehsils": [
+    "Mirpur",
+    "Dadyal",
+    "Islamgarh"
+   ],
+   "tehsilSource": "Wikipedia: List of tehsils of Azad Kashmir",
+   "la": [
+    {
+     "constituency": "LA-1",
+     "name": "Mirpur-I",
+     "winner": {
+      "name": "Chaudhry Azhar Sadiq",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    },
+    {
+     "constituency": "LA-2",
+     "name": "Mirpur-II",
+     "winner": {
+      "name": "Chaudhry Qasim Majeed",
+      "party": "Pakistan People's Party"
+     }
+    },
+    {
+     "constituency": "LA-3",
+     "name": "Mirpur-III",
+     "winner": {
+      "name": "Sultan Mehmood Chaudhry",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    },
+    {
+     "constituency": "LA-4",
+     "name": "Mirpur-IV",
+     "winner": {
+      "name": "Chaudhry Arshad Hussain",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    }
+   ],
+   "2026Results": {
+    "electionYear": "2026",
+    "source": {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    "seats": [
+     {
+      "constituency": "LA-1",
+      "name": "Mirpur-I",
+      "status": "decided",
+      "winner": {
+       "name": "Chaudhry Azhar Sadiq",
+       "party": "Pakistan Muslim League (N)"
+      }
+     },
+     {
+      "constituency": "LA-2",
+      "name": "Mirpur-II",
+      "status": "decided",
+      "winner": {
+       "name": "Chaudhry Qasim Majeed",
+       "party": "Pakistan Peoples Party"
+      }
+     },
+     {
+      "constituency": "LA-3",
+      "name": "Mirpur-III",
+      "status": "decided",
+      "winner": {
+       "name": "Chaudhry Yasir Sultan",
+       "party": "Pakistan Peoples Party"
+      }
+     },
+     {
+      "constituency": "LA-4",
+      "name": "Mirpur-IV",
+      "status": "decided",
+      "winner": {
+       "name": "Chaudhry Rukhsar Ahmed",
+       "party": "Pakistan Muslim League (N)"
+      }
+     }
+    ]
+   },
+   "notes": "Conflict: district page states \"administratively subdivided into two tehsils\" (citing ajk.gov.pk, accessed 2019) with sections for Mirpur and Dadyal tehsils; List of tehsils of Azad Kashmir lists three (adding Islamgarh). Three-tehsil list used. Azad Kashmir main page lists district headquarters as \"New Mirpur City\"; district infobox seat = Mirpur — recorded as Mirpur. Chaudhry Muhammad Yasin won two seats in 2021 (LA-10 and LA-12), which triggered by-elections in at least one of them; stored winners are the originally elected July 2021 members.",
+   "sources": [
+    {
+     "src": "Wikipedia: Mirpur District",
+     "url": "https://en.wikipedia.org/wiki/Mirpur_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Districts of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/Districts_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+     "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of tehsils of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  },
+  {
+   "name": "Bhimber",
+   "division": "Mirpur Division",
+   "hq": "Bhimber",
+   "tehsils": [
+    "Barnala",
+    "Bhimber",
+    "Samahni"
+   ],
+   "tehsilSource": "Wikipedia: Bhimber District (cross-checked with List of tehsils of Azad Kashmir)",
+   "la": [
+    {
+     "constituency": "LA-5",
+     "name": "Bhimber-I",
+     "winner": {
+      "name": "Waqar Ahmed Noor",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-6",
+     "name": "Bhimber-II",
+     "winner": {
+      "name": "Chaudhry Ali Shan Soni",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    },
+    {
+     "constituency": "LA-7",
+     "name": "Bhimber-III",
+     "winner": {
+      "name": "Chaudhry Anwarul Haq",
+      "party": "Pakistan Tehreek-e-Insaf"
+     }
+    }
+   ],
+   "2026Results": {
+    "electionYear": "2026",
+    "source": {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    "seats": [
+     {
+      "constituency": "LA-5",
+      "name": "Bhimber-I",
+      "status": "decided",
+      "winner": {
+       "name": "Waqar Ahmed Noor",
+       "party": "Pakistan Muslim League (N)"
+      }
+     },
+     {
+      "constituency": "LA-6",
+      "name": "Bhimber-II",
+      "status": "decided",
+      "winner": {
+       "name": "Chaudhry Muhammad Razzaq",
+       "party": "Pakistan Muslim League (N)"
+      }
+     },
+     {
+      "constituency": "LA-7",
+      "name": "Bhimber-III",
+      "status": "decided",
+      "winner": {
+       "name": "Chaudhry Tariq Farooq",
+       "party": "Pakistan Muslim League (N)"
+      }
+     }
+    ]
+   },
+   "notes": "District page prose says \"subdivided into three tehsils\" (citing archived ajk.gov.pk) and lists Barnala, Bhimber, Samahni — consistent with the List of tehsils page. The district page bullet list additionally contains a fourth stray entry \"Kalri Tehsil\" without prose support; excluded.",
+   "sources": [
+    {
+     "src": "Wikipedia: Bhimber District",
+     "url": "https://en.wikipedia.org/wiki/Bhimber_District",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Districts of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/Districts_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: Azad Kashmir (Administrative divisions section)",
+     "url": "https://en.wikipedia.org/wiki/Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: List of tehsils of Azad Kashmir",
+     "url": "https://en.wikipedia.org/wiki/List_of_tehsils_of_Azad_Kashmir",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    },
+    {
+     "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+     "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+     "retrieved": "2026-12-19",
+     "grade": "B"
+    }
+   ]
+  }
+ ],
+ "refugeeConstituencies": {
+  "description": "Refugee general seats of the AJK Legislative Assembly elected by Kashmiri refugees settled in Pakistan (per Wikipedia election pages: \"Jammu and Others\" I–VI and \"Kashmir Valley\" I–VI). Not mappable to AJK districts.",
+  "electionYear": "2021",
+  "la": [
+   {
+    "constituency": "LA-34",
+    "name": "Jammu and Others-I",
+    "winner": {
+     "name": "Riaz Ahmed Gujjar",
+     "party": "Pakistan Tehreek-e-Insaf"
+    }
+   },
+   {
+    "constituency": "LA-35",
+    "name": "Jammu and Others-II",
+    "winner": {
+     "name": "Maqbool Ahmed Gujjar",
+     "party": "Pakistan Tehreek-e-Insaf"
+    }
+   },
+   {
+    "constituency": "LA-36",
+    "name": "Jammu and Others-III",
+    "winner": {
+     "name": "Hafiz Hamid Raza",
+     "party": "Pakistan Tehreek-e-Insaf"
+    }
+   },
+   {
+    "constituency": "LA-37",
+    "name": "Jammu and Others-IV",
+    "winner": {
+     "name": "Muhammad Akmal Sargala",
+     "party": "Pakistan Tehreek-e-Insaf"
+    }
+   },
+   {
+    "constituency": "LA-38",
+    "name": "Jammu and Others-V",
+    "winner": {
+     "name": "Muhammad Akbar Chaudhry",
+     "party": "Pakistan Tehreek-e-Insaf"
+    }
+   },
+   {
+    "constituency": "LA-39",
+    "name": "Jammu and Others-VI",
+    "winner": {
+     "name": "Raja Muhammad Siddique",
+     "party": "Pakistan Muslim League (N)"
+    }
+   },
+   {
+    "constituency": "LA-40",
+    "name": "Kashmir Valley-I",
+    "winner": {
+     "name": "Aamir Abdul Ghaffar Lone",
+     "party": "Pakistan People's Party"
+    }
+   },
+   {
+    "constituency": "LA-41",
+    "name": "Kashmir Valley-II",
+    "winner": {
+     "name": "Ghulam Mohi-ud-Din Diwan",
+     "party": "Pakistan Tehreek-e-Insaf"
+    }
+   },
+   {
+    "constituency": "LA-42",
+    "name": "Kashmir Valley-III",
+    "winner": {
+     "name": "Muhammad Asim Sharif",
+     "party": "Pakistan Tehreek-e-Insaf"
+    }
+   },
+   {
+    "constituency": "LA-43",
+    "name": "Kashmir Valley-IV",
+    "winner": {
+     "name": "Javed Butt",
+     "party": "Pakistan Tehreek-e-Insaf"
+    }
+   },
+   {
+    "constituency": "LA-44",
+    "name": "Kashmir Valley-V",
+    "winner": {
+     "name": "Muhammad Ahmad Raza Qadri",
+     "party": "Pakistan Muslim League (N)"
+    }
+   },
+   {
+    "constituency": "LA-45",
+    "name": "Kashmir Valley-VI",
+    "winner": {
+     "name": "Abdul Majid Khan",
+     "party": "Pakistan Tehreek-e-Insaf"
+    }
+   }
+  ],
+  "source": {
+   "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+   "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+   "retrieved": "2026-12-19",
+   "grade": "B"
+  },
+  "2026Results": {
+   "electionYear": "2026",
+   "source": {
+    "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+    "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+    "retrieved": "2026-12-19",
+    "grade": "B"
+   },
+   "seats": [
+    {
+     "constituency": "LA-34",
+     "name": "Jammu and Others-I",
+     "status": "decided",
+     "winner": {
+      "name": "Nasir Hussain Dar",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-35",
+     "name": "Jammu and Others-II",
+     "status": "decided",
+     "winner": {
+      "name": "Chaudhry Muhammad Ismail Gujjar",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-36",
+     "name": "Jammu and Others-III",
+     "status": "decided",
+     "winner": {
+      "name": "Muhammad Ahsan Raza",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-37",
+     "name": "Jammu and Others-IV",
+     "status": "decided",
+     "winner": {
+      "name": "Maryam Javed",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-38",
+     "name": "Jammu and Others-V",
+     "status": "decided",
+     "winner": {
+      "name": "Choudhary Zeeshan Younas Tanda",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-39",
+     "name": "Jammu and Others-VI",
+     "status": "decided",
+     "winner": {
+      "name": "Raja Muhammad Siddique Khan",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-40",
+     "name": "Kashmir Valley-I",
+     "status": "decided",
+     "winner": {
+      "name": "Amir Abdul Ghaffar Lone",
+      "party": "Pakistan Peoples Party"
+     }
+    },
+    {
+     "constituency": "LA-41",
+     "name": "Kashmir Valley-II",
+     "status": "decided",
+     "winner": {
+      "name": "Syed Muhammad Amir Shah",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-42",
+     "name": "Kashmir Valley-III",
+     "status": "decided",
+     "winner": {
+      "name": "Syed Shaukat Ali Shah",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-43",
+     "name": "Kashmir Valley-IV",
+     "status": "decided",
+     "winner": {
+      "name": "Muhammad Yasin Lone",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-44",
+     "name": "Kashmir Valley-V",
+     "status": "decided",
+     "winner": {
+      "name": "Muhammad Ahmed Raza Qadri",
+      "party": "Pakistan Muslim League (N)"
+     }
+    },
+    {
+     "constituency": "LA-45",
+     "name": "Kashmir Valley-VI",
+     "status": "decided",
+     "winner": {
+      "name": "Abdul Majid Khan",
+      "party": "Pakistan Peoples Party"
+     }
+    }
+   ]
+  }
+ },
+ "meta": {
+  "districtCount": 10,
+  "tehsilCount": 35,
+  "laSeatCount": 45,
+  "laGeneralSeatsMappedToDistricts": 33,
+  "refugeeGeneralSeatCount": 12,
+  "election": {
+   "year": "2021",
+   "date": "25 July 2021",
+   "source": {
+    "src": "Wikipedia: 2021 Azad Kashmiri general election (results by constituency)",
+    "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+    "retrieved": "2026-12-19",
+    "grade": "B"
+   },
+   "note": "Winners stored are the originally elected members of July 2021 election per the election page results-by-constituency tables. During the 2021-2026 term some members resigned (e.g. to take executive office) and by-elections were held; per-seat by-election outcomes are NOT stored here."
+  },
+  "election2026": {
+   "year": "2026",
+   "dates": {
+    "phase1": "27 July 2026 (Mirpur Division)",
+    "phase2": "2 August 2026 (Muzaffarabad Division & refugee seats; LA-27/LA-28 partial polling 4 August)",
+    "phase3": "10 August 2026 (Poonch Division; re-polling 15 August in LA-15/LA-16 stations)"
+   },
+   "source": {
+    "src": "Wikipedia: 2026 Azad Kashmiri general election (results by constituency)",
+    "url": "https://en.wikipedia.org/wiki/2026_Azad_Kashmiri_general_election",
+    "retrieved": "2026-12-19",
+    "grade": "B"
+   },
+   "summaryVerified": "Summary table: PML(N) 25 general + 3 women reserved + 3 technocrat/ulema/overseas reserved = 31 of 53; PPP 14; JKADB 1; 38 general seats decided, 7 postponed (LA-18..LA-24, Poonch & Sudhanoti districts). Matches platform record of 13th Assembly sworn August 2026 with PML-N 31/53.",
+   "caveats": "Summary table states figures are after independents joining parties; per-constituency tables give PML-N 25 / PPP 12 / JKADB 1 = 38 general wins. Postponed Poonch/Sudhanoti seats have winner: null."
+  },
+  "caveats": [
+   "Constituency numbering differs from the tasking brief: verified Wikipedia tables show LA-1..LA-33 as AJK territorial general seats and LA-34..LA-45 as refugee general seats (\"Jammu and Others\" I-VI, \"Kashmir Valley\" I-VI). The brief assumed LA-1..41 territorial and LA-42..45 refugee; verified data stored instead.",
+   "Reserved seats (women; technocrats, ulema, overseas) exist in the Assembly but are excluded per tasking (general seats only).",
+   "Tehsil lists conflict across Wikipedia pages for Muzaffarabad, Bagh, Kotli and Mirpur (details in each district notes field); the dedicated List of tehsils of Azad Kashmir table is used as canonical where the district page is internally inconsistent or outdated.",
+   "Haveli District has no LA territorial constituency in the Wikipedia tables (LA-1..LA-33); its la array is empty and 2026Results is null — this reflects absence of mapped constituencies, not missing data.",
+   "Wikipedia is a tertiary source (grade B): all facts should be re-verified against Election Commission of AJK / AJK Government notifications before publication-grade use.",
+   "Overpass API blocked in this environment; no OSM cross-verification performed."
+  ]
+ }
+}

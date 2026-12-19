@@ -1,0 +1,32 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pine-hills-inahs",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2024-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  // Daily cron (02:00 UTC) → hits /api/cron/daily. CRON_SECRET must be set as
+  // a Worker secret (`wrangler secret put CRON_SECRET`); the endpoint rejects
+  // calls without it.
+  "triggers": {
+    "crons": ["0 2 * * *"]
+  },
+  // Live bindings (must mirror the deployed worker exactly — anything
+  // declared here REPLACES the remote bindings on deploy):
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pine-hills-db",
+      "database_id": "6c5f2c19-77b6-4867-9509-0e55ace6167b"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "RATELIMIT",
+      "id": "0c7aa8b42b164085ad6b758eda025f2b"
+    }
+  ]
+}

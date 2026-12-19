@@ -1,0 +1,1010 @@
+###PAGE:2026 Gilgit Baltistan Assembly election
+{{Short description|Pakistani regional election}}
+{{Use Pakistani English|date=June 2026}}
+{{Use dmy dates|date=June 2026}}
+{{Infobox election
+| country = Gilgit-Baltistan
+| flag_image = 
+| type = parliamentary
+| ongoing = no
+| previous_election = 2020 Gilgit-Baltistan Assembly election
+| previous_year = 2020
+| election_date = 7 June 2026
+| next_election = 
+| next_year = 
+| seats_for_election = 24 of the 33 seats in the [[Gilgit-Baltistan Assembly]]{{efn|name=seats|Six seats are reserved for women, three seats are reserved for technocrats.}}
+| majority_seats = 17
+| turnout = 57.69%
+| previous_mps = List of members of the 3rd Assembly of Gilgit-Baltistan
+| next_mps = 
+| elected_mps = List of members of the 4th Assembly of Gilgit-Baltistan
+| image_size = 130x130px
+| image3 = Istekham-e-Pakistan Party Flag.jpg
+| leader3 = [[Gulbar Khan]]
+| leader_since3 = 30 May 2022
+| party3 = Istehkam-e-Pakistan Party
+| leaders_seat3 = [[GBA-18 Diamer-IV|Diamer-IV]] ''(lost re-election)''
+| seats3 = 7{{Efn|name=INDs-joining-IPP|Five MLAs were elected as independents, but joined IPP after the election.<ref name=":6">{{Cite web |last=Nagri |first=Jamil |date=2026-06-16 |title=Four independents join Aleem Khan’s Istehkam-i-Pakistan Party in Gilgit-Baltistan |url=https://www.dawn.com/news/2008336 |access-date=2026-06-16 |website=Dawn |language=en}}</ref><ref name=":8">{{Cite web |last=TV |first=SAMAA |date=2026-06-19 |title=IPP declared eligible for GB reserved seats |url=https://www.samaa.tv/2087352302-ipp-declared-eligible-for-reserved-seats-in-gb |access-date=2026-06-20 |website=SAMAA TV |language=en}}</ref>}}
+| seat_change3 = {{increase}}7
+| last_election3 = ''New party''
+| popular_vote3 = 41,958
+| percentage3 = 7.70%
+| swing3 = 
+| image2 = File:Flag of the Pakistan Muslim League – N.png
+| leader2 = [[Hafiz Hafeezur Rehman]]
+| party2 = Pakistan Muslim League (N)
+| leader_since2 = 6 February 2015
+| leaders_seat2 = [[GBA-2 (Gilgit-II)|Gilgit-II]]
+| seats2 = 9
+| seat_change2 = {{increase}}6
+| last_election2 = 3 seats
+| popular_vote2 = 120,546
+| percentage2 = 22.12%
+| swing2 = 
+| image1 = Flag of Pakistan People's Party.svg
+| leader1 = '''[[Amjad Hussain Azar]]'''
+| leader_since1 = 9 December 2015
+| party1 = Pakistan People's Party
+| leaders_seat1 = [[GBA-1 (Gilgit-I)|Gilgit-I]]
+| seats1 = '''14'''
+| seat_change1 = {{increase}}9
+| last_election1 = 5 seats
+| popular_vote1 = '''163,149'''
+| percentage1 = '''29.94%'''
+| swing1 = <!-- bottom -->
+| map_image = 2026 Gilgit Baltistan Election Results Map.svg
+| map_size = 
+| map_alt = 
+| map = 
+| map_caption = Constituency map of the Gilgit Baltistan Assembly, showing winning parties.
+| title = [[Chief Minister of Gilgit-Baltistan|Chief Minister]]
+| before_election = [[Yar Muhammad]]
+| before_party = [[Independent politician|Independent]]
+| after_election = [[Amjad Hussain Azar]]
+| after_party = [[Pakistan People's Party|PPP]]
+| seats_before1 = 5
+| seats_before2 = 3
+| seats_before3 = 0
+| colour1 = {{party color|Pakistan People's Party}}
+| last_update = 
+| time_zone = 
+| reporting = 
+| image4 = File:Flag of the Pakistan Tehreek-e-Insaf.svg
+| leader4 = [[Khalid Khurshid]]
+| last_election4 = 22 seats
+| party4 = [[Pakistan Tehreek-e-Insaf|PTI independents]]{{Efn|name=PTI-independent|PTI members who contested in the general election ran as [[Independent politicians|independent candidates]] aligned with the party because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}} <!--DO NOT REMOVE - REPRESENTS IMPORTANT CONTEXT.-->
+| seats_before4 = 21
+| seats4 = 2{{Efn|name=NaiknamKarim-joining-PPP|[[Naik Nam Karim]], the PTI-supported independent who won from [[GBA-6 Hunza]], joined PPP after the election.<ref name=":7">{{Cite web |last=Nagri |first=Jamil |date=2026-06-19 |title=GB's Supreme Appellate Court suspends election results for candidates of 3 constituencies |url=https://www.dawn.com/news/2009242 |access-date=2026-06-20 |website=Dawn |language=en}}</ref>}}
+| seat_change4 = {{decrease}}19
+| image5 = File:Majlis Wahdat e Muslimeen Flag.jpg
+| leader5 = [[Muhammad Kazim Maisam]]
+| party5 = Majlis Wahdat-e-Muslimeen
+| seats_before5 = 1
+| last_election5 = 1 seat
+| seats5 = 1
+| seat_change5 = {{nochange}}
+| leaders_seat4 = ''Did not contest''
+| leaders_seat5 = [[GBA-8 Skardu-II|Skardu-II]]
+| popular_vote4 = 36,773
+| percentage4 = 6.75%
+| popular_vote5 = 22,756
+| percentage5 = 4.18%
+| registered = 960,496
+}}
+
+On 7 June 2026, elections were held in [[Gilgit Baltistan]], Pakistan, to appoint the [[List of members of the 4th Assembly of Gilgit-Baltistan|24 members of the 4th]] [[Gilgit-Baltistan Assembly]], the highest body of the [[Government of Gilgit-Baltistan]].<ref name=":0">{{Cite web |title=GB Assembly election schedule announced, polling set for January 24, 2026 |url=https://dunyanews.tv/en/Pakistan/921509-gb-assembly-election-schedule-announced-polling-set-for-january-24-2 |access-date=2025-12-03 |website=dunyanews.tv}}</ref><ref name=":1">{{Cite web |last=Nagri |first=Jamil |date=2025-12-18 |title=GB general elections, local body polls delayed due to harsh weather conditions: CEC Khan |url=https://www.dawn.com/news/1961844 |access-date=2025-12-21 |website=Dawn |language=en}}</ref><ref name=":2" />
+
+According to official results, the [[Pakistan People's Party]] (PPP) won ten general seats while [[Pakistan Muslim League (N)]] (PML(N)) emerged to be the second largest party with six general seats. [[Independent politicians|Independent candidates]] supported by [[Pakistan Tehreek-e-Insaf]] (PTI) won two general seats and [[Majlis Wahdat-e-Muslimeen]] (MWM) won one general seat. Other independent candidates garnered five general seats.<ref>{{Cite web |last=Nagri |first=Jamil |date=2026-06-09 |title=PPP poised to form govt in GB |url=https://www.dawn.com/news/2006258 |access-date=2026-06-09 |website=Dawn |language=en}}</ref> These five independents later joined [[Istehkam-e-Pakistan Party]] (IPP).<ref name=":6" /> Moreover, one of the PTI-supported independents later joined PPP.<ref name=":7" /> After the allotment of [[reserved seats]] and re-polling held in two constituencies, the party standings were as follows: 15 seats for PPP, 9 seats for PML(N), 7 seats for IPP, and 1 seat each for MWM and PTI-supported independents.<ref name=":10" />
+
+== Background ==
+
+=== 2020 elections ===
+{{main|2020 Gilgit Baltistan Assembly election}}
+Following the [[2020 Gilgit-Baltistan Assembly election|elections in 2020]], the [[Pakistan Tehreek-e-Insaf]] (PTI) emerged as the largest party after winning 16 of the 24 general seats in the [[Gilgit-Baltistan Assembly]], and securing a two-thirds supermajority in the assembly after six women representatives (four who went to the PTI) and the three technocrats (two who went to the PTI) were added with a final total of 22 out of 33 seats. [[Khalid Khurshid]] was elected as the [[Chief Minister of Gilgit-Baltistan]]. The PTI became the first party in the history of Gilgit-Baltistan to secure a two-thirds majority.<ref>{{Cite web |date=2020-11-25 |title=PTI gains two-thirds majority in G-B Assembly |url=http://tribune.com.pk/story/2273491/pti-gains-two-thirds-majority-in-g-b-assembly |access-date=2022-09-01 |website=The Express Tribune |language=en}}</ref>
+
+=== Election of Gulbar Khan ===
+On 4 July 2023, a three-member bench of the [[Gilgit-Baltistan Chief Court]] disqualified Khurshid following a court case that revealed his law degree from London to be fake. The case against Khursheed was filed by Ghulam Shahzad Agha, a member of the [[Pakistan People's Party]] (PPP) who argued that his degree was fraudulent. As a result of his disqualification, he was de-seated and the PTI government in Gilgit-Baltistan was dissolved.<ref>{{Cite web |author=Web Desk |date=2023-07-04 |title=Gilgit-Baltistan CM Khalid Khursheed disqualified by court |url=https://www.aajenglish.tv/news/30326297 |access-date=2023-07-04 |website=Aaj English TV |language=en}}</ref>
+
+On 13 July 2023, [[Gulbar Khan]], another PTI member of the Assembly, was elected as Chief Minister after securing 19 votes, including three each from the [[Pakistan Muslim League (N)]] PML(N) and [[Pakistan People's Party]] (PPP), and one from the [[Jamiat Ulema-e-Islam (F)]] (JUI(F)). The remaining twelve votes were from PTI members, who subsequently formed a forward bloc in the assembly. Khan's cabinet included two members each from the PML(N) and PPP, one from the JUI(F), and nine from the PTI forward bloc.<ref>{{Cite web |last=Taj |first=Imtiaz Ali |date=2023-07-13 |title=Haji Gulbar Khan elected GB chief minister |url=https://www.dawn.com/news/1764488 |access-date=2025-11-21 |website=Dawn |language=en}}</ref><ref>{{Cite web |last=Nagri |first=Jamil |date=2023-07-19 |title=14-member Gilgit-Baltistan cabinet sworn in |url=https://www.dawn.com/news/1765482 |access-date=2025-11-21 |website=Dawn |language=en}}</ref>
+
+== Timeline ==
+
+* '''24 November 2025''': The [[Gilgit-Baltistan Assembly]] completed its 5-year tenure at midnight. Elections must be held no more than 60 days after this date.<ref>{{Cite web |last=Nagri |first=Jamil |date=2025-11-25 |title=Gilgit-Baltistan Assembly completes five-year tenure |url=https://www.dawn.com/news/1957215 |access-date=2025-11-25 |website=Dawn |language=en}}</ref> Prime Minister [[Shehbaz Sharif]] and President [[Asif Ali Zardari]] appointed [[Yar Muhammad]], a retired Justice of the [[Gilgit-Baltistan Chief Court]], as the region's caretaker Chief Minister.<ref>{{Cite web |last=Mir |first=Shabbir |date=2025-11-25 |title=Justice Yar Muhammad named caretaker CM as GB Assembly completes five-year term |url=https://www.geo.tv/latest/635366-justice-yar-muhammad-named-caretaker-cm-as-gb-assembly-completes-five-year |access-date=2025-11-25 |website=GEO TV |language=en-US}}</ref>
+* '''26 November 2025''': Governor [[Syed Mehdi Shah]] administered the oath of office to Yar Muhammad.<ref>{{Cite web |last=Taj |first=Imtiaz Ali |date=2025-11-26 |title=Retired judge Yar Muhammad takes oath as GB caretaker chief minister |url=https://www.dawn.com/news/1957477 |access-date=2025-11-26 |website=Dawn |language=en}}</ref>
+* '''2 December 2025''': The [[Election Commission Gilgit-Baltistan|Election Commission of Gilgit-Baltistan]] (ECGB) announced the schedule of the 2026 elections, setting 24 January 2026 as the date when polling will be held.<ref name=":0" />
+* '''18 December 2025''': After consultation with 20 political parties at a multi-party conference, the ECGB announced that the elections would be delayed due to harsh weather conditions in the region.<ref name=":1" />
+* '''6 January 2026''': The caretaker cabinet of Chief Minister Yar Muhammad was sworn in, consisting of twelve ministers and two advisors.<ref>{{Cite web |date=2026-01-06 |title=12-member Gilgit-Baltistan caretaker cabinet sworn in |url=https://www.samaa.tv/2087344228-12-member-gilgit-baltistan-caretaker-cabinet-sworn-in |access-date=2026-01-09 |website=SAMAA TV |language=English}}</ref>
+* '''11 February 2026''': Former Gilgit-Baltistan governor [[Raja Jalal Hussain Maqpoon]] joined IPP.<ref>{{Cite web |date=2026-02-12|title=14 PTI figures defect to IPP|url=https://tribune.com.pk/story/2592081/14-pti-figures-defect-to-ipp|access-date=2026-04-17|website=The Express Tribune|language=en}}</ref>
+* '''11 April 2026: '''The ECGB announced the new election schedule, setting 7 June 2026 as the date when polling will be held.<ref name=":2">{{Cite web |last=Nagri |first=Jamil |date=2026-04-11 |title=General elections in Gilgit-Baltistan to be held on June 7 |url=https://www.dawn.com/news/1990792 |access-date=2026-04-12 |website=[[DAWN News]] |language=en}}</ref>
+* '''7 June 2026:''' Polls opened.<ref>{{Cite web |date=2026-06-07 |title=Polling ends in 24 constituencies in Pakistan’s Gilgit-Baltistan, vote count underway |url=https://arab.news/4mzp2 |access-date=2026-06-14 |website=Arab News |language=en}}</ref>
+
+== Seats held before elections  ==
+The table below lists the ten political parties that fielded at least three candidates (out of a possible 24 constituencies) or held seats at the end of the term of the [[List of members of the 3rd Assembly of Gilgit-Baltistan|3rd Gilgit-Baltistan Assembly]].<ref>{{Cite news |title=Members - Gilgit-Baltistan Assembly |url=https://gba.gov.pk/members/?tenure=4&member_name=&party_name=&constituency=&seat_type=&district= |archive-url=https://web.archive.org/web/20251125003616/https://gba.gov.pk/members/?tenure=4&member_name=&party_name=&constituency=&seat_type=&district= |archive-date=2025-11-25 |access-date=2025-11-25 |work=Gilgit-Baltistan Assembly |language=en-US}}</ref>
+{| class="wikitable sortable"
+! colspan="3" |Name
+!National Leader
+!Claimed Ideology(ies)
+! data-sort-type="number" |Total seats at start of the [[List of members of the 3rd Assembly of Gilgit-Baltistan|3rd Gilgit-Baltistan Assembly]]
+! data-sort-type="number" |Total seats at the end of the [[List of members of the 3rd Assembly of Gilgit-Baltistan|3rd Gilgit-Baltistan Assembly]]{{Efn|One seat was vacant at the end of the assembly's term.}}
+!Symbol
+|-
+! style="background:{{party color|Pakistan Peoples Party}};" |
+! style="text-align:center;" |'''PPP'''
+! style="text-align:center;" |{{Nowrap|[[Pakistan Peoples Party]]<br />{{small|{{lang|ur|{{nq|پاکستان پیپلز پارٹی}}}}}}}}
+| style="text-align:center;" |[[Bilawal Bhutto Zardari]]
+| style="text-align:center;" |[[Social Democracy]]<br/>[[Social liberalism]]
+| style="text-align:center;" |{{Composition bar|5|33|{{party color|Pakistan Peoples Party}}}}
+| style="text-align:center;" |{{Composition bar|5|33|{{party color|Pakistan Peoples Party}}}}
+| style="text-align:center;" |Arrow
+|-
+! style="background:{{party color|Pakistan Muslim League (N)}};" |
+! style="text-align:center;" |'''PML(N)'''
+! style="text-align:center;" |{{Nowrap|[[Pakistan Muslim League (N)|Pakistan Muslim League (Nawaz)]]<br />{{small|{{lang|ur|{{nq|پاکستان مسلم لیگ (نواز)}}}}}}}}
+| style="text-align:center;" |[[Nawaz Sharif]]
+| style="text-align:center;" |[[Conservatism]]<br/>[[Economic liberalism]]<br/>[[Federalism]]
+| style="text-align:center;" |{{Composition bar|3|33|{{party color|Pakistan Muslim League (N)}}}}
+| style="text-align:center;" |{{Composition bar|3|33|{{party color|Pakistan Muslim League (N)}}}}
+| style="text-align:center;" |Tiger
+|-
+! style="background:{{party color|Istehkam-e-Pakistan Party}};" |
+! style="text-align:center;" |'''IPP'''
+! style="text-align:center;" |{{Nowrap|[[Istehkam-e-Pakistan Party]]<br />{{small|{{lang|ur|{{nq|استحکام پاکستان پارٹی}}}}}}}}
+| style="text-align:center;" |[[Aleem Khan]]
+| style="text-align:center;" |[[Populism]]<br/>[[Islamic Democracy]]
+| style="text-align:center;" |{{Composition bar|0|33|{{party color|Istehkam-e-Pakistan Party}}}}
+| style="text-align:center;" |{{Composition bar|0|33|{{party color|Istehkam-e-Pakistan Party}}}}
+| style="text-align:center;" |Eagle
+|-
+! style="background:{{party color|Pakistan Tehreek-e-Insaf}};" |
+! style="text-align:center;" |'''PTI'''
+! style="text-align:center;" |{{Nowrap|[[Pakistan Tehreek-e-Insaf]]{{Efn|name=PTI-independent}}<br />{{small|{{lang|ur|{{nq|پاکستان تحريکِ انصاف}}}}}}}}
+| style="text-align:center;" |[[Gohar Ali Khan]]
+| style="text-align:center;" |[[Populism]]<br/>[[Islamic Democracy]]<br/>[[Welfarism]]
+| style="text-align:center;" |{{Composition bar|22|33|{{party color|Pakistan Tehreek-e-Insaf}}}}
+| style="text-align:center;" |{{Composition bar|20|33|{{party color|Pakistan Tehreek-e-Insaf}}}}
+| style="text-align:center;" |Bat
+(Miscellaneous{{Efn|name=PTI-independent}})
+|-
+! style="background:#2c89a0;" |
+! style="text-align:center;" |'''MWM'''
+! style="text-align:center;" |{{Nowrap|[[Majlis Wahdat-e-Muslimeen]]<br />{{small|{{lang|ur|{{nq|مجلس وحدتِ مسلمین}}}}}}}}
+| style="text-align:center;" |[[Raja Nasir Abbas Jafri]]
+| style="text-align:center;" |[[Pan-Islamism]]<br/>[[Welfarism]]<br/>[[Populism]]
+| style="text-align:center;" |{{Composition bar|1|33|#2c89a0;}}
+| style="text-align:center;" |{{Composition bar|1|33|#2c89a0;}}
+| style="text-align:center;" |Tent
+|-
+! style="background:#550000;" |
+! style="text-align:center;" |'''ITP'''
+! style="text-align:center;" |{{Nowrap|[[Islami Tehreek Pakistan]]<br />{{small|{{lang|ur|{{nq|اسلامی تحریک پاکستان}}}}}}}}
+| style="text-align:center;" |[[Syed Sajid Ali Naqvi]]
+| style="text-align:center;" |[[Shia Islamism]]
+| style="text-align:center;" |{{Composition bar|0|33|#550000}}
+| style="text-align:center;" |{{Composition bar|1|33|#550000}}
+| style="text-align:center;" |Two swords
+|-
+! style="background:{{party color|Jamiat Ulema-e-Islam (F)}};" |
+! style="text-align:center;" |'''JUI(F)'''
+! style="text-align:center;" |{{Nowrap|[[Jamiat Ulema-e-Islam (F)|Jamiat Ulema-e-Islam (Fazl)]]<br />{{small|{{lang|ur|{{nq|جمیعت علمائے اسلام (فضل)}}}}}}}}
+| style="text-align:center;" |[[Fazal-ur-Rehman (politician, born 1953)|Fazl-ur-Rahman]]
+| style="text-align:center;" |[[Islamism]]<br/>[[Clericalism]]<br/>[[Conservatism]]
+| style="text-align:center;" |{{Composition bar|1|33|{{party color|Jamiat Ulema-e-Islam (F)}};}}
+| style="text-align:center;" |{{Composition bar|1|33|{{party color|Jamiat Ulema-e-Islam (F)}};}}
+| style="text-align:center;" |Book
+|-
+! style="background:#800080;" |
+! style="text-align:center;" |'''BNF(N)'''{{Efn|Represented by [[Nawaz Khan Naji]]. Although Naji is the leader of [[Balawaristan National Front (Naji)]], he ran as an independent in the elections and served as an independent member in the assembly.|name=BNF}}
+! style="text-align:center;" |{{Nowrap|[[Balawaristan National Front (Naji)]]<br />{{small|{{lang|ur|{{nq|بلاورستان نيشنل فرنٹ (ناجی)}}}}}}}}
+| style="text-align:center;" |[[Nawaz Khan Naji]]
+| style="text-align:center;" |Gilgit-Baltistan Autonomy
+| style="text-align:center;" |{{Composition bar|1|33|#800080;}}
+| style="text-align:center;" |{{Composition bar|1|33|#800080;}}
+| style="text-align:center;" |Revolver
+|-
+! style="background:{{party color|Muttahida Qaumi Movement – Pakistan}};" |
+! style="text-align:center;" |'''MQM(P)'''
+! style="text-align:center;" |{{Nowrap|[[Muttahida Qaumi Movement (Pakistan)]]<br />{{small|{{lang|ur|{{nq|متحدہ قومی موومنٹ (پاکستان)}}}}}}}}
+| style="text-align:center;" |[[Khalid Maqbool Siddiqui]]
+| style="text-align:center;" | [[Liberalism]]<br/>[[Muhajir (Urdu-speaking people)|Muhajir]] [[Nationalism]]<br/>[[Secularism]]
+| style="text-align: center;" |{{Composition bar|0|33|#C80000;}}
+| style="text-align: center;" |{{Composition bar|0|33|#C80000;}}
+| style="text-align: center;" |Kite
+|-
+! style="background:{{party color|Pakistan Muslim League (Q)}};" |
+! style="text-align:center;" |'''PML(Q)'''
+! style="text-align:center;" |{{Nowrap|[[Pakistan Muslim League (Q)|Pakistan Muslim League (Quaid e Azam)]]<br />{{small|{{lang|ur|{{nq|پاکستان مسلم لیگ (قائد اعظم)}}}}}}}}
+| style="text-align:center;" |[[Shujaat Hussain]]
+| style="text-align:center;" |[[Conservatism]]<br/>[[Pakistani Nationalism]]
+| style="text-align: center;" |{{Composition bar|0|33|#C80000;}}
+| style="text-align: center;" |{{Composition bar|0|33|#C80000;}}
+| style="text-align: center;" |Tractor
+|-
+! style="background:{{party color|Awami Workers Party}};" |
+! style="text-align:center;" |'''AWP'''
+! style="text-align: center;" |{{Nowrap|[[Awami Workers Party]]<br />{{small|{{lang|ur|{{nq|عوامی ورکرز پارٹی}}}}}}}}
+| style="text-align: center;" |[[Akhtar Hussain (lawyer)|Akhtar Hussain]]
+| style="text-align: center;" |[[Democratic socialism]]<br/>[[Progressivism]]
+| style="text-align: center;" |{{Composition bar|0|33|#C80000;}}
+| style="text-align: center;" |{{Composition bar|0|33|#C80000;}}
+| style="text-align: center;" |Light bulb
+|-
+! style="background:{{party color|Jamaat-e-Islami Pakistan}};" |
+! style="text-align:center;" |'''JIP'''
+! style="text-align: center;" |{{Nowrap|[[Jamaat-e-Islami Pakistan]]<br />{{small|{{lang|ur|{{nq|جماعت اسلامی پاکستان}}}}}}}}
+| style="text-align: center;" |[[Hafiz Naeem ur Rehman]]
+| style="text-align: center;" |[[Pan-Islamism]]<br/>[[Islam and democracy|Islamic democracy]]<br/>[[Social conservatism]]
+| style="text-align: center;" |{{Composition bar|0|33|#C80000;}}
+| style="text-align: center;" |{{Composition bar|0|33|#C80000;}}
+| style="text-align: center;" |Scales
+|-
+|}
+
+== Results ==
+
+The two tables below show the results of the elections. The first table shows the results for the elections across all 24 constituencies, and shows each political party's standing after independents joining different parties and the allotment of reserved seats.<ref name=":9">{{Cite web |date=2026-06-20 |title=PPP emerges as largest party in Gilgit-Baltistan elections winning nine out of 21 seats — official results |url=https://arab.news/cdftk |access-date=2026-06-20 |website=Arab News |language=en}}</ref> The second table shows more detailed results for each of the 24 constituencies.<ref name=":3">{{Cite web |last=Nagri |first=Jamil |title=PPP poised to form govt in GB |url=https://www.dawn.com/news/2006258 |access-date=2026-06-09 |website=Dawn |language=en}}</ref><ref name=":4">{{Cite web |date=2026-06-07 |title=Gilgit-Baltistan elections: Live map shows preliminary results |url=https://www.geo.tv/latest/667672-gilgit-baltistan-elections-live-map-shows-initial-results |access-date=2026-06-09 |website=Geo News |language=en}}</ref><ref name=":5">{{Cite web |title=GB Election 2026 |url=https://tribunegb.com/category/gb-election-2026/ |access-date=2026-06-14 |website=Tribune GB}}</ref>
+
+{| class="wikitable sortable"
+| colspan="11" style="text-align: center;" | [[File:Gilgit Baltistan Assembly (2026 election results).svg]]
+|-
+! colspan="2" rowspan="2" |Party
+! rowspan="2" |Votes
+! rowspan="2" |%
+! colspan="7" |Seats
+|-
+!Contested
+!Won (General)
+!Reserved (Women)
+!Reserved (Technocrats)
+!Independents joined
+!Total
+!+/-
+|-
+! style="background:{{party color|Pakistan Peoples Party}};" |
+|[[Pakistan People's Party|PPP]]
+|163,149
+|29.94%
+|23
+|10
+|3
+|1
+|1<ref name=":7" />
+|{{Composition bar|15|33|{{party color|Pakistan People's Party}}}}
+| {{Increase}}10
+|-
+! style="background:{{party color|Pakistan Muslim League (N)}};" |
+|[[Pakistan Muslim League (N)|PML(N)]]
+|120,546
+|22.12%
+|22
+|6
+|2
+|1
+|0
+|{{Composition bar|9|33|{{party color|Pakistan Muslim League (N)}}}}
+| {{Increase}}6
+|-
+! style="background:{{party color|Istehkam-e-Pakistan Party}};" |
+|[[Istehkam-e-Pakistan Party|IPP]]
+|41,958
+|7.70%
+|19
+|0
+| 1
+| 1
+|5<ref name=":6"/><ref name=":8" />
+|{{Composition bar|7|33|{{party color|Istehkam-e-Pakistan Party}}}}
+| {{Increase}}7
+|-
+! style="background:{{party color|Pakistan Tehreek-e-Insaf}};" |
+|[[Pakistan Tehreek-e-Insaf|PTI]]{{Efn|name=PTI-independent}}
+|36,773
+|6.75%
+|15
+|2
+| 0
+| 0
+| -1<ref name=":7" />
+|{{Composition bar|1|33|{{party color|Pakistan Tehreek-e-Insaf}}}}
+| {{Decrease}}19
+|-
+! style="background:#2c89a0;" |
+|[[Majlis Wahdat-e-Muslimeen|MWM]]
+|22,756
+|4.18%
+|7
+|1
+| 0
+| 0
+|0
+|{{Composition bar|1|33|#2c89a0;}}
+| {{Steady}}
+|-
+! style="background:#550000;" |
+|[[Islami Tehreek Pakistan|ITP]]
+|22,352
+|4.10%
+|10
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Jamiat Ulema-e-Islam (F)}};" |
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|14,342
+|2.63%
+|9
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Decrease}}1
+|-
+! style="background:#800080;" |
+|[[Balawaristan National Front (Naji)|BNF(N)]]
+|7,075
+|1.30%
+|1
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Decrease}}1
+|-
+! style="background:{{party color|Awami Workers Party}};" |
+|[[Awami Workers Party|AWP]]
+|3,832
+|0.70%
+|4
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Pakistan Rah-e-Haq Party}};" |
+|[[Pakistan Rah-e-Haq Party|PRHP]]
+|2,290
+|0.42%
+|1
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Jamaat-e-Islami Pakistan}};" |
+|[[Jamaat-e-Islami Pakistan|JI]]
+|1,420
+|0.26%
+|6
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Pakistan Muslim League (Q)}};" |
+|[[Pakistan Muslim League (Q)|PML(Q)]]
+|1,093
+|0.20%
+|12
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+|
+|Pakistan Nazriyati Party
+|790
+|0.15%
+|11
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Muttahida Qaumi Movement – Pakistan}};" |
+|[[Muttahida Qaumi Movement – Pakistan|MQM(P)]]
+|434
+|0.08%
+|6
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Pakistan Markazi Muslim League}};" |
+|[[Pakistan Markazi Muslim League|PMML]]
+|134
+|0.03%
+|1
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Tehreek-e-Labbaik Pakistan}};" |
+|[[Tehreek-e-Labbaik Pakistan|TLP]]
+|77
+|0.01%
+|1
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Awami National Party}};" |
+|[[Awami National Party|ANP]]
+|53
+|0.01%
+|1
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Pakistan Awami Tehreek}};" |
+|[[Pakistan Awami Tehreek|PAT]]
+|22
+|0.004%
+|1
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Sunni Ittehad Council}};" |
+|[[Sunni Ittihad Council|SIC]]
+|19
+|0.004%
+|1
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Pakistan Awami League}};" |
+|Pakistan Awami League
+|17
+|0.003%
+|1
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Tehreek-e-Tahaffuz-e-Pakistan}};" |
+|[[Tehreek-e-Tahaffuz-e-Pakistan|TTP]]
+|7
+|0.001%
+|1
+|0
+|0
+|0
+|0
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|-
+! style="background:{{party color|Independent}};" |
+|[[Independent politician|IND]]
+|105,834
+|19.42%
+|236
+|5
+|0
+|0
+| -5<ref name=":6" /><ref name=":8" />
+|{{Composition bar|0|33|#FFFFFF}}
+| {{Steady}}
+|- class="sortbottom"
+| colspan="2" |Valid ballots/Total seats
+| 544,973
+|98.36%
+| '''389'''
+|'''24'''
+|'''6'''
+|'''3'''
+|'''0'''
+|'''33'''
+|'''-'''
+|- class="sortbottom"
+| colspan="2" |Rejected ballots
+|9,093
+|1.64%
+| colspan="7" rowspan="3" |
+|- class="sortbottom"
+| colspan="2" |Cast ballots
+|554,066
+| -
+|- class="sortbottom"
+| colspan="2" |Registered voters/turnout
+| 960,496
+| 57.69%
+|}
+
+=== By constituency ===
+{| class="wikitable sortable"
+! colspan="2" |Constituency
+! colspan="4" |Winner
+! colspan="4" |Runner-up
+! rowspan="2" data-sort-type="number" |Margin
+! rowspan="2" data-sort-type="number" |Registered
+Voters
+! rowspan="2" data-sort-type="number" |Votes
+Cast
+! rowspan="2" data-sort-type="number" |Voter
+Turnout
+! rowspan="2" |Source(s)
+|-
+!District
+!Name
+!Candidate
+!Party
+! data-sort-type="number" |Votes
+! data-sort-type="number" |{{abbr|%|Percentage of total vote}}
+!Candidate
+!Party
+! data-sort-type="number" |Votes
+! data-sort-type="number" |{{abbr|%|Percentage of total vote}}
+|-
+! rowspan="3" |'''[[Gilgit District|Gilgit]]'''
+![[GBA-1 Gilgit-I|GBA-1]]
+|[[Amjad Hussain Azar|Amjad Hussain]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 11,287
+|37.89
+| Muhammad Shafiq Ud Din
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+| 6,472
+| 21.73
+| 4,815
+| 45,792
+|30,723
+|67.09
+|<ref>{{Citation |title=GBA-1 Gilgit-I Form 49 ( 2026) |date=2026-06-08 |url=http://archive.org/details/gba-1-form-49-2026 |access-date=2026-06-15}}</ref>
+|-
+![[GBA-2 Gilgit-II|GBA-2]]
+|[[Hafiz Hafeezur Rehman|Hafeezur Rehman]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+| 14,788
+|44.31
+| [[Jamil Ahmad (Gilgit-Baltistan politician)|Jamil Ahmad]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 9,319
+| 27.92
+| 5,469
+| 56,019
+|33,375
+|59.58
+|<ref>{{Citation |title=GBA 2 Form 49 ( 2026)|date=2026-06-09|url=http://archive.org/details/gba-2-form-49-2026|access-date=2026-06-15}}</ref>
+|-
+![[GBA-3 Gilgit-III|GBA-3]]
+|[[Syed Sohail Abbas Shah]]
+| style = "background:{{party color|Pakistan Tehreek-e-Insaf}};" |'''[[Pakistan Tehreek-e-Insaf|<span style="color:white">PTI</span>]]'''{{Efn|name=PTI-independent}}
+| 8,060
+|26.97
+| Aftab Haider
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 7,665
+| 25.65
+| 395
+| 52,522
+|30,529
+|58.13
+|<ref>{{Citation |title=GBA 3 Form 49 ( 2026)|date=2026-06-09|url=http://archive.org/details/gba-3-form-49-2026|access-date=2026-06-16}}</ref>
+|-
+! rowspan="2" |'''[[Nagar District|Nagar]]'''
+![[GBA-4 Nagar-I|GBA-4]]
+|[[Muhammad Ali Akhtar]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 7,973
+|42.22
+| [[Muhammad Ayub Waziri]]
+| style = "background:#880000;" |'''[[Islami Tehreek Pakistan|<span style="color:white">ITP</span>]]'''
+| 6,805
+| 36.03
+| 1,168
+| 29,970
+|19,239
+|64.19
+|<ref>{{Citation |title=GBA-4 Form 49 (2026) |date=2026-06-09 |url=http://archive.org/details/gba-4-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+![[GBA-5 Nagar-II|GBA-5]]
+|[[Zulfiqar Ali Murad]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 2,780
+|25.50
+| Riaz Akbar
+| style = "background:#2c89a0;" |'''[[Majlis Wahdat-e-Muslimeen|<span style="color:white">MWM</span>]]'''
+| 2,562
+| 23.50
+| 218
+| 18,300
+|11,214
+|61.28
+|<ref>{{Citation |title=GBA-5 Form 49 (2026) |date=2026-06-09 |url=http://archive.org/details/gba-5-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+!'''[[Hunza District|Hunza]]'''
+![[GBA-6 Hunza|GBA-6]]
+|[[Naik Nam Karim]]
+| style = "background:{{party color|Pakistan Tehreek-e-Insaf}};" |'''[[Pakistan Tehreek-e-Insaf|<span style="color:white">PTI</span>]]'''{{Efn|name=PTI-independent}}{{Efn|name=NaiknamKarim-joining-PPP}}
+| 6,429
+|29.35
+| Imtiaz Ul Haque
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 5,499
+| 25.10
+| 930
+| 52,237
+|22,628
+|43.32
+|<ref>{{Citation |title=GBA-6 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-6-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+! rowspan="4" |'''[[Skardu District|Skardu]]'''
+![[GBA-7 Skardu-I|GBA-7]]
+|[[Syed Tauqeer Mehdi]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 4,622
+|32.49
+| [[Raja Jalal Hussain Maqpoon]]
+| style = "background:{{party color|Istehkam-e-Pakistan Party}};" |'''[[Istehkam-e-Pakistan Party|<span style="color:white">IPP</span>]]'''
+| 4,134
+| 29.27
+| 488
+| 22,056
+|14,545
+|65.95
+|<ref>{{Citation |title=GBA-7 Form 49 (2026) |date=2026-06-07 |url=http://archive.org/details/gba-7-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+![[GBA-8 Skardu-II|GBA-8]]
+|[[Muhammad Kazim Maisam]]
+| style = "background:#2c89a0;" |'''[[Majlis Wahdat-e-Muslimeen|<span style="color:white">MWM</span>]]'''
+| 10,816
+|37.19
+| Syed Muhammad Ali Shah
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 10,251
+| 35.25
+| 565
+| 53,022
+|29,803
+|56.21
+|<ref>{{Citation |title=GBA-8 Form 49 (2026) |date=2026-06-10 |url=http://archive.org/details/gba-8-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+![[GBA-9 Skardu-III|GBA-9]]
+|[[Fida Muhammad Nashad]]{{Efn|On 9 July 2026, before he could be sworn in, Nashad was disqualified by the [[Supreme Appellate Court Gilgit-Baltistan]].<ref name="Nashad-Disqualified">{{Cite web |last=Nagri |first=Jamil |date=2026-07-10 |title=GB top court disqualifies PPP candidate for concealing assets |url=https://www.dawn.com/news/2014283 |access-date=2026-07-12 |website=Dawn |language=en}}</ref>}}
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 6,578
+|39.06
+| [[Wazir Muhammad Saleem]]
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''
+| 6,353
+| 37.73
+| 225
+| 33,649
+|17,622
+|52.37
+|<ref>{{Citation |title=GBA-9 Form 49 (2026) |date=2026-06-14 |url=http://archive.org/details/gba-9-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+![[GBA-10 Skardu-IV|GBA-10]]
+|[[Raja Nasir Ali Khan Maqpoon|Raja Nasir Ali Khan]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 6,773
+|29.87
+| Muhammad Khan Wazir
+| style = "background:{{party color|Istehkam-e-Pakistan Party}};" |'''[[Istehkam-e-Pakistan Party|<span style="color:white">IPP</span>]]'''
+| 5,098
+| 22.48
+| 1,675
+| 34,927
+|23,482
+|67.23
+|<ref>{{Citation |title=GBA-10 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-10-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+!'''[[Kharmang District|Kharmang]]'''
+![[GBA-11 Kharmang|GBA-11]]
+|[[Iqbal Hassan (Pakistani politician)|Iqbal Hassan]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 6,143
+|34.10
+| Syed Mohsin Rizvi
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+| 4,847
+| 26.91
+| 1,296
+| 34,670
+|18,620
+|53.71
+|<ref>{{Citation |title=GBA-11 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-11-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+!'''[[Shigar District|Shigar]]'''
+![[GBA-12 Shigar|GBA-12]]
+|[[Imran Nadeem]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 13,222
+|42.53
+| [[Raja Azam Khan Amacha]]
+| style = "background:#880000;" |'''[[Islami Tehreek Pakistan|<span style="color:white">ITP</span>]]'''
+| 8,977
+| 28.87
+| 4,245
+| 46,594
+|34,663
+|74.39
+|<ref>{{Citation |title=GBA-12 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-12-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+! rowspan="2" |'''[[Astore District|Astore]]'''
+![[GBA-13 Astore-I|GBA-13]]
+|[[Rana Farman Ali]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+| 8,058
+|37.02
+| Shahida Khursheed
+| style = "background:{{party color|Pakistan Tehreek-e-Insaf}};" |'''[[Pakistan Tehreek-e-Insaf|<span style="color:white">PTI</span>]]'''{{Efn|name=PTI-independent}}
+| 7,256
+| 33.33
+| 802
+| 44,056
+|22,260
+|50.53
+|<ref>{{Citation |title=GBA-13 Form 49 (2026) |date=2026-06-18 |url=http://archive.org/details/gba-13-form-49-2026 |access-date=2026-06-18}}</ref>
+|-
+![[GBA-14 Astore-II|GBA-14]]
+|[[Rana Muhammad Farooq]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+| 7,058
+|35.15
+| Syed Muhammad Abbas
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 5,891
+| 29.34
+| 1,167
+| 37,219
+|20,078
+|53.95
+|<ref>{{Citation |title=GBA-14 Form 47 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-14-form-47-2026 |access-date=2026-06-20}}</ref>
+|-
+! rowspan="4" |[[Diamer District|'''Diamer''']]
+![[GBA-15 Diamer-I|GBA-15]]
+|[[Muhammad Dilpazir]]
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''{{efn|name=INDs-joining-IPP}}
+| 6,033
+|20.56
+| Wali ur Rehman
+| style = "background:{{party color|Jamiat Ulema-e-Islam (F)}};" |'''[[Jamiat Ulema-e-Islam (F)|<span style="color:white">JUI(F)</span>]]'''
+| 4,639
+| 15.81
+| 1,374
+| 45,225
+|29,557
+|65.36
+|<ref>{{Citation |title=GBA-15 Form 49 (Re-Poll 2026) |date=2026-07-12 |url=http://archive.org/details/gba-15-form-49-re-poll-2026 |access-date=2026-07-13}}</ref>
+|-
+![[GBA-16 Diamer-II|GBA-16]]
+| Ataullah
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 6,320
+|26.34
+|[[Imam Malik (Pakistani politician)|Imam Malik]]
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''{{efn|name=INDs-joining-IPP}}
+| 6,296
+| 26.24
+| 24
+| 46,282
+|24,024
+|51.91
+|<ref>{{Cite web |last=Nagri |first=Jamil |date=2026-06-20 |title=PPP supporters block Karakoram Highway in Chilas, allege ‘illegal’ GBA-16 election result |url=https://www.dawn.com/news/2009496 |access-date=2026-06-20 |website=Dawn |language=en}}</ref><ref>{{Citation |title=GBA-16 Form 47 (2026)|date=2026-06-07|url=http://archive.org/details/gba-16-form-47-2026|access-date=2026-06-26}}</ref>
+|-
+![[GBA-17 Diamer-III|GBA-17]]
+|[[Muhammad Naseem (Pakistani politician)|Muhammad Naseem]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 10,716
+|45.63
+| [[Rehmat Khaliq]]
+| style = "background:{{party color|Jamiat Ulema-e-Islam (F)}};" |'''[[Jamiat Ulema-e-Islam (F)|<span style="color:white">JUI(F)</span>]]'''
+| 6,989
+| 29.76
+| 3,668
+| 41,045
+|23,771
+|57.91
+|<ref>{{Citation |title=GBA-17 Form 49 (Re-Poll 2026) |date=2026-07-12 |url=http://archive.org/details/gba-17-form-49-re-poll-2026 |access-date=2026-07-13}}</ref>
+|-
+![[GBA-18 Diamer-IV|GBA-18]]
+|[[Malik Kifayatur Rehman]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+| 6,081
+|48.25
+| [[Gulbar Khan]]
+| style = "background:{{party color|Istehkam-e-Pakistan Party}};" |'''[[Istehkam-e-Pakistan Party|<span style="color:white">IPP</span>]]'''
+| 5,447
+| 43.22
+| 634
+| 27,368
+|12,678
+|46.32
+|<ref>{{Citation |title=GBA-18 Form 49 (2026) |date=2026-06-17 |url=http://archive.org/details/gba-18-form-49-2026 |access-date=2026-06-17}}</ref>
+|-
+! rowspan="3" |[[Ghizer District|'''Ghizer''']]
+![[GBA-19 Ghizer-I|GBA-19]]
+|[[Syed Jalal Ali Shah]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 9,331
+|34.06
+| Zafar Muhammad
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+| 7,460
+| 27.23
+| 1,871
+| 45,885
+|28,121
+|61.29
+|<ref>{{Citation |title=GBA-19 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-19-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+![[GBA-20 Ghizer-II|GBA-20]]
+|[[Abdul Jahan]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+| 7,153
+|24.01
+| [[Nazir Ahmed (Gilgit-Baltistan politician)|Nazir Ahmed]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 7,034
+| 23.61
+| 119
+| 52,733
+|30,172
+|57.22
+|<ref>{{Citation |title=GBA-20 Form 49 (2026) |date=2026-06-10 |url=http://archive.org/details/gba-20-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+![[GBA-21 Ghizer-III|GBA-21]]
+|[[Aman Ali (Pakistani politician)|Aman Ali]]
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''{{efn|name=INDs-joining-IPP}}
+| 9,978
+|39.48
+| [[Muhammad Ayub Shah]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 6,685
+| 26.45
+| 3,293
+| 43,075
+|25,476
+|59.14
+|<ref>{{Citation |title=GBA-21 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-21-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+! rowspan="3" |'''[[Ghanche District|Ghanche]]'''
+![[GBA-22 Ghanche-I|GBA-22]]
+|[[Muhammad Ibrahim Sanai]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+| 10,136
+|47.18
+| Ashiq Hussain
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 9,498
+| 44.21
+| 638
+| 36,778
+|21,483
+|58.41
+|<ref>{{Citation |title=GBA-22 Form 47 (2026) |date=2026-06-07 |url=http://archive.org/details/gba-22-form-47-2026 |access-date=2026-06-20}}</ref>
+|-
+![[GBA-23 Ghanche-II|GBA-23]]
+|[[Anwar Ali (Pakistani politician)|Anwar Ali]]
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''{{efn|name=INDs-joining-IPP}}
+| 13,161
+|67.20
+| [[Abdul Hameed (Pakistani politician)|Abdul Hameed]]
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''
+| 4,148
+| 21.18
+| 9,013
+| 35,924
+|19,586
+|54.52
+|<ref>{{Citation |title=GBA-23 Form 49 (2026) |date=2026-06-08 |url=http://archive.org/details/gba-23-form-49-2026 |access-date=2026-06-16}}</ref>
+|-
+![[GBA-24 Ghanche-III|GBA-24]]
+|[[Asad Shafiq (Pakistani politician)|Asad Shafiq]]
+| style = "background:{{party color|Independent}};" |'''[[Independent politician|IND]]'''{{efn|name=INDs-joining-IPP}}
+| 7,763
+|50.51
+| [[Muhammad Ismail (Pakistani politician)|Muhammad Ismail]]
+| style = "background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+| 5,311
+| 34.56
+| 2,452
+| 25,148
+|15,600
+|62.03
+|<ref>{{Citation |title=GBA-24 Form 49 (2026) |date=2026-06-07 |url=http://archive.org/details/gba-24-form-49-2026 |access-date=2026-06-20}}</ref>
+|}
+
+=== Reserved seats ===
+On 20 June 2026, the ECGB notified successful candidates on reserved seats for women and technocrats.<ref name=":9" /><ref name=":10">{{Cite web |last= |first= |date=2026-06-20 |title=G-B EC moves to complete house |url=https://tribune.com.pk/story/2614190/g-b-ec-moves-to-complete-house |access-date=2026-06-21 |website=The Express Tribune |language=en}}</ref>
+{| class="wikitable sortable"
+!Reserved seat
+!Candidate
+!Party
+|-
+! rowspan="6" |'''Women'''
+|[[Kulsoom Jahangir]]
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|-
+|[[Sadia Danish]]
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|-
+|[[Sobia Jabeen]]
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|-
+|[[Sajida Begum (Gilgit-Baltistan politician)|Sajida Begum]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|-
+|[[Jennifer Bahadur]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|-
+|[[Dilshad Bano]]
+| style = "background:{{party color|Istehkam-e-Pakistan Party}};" |'''[[Istehkam-e-Pakistan Party|<span style="color:white">IPP</span>]]'''
+|-
+! rowspan="3" |'''Technocrats'''
+|[[Muhammad Sharif (Gilgit-Baltistan politician)|Muhammad Sharif]]
+| style="background:black;" |'''[[Pakistan Peoples Party|<span style="color:white">PPP</span>]]'''
+|-
+|[[Sahib Khan (Pakistani politician)|Sahib Khan]]
+| style = "background:{{party color|Pakistan Muslim League (N)}};" |'''[[Pakistan Muslim League (N)|<span style="color:white">PML(N)</span>]]'''
+|-
+|[[Muhammad Ali (Gilgit-Baltistan politician)|Muhammad Ali]]
+| style = "background:{{party color|Istehkam-e-Pakistan Party}};" |'''[[Istehkam-e-Pakistan Party|<span style="color:white">IPP</span>]]'''
+|}
+
+== Aftermath ==
+As no party received an overall majority of 17 seats, negotiations were required to form a government. On 20 June 2026, in a press conference led by [[Amjad Hussain Azar]] and [[Hafiz Hafeezur Rehman]], [[Pakistan People's Party]] (PPP) and [[Pakistan Muslim League (N)]] (PML(N)) announced a power-sharing agreement. Under the agreement, PPP would secure the offices of [[Chief Minister of Gilgit-Baltistan|Chief Minister]] and Speaker, while PML(N) would secure the offices of [[Governor of Gilgit-Baltistan|Governor]], Deputy Speaker, and Leader of the Opposition. Both parties would support the other in votes for the elected offices of Chief Minister, Speaker, and Deputy Speaker.<ref>{{Cite web |last= |first= |date=2026-06-21 |title=PPP, PML-N strike deal to form G-B govt |url=https://tribune.com.pk/story/2614345/ppp-pml-n-strike-deal-to-form-g-b-govt |access-date=2026-06-21 |website=The Express Tribune |language=en}}</ref><ref>{{Cite web |last=Nagri |first=Jamil |date=2026-06-21 |title=PPP to lead GB govt under power-sharing deal with PML-N |url=https://www.dawn.com/news/2009532 |access-date=2026-06-21 |website=Dawn |language=en}}</ref> On 21 June 2026, [[Istehkam-e-Pakistan Party]] (IPP) also announced its support for PPP, with former Chief Minister [[Gulbar Khan]], the party's president in Gilgit-Baltistan, said that they "will join the PPP-led alliance".<ref>{{Cite web |date=2026-06-21 |title=IPP announces support for PPP in Gilgit-Baltistan govt formation |url=https://www.geo.tv/latest/669728-ipp-announces-support-for-ppp-in-gilgit-baltistan-govt-formation |access-date=2026-06-21 |website=Geo News |language=en}}</ref>
+
+On the morning of 22 June 2026, 30 newly elected members of the 4th [[Gilgit-Baltistan Assembly]] were sworn in by outgoing Speaker [[Nazir Ahmed (Gilgit-Baltistan politician)|Nazir Ahmed]]. Due to ongoing legal and electoral proceedings, results for three general seats were still pending. Ahmed adjourned the assembly and returned at 4:00PM to announce the election schedule for the positions of Speaker and Deputy Speaker, giving candidates until 5:15PM to file nomination papers. [[Imran Nadeem]] of PPP and [[Malik Kifayatur Rehman]] of PML(N) had filed nomination papers for the position of Speaker and Deputy Speaker, respectively. Since no other candidate filed nomination papers, both were elected unopposed. Ahmed administered the oath of office to Nadeem, and Nadeem did so to Rehman. Nadeem then announced the election schedule for the position of [[Chief Minister of Gilgit-Baltistan|Chief Minister]], setting 07:40 pm as the nomination deadline. No other candidate but [[Amjad Hussain Azar]] filed nomination, and therefore, Nadeem announced at 08:00 pm that Azar was elected unopposed. Nadeem also announced [[Hafiz Hafeezur Rehman]] as the Leader of the Opposition, as opposition members had requested so.<ref>{{Cite web |last=Nagri |first=Jamil |date=2026-06-22 |title=PPP's Amjad Hussain elected as GB chief minister after members take oath |url=https://www.dawn.com/news/2009973 |access-date=2026-06-22 |website=Dawn |language=en}}</ref>
+
+On 6 July, Azar was administered the oath of office by Governor [[Syed Mehdi Shah]] in [[Gilgit]].<ref>{{Cite web |last=|first=|date=6 July 2026|title=PPP’s Amjad Hussain sworn in as GB chief minister|url=https://www.dawn.com/news/2013368|access-date=6 July 2026|website=Dawn|language=en}}</ref>
+
+On 9 July, before he could be sworn in, [[Fida Muhammad Nashad]], the winning candidate of PPP from [[GBA-9 Skardu-III]] was disqualified by the [[Supreme Appellate Court Gilgit-Baltistan]].<ref name="Nashad-Disqualified">{{Cite web |last=Nagri |first=Jamil |date=2026-07-10 |title=GB top court disqualifies PPP candidate for concealing assets |url=https://www.dawn.com/news/2014283 |access-date=2026-07-12 |website=Dawn |language=en}}</ref>
+
+On 12 July, re-polling was held at one polling station in [[GBA-15 Diamer-I]] and eight polling stations in [[GBA-17 Diamer-III]]. Resultingly, [[Muhammad Dilpazir]], an independent candidate who later joined IPP, won from GBA-15, and [[Muhammad Naseem (Pakistani politician)|Muhammad Naseem]], a candidate of PPP, won from GBA-17.<ref>{{Cite web |last=Nagri |first=Jamil |date=2026-07-13 |title=PPP, IPP men retain seats in GB re-polling |url=https://www.dawn.com/news/2014969 |access-date=2026-07-13 |website=Dawn |language=en}}</ref>
+
+== See also ==
+* [[2026 Azad Kashmiri general election]]
+
+== Notes ==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Gilgit-Baltistan elections}}
+
+[[Category:2026 in Pakistani politics]]
+[[Category:21st century in Gilgit-Baltistan|2026 election]]
+[[Category:Elections in Gilgit-Baltistan|2026]]
+[[Category:Politics of Gilgit-Baltistan]]
+[[Category:June 2026 in Pakistan]]

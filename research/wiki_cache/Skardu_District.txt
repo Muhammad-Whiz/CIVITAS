@@ -1,0 +1,104 @@
+###PAGE:Skardu District
+{{Infobox settlement
+| name               = Skardu District
+| official_name      = 
+| native_name        = {{nq|ضلع سکردو}}
+| native_name_lang   = ur
+| type    = [[Districts of Gilgit-Baltistan|District of Gilgit-Baltistan]] administered by Pakistan
+| image      = Halma Ranga Skardu.jpg
+| image_size          = 
+| alt          = 
+| caption      = Halma Ranga
+| image_map1         = Kashmir region. LOC 2003626427 - showing sub-regions administered by different countries.jpg
+| map_alt            = 
+| map_caption1       = A map showing Pakistani-administered [[Gilgit-Baltistan]] (shaded in [[sage (color)|sage]] green) in the disputed [[Kashmir]] region<ref name=tertiary-kashmir/>
+| coordinates        = {{coord|35|17|25|N|75|38|40|E|type:adm2nd_region:PK_dim:100000|display=inline,title}}
+| image_map          = {{maplink|frame=yes|plain=yes|frame-width=300|frame-height=170|frame-align=center|zoom=4|type=point|title=Skardu|marker=district|type2=shape|stroke-width2=2|stroke-color2=#808080}}
+| map_caption        = Interactive map of Skardu district
+| subdivision_type   = Administering country
+| subdivision_name   = [[Pakistan]]
+| subdivision_type1  = [[Administrative units of Pakistan|Territory]]
+| subdivision_name1  = [[Gilgit-Baltistan]]
+| subdivision_type2  = [[Divisions of Pakistan|Division]]
+| subdivision_name2  = [[Baltistan Division]]
+| founder            = 
+| seat_type          = Headquarters
+| seat               = [[Skardu]]
+| government_type    = District Administration
+| leader_party       = 
+| leader_title       = [[Deputy Commissioner (Pakistan)|Deputy Commissioner]]
+| leader_name        = Karimdad Chugtai (PAS)
+| leader_title1      = District Police Officer
+| leader_name1       = Hassan Ali (PSP)
+| leader_title2      = District Health Officer
+| leader_name2       = N/A
+| area_total_km2     = 10,168
+| area_footnotes     = <ref name="Area4"/>
+| population_as_of   = 2023
+| population_total   = 278,885<ref name="Area4"/>
+| population_density_km2 = area
+| custom_label_sec1    = Number of [[List of tehsils of Gilgit-Baltistan|tehsils]]
+| custom_data_sec1    = 4
+| demographics1_title1 = Main language(s)
+| demographics1_info1 = [[Urdu]] (national)<br>[[Pakistani English|English]] (national)<br>[[Pushto language|Pashto]] (regional)<br><br>[[Shina language|Burushaski]]<br>[[Balti language|Balti Tibetan]]<br>[[Wakhi language|Wakhi]]<br>[[Khajuna]]<br>[[Khowar]]
+| website            = 
+}}
+
+The '''Skardu District''' ({{langx|ur|{{nq|ضلع سکردو}}}}) is a district of Pakistan-administered [[Gilgit-Baltistan]] in the disputed [[Kashmir]] region.<ref name=tertiary-kashmir>The application of the term "administered" to the various regions of [[Kashmir]] and a mention of the Kashmir dispute is supported by the [[WP:TERTIARY|tertiary sources]] (a) through (d), reflecting [[WP:DUE|due weight]] in the coverage. Although "controlled" and "held" are also applied neutrally to the names of the disputants or to the regions administered by them, as evidenced in sources (f) through (h) below, "held" is also considered politicized usage, as is the term "occupied," (see (i) below). <br/>
+(a) {{citation|title=Kashmir, region Indian subcontinent|publisher=Encyclopaedia Britannica|url=https://www.britannica.com/place/Kashmir-region-Indian-subcontinent |accessdate=15 August 2019}} (subscription required) Quote: "Kashmir, region of the northwestern Indian subcontinent ... has been the subject of dispute between India and Pakistan since the partition of the Indian subcontinent in 1947. The northern and western portions are administered by Pakistan and comprise three areas: Azad Kashmir, Gilgit, and Baltistan, the last two being part of a territory called the Northern Areas. Administered by India are the southern and southeastern portions, which constitute the state of Jammu and Kashmir but are slated to be split into two union territories.";<br/> (b) {{citation|last1=Pletcher|first1=Kenneth|title=Aksai Chin, Plateau Region, Asia|publisher=Encyclopaedia Britannica|url=https://www.britannica.com/place/Aksai-Chin |accessdate=16 August 2019}} (subscription required) Quote: "Aksai Chin, Chinese (Pinyin) Aksayqin, portion of the Kashmir region, at the northernmost extent of the Indian subcontinent in south-central Asia. It constitutes nearly all the territory of the Chinese-administered sector of Kashmir that is claimed by India to be part of the Ladakh area of Jammu and Kashmir state."; <br/> (c) {{citation|chapter=Kashmir|title=Encyclopedia Americana|publisher=Scholastic Library Publishing|url=https://books.google.com/books?id=l_cWAQAAMAAJ&pg=PA328|year=2006|isbn=978-0-7172-0139-6|page=328}} C. E Bosworth, University of Manchester Quote: "KASHMIR, kash'mer, the northernmost region of the Indian subcontinent, administered partlv by India, partly by Pakistan, and partly by China. The region has been the subject of a bitter dispute between India and Pakistan since they became independent in 1947"; <br/> (d) {{citation|last1=Osmańczyk|first1=Edmund Jan|title=Encyclopedia of the United Nations and International Agreements: G to M|url=https://books.google.com/books?id=fSIMXHMdfkkC&pg=PA1191|year=2003|publisher=Taylor & Francis|isbn=978-0-415-93922-5|pages=1191–}} Quote: "Jammu and Kashmir: Territory in northwestern India, subject to a dispute betw een India and Pakistan. It has borders with Pakistan and China." <br/>(e) {{citation|last=Talbot|first=Ian|title=A History of Modern South Asia: Politics, States, Diasporas|url=https://books.google.com/books?id=eNg_CwAAQBAJ&pg=PA28|year=2016|publisher=Yale University Press|isbn=978-0-300-19694-8|pages=28–29}} Quote: "We move from a disputed international border to a dotted line on the map that represents a military border not recognized in international law. The line of control separates the Indian and Pakistani administered areas of the former Princely State of Jammu and Kashmir."; <br/>  (f) {{citation|title=Kashmir, region Indian subcontinent|publisher=Encyclopaedia Britannica|url=https://www.britannica.com/place/Kashmir-region-Indian-subcontinent |accessdate=15 August 2019}} (subscription required) Quote: "... China became active in the eastern area of Kashmir in the 1950s and has controlled the northeastern part of Ladakh (the easternmost portion of the region) since 1962."; <br/> (g) {{citation|last=Bose|first=Sumantra|title=Kashmir: Roots of Conflict, Paths to Peace|url=https://books.google.com/books?id=3ACMe9WBdNAC&pg=PA294|year=2009|publisher=Harvard University Press|isbn=978-0-674-02855-5|pages=294, 291, 293}} Quote: "J&K: Jammu and Kashmir. The former princely state that is the subject of the Kashmir dispute. Besides IJK (Indian-controlled Jammu and Kashmir. The larger and more populous part of the former princely state. It has a population of slightly over 10 million, and comprises three regions: Kashmir Valley, Jammu, and Ladakh.) and AJK ('Azad" (Free) Jammu and Kashmir. The more populous part of Pakistani-controlled J&K, with a population of approximately 2.5 million. AJK has six districts: Muzaffarabad, Mirpur, Bagh, Kodi, Rawalakot, and Poonch. Its capital is the town of Muzaffarabad. AJK has its own institutions, but its political life is heavily controlled by Pakistani authorities, especially the military), it includes the sparsely populated "Northern Areas" of Gilgit and Baltistan, remote mountainous regions which are directly administered, unlike AJK, by the Pakistani central authorities, and some high-altitude uninhabitable tracts under Chinese control." <br/> (h) {{citation|last=Fisher|first=Michael H.|title=An Environmental History of India: From Earliest Times to the Twenty-First Century|url=https://books.google.com/books?id=kZVuDwAAQBAJ&pg=PA166|year=2018|publisher=Cambridge University Press|isbn=978-1-107-11162-2|page=166}} Quote: "Kashmir’s identity remains hotly disputed with a UN-supervised “Line of Control” still separating Pakistani-held Azad (“Free”) Kashmir from Indian-held Kashmir."; <br/> (i) {{citation|last=Snedden|first=Christopher|title=Understanding Kashmir and Kashmiris|url=https://books.google.com/books?id=5amKCwAAQBAJ&pg=PA10|year=2015|publisher=Oxford University Press|isbn=978-1-84904-621-3|page=10}} Quote:"Some politicised terms also are used to describe parts of J&K. These terms include the words 'occupied' and 'held'."  
+</ref> The district headquarters is the town of [[Skardu]], which is also the headquarters of [[Baltistan Division]].<ref name="Area4">{{Cite web |date=June 2025 |title=Gilgit Baltistan at a Glance 2024 |url=https://portal.pnd.gog.pk/Content/Files/Reports/GB%20at%20a%20Glance%202024_250354808.pdf |access-date=15 February 2026 |website=Planning & Development Department Statistical & Research Cell (SRC), Government of Gilgit-Baltistan.}}</ref>
+
+==Geography==
+Skardu District is bounded on the east by the [[Ghanche District]], on the south by the [[Kharmang District]], on the west by the [[Astore District]], on the north-west by the [[Gilgit District]] and on the north by the [[Shigar District]].
+[[File:Pakistan - Gilgit-Baltistan - Skardu.svg|300px|thumb|right|Map of Gilgit–Baltistan with the Skardu District highlighted in red]]
+
+=== Mountain peaks and glaciers ===
+The highest peak in Skardu District is [[K2]] (8,611 m), which is the [[List of mountains in Pakistan|highest peak]] in Pakistan and the [[List of highest mountains|second-highest]] in the world. The [[Baltoro Muztagh]], the subrange of the [[Karakoram Mountains]] that includes the mighty peaks of K2 (8,611 m), [[Broad Peak]] (8,047 m), the [[Gasherbrums]] (8,000+ m), and [[Masherbrum]] (7,821 m), is located in Skardu District. [[Askole]] is the last settlement in the district for all treks to [[Concordia (Karakoram)|Concordia]] (the confluence of the [[Baltoro Glacier]] and the [[Godwin-Austen Glacier]]). The [[Biafo Glacier]] and a major part of the [[Hispar Glacier]] are also located in Skardu District.<ref>{{Cite web |title=District Skardu Tourist Destinations |url=https://visitgilgitbaltistan.gov.pk/district/id/3 |access-date=2025-04-06 |website=Tourism, Sports, Culture, Archaeology & Museums Department, Government of Gilgit Baltistan}}</ref> Overall, 27% of the district consists of [[Alpine pasture|alpine]] and winter pastures, and 71% is either barren or permanently snow covered.<ref>{{Cite web |last=Shah |first=Imran |title=Skardu District |url=https://www.birdsofgilgit.com/districts/skardu.html |access-date=2025-04-06 |website=Birds of Gilgit-Baltistan}}</ref>
+[[File:Karakurom Mountains in Skardu 01.jpg|thumb|View of the Karakoram Mountains]]
+
+=== Deosai National Park ===
+The Deosai Plateau, which is one of the highest plateaus in the world, falls under the jurisdiction of Skardu District. For centuries the people of Skardu including Sadpara village, and Yultar Area (Newranga, Astana, Kushmara, Fapa, Kharpito etc) have used Deosai as pasture land in summers for grazing their domesticated animals. The [[Deosai Plateau]] is the second- highest plateau in the world, after the [[Tibetan Plateau]]. Famous places in the Deosai National Park are, Chogo Chu (Bara Pani), Naqpo Chu (Kala Pani), Shatong Nala, Sheosar Tso (lake).
+
+=== Lakes ===
+[[File:River_Indus_and_Skardu.jpg|thumb|A view of the Indus River in Skardu District]]
+The main lakes in the district are:
+
+* Foroq Tso ([[Kachura Lake]])
+* Sadpar Tso ([[Satpara Lake]])
+* Kachura Tso ([[Shangrila Lake]])
+* Sheosar Tso ([[Sheosar Lake]])
+
+=== Mountain passes ===
+The [[Gondogoro Pass]] and Burgy La (Burgy Pass) are located in Skardu District.
+
+== History ==
+Skardu District largely overlaps with the [[Skardu Valley]] section of larger [[Indus Valley]] and Deosai Plains. The Maqpon dynasty got established in Skardu near the end of 14th century. Maqpon Bokha founded the town of Skardu in early 1500s. Afterwards it remained under the control of Maqpons until the [[Dogra invasion of Baltistan]] in 1840. In the [[princely state of Jammu and Kashmir]], established under British suzerainty in 1846, Skardu was one of the three [[tehsil]]s of [[Ladakh Wazarat]] along with [[Leh]] and [[Kargil]], with Skardu Tehsil roughly corresponding to present-day Baltistan Division. After 1947 [[1947 Gilgit rebellion|Gilgit Rebellion]] and Pakistani victory in the [[siege of Skardu]], it became a part of Pakistan. Skardu was set up as an independent agency, [[Baltistan Agency]], which was later merged with [[Gilgit Agency]] to create Northern Areas in 1972, the same year Skardu District was established. In 1989 [[Ghanche District]] was separated from it, followed by [[Shigar District|Shigar]] and [[Kharmang District|Kharmang]] in 2015.
+
+==Education==
+
+According to the Alif Ailaan Pakistan District Education Rankings 2015, Skardu District is ranked 14th out of 148 districts of Pakistan in terms of education. For facilities and infrastructure, the district is ranked 89th out of 148 districts.<ref>{{cite web|url=http://www.data.com.pk/edurankings/district.php?distid=20004&proid=19&yearid=3|title= Individual district profile link, 2015 |publisher=Alif Ailaan |accessdate=2015-05-07}}</ref>
+
+==Major towns==
+[[File:SkarduFromFort1175.JPG|thumb|right|The town of [[Skardu]] as seen from the [[Skardu Fort]]]]
+The major towns of Skardu District are: Newranga, Roundu, Hussainabad, Sadpara, Gamba, Kowardo, Qomrah, Sermik, Chunda, Tandal, Thorgu, Narh, Gol, Koshmara, Atana, Rgya Yul, Sondus, Kharpito, Fapa, Katpana, Shagharthang, Sok, Hoto, Shilla, Shigari Bala, Basho, [[Kachura]] and [[Skardu]] town areas including Olding, Khargrong, Sakmaidan, Yultar, Haji Gam, Hassan Colony, Manthal, and Chumik.
+
+==Demographics==
+
+People of Skardu District are predominantly of the Shia sect of Islam, where 97% of the people are of the Shia sect, 2% are of the Noorbakshi sect, and 1% of the Sunni sect.<ref name="Sect GB Pildat">{{cite web |title=Sectarian Conflict in Gilgit-Baltistan |url=https://pildat.org/parliamentary-development1/sectarian-conflict-in-gilgit-baltistan |website=PILDAT |date=1 May 2011}}</ref>
+
+==See also==
+
+* [[Geography of Gilgit–Baltistan]]
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category|Skardu District}}
+
+{{Districts of Gilgit-Baltistan|state=collapsed}}
+{{Gilgit–Baltistan}}
+{{Authority control}}
+
+[[Category:Skardu District| ]]
+[[Category:Districts of Gilgit-Baltistan]]

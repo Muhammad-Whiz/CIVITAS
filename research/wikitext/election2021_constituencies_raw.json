@@ -1,0 +1,407 @@
+[
+ {
+  "constituency": "LA-1",
+  "seatName": "Mirpur-I",
+  "district": "Mirpur",
+  "winner": {
+   "name": "Chaudhry Azhar Sadiq",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-2",
+  "seatName": "Mirpur-II",
+  "district": "Mirpur",
+  "winner": {
+   "name": "Chaudhry Qasim Majeed",
+   "party": "Pakistan People's Party"
+  }
+ },
+ {
+  "constituency": "LA-3",
+  "seatName": "Mirpur-III",
+  "district": "Mirpur",
+  "winner": {
+   "name": "Sultan Mehmood Chaudhry",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-4",
+  "seatName": "Mirpur-IV",
+  "district": "Mirpur",
+  "winner": {
+   "name": "Chaudhry Arshad Hussain",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-5",
+  "seatName": "Bhimber-I",
+  "district": "Bhimber",
+  "winner": {
+   "name": "Waqar Ahmed Noor",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-6",
+  "seatName": "Bhimber-II",
+  "district": "Bhimber",
+  "winner": {
+   "name": "Chaudhry Ali Shan Soni",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-7",
+  "seatName": "Bhimber-III",
+  "district": "Bhimber",
+  "winner": {
+   "name": "Chaudhry Anwarul Haq",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-8",
+  "seatName": "Kotli-I",
+  "district": "Kotli",
+  "winner": {
+   "name": "Zafar Iqbal Malik",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-9",
+  "seatName": "Kotli-II",
+  "district": "Kotli",
+  "winner": {
+   "name": "Chaudhry Javed Iqbal Budhanvi",
+   "party": "Pakistan People's Party"
+  }
+ },
+ {
+  "constituency": "LA-10",
+  "seatName": "Kotli-III",
+  "district": "Kotli",
+  "winner": {
+   "name": "Chaudhry Muhammad Yasin",
+   "party": "Pakistan People's Party"
+  }
+ },
+ {
+  "constituency": "LA-11",
+  "seatName": "Kotli-IV",
+  "district": "Kotli",
+  "winner": {
+   "name": "Chaudhry Muhammad Ikhlaq",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-12",
+  "seatName": "Kotli-V",
+  "district": "Kotli",
+  "winner": {
+   "name": "Chaudhry Muhammad Yasin",
+   "party": "Pakistan People's Party"
+  }
+ },
+ {
+  "constituency": "LA-13",
+  "seatName": "Kotli-VI",
+  "district": "Kotli",
+  "winner": {
+   "name": "Nisar Ansar",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-14",
+  "seatName": "Bagh-I",
+  "district": "Bagh",
+  "winner": {
+   "name": "Attique Ahmed Khan",
+   "party": "All Jammu and Kashmir Muslim Conference"
+  }
+ },
+ {
+  "constituency": "LA-15",
+  "seatName": "Bagh-II",
+  "district": "Bagh",
+  "winner": {
+   "name": "Sardar Tanveer Ilyas",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-16",
+  "seatName": "Bagh-III",
+  "district": "Bagh",
+  "winner": {
+   "name": "Mir Akbar Khan",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-17",
+  "seatName": "Bagh-IV",
+  "district": "Bagh",
+  "winner": {
+   "name": "Faisal Mumtaz Rathore",
+   "party": "Pakistan People's Party"
+  }
+ },
+ {
+  "constituency": "LA-18",
+  "seatName": "Poonch & Sudhnoti-I",
+  "district": "Poonch",
+  "winner": {
+   "name": "Abdul Qayyum Khan Niazi",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-19",
+  "seatName": "Poonch & Sudhnoti-II",
+  "district": "Poonch",
+  "winner": {
+   "name": "Sardar Aamir Altaf Khan",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-20",
+  "seatName": "Poonch & Sudhnoti-III",
+  "district": "Poonch",
+  "winner": {
+   "name": "Sardar Muhammad Yaqoob Khan",
+   "party": "Pakistan People's Party"
+  }
+ },
+ {
+  "constituency": "LA-21",
+  "seatName": "Poonch & Sudhnoti-IV",
+  "district": "Poonch",
+  "winner": {
+   "name": "Hassan Ibrahim Khan",
+   "party": "Jammu Kashmir Peoples Party"
+  }
+ },
+ {
+  "constituency": "LA-22",
+  "seatName": "Poonch & Sudhnoti-V",
+  "district": "Poonch",
+  "winner": {
+   "name": "Shahida Saghir",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-23",
+  "seatName": "Poonch & Sudhnoti-VI",
+  "district": "Sudhnoti",
+  "winner": {
+   "name": "Sardar Muhammad Hussain Khan",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-24",
+  "seatName": "Poonch & Sudhnoti-VII",
+  "district": "Sudhnoti",
+  "winner": {
+   "name": "Sardar Faheem Akhtar",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-25",
+  "seatName": "Neelum-I",
+  "district": "Neelum",
+  "winner": {
+   "name": "Shah Ghulam Qadir",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-26",
+  "seatName": "Neelum-II",
+  "district": "Neelum",
+  "winner": {
+   "name": "Mian Abdul Waheed",
+   "party": "Pakistan People's Party"
+  }
+ },
+ {
+  "constituency": "LA-27",
+  "seatName": "Muzaffarabad-I",
+  "district": "Muzaffarabad",
+  "winner": {
+   "name": "Sardar Muhammad Javed",
+   "party": "Pakistan People's Party"
+  }
+ },
+ {
+  "constituency": "LA-28",
+  "seatName": "Muzaffarabad-II",
+  "district": "Muzaffarabad",
+  "winner": {
+   "name": "Syed Bazil Ali Naqvi",
+   "party": "Pakistan People's Party"
+  }
+ },
+ {
+  "constituency": "LA-29",
+  "seatName": "Muzaffarabad-III",
+  "district": "Muzaffarabad",
+  "winner": {
+   "name": "Khawaja Farooq Ahmed",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-30",
+  "seatName": "Muzaffarabad-IV",
+  "district": "Muzaffarabad",
+  "winner": {
+   "name": "Chaudhry Muhammad Rasheed",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-31",
+  "seatName": "Muzaffarabad-V",
+  "district": "Muzaffarabad",
+  "winner": {
+   "name": "Chaudhry Latif Akbar",
+   "party": "Pakistan People's Party"
+  }
+ },
+ {
+  "constituency": "LA-32",
+  "seatName": "Muzaffarabad-VI",
+  "district": "Hattian Bala",
+  "winner": {
+   "name": "Raja Farooq Haider",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-33",
+  "seatName": "Muzaffarabad-VII",
+  "district": "Hattian Bala",
+  "winner": {
+   "name": "Dewan Ali Khan Chughtai",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-34",
+  "seatName": "Jammu and Others-I",
+  "district": "Jammu",
+  "winner": {
+   "name": "Riaz Ahmed Gujjar",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-35",
+  "seatName": "Jammu and Others-II",
+  "district": "Jammu",
+  "winner": {
+   "name": "Maqbool Ahmed Gujjar",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-36",
+  "seatName": "Jammu and Others-III",
+  "district": "Jammu",
+  "winner": {
+   "name": "Hafiz Hamid Raza",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-37",
+  "seatName": "Jammu and Others-IV",
+  "district": "Jammu",
+  "winner": {
+   "name": "Muhammad Akmal Sargala",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-38",
+  "seatName": "Jammu and Others-V",
+  "district": "Jammu",
+  "winner": {
+   "name": "Muhammad Akbar Chaudhry",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-39",
+  "seatName": "Jammu and Others-VI",
+  "district": "Jammu",
+  "winner": {
+   "name": "Raja Muhammad Siddique",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-40",
+  "seatName": "Kashmir Valley-I",
+  "district": "Kashmir Valley",
+  "winner": {
+   "name": "Aamir Abdul Ghaffar Lone",
+   "party": "Pakistan People's Party"
+  }
+ },
+ {
+  "constituency": "LA-41",
+  "seatName": "Kashmir Valley-II",
+  "district": "Kashmir Valley",
+  "winner": {
+   "name": "Ghulam Mohi-ud-Din Diwan",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-42",
+  "seatName": "Kashmir Valley-III",
+  "district": "Kashmir Valley",
+  "winner": {
+   "name": "Muhammad Asim Sharif",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-43",
+  "seatName": "Kashmir Valley-IV",
+  "district": "Kashmir Valley",
+  "winner": {
+   "name": "Javed Butt",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ },
+ {
+  "constituency": "LA-44",
+  "seatName": "Kashmir Valley-V",
+  "district": "Kashmir Valley",
+  "winner": {
+   "name": "Muhammad Ahmad Raza Qadri",
+   "party": "Pakistan Muslim League (N)"
+  }
+ },
+ {
+  "constituency": "LA-45",
+  "seatName": "Kashmir Valley-VI",
+  "district": "Kashmir Valley",
+  "winner": {
+   "name": "Abdul Majid Khan",
+   "party": "Pakistan Tehreek-e-Insaf"
+  }
+ }
+]

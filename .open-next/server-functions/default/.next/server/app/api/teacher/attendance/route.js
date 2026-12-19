@@ -1,0 +1,10 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/teacher/attendance/route.js")
+R.c("server/chunks/[root-of-the-server]__7cb2f7d2._.js")
+R.c("server/chunks/src_lib_db_ts_86d9618b._.js")
+R.c("server/chunks/[root-of-the-server]__0ffdad90._.js")
+R.c("server/chunks/[root-of-the-server]__f408c708._.js")
+R.c("server/chunks/_3adbf0dd._.js")
+R.c("server/chunks/node_modules_zod_v4_classic_external_fa90cebf.js")
+R.c("server/chunks/_next-internal_server_app_api_teacher_attendance_route_actions_5e180fe3.js")
+R.m(957205)
+module.exports=R.m(957205).exports

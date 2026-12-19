@@ -1,0 +1,438 @@
+###PAGE:Gilgit-Baltistan Assembly
+{{Short description|Unicameral legislature of Gilgit-Baltistan}}
+{{Infobox legislature
+| header_color = {{party color|Pakistan Peoples Party}}
+| name = Gilgit-Baltistan Assembly
+| house_type = Unicameral
+| native_name = <br/>{{Nobold|{{lang|ur|{{Nastaliq|گلگت بلتستان اسمبلی}}}}}}
+| nativename_a = 
+| nativename_r = 
+| legislature = [[List of members of the 4th Assembly of Gilgit-Baltistan|4th Gilgit-Baltistan Assembly]]
+| logo = Gilgit-Baltistan Assembly Logo.png
+| logo_caption = 
+| seal = 
+| seal_width = 
+| seal_caption = 
+| preceding1 = 
+| preceding2 = 
+| dissolved = 
+| superseding = 
+| jurisdiction = 
+| coordinates = 
+| employees = 
+| budget = 
+| leader1_type = Speaker
+| leader1 = [[Imran Nadeem]]
+| party1 = [[Pakistan People's Party|PPP]]
+| election1 = 22 June 2026
+| leader2_type = Deputy Speaker
+| leader2 = [[Malik Kifayatur Rehman]]
+| party2 = [[Pakistan Muslim League (N)|PML(N)]]
+| election2 = 22 June 2026
+| leader3_type = [[Chief Minister of Gilgit-Baltistan|Chief Minister]]
+| leader3 = [[Amjad Hussain Azar]]
+| party3 = [[Pakistan People's Party|PPP]]
+| election3 = 22 June 2026
+| leader4_type = Leader of the Opposition
+| leader4 = [[Hafiz Hafeezur Rehman]]
+| party4 = [[Pakistan Muslim League (N)|PML(N)]]
+| election4 = 22 June 2026
+| political_groups1 = '''[[Government of Gilgit-Baltistan|Government]] (22)'''<ref>{{Cite news |title=Alliances - Gilgit-Baltistan Assembly |url=https://gba.gov.pk/alliances/ |archive-url=https://web.archive.org/web/20260209072503/https://gba.gov.pk/alliances/ |archive-date=2026-02-09 |access-date=2026-07-14 |work=Gilgit-Baltistan Assembly |language=en-US}}</ref> 
+*{{Color box|{{party color|Pakistan Peoples Party}}}} [[Pakistan People’s Party|PPP]] (16)
+* {{Color box|{{party color|Istehkam-e-Pakistan Party}}}} [[Istehkam-e-Pakistan Party|IPP]] (6)
+'''Opposition (11)''' 
+* {{Color box|{{party color|Pakistan Muslim League (N)}}}} [[Pakistan Muslim League (N)|PML(N)]] (9)
+* {{Color box|{{party color|Majlis Wahdat-e-Muslimeen}}}} [[Majlis Wahdat-e-Muslimeen|MWM]] (1)
+* {{Color box|{{party color|Independent politician}}|border={{Party color|PTI}}}} [[Independent politician|IND]]{{Efn|name=PTI-IND|The sole independent in the Assembly, [[Syed Sohail Abbas Shah]], was elected as an independent supported by [[Pakistan Tehreek-e-Insaf]] (PTI). PTI could not nominate candidates to the 2026 elections because the [[Election Commission Gilgit-Baltistan]] prohibited the PTI election symbol.<ref>{{Cite web |last=Latif |first=Aamir |date=2026-06-06 |title=Pakistan's Gilgit-Baltistan region set for Sunday's polls |url=https://www.aa.com.tr/en/asia-pacific/pakistans-gilgit-baltistan-region-set-for-sundays-polls/3958218 |access-date=2026-06-15 |website=[[Anadolu Agency]] |language=en}}</ref>}} (1)
+| political_groups2 = 
+| seats = 33
+| structure1_image = File:Gilgit-Baltistan Assembly (2026-10-06).svg
+| structure1_size = 300px
+| agency_type = 
+| parent_agency = 
+| child1_agency = 
+| child2_agency = 
+| keydocument1 = 
+| voting_system1 = Mixed member majoritarian:
+* 24 members elected by [[First past the post|FPTP]];
+* 6 seats for women and 3 seats for Technocrats and Professionals through [[proportional representation|PR]]
+| voting_system2 = 
+| last_election2 = [[2026 Gilgit Baltistan Assembly election|7 June 2026]]
+| next_election1 = No later than 6 August 2031
+| meeting_place_image = 
+| meeting_place_size = 
+| meeting_place_alt = 
+| meeting_place = Gilgit-Baltistan Assembly Building, [[Jutial]]
+| website = {{URL|http://gba.gov.pk|Assembly website}}
+| footnotes = 
+| motto = 
+| meeting_place2 = 
+| constitution = [[Government of Gilgit-Baltistan#Gilgit-Baltistan Empowerment and Self-Governance Order 2009|Gilgit-Baltistan Empowerment and Self-Governance Order]]
+}}
+{{Politics of Pakistan}}
+[[File:Gilgit Baltistan Assembly Building.jpg|thumb|right|300px|Gilgit Baltistan Assembly building, Gilgit]]
+
+The '''Gilgit-Baltistan Assembly''' ('''GBA'''), formerly known as '''Gilgit-Baltistan Legislative Assembly''' ('''GBLA'''), is a [[unicameral]] legislature of elected representatives of the Pakistani territory (''de facto'' [[Pakistani province|province]]) of [[Gilgit-Baltistan]] which is located in [[Jutial]] neighbourhood in the city of [[Gilgit]], the capital of [[Gilgit-Baltistan]].
+
+It was established under the [[Government of Gilgit-Baltistan|Gilgit-Baltistan Empowerment and Self-Governance Order]] in 2009 which granted the region self-rule and an [[elections in Gilgit-Baltistan|elected]] [[legislative assembly|legislature]], having a total of 33 seats, with 24 general seats, 6 seats reserved for women and 3 reserved for [[Technocrats]] and [[Professionals]].
+
+The third [[2020 Gilgit-Baltistan Assembly election|Gilgit-Baltistan Elections]] was held on 15 November 2020.
+
+== History ==
+The Gilgit-Baltistan Legislative Assembly was formed as a part of the Gilgit-Baltistan Empowerment and Self-Governance Order in 2009 which granted the region self-rule and an elected legislative assembly.<ref>{{cite web|last=Shigri|first=Manzar|url=https://www.reuters.com/article/us-pakistan-election-idUSTRE5AB1ZE20091112|title=Pakistan's disputed Northern Areas go to polls|publisher=Reuters|date=November 12, 2009}}</ref> The first Gilgit-Baltistan Assembly elections were held on 12 November 2009 which [[Pakistan Peoples Party]] won by 20 seats.
+
+== List of Assemblies ==
+{| class="wikitable"
+!Order
+!Terms
+|-
+|[[List of members of the 1st Assembly of Gilgit-Baltistan|First Assembly]]
+|November 2009 to April 2015
+|-
+|[[List of members of the 2nd Assembly of Gilgit-Baltistan|Second Assembly]]
+|June 2015 to June 2020
+|-
+|[[List of members of the 3rd Assembly of Gilgit-Baltistan|Third Assembly]]
+|November 2020 to November 2025
+|-
+|[[List of members of the 4th Assembly of Gilgit-Baltistan|Fourth Assembly]]
+|June 2026 to present 
+|}
+
+== Speakers of Gilgit-Baltistan Assembly ==
+{| class="wikitable"
+!No.
+!Names
+!Successive term of each
+|-
+|1
+|[[Wazir Baig|Mir Wazir Baig]]
+|11 December 2009 to 23 June 2015
+|-
+|2
+|[[Fida Muhammad Nashad|Haji Fida Muhammad Nashad]]
+|24 June 2015 to 25 November 2020
+|-
+|3
+|[[Syed Amjad Ali Zaidi|Amjad Zaidi]]
+|26 November 2020 to 7 June 2023
+|-
+|4
+|[[Nazir Ahmed (Gilgit-Baltistan politician)|Nazir Ahmed]]
+|7 June 2023 to 22 June 2026
+|-
+|5
+|[[Imran Nadeem]]<ref name=":0">{{Cite web |last=Nagri |first=Jamil |date=2026-06-22 |title=PPP's Amjad Hussain elected as GB chief minister after members take oath |url=https://www.dawn.com/news/2009973 |access-date=2026-06-22 |website=Dawn |language=en}}</ref>
+|22 June 2026 to present
+|}
+
+== Chief Ministers of Gilgit-Baltistan ==
+{{main|Chief Minister of Gilgit-Baltistan}}
+{| class="wikitable"
+!Sr no.
+! Name of Chief Minister
+! Entered office
+! Left office
+! Political Party/Notes
+|-
+|1
+|[[Syed Mehdi Shah]]
+|11 December 2009
+|11 December 2014
+|[[Pakistan Peoples Party|PPP]]
+|-
+|.
+|[[Sher Jehan Mir]]
+|12 December 2014
+|26 June 2015
+|Caretaker
+|-
+|2
+|[[Hafiz Hafeezur Rehman]]
+|26 June 2015
+|23 June 2020
+|[[Pakistan Muslim League Nawaz|PMLN]]
+|-
+|.
+|[[Mir Afzal]]
+|24 June 2020
+|30 November 2020 
+|Caretaker
+|-
+|3
+|[[Muhammad Khalid Khurshid Khan]]
+|30 November 2020
+|4 July 2023
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+|4
+|[[Gulbar Khan]]
+|13 July 2023
+|24 November 2025
+|[[Pakistan Tehreek-e-Insaf|PTI]]
+|-
+|.
+|[[Yar Muhammad]]
+|26 November 2025
+|6 July 2026 
+|Caretaker
+|-
+|5
+|[[Amjad Hussain Azar]]
+|6 July 2026<ref name=":0" />
+|Incumbent
+|[[Pakistan People's Party|PPP]]
+|}
+
+==List of Opposition Leaders==
+{| class="wikitable"
+!Sr no.
+! Name of Opposition Leader
+! Entered office
+! Left office
+! Political Party/Notes
+|-
+|1
+|Bashir Ahmad
+|11 December 2009
+|11 December 2014
+|[[Pakistan Muslim League (Q)|PML(Q)]]
+|-
+|2
+|[[Shah Baig]]
+|2 July 2015
+|14 November 2017
+|[[Jamiat Ulema-e-Islam (F)|JUI(F)]]
+|-
+|3
+|Capt.(R) Muhammad Shafi
+|14 November 2017
+|23 June 2020
+|[[Islami Tehreek Pakistan|ITP]]
+|-
+|4
+|[[Amjad Hussain Azar]]
+|30 November 2020
+|13 July 2023<ref>{{Cite web |last=Nagri |first=Jamil |date=2023-07-11 |title=GB opposition leader quits ahead of new CM election |url=https://www.dawn.com/news/1764081 |access-date=2023-07-14 |website=DAWN|language=en}}</ref><ref>{{Cite web |date=2023-07-13 |title=PTI forward bloc’s Gulbar elected G-B CM |url=https://tribune.com.pk/story/2426033/pti-forward-blocs-gulbar-elected-g-b-cm |access-date=2023-07-14 |website=The Express Tribune |language=en}}</ref>
+|[[Pakistan Peoples Party|PPP]]
+|-
+|5
+|[[Muhammad Kazim Maisam]]
+|19 July 2023
+|24 November 2025
+|[[Majlis Wahdat-e-Muslimeen|MWM]]
+|-
+|6
+|[[Hafiz Hafeezur Rehman]]
+|22 June 2026<ref name=":0" />
+|
+|[[Pakistan Muslim League (N)|PML(N)]]
+|}
+
+==Elections==
+
+=== 2009 Elections ===
+{{Further|2009 Gilgit-Baltistan Assembly election}}
+In the 2009 elections, [[Pakistan Peoples Party]] had won 20 seats, [[Jamiat Ulema-e-Islam (F)|Jamiat Ulema-e-Islam (Fazl)]] with 4 and [[Pakistan Muslim League (Q)]] with 3 seats.
+{| class="wikitable sortable" style="text-align:left"
+!Party
+!Elected
+!Reserved
+!Total
+|-
+|[[Pakistan Peoples Party]]
+| align="right" |14
+| align="right" |6
+| align="right" |20
+|-
+|[[Jamiat Ulema-e-Islam (F)]]
+| align="right" |2
+| align="right" |2
+| align="right" |4
+|-
+|[[Pakistan Muslim League (Q)]]
+| align="right" |2
+| align="right" |1
+| align="right" |3
+|-
+|[[Pakistan Muslim League (N)]]
+| align="right" |2
+| align="right" |0
+| align="right" |2
+|-
+|[[Balawaristan National Front]]
+| align="right" |1
+| align="right" |0
+| align="right" |1
+|-
+|[[Muttahida Qaumi Movement – London|Muttahida Qaumi Movement]]
+| align="right" |1
+| align="right" |0
+| align="right" |1
+|-
+|Others
+| align="right" |2
+| align="right" |0
+| align="right" |2
+|-
+|'''Total'''
+| align="right" |'''24'''
+| align="right" |9
+| align="right" |33
+|}
+
+=== 2015 Elections ===
+{{Further|2015 Gilgit-Baltistan Assembly election}}
+In the 2015 elections, [[Pakistan Muslim League (N)]] won 22 seats,<ref name="GB Election 2015">{{cite news|title=PML (N) emerges as largest party in GB polls|url=http://www.suchtv.pk/pakistan/gilgit-baltistan/item/22916-pml-n-emerges-as-largest-party-in-gb-polls.html|agency=SUCH TV|date=June 9, 2015}}</ref> [[Islami Tehreek Pakistan]] with 4 and [[Majlis Wahdat-e-Muslimeen]] with 3 seats.
+{| class="wikitable sortable" style="text-align:left"
+!Party
+!Elected
+!Reserved
+!Total
+|-
+|[[Pakistan Muslim League (N)]]
+| align="right" |16
+| align="right" |6
+| align="right" |21
+|-
+|[[Islami Tehreek Pakistan]]
+| align="right" |2
+| align="right" |2
+| align="right" |4
+|-
+|[[Majlis Wahdat-e-Muslimeen]]
+| align="right" |2
+| align="right" |1
+| align="right" |3
+|-
+|[[Pakistan Peoples Party]]
+| align="right" |1
+| align="right" |0
+| align="right" |1
+|-
+|[[Pakistan Tehreek-e-Insaf]]
+| align="right" |1
+| align="right" |0
+| align="right" |1
+|-
+|[[Balawaristan National Front]]
+| align="right" |1
+| align="right" |0
+| align="right" |1
+|-
+|[[Jamiat Ulema-e-Islam (F)]]
+| align="right" |1
+| align="right" |0
+| align="right" |1
+|-
+|'''Total'''
+| align="right" |24
+| align="right" |9
+| align="right" |33
+|}
+
+=== 2020 Elections ===
+{{Further|2020 Gilgit-Baltistan Assembly election}}
+{| class="wikitable sortable" style="text-align:left"
+!Party
+!Elected
+!Reserved
+!Total
+|-
+|[[Pakistan Tehreek-e-Insaf]]
+| align="right" |16
+| align="right" |6
+| align="right" |22
+|-
+|[[Pakistan Peoples Party]]
+| align="right" |3
+| align="right" |2
+| align="right" |5
+|-
+|[[Pakistan Muslim League (N)]]
+| align="right" |2
+| align="right" |1
+| align="right" |3
+|-
+|[[Majlis Wahdat-e-Muslimeen]]
+| align="right" |1
+| align="right" |0
+| align="right" |1
+|-
+|[[Jamiat Ulema-e-Islam (F)]]
+| align="right" |1
+| align="right" |0
+| align="right" |1
+|-
+|[[Independent politician|Independent]]
+| align="right" |1
+| align="right" |0
+| align="right" |1
+|-
+|'''Total'''
+| align="right" |24
+| align="right" |9
+| align="right" |33
+|}
+
+=== 2026 Elections ===
+{{Further|2026 Gilgit Baltistan Assembly election}}
+{| class="wikitable sortable" style="text-align:left"
+!Party
+!Elected
+!Reserved
+!Total
+|-
+|[[Pakistan Peoples Party]]
+| align="right" |11
+| align="right" |4
+| align="right" |15
+|-
+|[[Pakistan Muslim League (N)]]
+| align="right" |6
+| align="right" |3
+| align="right" |9
+|-
+|[[Istehkam-e-Pakistan Party]]
+| align="right" |5
+| align="right" |2
+| align="right" |7
+|-
+|[[Pakistan Tehreek-e-Insaf]]{{Efn|name=PTI-IND}}
+| align="right" |1
+| align="right" |0
+| align="right" |1
+|-
+|[[Majlis Wahdat-e-Muslimeen]]
+| align="right" |1
+| align="right" |0
+| align="right" |1
+|-
+|'''Total'''
+| align="right" |24
+| align="right" |9
+| align="right" |33
+|}
+
+==Incumbent members==
+{{main|List of members of the 4th Assembly of Gilgit-Baltistan}}
+
+==See also==
+* [[Gilgit-Baltistan Council]]
+* [[Government of Gilgit-Baltistan]]
+
+{{Portal|Pakistan|Politics}}
+{{clear}}
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+{{Legislatures of Pakistan}}
+{{Gilgit-Baltistan elections}}
+
+{{DEFAULTSORT:Gilgit-Baltistan Legislative Assembly}}
+[[Category:Government of Gilgit-Baltistan]]
+[[Category:Provincial Assemblies of Pakistan]]
