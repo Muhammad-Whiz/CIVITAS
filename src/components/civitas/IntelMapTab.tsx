@@ -152,6 +152,12 @@ type Selection =
 
 type PersonRef = { name: string; party: string; seat: string; seatLabel: string; scope: "NA" | "PK" | "GBLA" | "LA"; election: string; votes: number | null; pct: number | null; source: string | null } | null;
 
+/* real encyclopaedic biography, fetched per-person from /api/civitas/person */
+type WikiBio = {
+  ok: true; query: string; wikiTitle: string; description: string | null; extract: string | null;
+  thumbnail: string | null; pageUrl: string | null; source: string; retrieved: string; confidence: string; license: string;
+};
+
 /* ============================== constants ============================== */
 
 const DATA = {
@@ -173,6 +179,7 @@ const DATA = {
   ajkHistory: "/data/research/ajk_la_history.json",
   gblaHistory: "/data/research/gb_gbla_history.json",
 };
+const PERSON_API = "/api/civitas/person";
 
 const THEME = {
   bg: "#050d0a",
@@ -207,7 +214,11 @@ function partyCode(raw?: string | null): string {
   const s = String(raw).toUpperCase();
   if (s === "PTI" || s.includes("TEHREEK-E-INS") || (s.startsWith("PTI") && !s.includes("PARLIAMENTARIAN"))) return "PTI";
   if (s === "PTI-P" || s.includes("PTI-P") || s.includes("PARLIAMENTARIAN")) return "PTI_P";
-  if (s.includes("MUSLIM LEAGUE") && (s.includes("NAWAZ") || s.includes("PML-N") || s.includes("PML(N)"))) return "PML_N";
+  /* bare abbreviations first — "PML-N"/"PML-Q" contain no "MUSLIM LEAGUE" substring */
+  if (s === "PML-N" || s.startsWith("PML-N") || s === "PML(N)" || s.startsWith("PML(N)") || s === "PMLN") return "PML_N";
+  if (s === "PML-Q" || s.startsWith("PML-Q")) return "PML_Q";
+  if (s.includes("AWAMI DAST") || s.includes("JKADB")) return "JKADB";
+  if (s.includes("MUSLIM LEAGUE") && (s.includes("NAWAZ") || s.includes("(N)") || s.includes("PML-N"))) return "PML_N";
   if (s.includes("MUSLIM LEAGUE") && (s.includes("Q)") || s.includes("QUAID") || s === "PML_Q" || s.includes("PML-Q"))) return "PML_Q";
   if (s.includes("PEOPLES PARTY") || s.includes("PEOPLE'S PARTY") || s === "PPP") return "PPP";
   if (s.includes("JUI") || s.includes("JAMIAT ULEMA")) return "JUI_F";
@@ -414,6 +425,7 @@ export default function IntelMapTab() {
   const [person, setPerson] = useState<PersonRef>(null);
   const [query, setQuery] = useState("");
   const bioRef = useRef<HTMLDivElement | null>(null);
+  const repDetailRef = useRef<HTMLDivElement | null>(null);
   const detailRef = useRef<HTMLDivElement | null>(null);
 
   const windows = useMemo(() => tenureWin?.windows ?? [], [tenureWin]);
@@ -824,7 +836,39 @@ export default function IntelMapTab() {
   } : null);
 
   const profile = activePerson ? profileBy.get(personKey(activePerson.name)) ?? null : null;
-  const photo = activePerson ? photos?.photos[personKey(activePerson.name)] ?? null : null;
+  const activePersonName = activePerson?.name ?? null;
+
+  /* ---- real biography for whoever is selected (Wikipedia, server-proxied) ---- */
+  const [wikiState, setWikiState] = useState<{ name: string; bio: WikiBio | null; err: string | null }>({ name: "", bio: null, err: null });
+  useEffect(() => {
+    if (!activePersonName) return;
+    let dead = false;
+    const ctrl = new AbortController();
+    (async () => {
+      try {
+        const res = await fetch(`${PERSON_API}?name=${encodeURIComponent(activePersonName)}`, { signal: ctrl.signal });
+        const j = (await res.json()) as Partial<WikiBio> & { ok: boolean; reason?: string };
+        if (dead) return;
+        if (j.ok && j.extract) setWikiState({ name: activePersonName, bio: j as WikiBio, err: null });
+        else setWikiState({ name: activePersonName, bio: null, err: j.reason ?? "no Wikipedia biography on record" });
+      } catch {
+        if (!dead) setWikiState((s) => (s.name === activePersonName ? s : { name: activePersonName, bio: null, err: "biography fetch interrupted" }));
+      }
+    })();
+    return () => { dead = true; try { ctrl.abort(); } catch { /* noop */ } };
+  }, [activePersonName]);
+  const wikiBio = wikiState.name === activePersonName ? wikiState.bio : null;
+  const wikiBioErr = wikiState.name === activePersonName ? wikiState.err : null;
+  const wikiBioFor = wikiState.name;
+
+  /* portrait: verified registry photo first, then the biography lead image */
+  const bioPhoto = useMemo(() => {
+    if (!activePersonName) return null;
+    const reg = photos?.photos[personKey(activePersonName)];
+    if (reg?.url) return { url: reg.url, license: reg.license, source: reg.source, retrieved: reg.retrieved, origin: "Wikimedia Commons lead image (verified register)" };
+    if (wikiBio && wikiBioFor === activePersonName && wikiBio.thumbnail) return { url: wikiBio.thumbnail, license: wikiBio.license, source: wikiBio.source, retrieved: wikiBio.retrieved, origin: "Wikipedia lead image" };
+    return null;
+  }, [activePersonName, photos, wikiBio, wikiBioFor]);
 
   /* ---- events for the window (real timeline + tenure notes) ---- */
   const windowEvents = useMemo(() => {
@@ -883,6 +927,52 @@ export default function IntelMapTab() {
   }, [forecast, selectedDistrict]);
   const forecastChart = regionForecast.map((f) => ({ party: shortLabel(f.party), pct: Math.round(f.probability * 100) }));
 
+  /* assembly composition for the window's real election, region by region —
+     constituency winners deduped per seat, parties counted on verified rows only */
+  const assemblyComposition = useMemo(() => {
+    if (!activeWindow) return [];
+    type PartyCount = { party: string; sample: string; seats: number };
+    const collect = (pairs: { seat: string; party: string | null }[]): PartyCount[] => {
+      const bySeat = new Map<string, string>();
+      for (const p of pairs) { if (p.party) bySeat.set(p.seat, p.party); }
+      const m = new Map<string, { seats: number; sample: string }>();
+      for (const party of bySeat.values()) {
+        const k = shortLabel(party);
+        const cur = m.get(k);
+        if (cur) cur.seats += 1;
+        else m.set(k, { seats: 1, sample: party });
+      }
+      return [...m.entries()].map(([party, v]) => ({ party, sample: v.sample, seats: v.seats })).sort((a, b) => b.seats - a.seats);
+    };
+    const hierDistricts = hier?.districts ?? [];
+    const out: { region: Region; election: string; total: number; counts: PartyCount[] }[] = [];
+    for (const region of ["KP", "GB", "AJK"] as Region[]) {
+      const ev = windowElection?.[region];
+      if (!ev) continue;
+      let pairs: { seat: string; party: string | null }[] = [];
+      if (region === "KP") {
+        pairs = ev === "2024"
+          ? hierDistricts.flatMap((d) => d.na2024 ?? []).filter(Boolean).map((s) => { const sw = s as NonNullable<SeatWin>; return { seat: sw.constituency, party: sw.winner?.party ?? null }; })
+          : (naHistory?.rows ?? []).filter((r) => r.election === ev).map((r) => ({ seat: r.constituency, party: r.winner.party }));
+      } else if (region === "AJK") {
+        pairs = ev === "2021"
+          ? hierDistricts.flatMap((d) => d.la ?? []).filter(Boolean).map((s) => { const sw = s as NonNullable<SeatWin>; return { seat: sw.constituency, party: sw.winner?.party ?? null }; })
+          : ev === "2026"
+            ? hierDistricts.flatMap((d) => d.results2026?.seats ?? []).map((s) => ({ seat: s.constituency, party: s.winner?.party ?? null }))
+            : (ajkHistory?.rows ?? []).filter((r) => r.election === ev).map((r) => ({ seat: r.constituency, party: r.winner.party }));
+      } else {
+        pairs = ev === "2020"
+          ? hierDistricts.flatMap((d) => d.gbla ?? []).filter(Boolean).map((s) => { const sw = s as NonNullable<SeatWin>; return { seat: sw.constituency, party: sw.winner?.party ?? null }; })
+          : ev === "2026"
+            ? hierDistricts.flatMap((d) => d.results2026?.seats ?? []).map((s) => ({ seat: s.constituency, party: s.winner?.party ?? null }))
+            : (gblaHistory?.rows ?? []).filter((r) => r.election === ev).map((r) => ({ seat: r.constituency, party: r.winner.party }));
+      }
+      const counts = collect(pairs);
+      if (counts.length) out.push({ region, election: ev, total: counts.reduce((a, c) => a + c.seats, 0), counts });
+    }
+    return out;
+  }, [activeWindow, windowElection, hier, naHistory, ajkHistory, gblaHistory]);
+
   /* ---- search ---- */
   const searchResults = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -905,7 +995,10 @@ export default function IntelMapTab() {
 
   const goToPerson = (p: PersonRef) => {
     setPerson(p);
-    try { bioRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }); } catch { /* noop */ }
+    /* PDF: "when clikc on that name, the below section need to fill with their
+       info pic and all details as above ok?" — the detail panel sits below the
+       MNA AND MPA grid and both panels stay in sync through `person`. */
+    requestAnimationFrame(() => { try { repDetailRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }); } catch { /* noop */ } });
   };
 
   /* ============================== render ============================== */
@@ -924,6 +1017,45 @@ export default function IntelMapTab() {
     { label: "Health", value: "--%" }, { label: "employment", value: "--%" }, { label: "un emplymnt", value: "--%" },
     { label: "Area", value: "--%" }, { label: "Head quater", value: "--%" },
   ];
+
+  /* shared Bio graphy rows — the same verified fields fill the Bio graphy section
+     above AND the detail panel below the MNA AND MPA grid (PDF: "as above ok?") */
+  const runnerUpRow = seatRows.find((r) => activePerson != null && r.winner.name === activePerson.name) ?? null;
+  const bioRows = activePerson ? (
+    <div className="space-y-2 text-[12px] leading-relaxed">
+      <SpecRow label="who is he" value={profile ? (profile.identity?.summary as string) ?? profile.profileNote ?? `${profile.name} — ${profile.roles[0]?.role ?? "politician"}, ${profile.province}` : `${activePerson.name} — elected representative; verified record: the election result below plus the Wikipedia biography at the end of this panel`} />
+      <SpecRow label="how he win election" value={`${activePerson.seat} in ${activePerson.election}${activePerson.votes != null ? ` with ${fmtNum(activePerson.votes)} votes` : ""}${activePerson.pct != null ? ` (${activePerson.pct}%)` : ""} — ${activePerson.party}${runnerUpRow?.runnerUp ? `; runner-up ${runnerUpRow.runnerUp.name} (${runnerUpRow.runnerUp.party})` : ""}`} />
+      <SpecRow label="which party he belong?" value={activePerson.party} />
+      <SpecRow label="how he get into that party?" value={profile?.roles?.length ? profile.roles.map((r) => `${r.role} (${r.from ?? "?"} → ${r.to ?? "open"})`).join(" · ") : "career path not on record beyond the seat result — see the Wikipedia biography at the end of this panel"} />
+      <SpecRow label="public rumors?" value="no verified public record — the platform does not carry unverified rumors" />
+      <SpecRow label="police cases?" value="no verified court/case record in the platform register" />
+      <SpecRow label="alligations and all?" value="no verified allegation or court finding in the platform register — unverified allegation is not carried, by platform rule" />
+      <SpecRow label="car used?" value="no verified vehicle disclosure on record — the register is public-record only" />
+      <SpecRow label="how much money he have?" value={profile?.identity?.netWorth ? String(profile.identity.netWorth) : "no verified asset disclosure on record"} />
+      <LikeBars surveys={sentiment?.surveys ?? []} region={selectedDistrict?.region ?? null} />
+      <SpecRow label="what he did right his in tenuor and what he didnt" value={profile?.publicTimeline.length ? profile.publicTimeline.slice(0, 6).map((ev) => `${ev.date}: ${ev.event}`).join(" · ") : "no verified tenure actions on record — documented timeline shows nothing in-window"} />
+      <SpecRow label="how much money he spend out of what? and how much development in his tenuor happend?" value={budgetRows.length ? `window budgets on record: ${budgetRows.map((b) => `${b.Government} ${b["Fiscal year"]} Rs ${b["Value (PKR billion)"]}bn`).join(" · ")} — person-level spend is not audited on record` : "no budget rows on record for this window; person-level development spend is not audited on record"} />
+      {wikiBio && wikiBioFor === activePerson.name ? (
+        <div className="mt-3 rounded-[8px] border border-[var(--cv-gold)]/30 bg-[var(--cv-navy)] p-3">
+          <p className="flex flex-wrap items-center justify-between gap-2 text-[10.5px] font-bold uppercase tracking-[0.12em] text-[var(--cv-gold)]">
+            Verified biography — Wikipedia
+            {wikiBio.description && (
+              <span className="rounded bg-[var(--cv-gold)]/10 px-1.5 py-0.5 text-[9px] font-semibold normal-case tracking-normal text-[var(--cv-gold-bright)]">{wikiBio.description}</span>
+            )}
+          </p>
+          <p className="mt-1.5 text-[12.5px] leading-relaxed text-[var(--cv-ink)]">{wikiBio.extract}</p>
+          <p className="mt-1.5 text-[9.5px] leading-snug text-[var(--cv-grey)]">
+            source: <a href={wikiBio.pageUrl ?? "#"} target="_blank" rel="noreferrer" className="underline hover:text-[var(--cv-gold-bright)]">en.wikipedia.org — {wikiBio.wikiTitle}</a>
+            {" "}· retrieved {wikiBio.retrieved} · confidence {wikiBio.confidence} · {wikiBio.license}
+          </p>
+        </div>
+      ) : wikiBioErr && wikiBioFor === activePerson.name ? (
+        <p className="mt-1 text-[10px] italic text-[var(--cv-grey)]">Verified biography: {wikiBioErr}</p>
+      ) : (
+        <p className="mt-1 text-[10px] italic text-[var(--cv-grey)]">Verified biography: loading from Wikipedia...</p>
+      )}
+    </div>
+  ) : null;
 
   return (
     <div className="cv-intel-page flex flex-col gap-6 pb-4" aria-label="CIVITAS Intelligence Map">
@@ -1050,6 +1182,33 @@ export default function IntelMapTab() {
             </ul>
           </div>
         )}
+        {assemblyComposition.length > 0 && (
+          <div className="mt-3">
+            <p className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[var(--cv-gold)]">Which party is in the region, assembly by assembly — verified seat counts</p>
+            <div className="mt-2 grid gap-3 md:grid-cols-3">
+              {assemblyComposition.map((c) => {
+                const maxSeats = Math.max(...c.counts.map((x) => x.seats));
+                return (
+                  <div key={`${c.region}-${c.election}`} className="rounded-[8px] border border-[var(--cv-line)] bg-[var(--cv-navy-2)] p-3">
+                    <p className="text-[11px] font-bold text-[var(--cv-ink)]">{c.region} · {c.election} election · {c.total} constituency seats on record</p>
+                    <div className="mt-2 space-y-1">
+                      {c.counts.map((x) => (
+                        <div key={x.party} className="flex items-center gap-2">
+                          <span className="w-14 shrink-0 truncate text-[10px] font-semibold" style={{ color: partyColor(x.sample) }}>{x.party}</span>
+                          <div className="h-2 flex-1 overflow-hidden rounded-full bg-[var(--cv-navy)]">
+                            <div className="h-full rounded-full" style={{ width: `${Math.max(6, (x.seats / maxSeats) * 100)}%`, background: partyColor(x.sample) }} />
+                          </div>
+                          <span className="w-6 text-right font-mono text-[10px] text-[var(--cv-gold-bright)]">{x.seats}</span>
+                        </div>
+                      ))}
+                    </div>
+                    <p className="mt-1.5 text-[9px] italic leading-snug text-[var(--cv-grey)]">constituency winners verified per seat (deduped); reserved seats not separately recorded</p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
       </section>
 
       {/* ============ 3. MAP + CITY/TOWN STATS ============ */}
@@ -1150,7 +1309,7 @@ export default function IntelMapTab() {
             <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--cv-gold)]"><Users className="h-3.5 w-3.5" aria-hidden /> Person in charge of this {selection ? selection.kind : "area"} — {activeWindow?.label ?? "window"}</p>
             {activePerson ? (
               <div className="mt-2 flex items-start gap-3">
-                <PersonAvatar name={activePerson.name} photo={photo?.url ?? null} size={56} />
+                <PersonAvatar name={activePerson.name} photo={bioPhoto?.url ?? null} size={56} />
                 <div className="min-w-0">
                   <button onClick={() => goToPerson(activePerson)} className="text-left text-[14px] font-bold text-[var(--cv-ink)] underline decoration-[var(--cv-gold)]/50 underline-offset-2 hover:text-[var(--cv-gold-bright)]">
                     {activePerson.name}
@@ -1320,10 +1479,10 @@ export default function IntelMapTab() {
         </div>
         <div className="mt-3 grid gap-4 md:grid-cols-[200px_minmax(0,1fr)]">
           <div className="flex flex-col items-center gap-2">
-            {photo ? (
+            {bioPhoto ? (
               <>
-                <img src={photo.url} alt={`Portrait of ${activePerson?.name ?? "political figure"} (Wikimedia Commons lead image, license recorded in figure_photos.json)`} className="h-[200px] w-[200px] rounded-[10px] border border-[var(--cv-line)] object-cover" />
-                <p className="text-center text-[9px] leading-snug text-[var(--cv-grey)]">photo: {photo.source} · retrieved {photo.retrieved} · {photo.license.slice(0, 60)}{photo.license.length > 60 ? "..." : ""}</p>
+                <img src={bioPhoto.url} alt={`Portrait of ${activePerson?.name ?? "political figure"} (verified public-source lead image)`} className="h-[200px] w-[200px] rounded-[10px] border border-[var(--cv-line)] object-cover" />
+                <p className="text-center text-[9px] leading-snug text-[var(--cv-grey)]">photo: {bioPhoto.source} · retrieved {bioPhoto.retrieved} · {bioPhoto.origin} · {bioPhoto.license.slice(0, 60)}{bioPhoto.license.length > 60 ? "..." : ""}</p>
               </>
             ) : (
               <PersonAvatar name={activePerson?.name ?? "?"} photo={null} size={200} />
@@ -1336,20 +1495,7 @@ export default function IntelMapTab() {
             )}
           </div>
           <div className="rounded-[10px] border border-[var(--cv-line)] bg-[var(--cv-navy-2)] p-4">
-            {activePerson ? (
-              <div className="space-y-2 text-[12px] leading-relaxed">
-                <SpecRow label="who is he" value={profile ? (profile.identity?.summary as string) ?? profile.profileNote ?? `${profile.name} — ${profile.roles[0]?.role ?? "politician"}, ${profile.province}` : `${activePerson.name} — elected representative; no verified profile on record beyond the election result`} />
-                <SpecRow label="how he win election" value={`${activePerson.seat} in ${activePerson.election}${activePerson.votes != null ? ` with ${fmtNum(activePerson.votes)} votes` : ""}${activePerson.pct != null ? ` (${activePerson.pct}%)` : ""} — ${activePerson.party}${seatRows.find((r) => r.winner.name === activePerson.name)?.runnerUp ? `; runner-up ${seatRows.find((r) => r.winner.name === activePerson.name)!.runnerUp!.name} (${seatRows.find((r) => r.winner.name === activePerson.name)!.runnerUp!.party})` : ""}`} />
-                <SpecRow label="which party he belong?" value={activePerson.party} />
-                <SpecRow label="how he get into that party?" value={profile?.roles?.length ? profile.roles.map((r) => `${r.role} (${r.from ?? "?"} → ${r.to ?? "open"})`).join(" · ") : "not on record"} />
-                <SpecRow label="public rumors?" value="no verified public record — the platform does not carry unverified rumors" />
-                <SpecRow label="police cases?" value="no verified court/case record in the platform register" />
-                <SpecRow label="how much money he have?" value={profile?.identity?.netWorth ? String(profile.identity.netWorth) : "no verified asset disclosure on record"} />
-                <LikeBars surveys={sentiment?.surveys ?? []} region={selectedDistrict?.region ?? null} />
-                <SpecRow label="what he did right his in tenuor and what he didnt" value={profile?.publicTimeline.length ? profile.publicTimeline.slice(0, 6).map((ev) => `${ev.date}: ${ev.event}`).join(" · ") : "no verified tenure actions on record — documented timeline shows nothing in-window"} />
-                <SpecRow label="how much money he spend out of what? and how much development in his tenuor happend?" value={budgetRows.length ? `window budgets on record: ${budgetRows.map((b) => `${b.Government} ${b["Fiscal year"]} Rs ${b["Value (PKR billion)"]}bn`).join(" · ")} — person-level spend is not audited on record` : "no budget rows on record for this window; person-level development spend is not audited on record"} />
-              </div>
-            ) : (
+            {bioRows ?? (
               <p className="text-[12px] text-[var(--cv-ink-soft)]">select a district and a tenure window, then the person in charge (or any MNA/MPA name below) fills this section with their picture and verified details</p>
             )}
           </div>
@@ -1379,15 +1525,38 @@ export default function IntelMapTab() {
             </div>
             <div className="mt-3 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
               {seatRows.map((r) => (
-                <RepCard key={`${r.constituency}-${r.election}`} row={r} forecast={regionForecast} onClick={() => goToPerson({ name: r.winner.name, party: r.winner.party, seat: r.constituency, seatLabel: r.historicalName ?? r.constituency, scope: selectedDistrict.region === "KP" ? "NA" : selectedDistrict.region === "AJK" ? "LA" : "GBLA", election: r.election, votes: r.votes, pct: r.pct, source: r.source })} />
+                <RepCard key={`${r.constituency}-${r.election}`} row={r} forecast={regionForecast} photoUrl={photos?.photos[personKey(r.winner.name)]?.url ?? null} onClick={() => goToPerson({ name: r.winner.name, party: r.winner.party, seat: r.constituency, seatLabel: r.historicalName ?? r.constituency, scope: selectedDistrict.region === "KP" ? "NA" : selectedDistrict.region === "AJK" ? "LA" : "GBLA", election: r.election, votes: r.votes, pct: r.pct, source: r.source })} />
               ))}
               {provincialRows.map((r) => (
-                <RepCard key={`${r.constituency}-${r.election}`} row={r} forecast={regionForecast} onClick={() => goToPerson({ name: r.winner.name, party: r.winner.party, seat: r.constituency, seatLabel: r.constituency, scope: "PK", election: r.election, votes: r.votes, pct: r.pct, source: r.source })} />
+                <RepCard key={`${r.constituency}-${r.election}`} row={r} forecast={regionForecast} photoUrl={photos?.photos[personKey(r.winner.name)]?.url ?? null} onClick={() => goToPerson({ name: r.winner.name, party: r.winner.party, seat: r.constituency, seatLabel: r.constituency, scope: "PK", election: r.election, votes: r.votes, pct: r.pct, source: r.source })} />
               ))}
               {seatRows.length === 0 && provincialRows.length === 0 && (
                 <p className="text-[12px] text-[var(--cv-ink-soft)]">
                   no verified seat winners on record for {selectedDistrict.name} in the {activeWindow?.label} window — {activeWindow && WINDOW_ELECTION[activeWinKey]?.[selectedDistrict.region] == null ? "this region had no elected assembly of its own in this window (GB was federally administered until 2009)" : "the delimitation of that era does not match this district on record"}
                 </p>
+              )}
+            </div>
+            {/* PDF: "in detaoil when clikc on that name, the below section need to
+                fill with their info pic and all details as above ok?" */}
+            <div ref={repDetailRef} className="mt-4 scroll-mt-24 rounded-[10px] border border-[var(--cv-gold)]/40 bg-[var(--cv-navy-2)] p-4">
+              <p className="text-[10.5px] font-bold uppercase tracking-[0.14em] text-[var(--cv-gold)]">When you click a name above, this section fills with their info, picture and all details — as above</p>
+              {activePerson ? (
+                <div className="mt-3 grid gap-4 md:grid-cols-[170px_minmax(0,1fr)]">
+                  <div className="flex flex-col items-center gap-2">
+                    {bioPhoto ? (
+                      <img src={bioPhoto.url} alt={`Portrait of ${activePerson.name} (verified public-source lead image)`} className="h-[170px] w-[170px] rounded-[10px] border border-[var(--cv-line)] object-cover" />
+                    ) : (
+                      <PersonAvatar name={activePerson.name} photo={null} size={170} />
+                    )}
+                    <p className="text-center text-[11px] leading-snug text-[var(--cv-ink-soft)]">
+                      <span className="font-semibold text-[var(--cv-ink)]">{activePerson.name}</span>
+                      <br />{activePerson.party} · {activePerson.seat} · {activePerson.election}
+                    </p>
+                  </div>
+                  {bioRows}
+                </div>
+              ) : (
+                <p className="mt-2 text-[12px] text-[var(--cv-ink-soft)]">no name selected yet — click any MNA / MPA / LA / GBLA member above</p>
               )}
             </div>
           </>
@@ -1515,12 +1684,12 @@ function GrowthPanel({ title, icon: Icon, spec, children }: { title: string; ico
   );
 }
 
-function RepCard({ row, forecast, onClick }: { row: NaHistoryRow; forecast: ForecastParty[]; onClick: () => void }) {
+function RepCard({ row, forecast, photoUrl, onClick }: { row: NaHistoryRow; forecast: ForecastParty[]; photoUrl: string | null; onClick: () => void }) {
   const fp = forecast.find((f) => partyCode(f.party) === partyCode(row.winner.party) || f.party === row.winner.party);
   return (
     <div className="rounded-[10px] border border-[var(--cv-line)] bg-[var(--cv-navy-2)] p-3">
       <div className="flex items-start gap-2.5">
-        <PersonAvatar name={row.winner.name} size={40} />
+        <PersonAvatar name={row.winner.name} photo={photoUrl} size={40} />
         <div className="min-w-0 flex-1">
           <button onClick={onClick} className="text-left text-[12.5px] font-bold text-[var(--cv-ink)] underline decoration-[var(--cv-gold)]/50 underline-offset-2 hover:text-[var(--cv-gold-bright)]">
             {row.winner.name}
@@ -1543,6 +1712,7 @@ function RepCard({ row, forecast, onClick }: { row: NaHistoryRow; forecast: Fore
       {row.runnerUp && (
         <p className="mt-1 text-[10.5px] text-[var(--cv-grey)]">runner-up: {row.runnerUp.name} ({row.runnerUp.party}){row.runnerUp.votes ? ` · ${fmtNum(row.runnerUp.votes)} votes` : ""}</p>
       )}
+      <p className="mt-1 text-[9.5px] text-[var(--cv-grey)]">social media: not on record — no verified account registry (the platform does not scrape personal accounts)</p>
       <p className="mt-1 text-[9.5px] text-[var(--cv-grey)]">
         {row.source ? <a href={row.source} target="_blank" rel="noreferrer" className="underline hover:text-[var(--cv-gold-bright)]">source</a> : "platform register"} · confidence {row.confidence}{row.note ? ` · ${row.note.slice(0, 90)}` : ""}
       </p>
