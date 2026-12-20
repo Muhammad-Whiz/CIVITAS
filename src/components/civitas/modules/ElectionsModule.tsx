@@ -1575,7 +1575,10 @@ export default function ElectionsModule() {
   if (!electionsFile || !forecast) return <Loading what="elections & forecast engine" />;
 
   const eMeta = (electionsFile.meta ?? {}) as { retrieved?: string; retrieval_method?: string; note?: string };
-  const ids = Object.keys(electionsFile).filter((k) => k !== "meta");
+  /* kp_governors_rule_2026 is a constitutional-status record, not an election —
+     it renders in the timeline and Intel Map tenure windows instead (a HELD chip
+     here would misrepresent it). */
+  const ids = Object.keys(electionsFile).filter((k) => k !== "meta" && k !== "kp_governors_rule_2026");
   const records = ids
     .map((id) => ({ id, e: (electionsFile[id] ?? {}) as Election }))
     .sort((a, b) => tsOf(a.e.date ?? undefined) - tsOf(b.e.date ?? undefined));
