@@ -44,6 +44,7 @@ import {
   Bar, BarChart, CartesianGrid, ComposedChart, Line, LineChart, ResponsiveContainer, Tooltip as RTooltip, XAxis, YAxis,
 } from "recharts";
 import { fetchJson, fmtNum, fmtPop } from "@/lib/civitas";
+import PrimeMinistersModule from "./modules/PrimeMinistersModule";
 
 /* ============================== types ============================== */
 
@@ -1564,6 +1565,9 @@ export default function IntelMapTab() {
           <p className="mt-3 text-[12px] text-[var(--cv-ink-soft)]">select a district / city / town — then its MNA and MPA (or LA / GBLA members) appear here for the selected tenure</p>
         )}
       </section>
+
+      {/* ============ 8b. PRIME MINISTERS OF PAKISTAN (1973-2026) — full research register ============ */}
+      <PrimeMinistersModule />
 
       {/* ============ 9. INTELLIGENCE REPORT AREA ============ */}
       <section className="rounded-[10px] border border-[var(--cv-line)] bg-[var(--cv-bg-navy)] p-4" aria-label="Intelligence report">

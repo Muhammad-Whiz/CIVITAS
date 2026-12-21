@@ -638,7 +638,7 @@ export default function OverviewModule({ onNavigate, yearFilter, regionFilter }:
             dest: "elections" as const, destLabel: "Elections",
           },
           {
-            tag: `settlement register · 214 → ${cov ? cov.settlements : 248}`,
+            tag: `settlement register · 214 → ${cov ? cov.settlements : 478}`,
             body: <>26 new verified settlements — Neelum valley (Kel, Dowarian, Keran, Halmat), Hunza (Passu, Shimshal, Hispar, Gircha), Shigar (Askole, Korphe), Astore (Rupal, Gultari), Swat (Ushu) + Nowshera Cantonment; populations unpublished → stored unknown.</>,
             src: "Wikidata P625, point-in-polygon vs HDX COD-AB (retrieved 2026-12-19)",
             dest: "map" as const, destLabel: "Intelligence Map",

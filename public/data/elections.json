@@ -1,6 +1,6 @@
 {
   "meta": {
-    "retrieved": "2026-12-17 (initial) + 2026-12-18 (GB 2026 verification cycle)",
+    "retrieved": "2026-12-17 (initial) + 2026-12-18 (GB 2026 verification cycle) + 2026-12-22 (GB LG phase-1 postponement; KP governor's-rule floor statement)",
     "retrieval_method": "Live web retrieval (Wikipedia tables citing ECP / official results; GB 2020 page, AJK 2021 page, AJK 2026 page, KP 2024 provincial election page)",
     "note": "PTI contested 2024 KP general election on independent tickets (bat symbol barred). AJK 2026: PTI boycotted. District-level seats are aggregated by ECP district of constituency. GB 2026: election verified as HELD on 7 Jun 2026 (re-polling 12 Jul); caretaker period Nov 2025 - Jun 2026 confirmed."
   },
@@ -698,10 +698,11 @@
       "withdrawal": "2026-07-07",
       "symbols": "2026-07-08"
     },
-    "history": "Initially announced for 2026-02-14 after a 20+ year gap; delayed; re-announced 3 Jun 2026 with 2 Aug polling. Municipal corporation elections for Gilgit, Skardu and Chilas reported for 2026-12-05 under a revised schedule (medium confidence).",
-    "status_dec2026": "Schedule and polling dates verified against multiple outlets; outcome/results data not yet in register (unknown stays unknown).",
-    "source": "Dunya News (full schedule); Pamir Times ('after 22-year gap', polling day); The High Asia; ibex media (initial Feb-14 announcement) (retrieved 2026-12-19)",
-    "confidence": "high"
+    "history": "Initially announced for 2026-02-14 after a 20+ year gap; delayed; re-announced 3 Jun 2026 with 2 Aug polling. Municipal corporation elections for Gilgit, Skardu and Chilas reported for 2026-12-05 under a revised schedule (medium confidence). Phase-1 polling (5 Dec 2026) subsequently postponed; editorial pressure for a firm date (retrieved 2026-12-22).",
+    "status_dec2026": "Phase 1 (municipal corporations Gilgit, Chilas, Skardu) due 5 Dec 2026 was POSTPONED without a firm replacement date (editorial: 'Gilgit-Baltistan local polls need a firm date'); outcome/results data not yet in register (unknown stays unknown).",
+    "source": "Dunya News (full schedule); Pamir Times ('after 22-year gap', polling day); The High Asia; ibex media (initial Feb-14 announcement) (retrieved 2026-12-19); Thursday Times editorial 'Gilgit-Baltistan local polls need a firm date' (retrieved 2026-12-22, medium-high confidence)",
+    "confidence": "high",
+    "retrieved": " + 2026-12-22 (phase-1 postponement)"
   },
   "gb_2026_by_elections": {
     "election": "GBA-09 (Skardu-III) Assembly by-election",
@@ -725,6 +726,16 @@
     "confidence": "high",
     "date": "2026-10-11 (governor's rule imposed; ratified 15 Oct; extended 2026-12-08 to 2027-02-11)",
     "assembly": "Khyber Pakhtunkhwa constitutional-status record (Article 232 emergency + Article 234 governor's rule) — not an election",
-    "status_dec2026": "Governor Faisal Karim Kundi runs the province with an 11-member advisory council; CM Sohail Afridi non-functional; federal ministers say the assembly will be restored with limited powers after six months but Afridi will not return to office"
+    "status_dec2026": "Governor Faisal Karim Kundi runs the province with an 11-member advisory council; CM Sohail Afridi non-functional; federal ministers say the assembly will be restored with limited powers after six months but Afridi will not return to office",
+    "floor_statement_dec18": {
+      "date": "2026-12-18",
+      "speaker": "Parliamentary Affairs Minister Tariq Fazal Chaudhry (National Assembly)",
+      "content": "KP Assembly will be restored at the end of governor's rule, but not the PTI government: CM Sohail Afridi's government will not be restored; parliament is expected to extend governor's rule by two further months in February (reaching the constitutional six-month limit, Apr 11 2027); the assembly would be restored 'although with limited powers'; the emergency continues until the 'complete elimination of terrorism'; minister cited a 40% decline in terrorist incidents in KP since governor's rule was imposed (government claim, not independently verified).",
+      "pti_response": "PTI Chairman Barrister Gohar Ali Khan: 'today, for the first time, the government has said on the floor of the House that even after six months, the government in KP will not be restored.'",
+      "detention_note": "CM Sohail Afridi, KP Assembly Speaker Babar Saleem Swati and other PTI lawmakers have been in preventive detention since governor's rule was imposed (11 Oct 2026).",
+      "source": "Dawn, 'KP Assembly to be restored after governor's rule, but not PTI government: minister' (dawn.com/news/2052133, published 18 Dec 2026)",
+      "retrieved": "2026-12-22",
+      "confidence": "high (national daily, on-record parliamentary statement)"
+    }
   }
 }

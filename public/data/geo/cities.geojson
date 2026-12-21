@@ -4737,12 +4737,5072 @@
           35.216667
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5099122",
+        "name": "Chilum",
+        "type": "village",
+        "region": "GB",
+        "district": "Astore",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chilum\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.1048,
+          35.0322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5226639",
+        "name": "Dashkin",
+        "type": "village",
+        "region": "GB",
+        "district": "Astore",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Dashkin\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.766667,
+          35.483333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q31309082",
+        "name": "Tarishing",
+        "type": "village",
+        "region": "GB",
+        "district": "Astore",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Tarishing\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.728,
+          35.238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q24260574",
+        "name": "Minimarg",
+        "type": "village",
+        "region": "GB",
+        "district": "Astore",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Minimarg\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.0799,
+          34.7908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q3694544",
+        "name": "Bunji, Pakistan",
+        "type": "city",
+        "region": "GB",
+        "district": "Astore",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bunji, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.633611,
+          35.642222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5269617",
+        "name": "Dhirkot Tehsil",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Bagh",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Dhirkot Tehsil\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.576944,
+          34.039167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4916934",
+        "name": "Birpani",
+        "type": "town",
+        "region": "AJK",
+        "district": "Bagh",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Birpani\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.756111,
+          34.047222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7633759",
+        "name": "Sudhan Gali",
+        "type": "village",
+        "region": "AJK",
+        "district": "Bagh",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Sudhan Gali\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.7446,
+          34.0757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6744291",
+        "name": "Mallot",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Muzaffarabad",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Mallot\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.680556,
+          34.097222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6935613",
+        "name": "Munasa",
+        "type": "town",
+        "region": "AJK",
+        "district": "Bagh",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Munasa\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.5125,
+          34.077778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6734190",
+        "name": "Mahldara",
+        "type": "village",
+        "region": "AJK",
+        "district": "Bagh",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Mahldara\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8,
+          34.033333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6965220",
+        "name": "Nar Sher Ali Khan",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Bagh",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Nar Sher Ali Khan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.933333,
+          33.933333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15978474",
+        "name": "Kotla, Bagh",
+        "type": "village",
+        "region": "AJK",
+        "district": "Bagh",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kotla, Bagh\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8291,
+          34.0255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q17017120",
+        "name": "Chirala, Azad Kashmir",
+        "type": "village",
+        "region": "AJK",
+        "district": "Bagh",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chirala, Azad Kashmir\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.578047,
+          33.967823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q1158127",
+        "name": "Damadola",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Bajaur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Damadola\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.466667,
+          34.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4679760",
+        "name": "Adam Shagai",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Bajaur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Adam Shagai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.466667,
+          34.910833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4678346",
+        "name": "Adad Banda",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Bajaur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Adad Banda\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.571667,
+          34.911667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q55885800",
+        "name": "Nawagai, Bajaur",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Bajaur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Nawagai, Bajaur\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.53,
+          34.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6013864",
+        "name": "Inayat Killi",
+        "type": "town",
+        "region": "KP",
+        "district": "Bajaur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Inayat Killi\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.45,
+          34.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5116145",
+        "name": "Chumb",
+        "type": "town",
+        "region": "AJK",
+        "district": "Bhimber",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chumb\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.386,
+          32.837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6150928",
+        "name": "Jandala, Samahni",
+        "type": "village",
+        "region": "AJK",
+        "district": "Bhimber",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Jandala, Samahni\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.993611,
+          33.141667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6373918",
+        "name": "Kas Chanatar",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Bhimber",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kas Chanatar\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.125278,
+          32.965556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q52400400",
+        "name": "Barnala Tehsil",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Bhimber",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Barnala Tehsil\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.247478,
+          32.87065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q3695610",
+        "name": "Daggar, Pakistan",
+        "type": "town",
+        "region": "KP",
+        "district": "Buner",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Daggar, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.483889,
+          34.511389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15983332",
+        "name": "Kingergali",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Buner",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kingergali\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.238333,
+          34.511389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q19458545",
+        "name": "Ghurghushto",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Buner",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ghurghushto\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.516667,
+          34.216667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q19458565",
+        "name": "Gokand",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Buner",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gokand\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.516667,
+          34.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q19458722",
+        "name": "Gul Bandai",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Buner",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gul Bandai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.65,
+          34.616667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q25302573",
+        "name": "Rega, Buner",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Buner",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Rega, Buner\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.466667,
+          34.466667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q25048522",
+        "name": "Sarwayi",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Sarwayi\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.383333,
+          34.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15262349",
+        "name": "Nilt",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Gilgit",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Nilt\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.25,
+          36.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6125940",
+        "name": "Jalalabad, Gilgit",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Gilgit",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Jalalabad, Gilgit\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.493,
+          35.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q28419487",
+        "name": "Jutal",
+        "type": "village",
+        "region": "GB",
+        "district": "Gilgit",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Jutal\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.298333,
+          36.037222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q30625255",
+        "name": "Batkor",
+        "type": "village",
+        "region": "GB",
+        "district": "Gilgit",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Batkor\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.493,
+          35.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15208840",
+        "name": "Chakothi",
+        "type": "village",
+        "region": "AJK",
+        "district": "Hattian Bala",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chakothi\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8831,
+          34.1171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15229559",
+        "name": "Jhelum Valley",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Hattian Bala",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Jhelum Valley (Kashmir)\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.7432,
+          34.1691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15209728",
+        "name": "Chinari, Azad Kashmir",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Hattian Bala",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chinari, Azad Kashmir\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8263,
+          34.1594
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15272360",
+        "name": "Reshian",
+        "type": "village",
+        "region": "AJK",
+        "district": "Hattian Bala",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Reshian\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8198,
+          34.2577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15242190",
+        "name": "Leepa",
+        "type": "village",
+        "region": "AJK",
+        "district": "Hattian Bala",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Leepa\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8878,
+          34.3034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15212782",
+        "name": "Dao Khan",
+        "type": "village",
+        "region": "AJK",
+        "district": "Hattian Bala",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Dao Khan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8239,
+          34.2643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15208985",
+        "name": "Chananian",
+        "type": "village",
+        "region": "AJK",
+        "district": "Hattian Bala",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chananian\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.9417,
+          34.2545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5615195",
+        "name": "Gugdar",
+        "type": "village",
+        "region": "AJK",
+        "district": "Haveli",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gugdar\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.031944,
+          33.876111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q12858369",
+        "name": "Gojal Tehsil",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Hunza",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gojal Tehsil\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.87,
+          36.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15982474",
+        "name": "Raminji",
+        "type": "village",
+        "region": "GB",
+        "district": "Hunza",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Raminji\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.707,
+          36.754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5521317",
+        "name": "Ganish",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Hunza",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ganish\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.668,
+          36.315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q13958895",
+        "name": "Kharmang Valley",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Kharmang",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kharmang Valley\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2225,
+          34.944444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q13959433",
+        "name": "Tolti",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Kharmang",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Tolti\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.0925,
+          35.028611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q26960678",
+        "name": "Olding, Pakistan",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Kharmang",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Olding, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.17,
+          34.741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q113364554",
+        "name": "Tomskiy Khutor",
+        "type": "village",
+        "region": "GB",
+        "district": "Kharmang",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Tomskiy Khutor\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.635,
+          34.899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q115739859",
+        "name": "Ganokh",
+        "type": "village",
+        "region": "GB",
+        "district": "Kharmang",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ganokh\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.307778,
+          34.756389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q116233294",
+        "name": "Marol, Baltistan",
+        "type": "village",
+        "region": "GB",
+        "district": "Kharmang",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Marol, Baltistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2153,
+          34.7568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q116244792",
+        "name": "Palpaldo",
+        "type": "village",
+        "region": "GB",
+        "district": "Kharmang",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Palpaldo\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.19612,
+          34.89207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7446525",
+        "name": "Sehnsa Tehsil",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Kotli",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Sehnsa Tehsil\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.755623,
+          33.51365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7131252",
+        "name": "Panjera",
+        "type": "town",
+        "region": "AJK",
+        "district": "Kotli",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Panjera\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.833333,
+          33.566667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4914000",
+        "name": "Bindian",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Kotli",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bindian\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.066667,
+          33.333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6402869",
+        "name": "Khuiratta Tehsil",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Kotli",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Khuiratta Tehsil\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.027,
+          33.36
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5437419",
+        "name": "Fatehpur, Azad Kashmir",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Mirpur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Fatehpur, Azad Kashmir\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.58,
+          33.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5215729",
+        "name": "Dandli",
+        "type": "town",
+        "region": "AJK",
+        "district": "Kotli",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Dandli\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.966667,
+          33.533333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4997273",
+        "name": "Bumburet",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Chitral",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bumburet\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.691667,
+          35.700556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7494638",
+        "name": "Sher Shall",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Chitral",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Sher Shall\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.699544,
+          35.8663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4831826",
+        "name": "Ayun, Chitral",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Chitral",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ayun, Chitral\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.766944,
+          35.7225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7379214",
+        "name": "Rumbur",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Chitral",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Rumbur\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.698889,
+          35.767222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7825869",
+        "name": "Torkhow",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Chitral",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Torkhow\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.7925,
+          35.558056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15221390",
+        "name": "Garam Chashma",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Chitral",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Garam Chashma\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.559722,
+          35.993333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4841181",
+        "name": "Badwan",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Badwan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.966586,
+          34.646837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4678399",
+        "name": "Adai, Khyber Pakhtunkhwa",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Adai, Khyber Pakhtunkhwa\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.564722,
+          34.965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q19459570",
+        "name": "Khadagzai",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Khadagzai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.883333,
+          34.633333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q16815201",
+        "name": "Ouch, Lower Dir",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ouch, Lower Dir\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.016926,
+          34.730327
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q96419112",
+        "name": "Osakai",
+        "type": "village",
+        "region": "KP",
+        "district": "Lower Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Osakai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.97,
+          34.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q3307107",
+        "name": "Dargai",
+        "type": "city",
+        "region": "KP",
+        "district": "Malakand",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Dargai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.898667,
+          34.507917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15983466",
+        "name": "Gunyar Thana Malakand",
+        "type": "village",
+        "region": "KP",
+        "district": "Malakand",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gunyar Thana Malakand\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.06525,
+          34.607083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q21283296",
+        "name": "Thana Proper",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Malakand",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Thana Proper\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.073611,
+          34.636667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q19458124",
+        "name": "Dherai, Malakand",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Malakand",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Dherai, Malakand\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.018889,
+          34.614444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q21283293",
+        "name": "Palai, Malakand",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Malakand",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Palai, Malakand\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.080111,
+          34.513778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q20707176",
+        "name": "Malakand",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Malakand",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Malakand (union council)\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.933333,
+          34.566667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q21283292",
+        "name": "Totakan",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Totakan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.833333,
+          34.616667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7428558",
+        "name": "Sawal Dher",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mardan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Sawal Dher\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.102349,
+          34.309173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q1511531",
+        "name": "Seri Bahlol",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mardan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Seri Bahlol\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.950689,
+          34.255475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q3308563",
+        "name": "Alo, Mardan",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mardan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Alo, Mardan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.057222,
+          34.433056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4838011",
+        "name": "Babozai",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Babozai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.133333,
+          34.833333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4849390",
+        "name": "Bakhshali",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mardan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bakhshali\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.15,
+          34.284722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4849669",
+        "name": "Bala Garhi",
+        "type": "town",
+        "region": "KP",
+        "district": "Mardan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bala Garhi\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.15,
+          34.233333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5070246",
+        "name": "Chamtar",
+        "type": "town",
+        "region": "KP",
+        "district": "Mardan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chamtar\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.983889,
+          34.246389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5074307",
+        "name": "Charguli",
+        "type": "town",
+        "region": "KP",
+        "district": "Mardan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Charguli\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.233333,
+          34.316667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5269525",
+        "name": "Baghicha Dheri",
+        "type": "village",
+        "region": "KP",
+        "district": "Haripur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Baghicha Dheri\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.95,
+          34.016667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q25100856",
+        "name": "Khatpura",
+        "type": "village",
+        "region": "AJK",
+        "district": "Muzaffarabad",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Khatpura\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.62,
+          34.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q23808511",
+        "name": "Kayian",
+        "type": "village",
+        "region": "KP",
+        "district": "Abbottabad",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kayian\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.37,
+          34.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q24946268",
+        "name": "Ratakha",
+        "type": "village",
+        "region": "AJK",
+        "district": "Muzaffarabad",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ratakha\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.660004,
+          34.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15240907",
+        "name": "Kutton",
+        "type": "village",
+        "region": "AJK",
+        "district": "Neelum",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kutton\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8055,
+          34.5617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15983314",
+        "name": "Taobat",
+        "type": "village",
+        "region": "AJK",
+        "district": "Neelum",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Taobat\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.7125,
+          34.7271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q41493006",
+        "name": "Kundal Shahi",
+        "type": "village",
+        "region": "AJK",
+        "district": "Neelum",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kundal Shahi\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8439,
+          34.5548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15261469",
+        "name": "Upper Neelam",
+        "type": "village",
+        "region": "AJK",
+        "district": "Neelum",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Upper Neelam\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.9376,
+          34.6593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q3695863",
+        "name": "Cherat",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Nowshera",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Cherat\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.883333,
+          33.816667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q2003745",
+        "name": "Nowshera, Pakistan",
+        "type": "city",
+        "region": "KP",
+        "district": "Nowshera",
+        "population": 118594,
+        "populationYear": "2017",
+        "popConfidence": "high",
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Nowshera, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.974722,
+          34.015278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7462397",
+        "name": "Shaidu",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Nowshera",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Shaidu\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.183333,
+          33.983333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q1679782",
+        "name": "Jalozai",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Nowshera",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Jalozai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.816667,
+          33.916667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6401059",
+        "name": "Khawari",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Nowshera",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Khawari\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.166667,
+          33.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7197615",
+        "name": "Pir Piai",
+        "type": "town",
+        "region": "KP",
+        "district": "Nowshera",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Pir Piai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.9,
+          34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7577373",
+        "name": "Spin Khak",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Nowshera",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Spin Khak\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.766667,
+          33.866667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5686104",
+        "name": "Hayatabad",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Peshawar",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Hayatabad\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.435389,
+          33.97475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5586577",
+        "name": "Gor Khatri",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Peshawar",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gor Khatri\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.581692,
+          34.00864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q3852047",
+        "name": "Mattani",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Peshawar",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Mattani\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.558111,
+          33.79455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15982521",
+        "name": "Adezai",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Charsadda",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Adezai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.6,
+          34.166667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q1965821",
+        "name": "Nasir Bagh",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Peshawar",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Nasir Bagh\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.416667,
+          34.033333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5069812",
+        "name": "Chamkani, Peshawar",
+        "type": "village",
+        "region": "KP",
+        "district": "Peshawar",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chamkani, Peshawar\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.65,
+          34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6484571",
+        "name": "Landi Arbab",
+        "type": "village",
+        "region": "KP",
+        "district": "Peshawar",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Landi Arbab\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.544722,
+          33.979444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6777341",
+        "name": "Martung",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Shangla",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Martung\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.745,
+          34.678889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7496304",
+        "name": "Shigar Valley",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Shigar",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Shigar Valley\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.733056,
+          35.425556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q133284223",
+        "name": "Doko, Pakistan",
+        "type": "village",
+        "region": "GB",
+        "district": "Roundu",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Doko, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.24,
+          35.49
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q28173152",
+        "name": "Stak Valley",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Roundu",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Stak Valley\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.429167,
+          35.496944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q85800430",
+        "name": "Sermik",
+        "type": "village",
+        "region": "GB",
+        "district": "Skardu",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Sermik\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.906389,
+          35.169167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q133270532",
+        "name": "Papaldo",
+        "type": "village",
+        "region": "GB",
+        "district": "Kharmang",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Papaldo\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.19,
+          34.89
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4460662",
+        "name": "Topi, Khyber Pakhtunkhwa",
+        "type": "town",
+        "region": "KP",
+        "district": "Swabi",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Topi, Khyber Pakhtunkhwa\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.623333,
+          34.069444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q3695597",
+        "name": "Hund, Khyber Pakhtunkhwa",
+        "type": "village",
+        "region": "KP",
+        "district": "Swabi",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Hund, Khyber Pakhtunkhwa\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.431255,
+          34.017352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6126695",
+        "name": "Jalbai",
+        "type": "village",
+        "region": "KP",
+        "district": "Swabi",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Jalbai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.2681,
+          34.0142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4461073",
+        "name": "Tordher",
+        "type": "city",
+        "region": "KP",
+        "district": "Swabi",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Tordher\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.288,
+          33.991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7131272",
+        "name": "Panjpir",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Swabi",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Panjpir\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.479167,
+          34.088056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6402989",
+        "name": "Khunda",
+        "type": "village",
+        "region": "KP",
+        "district": "Swabi",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Khunda\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.433333,
+          34.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7809144",
+        "name": "Tirat Valley",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Swat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Tirat Valley\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.5065,
+          35.1182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6363515",
+        "name": "Kanju",
+        "type": "village",
+        "region": "KP",
+        "district": "Swat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kanju\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.35,
+          34.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q3242245",
+        "name": "Kalam Valley",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Swat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kalam Valley\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.5874,
+          35.4801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4726583",
+        "name": "Aligrama",
+        "type": "town",
+        "region": "KP",
+        "district": "Swat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Aligrama\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.316667,
+          34.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5212198",
+        "name": "Damghar",
+        "type": "village",
+        "region": "KP",
+        "district": "Swat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Damghar\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.357,
+          34.802167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6402650",
+        "name": "Khouzh",
+        "type": "village",
+        "region": "KP",
+        "district": "Upper Chitral",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Khouzh\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.6,
+          36.383333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q20560730",
+        "name": "Buni",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Upper Chitral",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Buni\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.259722,
+          36.272778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q21244922",
+        "name": "Charun, Chitral",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Upper Chitral",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Charun, Chitral\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.186111,
+          36.227222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q115866883",
+        "name": "Harchin",
+        "type": "village",
+        "region": "KP",
+        "district": "Upper Chitral",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Harchin\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.477222,
+          36.117778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q135181705",
+        "name": "Chuinj",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Upper Chitral",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chuinj\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.573056,
+          36.317222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5072921",
+        "name": "Chapar, Upper Dir",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Malakand",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chapar, Upper Dir\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.1,
+          34.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q16941170",
+        "name": "Chukiatan, Dir Upper",
+        "type": "town",
+        "region": "KP",
+        "district": "Upper Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chukiatan, Dir Upper\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.9,
+          35.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q19457239",
+        "name": "Barikot, Upper Dir",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Upper Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Barikot, Upper Dir\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.268676,
+          35.429138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q20707913",
+        "name": "Nihag",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Upper Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Nihag\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.116667,
+          35.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q21283350",
+        "name": "Patrak",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Upper Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Patrak\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.066667,
+          35.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q21283351",
+        "name": "Pashta, Upper Dir",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Upper Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Pashta, Upper Dir\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.116667,
+          34.95
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q21283348",
+        "name": "Sawni",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Upper Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Sawni\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.02,
+          35.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q21283347",
+        "name": "Sheringal",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Upper Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Sheringal\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72,
+          35.283333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q19458786",
+        "name": "Gwaldai",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Upper Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gwaldai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.05,
+          35.416667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5284745",
+        "name": "Diwana Tughal Khel",
+        "type": "town",
+        "region": "KP",
+        "district": "Bannu",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Diwana Tughal Khel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.639444,
+          32.910833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4875118",
+        "name": "Bazar Ahmed Khan",
+        "type": "town",
+        "region": "KP",
+        "district": "Bannu",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bazar Ahmed Khan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.642222,
+          32.985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4919397",
+        "name": "Bizenkhel",
+        "type": "town",
+        "region": "KP",
+        "district": "Bannu",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bizenkhel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.698611,
+          33.022222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5437852",
+        "name": "Fatima Khel Kalan",
+        "type": "town",
+        "region": "KP",
+        "district": "Bannu",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Fatima Khel Kalan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.613611,
+          32.989167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5765843",
+        "name": "Hind Khel Wazir",
+        "type": "town",
+        "region": "KP",
+        "district": "Bannu",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Hind Khel Wazir\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.508056,
+          32.793889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15229329",
+        "name": "Janikhel",
+        "type": "town",
+        "region": "KP",
+        "district": "Bannu",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Janikhel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.506389,
+          32.798611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7801972",
+        "name": "Tikri, Pakistan",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Battagram",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Tikri, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.019444,
+          34.622222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4855747",
+        "name": "Banian, Battagram",
+        "type": "town",
+        "region": "KP",
+        "district": "Battagram",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Banian, Battagram\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.054167,
+          34.608333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5560398",
+        "name": "Gijbori",
+        "type": "village",
+        "region": "KP",
+        "district": "Battagram",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gijbori\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.988889,
+          34.651111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6449150",
+        "name": "Kuza Banda",
+        "type": "town",
+        "region": "KP",
+        "district": "Battagram",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kuza Banda\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.041667,
+          34.634722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7124781",
+        "name": "Paimal Sharif",
+        "type": "town",
+        "region": "KP",
+        "district": "Battagram",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Paimal Sharif\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.983333,
+          34.733333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7285916",
+        "name": "Rajdhari",
+        "type": "town",
+        "region": "KP",
+        "district": "Battagram",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Rajdhari\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1,
+          34.683333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7504989",
+        "name": "Shumlai",
+        "type": "town",
+        "region": "KP",
+        "district": "Battagram",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Shumlai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.116667,
+          34.705556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15982913",
+        "name": "Trand",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Battagram",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Trand\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.983333,
+          34.633333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5073366",
+        "name": "Chappargram",
+        "type": "town",
+        "region": "KP",
+        "district": "Battagram",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chappargram\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.049722,
+          34.6625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6881591",
+        "name": "Mithapur, Pakistan",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Dera Ismail Khan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Mithapur, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.05,
+          32.083333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5562562",
+        "name": "Giloti",
+        "type": "town",
+        "region": "KP",
+        "district": "Dera Ismail Khan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Giloti\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.750556,
+          32.164722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6382450",
+        "name": "Kech, Khyber Pakhtunkhwa",
+        "type": "town",
+        "region": "KP",
+        "district": "Dera Ismail Khan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kech, Khyber Pakhtunkhwa\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.881944,
+          32.091667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15240816",
+        "name": "Kurai, Khyber Pakhtunkhwa",
+        "type": "town",
+        "region": "KP",
+        "district": "Dera Ismail Khan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kurai, Khyber Pakhtunkhwa\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.85,
+          31.866667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6734868",
+        "name": "Mahra, Khyber Pakhtunkhwa",
+        "type": "town",
+        "region": "KP",
+        "district": "Dera Ismail Khan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Mahra, Khyber Pakhtunkhwa\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.75,
+          31.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4533693",
+        "name": "Yugo, Baltistan",
+        "type": "village",
+        "region": "GB",
+        "district": "Ghanche",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Yugo, Baltistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.163611,
+          35.185556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4850783",
+        "name": "Balghar",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Ghanche",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Balghar\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.194722,
+          35.250278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5949282",
+        "name": "Hushe",
+        "type": "village",
+        "region": "GB",
+        "district": "Ghanche",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Hushe\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.357222,
+          35.4525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5555961",
+        "name": "Ghawari",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Ghanche",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ghawari\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.059167,
+          35.183611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6400266",
+        "name": "Khaney",
+        "type": "village",
+        "region": "GB",
+        "district": "Ghanche",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Khaney\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.383333,
+          35.333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6400633",
+        "name": "Kharfaq",
+        "type": "village",
+        "region": "GB",
+        "district": "Ghanche",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kharfaq\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.181643,
+          35.190906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5679918",
+        "name": "Hassanabad, Chorbat",
+        "type": "village",
+        "region": "GB",
+        "district": "Ghanche",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Hassanabad, Chorbat\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.540278,
+          34.973333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4857855",
+        "name": "BarJungle",
+        "type": "settlement",
+        "region": "GB",
+        "district": "Ghizer",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"BarJungle\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.842222,
+          36.441944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q17053716",
+        "name": "Golodass",
+        "type": "village",
+        "region": "GB",
+        "district": "Ghizer",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Golodass\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.7488,
+          36.2203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q19891652",
+        "name": "Gupis, Gilgit-Baltistan",
+        "type": "town",
+        "region": "GB",
+        "district": "Gupis-Yasin",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gupis, Gilgit-Baltistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.45,
+          36.233333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q130240367",
+        "name": "Chatorkhand",
+        "type": "village",
+        "region": "GB",
+        "district": "Ghizer",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chatorkhand\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8502,
+          36.3514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6402112",
+        "name": "Kholian Bala",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Haripur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kholian Bala\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1,
+          34.016667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7454720",
+        "name": "Serian, Haripur",
+        "type": "village",
+        "region": "KP",
+        "district": "Haripur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Serian, Haripur\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.066667,
+          33.966667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4724948",
+        "name": "Ali Khan, Haripur",
+        "type": "town",
+        "region": "KP",
+        "district": "Haripur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ali Khan, Haripur\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.968611,
+          33.989444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7267323",
+        "name": "Qazipur",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Haripur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Qazipur\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.6,
+          34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5286515",
+        "name": "Dobandi",
+        "type": "village",
+        "region": "KP",
+        "district": "Haripur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Dobandi\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.933333,
+          34.033333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5619824",
+        "name": "Gurakki",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Buner",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gurakki\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.59,
+          34.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6495080",
+        "name": "Latamber",
+        "type": "town",
+        "region": "KP",
+        "district": "Karak",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Latamber\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.8771,
+          33.1095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4842248",
+        "name": "Bahadur Khel",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Karak",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bahadur Khel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.954167,
+          33.1825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5105563",
+        "name": "Chowkara",
+        "type": "town",
+        "region": "KP",
+        "district": "Karak",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chowkara\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.031111,
+          33.030556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6827670",
+        "name": "Mianki Banda",
+        "type": "town",
+        "region": "KP",
+        "district": "Karak",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Mianki Banda\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.016667,
+          32.933333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5620040",
+        "name": "Gurguri",
+        "type": "village",
+        "region": "KP",
+        "district": "Karak",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gurguri\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.786389,
+          33.298333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6164709",
+        "name": "Jatta Ismail Khel",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Karak",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Jatta Ismail Khel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.283333,
+          33.333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6965906",
+        "name": "Nari Panoos",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Karak",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Nari Panoos\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.162778,
+          33.1825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7702373",
+        "name": "Teri, Khyber Pakhtunkhwa",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Karak",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Teri, Khyber Pakhtunkhwa\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.1,
+          33.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4858054",
+        "name": "Bara Tehsil",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Peshawar",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bara Tehsil\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.466667,
+          33.916667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q2276348",
+        "name": "Shahgai",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Khyber",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Shahgai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.28,
+          34.017222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4858004",
+        "name": "Bara, Khyber Pakhtunkhwa",
+        "type": "town",
+        "region": "KP",
+        "district": "Peshawar",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bara, Khyber Pakhtunkhwa\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.468056,
+          33.914722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q85752024",
+        "name": "China, Pakistan",
+        "type": "village",
+        "region": "KP",
+        "district": "Khyber",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"China, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.056917,
+          33.995493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6447879",
+        "name": "Kushalgarh, Pakistan",
+        "type": "village",
+        "region": "KP",
+        "district": "Kohat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kushalgarh, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.9,
+          33.483333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5520745",
+        "name": "Gandiali Bala",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Kohat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gandiali Bala\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.616667,
+          33.533333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7497290",
+        "name": "Shindand, Pakistan",
+        "type": "village",
+        "region": "KP",
+        "district": "Kohat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Shindand, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.633333,
+          33.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4685851",
+        "name": "Adu Garhi",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Orakzai",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Adu Garhi\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.928333,
+          33.605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7462553",
+        "name": "Shakardara",
+        "type": "town",
+        "region": "KP",
+        "district": "Kohat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Shakardara\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.5077,
+          33.2197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6943017",
+        "name": "Muslimabad Kohat",
+        "type": "village",
+        "region": "KP",
+        "district": "Kohat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Muslimabad Kohat\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.408522,
+          33.474308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q2578608",
+        "name": "Lakki Marwat",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lakki Marwat",
+        "population": 70759,
+        "populationYear": "2023",
+        "popConfidence": "high",
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Lakki Marwat\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.914444,
+          32.605278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4695888",
+        "name": "Ahmed Khel",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lakki Marwat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ahmed Khel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.968333,
+          32.446944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4663646",
+        "name": "Abba Khel, Lakki Marwat",
+        "type": "town",
+        "region": "KP",
+        "district": "Lakki Marwat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Abba Khel, Lakki Marwat\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.968333,
+          32.446944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q429126",
+        "name": "Kaka Khel",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lakki Marwat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kaka Khel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.795556,
+          32.549722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4848707",
+        "name": "Baist Khel",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lakki Marwat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Baist Khel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.968333,
+          32.446944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4849374",
+        "name": "Bakhmal Ahmed Zai",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lakki Marwat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bakhmal Ahmed Zai\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.632222,
+          32.660833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4880602",
+        "name": "Begu Khel",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lakki Marwat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Begu Khel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.954167,
+          32.530833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4880978",
+        "name": "Behram Khel",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lakki Marwat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Behram Khel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.574167,
+          32.571111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5224216",
+        "name": "Darra Pezu",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lakki Marwat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Darra Pezu\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.734444,
+          32.322778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7462444",
+        "name": "Shaikhdara",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Lower Kohistan",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Shaikhdara\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.924393,
+          35.147396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7489858",
+        "name": "Sharkool",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Sharkool\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.113889,
+          34.627778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4878982",
+        "name": "Bedadi, Pakistan",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bedadi, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.16,
+          34.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7234884",
+        "name": "Potha, Mansehra",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Potha, Mansehra\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2,
+          34.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5269660",
+        "name": "Dhodial",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Dhodial\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.266667,
+          34.433333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4840910",
+        "name": "Bandi Shungli",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Bandi Shungli\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.932,
+          34.483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4869665",
+        "name": "Battal",
+        "type": "town",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Battal\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.15,
+          34.583333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4880663",
+        "name": "Behali, Pakistan",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Behali, Pakistan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.166667,
+          34.25
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4882743",
+        "name": "Belian",
+        "type": "village",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Belian\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.983333,
+          34.533333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q644948",
+        "name": "Ratta, Azad Kashmir",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Mirpur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ratta, Azad Kashmir\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.659,
+          33.357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q9296477",
+        "name": "Mangla",
+        "type": "town",
+        "region": "AJK",
+        "district": "Mirpur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Mangla\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.65,
+          33.1167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5268959",
+        "name": "Dhangri",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Mirpur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Dhangri\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.783333,
+          33.216667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5068439",
+        "name": "Chakswari Tehsil",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Mirpur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Chakswari Tehsil\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.783,
+          33.264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7399446",
+        "name": "Sahalia",
+        "type": "village",
+        "region": "AJK",
+        "district": "Mirpur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Sahalia\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.683333,
+          33.332778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4754698",
+        "name": "Andrah Kalan",
+        "type": "settlement",
+        "region": "AJK",
+        "district": "Mirpur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Andrah Kalan\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.816667,
+          33.183333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q12060801",
+        "name": "Islamgarh",
+        "type": "village",
+        "region": "AJK",
+        "district": "Mirpur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Islamgarh\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.836,
+          33.1918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15982995",
+        "name": "Lahor, Khyber Pakhtunkhwa",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mohmand",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Lahor, Khyber Pakhtunkhwa\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.290833,
+          34.478056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q123050558",
+        "name": "Prang Ghar",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Mohmand",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Prang Ghar\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.642,
+          34.4132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4692363",
+        "name": "Aghal",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Orakzai",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Aghal\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.792778,
+          33.719167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q3192130",
+        "name": "Kalaya",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Orakzai",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kalaya\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.959722,
+          33.745556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q38249512",
+        "name": "Ghiljo Bazar",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Orakzai",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ghiljo Bazar\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.853811,
+          33.633736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q97355201",
+        "name": "Ghotak Eisa khel",
+        "type": "village",
+        "region": "KP",
+        "district": "Orakzai",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ghotak Eisa khel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.769444,
+          33.669444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6433726",
+        "name": "Kot Allah Dad",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Tank",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kot Allah Dad\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.456192,
+          32.125842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15232711",
+        "name": "Kakka Khel",
+        "type": "town",
+        "region": "KP",
+        "district": "Tank",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Kakka Khel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.471111,
+          32.419444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4663110",
+        "name": "Aba Khel, Tank",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Tank",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Aba Khel, Tank\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.22,
+          32.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q4679335",
+        "name": "Adam Khan Kili",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Tank",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Adam Khan Kili\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.125,
+          32.331944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q19456777",
+        "name": "Ama Khel",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Tank",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Ama Khel\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.516667,
+          32.383333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q21283340",
+        "name": "Pai, Tank",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Tank",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Pai, Tank\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.55,
+          32.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q19458732",
+        "name": "Gul Imam",
+        "type": "settlement",
+        "region": "KP",
+        "district": "Tank",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "English Wikipedia coordinates (en.wikipedia.org page \"Gul Imam\", retrieved 2026-12-21)",
+        "retrieved": "2026-12-21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.533333,
+          32.266667
+        ]
+      }
     }
   ],
   "meta": {
     "counts": {
-      "settlements": 248
+      "settlements": 478
     },
-    "lastExpanded": "2026-12-20"
+    "lastExpanded": "2026-12-22"
   }
 }

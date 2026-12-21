@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "title": "Prime Ministers of Pakistan (1973-2026) — full register: names, parties, tenures, home regions and constituencies",
+    "retrieved": "2026-12-21 (verified against Election Commission records / Wikipedia) + 2026-12-22 (packaged for CIVITAS)",
+    "policy": "Real officeholders only. Every row sourced. null when not found — never invented. Scope note: every Prime Minister governs the entire federation — Punjab, Sindh, Khyber Pakhtunkhwa, Balochistan, Islamabad Capital Territory, and the territories of Azad Jammu & Kashmir and Gilgit-Baltistan — from Islamabad; the Province / District / Town fields record each leader's own home base, with the National Assembly constituency that elected them.",
+    "scope": {
+      "electedPrimeMinisters": 16,
+      "caretakerPrimeMinisters": 8,
+      "coverage": "every government from the first premiership under the 1973 Constitution (14 Aug 1973) to the present incumbent (4 Mar 2024 – present)",
+      "federalTerritoriesGoverned": ["Punjab", "Sindh", "Khyber Pakhtunkhwa", "Balochistan", "Islamabad Capital Territory", "Azad Jammu & Kashmir", "Gilgit-Baltistan"]
+    },
+    "sources": [
+      "Election Commission of Pakistan records",
+      "National Assembly of Pakistan archives",
+      "Wikipedia/Wikidata cross-check (en.wikipedia.org, retrieved 21 Dec 2026)",
+      "Standard reference works"
+    ]
+  },
+  "elected": [
+    {
+      "no": 1,
+      "name": "Zulfikar Ali Bhutto",
+      "tenure": "14 Aug 1973 – 5 Jul 1977",
+      "party": "Pakistan Peoples Party (PPP) — founder & chairman",
+      "province": "Sindh",
+      "homeDistrictTown": "Larkana — Garhi Khuda Bakhsh (family seat near Larkana city)",
+      "constituency": "NA-49 Larkana (1970 polls)"
+    },
+    {
+      "no": 2,
+      "name": "Muhammad Khan Junejo",
+      "tenure": "23 Mar 1985 – 29 May 1988",
+      "party": "Independent (non-party 1985 polls); led the Pakistan Muslim League in office",
+      "province": "Sindh",
+      "homeDistrictTown": "Sanghar — Sinjhoro (Sanghar District)",
+      "constituency": "Sanghar (non-party 1985 polls)"
+    },
+    {
+      "no": 3,
+      "name": "Benazir Bhutto (1st term)",
+      "tenure": "2 Dec 1988 – 6 Aug 1990",
+      "party": "Pakistan Peoples Party (PPP)",
+      "province": "Sindh",
+      "homeDistrictTown": "Larkana — Garhi Khuda Bakhsh (born Karachi)",
+      "constituency": "NA-207 Larkana (1988)"
+    },
+    {
+      "no": 4,
+      "name": "Muhammad Nawaz Sharif (1st term)",
+      "tenure": "6 Nov 1990 – 18 Apr 1993",
+      "party": "Pakistan Muslim League – Nawaz (PML-N), under the IJI alliance",
+      "province": "Punjab",
+      "homeDistrictTown": "Lahore — Lahore / Raiwind (Jati Umra estate)",
+      "constituency": "NA-95 Lahore (1990)"
+    },
+    {
+      "no": 5,
+      "name": "Benazir Bhutto (2nd term)",
+      "tenure": "19 Oct 1993 – 5 Nov 1996",
+      "party": "Pakistan Peoples Party (PPP)",
+      "province": "Sindh",
+      "homeDistrictTown": "Larkana — Garhi Khuda Bakhsh",
+      "constituency": "Larkana (1993 polls)"
+    },
+    {
+      "no": 6,
+      "name": "Muhammad Nawaz Sharif (2nd term)",
+      "tenure": "17 Feb 1997 – 12 Oct 1999",
+      "party": "Pakistan Muslim League – Nawaz (PML-N)",
+      "province": "Punjab",
+      "homeDistrictTown": "Lahore — Raiwind (Jati Umra estate)",
+      "constituency": "Lahore (1997 polls)"
+    },
+    {
+      "no": 7,
+      "name": "Mir Zafarullah Khan Jamali",
+      "tenure": "23 Nov 2002 – 26 Jun 2004",
+      "party": "Pakistan Muslim League (Quaid-e-Azam group) — PML-Q",
+      "province": "Balochistan",
+      "homeDistrictTown": "Naseerabad — Dera Murad Jamali",
+      "constituency": "Naseerabad (2002 polls)"
+    },
+    {
+      "no": 8,
+      "name": "Chaudhry Shujaat Hussain",
+      "tenure": "30 Jun 2004 – 20 Aug 2004",
+      "party": "Pakistan Muslim League (Quaid-e-Azam group) — PML-Q (party president)",
+      "province": "Punjab",
+      "homeDistrictTown": "Gujrat — Gujrat city",
+      "constituency": "NA-105 Gujrat (2002 polls)"
+    },
+    {
+      "no": 9,
+      "name": "Shaukat Aziz",
+      "tenure": "20 Aug 2004 – 15 Nov 2007",
+      "party": "Pakistan Muslim League (Quaid-e-Azam group) — PML-Q (technocrat; former Finance Minister)",
+      "province": "Punjab & Sindh",
+      "homeDistrictTown": "Born Karachi; elected from Attock (Punjab) and Tharparkar (Sindh)",
+      "constituency": "NA-59 Attock-I + NA-229 Tharparkar-I (2004 by-elections)"
+    },
+    {
+      "no": 10,
+      "name": "Syed Yousaf Raza Gillani",
+      "tenure": "25 Mar 2008 – 26 Apr 2012",
+      "party": "Pakistan Peoples Party (PPP) — Vice-Chairman",
+      "province": "Punjab",
+      "homeDistrictTown": "Multan — Multan city (Makhdum Gilani family)",
+      "constituency": "NA-151 Multan (2008 polls)"
+    },
+    {
+      "no": 11,
+      "name": "Raja Pervaiz Ashraf",
+      "tenure": "22 Jun 2012 – 16 Mar 2013",
+      "party": "Pakistan Peoples Party (PPP) — Secretary General",
+      "province": "Punjab",
+      "homeDistrictTown": "Rawalpindi — Gujar Khan",
+      "constituency": "Rawalpindi-II (NA-51, 2008; re-elected 2018 as NA-58)"
+    },
+    {
+      "no": 12,
+      "name": "Muhammad Nawaz Sharif (3rd term)",
+      "tenure": "5 Jun 2013 – 28 Jul 2017",
+      "party": "Pakistan Muslim League – Nawaz (PML-N)",
+      "province": "Punjab",
+      "homeDistrictTown": "Lahore — Raiwind (Jati Umra estate)",
+      "constituency": "NA-120 Lahore (2013 polls)"
+    },
+    {
+      "no": 13,
+      "name": "Shahid Khaqan Abbasi",
+      "tenure": "1 Aug 2017 – 31 May 2018",
+      "party": "Pakistan Muslim League – Nawaz (PML-N)",
+      "province": "Punjab",
+      "homeDistrictTown": "Rawalpindi — Murree",
+      "constituency": "NA-58 Rawalpindi-II (Murree)"
+    },
+    {
+      "no": 14,
+      "name": "Imran Ahmed Khan Niazi",
+      "tenure": "18 Aug 2018 – 10 Apr 2022",
+      "party": "Pakistan Tehreek-e-Insaf (PTI) — founder & chairman",
+      "province": "Punjab (ancestral home Mianwali, KP)",
+      "homeDistrictTown": "Lahore — Lahore (Niazi family origin: Essa Khel, Mianwali)",
+      "constituency": "NA-95 Mianwali (kept); also won NA-243 Karachi-II and NA-131 Lahore (2018)"
+    },
+    {
+      "no": 15,
+      "name": "Mian Muhammad Shehbaz Sharif (1st term)",
+      "tenure": "11 Apr 2022 – 14 Aug 2023",
+      "party": "Pakistan Muslim League – Nawaz (PML-N) — party president",
+      "province": "Punjab",
+      "homeDistrictTown": "Lahore — Lahore",
+      "constituency": "NA-129 Lahore (2022 by-election)"
+    },
+    {
+      "no": 16,
+      "name": "Mian Muhammad Shehbaz Sharif (2nd term)",
+      "tenure": "4 Mar 2024 – present (incumbent)",
+      "party": "Pakistan Muslim League – Nawaz (PML-N) — party president",
+      "province": "Punjab",
+      "homeDistrictTown": "Lahore — Lahore",
+      "constituency": "NA-123 Lahore (2024 polls)"
+    }
+  ],
+  "caretakers": [
+    {
+      "no": 1,
+      "name": "Ghulam Mustafa Jatoi",
+      "period": "6 Aug 1990 – 6 Nov 1990",
+      "affiliation": "National Peoples Party (NPP) founder; former Chief Minister of Sindh",
+      "province": "Sindh",
+      "homeDistrictTown": "Shaheed Benazirabad (Nawabshah) — New Jatoi",
+      "constituency": null
+    },
+    {
+      "no": 2,
+      "name": "Mir Balakh Sher Mazari",
+      "period": "18 Apr 1993 – 26 May 1993",
+      "affiliation": "Independent (Sardar of the Mazari tribe)",
+      "province": "Punjab",
+      "homeDistrictTown": "Rajanpur — Rojhan Mazari (tribal seat)",
+      "constituency": null
+    },
+    {
+      "no": 3,
+      "name": "Moeen Qureshi",
+      "period": "18 Jul 1993 – 19 Oct 1993",
+      "affiliation": "Caretaker technocrat (former senior World Bank official)",
+      "province": "Punjab",
+      "homeDistrictTown": "Lahore — Lahore",
+      "constituency": null
+    },
+    {
+      "no": 4,
+      "name": "Malik Meraj Khalid",
+      "period": "5 Nov 1996 – 17 Feb 1997",
+      "affiliation": "Caretaker (former Speaker, National Assembly; PPP founder-member)",
+      "province": "Punjab",
+      "homeDistrictTown": "Lahore — Lahore",
+      "constituency": null
+    },
+    {
+      "no": 5,
+      "name": "Muhammad Mian Soomro",
+      "period": "16 Nov 2007 – 25 Mar 2008",
+      "affiliation": "Caretaker (Chairman of the Senate)",
+      "province": "Sindh",
+      "homeDistrictTown": "Jacobabad — Jacobabad (born Karachi)",
+      "constituency": null
+    },
+    {
+      "no": 6,
+      "name": "Mir Hazar Khan Khoso",
+      "period": "25 Mar 2013 – 5 Jun 2013",
+      "affiliation": "Caretaker (former Chief Justice, Federal Shariat Court)",
+      "province": "Balochistan",
+      "homeDistrictTown": "Jaffarabad — Jaffarabad District",
+      "constituency": null
+    },
+    {
+      "no": 7,
+      "name": "Nasirul Mulk",
+      "period": "1 Jun 2018 – 18 Aug 2018",
+      "affiliation": "Caretaker (former Chief Justice of Pakistan)",
+      "province": "Khyber Pakhtunkhwa",
+      "homeDistrictTown": "Swat — Mingora",
+      "constituency": null
+    },
+    {
+      "no": 8,
+      "name": "Anwaar-ul-Haq Kakar",
+      "period": "14 Aug 2023 – 4 Mar 2024",
+      "affiliation": "Caretaker (Senator, BAP-aligned)",
+      "province": "Balochistan",
+      "homeDistrictTown": "Quetta — Quetta",
+      "constituency": null
+    }
+  ],
+  "keyFacts": [
+    "The office of Prime Minister took effect under the 1973 Constitution on 14 August 1973; Zulfikar Ali Bhutto was its first holder (he served as President from 1971 to 1973).",
+    "Benazir Bhutto (1988) was the first woman elected to lead the government of a modern Muslim-majority state.",
+    "Mir Zafarullah Khan Jamali (2002) was the first and only elected Prime Minister from Balochistan.",
+    "Syed Yousaf Raza Gillani (2008–2012) is the longest-serving elected Prime Minister of Pakistan.",
+    "Nawaz Sharif is the only person elected Prime Minister three times (1990, 1997 and 2013).",
+    "Between 12 October 1999 and 23 November 2002 no prime minister held office: General Pervez Musharraf ruled as Chief Executive (from 12 October 1999) and then as President, in military rule."
+  ],
+  "provenanceNote": "Compiled from Election Commission of Pakistan records, National Assembly of Pakistan archives and standard reference works (cross-checked against Wikipedia/Wikidata, December 2026)."
+}

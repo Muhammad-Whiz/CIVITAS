@@ -200,6 +200,14 @@
     "confidence": "high"
   },
   {
+    "date": "2026-12-01",
+    "event": "GB local government phase-1 elections (due 5 Dec in Gilgit, Chilas, Skardu) postponed",
+    "location": "GB",
+    "consequence": "First municipal polls in ~20 years slip again; editorial demands a firm date instead of another postponement; no replacement date on record at retrieval (unknown stays unknown).",
+    "source": "Thursday Times editorial 'Gilgit-Baltistan local polls need a firm date' (thursdaytimes.com, 1 Dec 2026, retrieved 2026-12-22)",
+    "confidence": "medium-high (single-outlet editorial reporting a postponement; corroborating notification not retrieved)"
+  },
+  {
     "date": "2026-12-05",
     "event": "Municipal corporation elections in Gilgit, Skardu and Chilas under revised GB schedule",
     "location": "Gilgit, Skardu, Chilas (GB)",
@@ -222,6 +230,30 @@
     "consequence": "Announcement by JKJAAC leader Umar Nazir Kashmiri; protest movement began 7 Jun 2026; Al Jazeera reports apparent calm masks lingering tensions; AJK govt had reinstated 177 cases against JAAC members on 11 Jun",
     "source": "Al Jazeera analysis 15 Dec 2026; Wikipedia '2026 Azad Kashmir protests'; The Current (retrieved 2026-12-18)",
     "confidence": "medium"
+  },
+  {
+    "date": "2026-12-19",
+    "event": "JUI-F stages protests in Khyber and Mohmand districts over alleged detention of party chief Maulana Fazlur Rehman; ordinances to lift immunity of KP lawmakers tabled in Senate",
+    "location": "KP",
+    "consequence": "Adds a fifth major-party voice (after PTI) against the federal security operations in KP; Senate ordinances target legislative immunity during the emergency.",
+    "source": "The Nation, 'JUI-F stages protests in Khyber, Mohmand over alleged detention of party chief' (nation.com.pk, 19 Dec 2026, retrieved 2026-12-22) + The Nation 'Ordinances to lift immunity of KP lawmakers tabled in Senate' (19 Dec 2026)",
+    "confidence": "high (national daily, staff report)"
+  },
+  {
+    "date": "2026-12-20",
+    "event": "AJK Prime Minister forms high-powered committee to address thousands of pending land cases",
+    "location": "AJK",
+    "consequence": "Administrative reform track on land-records backlog in Azad Jammu & Kashmir; committee composition and deadline not yet on record (unknown stays unknown).",
+    "source": "APP via UrduPoint, 'AJK Prime Minister Forms Committee to Address Thousands of Pending Land Cases' (urdupoint.com, 20 Dec 2026, retrieved 2026-12-22)",
+    "confidence": "high (state news agency copy)"
+  },
+  {
+    "date": "2026-12-21",
+    "event": "GB Chief Minister takes notice of Skardu power crisis — Skardu city receiving only one hour of electricity at night",
+    "location": "GB",
+    "consequence": "Winter power-supply failure in Skardu escalates to CM notice; supply improvement measures not yet on record (unknown stays unknown).",
+    "source": "The Nation, 'GB CM takes notice of power crisis in Skardu' (nation.com.pk, 21 Dec 2026, retrieved 2026-12-22)",
+    "confidence": "high (national daily)"
   },
   {
     "date": "2027-01-31",
