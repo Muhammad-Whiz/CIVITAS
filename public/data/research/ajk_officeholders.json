@@ -1,0 +1,420 @@
+{
+  "meta": {
+    "title": "AJK political officeholders 1970-2026",
+    "retrieved": "2026-12-21",
+    "policy": "Verified from fetched Wikipedia list pages only; acting/interim officeholders included as documented and marked in note; day-level dates only where the source gives them; null when not documented. Presidents list begins 1947 as documented on the source page (post predates 1970); prime ministers begin 1975 (post created by the 1974 Interim Constitution era per source). Princely State J&K prime ministers (1917-1947) listed on the same page are out of scope and excluded.",
+    "sources": [
+      {
+        "name": "Wikipedia — President of Azad Kashmir (raw wikitext)",
+        "url": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir",
+        "usedFor": "full list of presidents incl. interim/acting entries and parties"
+      },
+      {
+        "name": "Wikipedia — Prime Minister of Azad Kashmir (raw wikitext)",
+        "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir",
+        "usedFor": "full list of prime ministers 1975-2026 and parties"
+      },
+      {
+        "name": "Wikipedia — 2021 Azad Kashmiri general election (raw wikitext)",
+        "url": "https://en.wikipedia.org/wiki/2021_Azad_Kashmiri_general_election",
+        "usedFor": "cross-check of 2021 PM transition (Farooq Haider → Abdul Qayyum Khan Niazi) and infobox after_election"
+      }
+    ]
+  },
+  "presidents": [
+    {
+      "name": "Sardar Ibrahim Khan",
+      "termStart": "1947-10-24",
+      "termEnd": "1950-05-12",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #1 in source table; source wikitext links name as 'Sardar Muhammad Ibrahim Khan' (alternative spelling preserved); source term start: \"24 Oct 1947\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Ali Ahmed Shah",
+      "termStart": "1950-05-13",
+      "termEnd": "1951-12-04",
+      "party": "Military",
+      "note": "Listed as #2 in source table; source wikitext links name as 'Syed Ali Ahmed Shah' (alternative spelling preserved); source term start: \"13 May 1950\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Mirwaiz Yusuf Shah",
+      "termStart": "1951-12-05",
+      "termEnd": "1952-05-20",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #3 in source table; source term start: \"5 Dec 1951\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Raja Haydar Khan (interim)",
+      "termStart": "1952-05-18",
+      "termEnd": "1952-06-21",
+      "party": null,
+      "note": "Interim officeholder, marked [A] in source table; source wikitext links name as 'Raja Muhammad Haydar Khan' (alternative spelling preserved); source term start: \"18 May 1952\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sher Ahmed Khan",
+      "termStart": "1952-06-21",
+      "termEnd": "1956-05-30",
+      "party": "Military",
+      "note": "Listed as #4 in source table; source term start: \"21 Jun 1952\"; Party shown as Military (Pakistani Armed Forces) in source table.",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Mirwaiz Yusuf Shah (2)",
+      "termStart": "1956-05-30",
+      "termEnd": "1956-09-08",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #5 in source table; source term start: \"30 May 1956\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Abdul Qayyum",
+      "termStart": "1956-09-08",
+      "termEnd": "1957-04-13",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #6 in source table; source wikitext links name as 'Sardar Mohammad Abdul Qayyum Khan' (alternative spelling preserved); source term start: \"8 Sep 1956\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Ibrahim Khan (2)",
+      "termStart": "1957-04-13",
+      "termEnd": "1959-04-30",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #7 in source table; source wikitext links name as 'Sardar Muhammad Ibrahim Khan' (alternative spelling preserved); source term start: \"13 Apr 1957\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Khurshid Hasan Khurshid",
+      "termStart": "1959-05-01",
+      "termEnd": "1964-08-07",
+      "party": "Jammu and Kashmir Liberation League",
+      "note": "Listed as #8 in source table; source term start: \"1 May 1959\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Abdul Hamid Khan",
+      "termStart": "1964-08-07",
+      "termEnd": "1969-10-07",
+      "party": null,
+      "note": "Listed as #9 in source table; source wikitext links name as 'Abdul Hamid Khan (Azad Kashmiri politician)' (alternative spelling preserved); source term start: \"7 Aug 1964\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Abdul Rahman Khan (interim)",
+      "termStart": "1969-10-07",
+      "termEnd": "1970-10-30",
+      "party": "Military",
+      "note": "Interim officeholder, marked [A] in source table; source wikitext links name as 'Abdul Rahman Khan (Azad Kashmiri politician)' (alternative spelling preserved); source term start: \"7 Oct 1969\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Abdul Qayyum (2)",
+      "termStart": "1970-10-30",
+      "termEnd": "1975-04-16",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #10 in source table; source wikitext links name as 'Sardar Mohammad Abdul Qayyum Khan' (alternative spelling preserved); source term start: \"30 Oct 1970\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sheikh Manzar Masaud (interim)",
+      "termStart": "1975-04-16",
+      "termEnd": "1975-06-05",
+      "party": null,
+      "note": "Interim officeholder, marked [A] in source table; source term start: \"16 Apr 1975\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Ibrahim Khan (3)",
+      "termStart": "1975-06-05",
+      "termEnd": "1978-10-30",
+      "party": "Azad Muslim Conference",
+      "note": "Listed as #11 in source table; source wikitext links name as 'Sardar Muhammad Ibrahim Khan' (alternative spelling preserved); source term start: \"5 Jun 1975\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Muhammad Hayat Khan",
+      "termStart": "1978-10-30",
+      "termEnd": "1983-02-01",
+      "party": "Military",
+      "note": "Listed as #12 in source table; source wikitext links name as 'Muhammad Hayat Khan (Azad Kashmiri politician)' (alternative spelling preserved); source term start: \"30 Oct 1978\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Abdul Rahman Khan",
+      "termStart": "1983-02-01",
+      "termEnd": "1985-10-01",
+      "party": "Military",
+      "note": "Listed as #13 in source table; source wikitext links name as 'Abdul Rahman Khan (Azad Kashmiri politician)' (alternative spelling preserved); source term start: \"1 Feb 1983\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Abdul Qayyum (3)",
+      "termStart": "1985-10-01",
+      "termEnd": "1991-07-20",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #14 in source table; source wikitext links name as 'Sardar Mohammad Abdul Qayyum Khan' (alternative spelling preserved); source term start: \"1 Oct 1985\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Muhammad Ishaq Zaffar (interim)",
+      "termStart": "1991-07-20",
+      "termEnd": "1991-07-29",
+      "party": "Pakistan Peoples Party",
+      "note": "Interim officeholder, marked [A] in source table; source wikitext links name as 'Sahibzada Muhammad Ishaq Zaffar' (alternative spelling preserved); source term start: \"20 Jul 1991\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Abdul Rashid Abbasi (interim)",
+      "termStart": "1991-07-29",
+      "termEnd": "1991-08-12",
+      "party": null,
+      "note": "Interim officeholder, marked [A] in source table; source term start: \"29 Jul 1991\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Sikandar Hayat",
+      "termStart": "1991-08-12",
+      "termEnd": "1996-05-12",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #15 in source table; source wikitext links name as 'Sardar Sikandar Hayat Khan' (alternative spelling preserved); source term start: \"12 Aug 1991\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Abdul Rashid Abbasi (interim)",
+      "termStart": "1996-05-12",
+      "termEnd": "1996-05-22",
+      "party": null,
+      "note": "Interim officeholder, marked [A] in source table; source term start: \"12 May 1996\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Sikandar Hayat (2)",
+      "termStart": "1996-05-23",
+      "termEnd": "1996-08-11",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #16 in source table; source wikitext links name as 'Sardar Sikandar Hayat Khan' (alternative spelling preserved); source term start: \"23 May 1996\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Abdul Rashid Abbasi (interim)",
+      "termStart": "1996-08-11",
+      "termEnd": "1996-08-25",
+      "party": null,
+      "note": "Interim officeholder, marked [A] in source table; source term start: \"11 Aug 1996\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Ibrahim Khan (4)",
+      "termStart": "1996-08-25",
+      "termEnd": "2001-08-25",
+      "party": "Jammu Kashmir Peoples Party",
+      "note": "Listed as #17 in source table; source wikitext links name as 'Sardar Muhammad Ibrahim Khan' (alternative spelling preserved); source term start: \"25 Aug 1996\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Anwar Khan",
+      "termStart": "2001-08-25",
+      "termEnd": "2006-08-25",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #18 in source table; source wikitext links name as 'Muhammad Anwar Khan (Azad Kashmiri politician)' (alternative spelling preserved); source term start: \"25 Aug 2001\"; Also spelled \"Muhammad Anwar Khan\" (wikitext link target).",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Raja Zulqarnain Khan",
+      "termStart": "2006-08-25",
+      "termEnd": "2011-08-25",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #19 in source table; source wikitext links name as 'Raja Muhammad Zulqarnain Khan' (alternative spelling preserved); source term start: \"25 Aug 2006\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Yaqoob Khan",
+      "termStart": "2011-08-25",
+      "termEnd": "2016-08-25",
+      "party": "Pakistan Peoples Party",
+      "note": "Listed as #20 in source table; source wikitext links name as 'Sardar Muhammad Yaqoob Khan' (alternative spelling preserved); source term start: \"25 Aug 2011\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Masood Khan",
+      "termStart": "2016-08-25",
+      "termEnd": "2021-08-25",
+      "party": "Pakistan Muslim League (N)",
+      "note": "Listed as #21 in source table; source term start: \"25 Aug 2016\".",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sultan Mehmood Chaudhry",
+      "termStart": "2021-08-25",
+      "termEnd": "2026-01-31",
+      "party": "Pakistan Tehreek-e-Insaf",
+      "note": "Listed as #22 in source table; source term start: \"25 Aug 2021\"; Term start 25 Aug 2021 cited to Dawn (25 August 2021) on source page; term end 31 Jan 2026 per source table.",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Chaudhry Latif Akbar (acting)",
+      "termStart": "2026-01-31",
+      "termEnd": "2026-08-25",
+      "party": "Pakistan People's Party",
+      "note": "Acting officeholder, marked [A] in source table; source term start: \"31 Jan 2026\"; Acting president between Sultan Mehmood Chaudhry and Chaudhry Tariq Farooq per source table.",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Chaudhry Tariq Farooq (acting)",
+      "termStart": "2026-08-25",
+      "termEnd": "2026-09-24",
+      "party": "Pakistan Muslim League (N)",
+      "note": "Acting officeholder, marked [A] in source table; source term start: \"25 Aug 2026\"; Acting president per source table. Also LA-7 runner-up (PML-N) in 2021 election page.",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    },
+    {
+      "name": "Muhammad Najeeb Naqi Khan",
+      "termStart": "2026-09-24",
+      "termEnd": null,
+      "party": "Pakistan Muslim League(N)",
+      "note": "Listed as #23 in source table; source term start: \"24 Sep 2026\"; Incumbent as of retrieval. Source table shows party as \"Pakistan Muslim League(N)\" (wikitext links \"Pakistan Muslim League – Nawaz\"); the 2021 election page records the same person as AJKMC runner-up in LA-31 — party affiliation change not explained on either page.",
+      "source": "https://en.wikipedia.org/wiki/President_of_Azad_Kashmir"
+    }
+  ],
+  "primeMinisters": [
+    {
+      "name": "Abdul Hamid Khan",
+      "termStart": "1975-07-05",
+      "termEnd": "1977-08-31",
+      "party": "Pakistan Peoples Party",
+      "note": "Listed as #1 in source table; source wikitext links name as 'khan Abdul Hamid Khan (Prime Minister)' (alternative spelling preserved); Inaugural prime minister (1975-1977 per source infobox).",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Sikandar Hayat",
+      "termStart": "1985-06-17",
+      "termEnd": "1990-06-28",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #2 in source table; source wikitext links name as 'Sardar Sikandar Hayat Khan' (alternative spelling preserved).",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Raja Mumtaz Hussain",
+      "termStart": "1990-06-29",
+      "termEnd": "1991-07-05",
+      "party": "Pakistan Peoples Party",
+      "note": "Listed as #3 in source table; source wikitext links name as 'Raja Mumtaz Hussain Rathore' (alternative spelling preserved); Page timeline chart spells the name \"Raja Mummtaz Hussain Rathore\" (alternative spelling preserved); wikitext link target is \"Raja Mumtaz Hussain Rathore\".",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Abdul Qayyum",
+      "termStart": "1991-07-29",
+      "termEnd": "1996-07-29",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #4 in source table; source wikitext links name as 'Muhammad Abdul Qayyum Khan' (alternative spelling preserved); Wikitext links \"Muhammad Abdul Qayyum Khan\".",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sultan Mehmood Chaudhry",
+      "termStart": "1996-07-30",
+      "termEnd": "2001-07-24",
+      "party": "Pakistan Peoples Party",
+      "note": "Listed as #5 in source table.",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Sikandar Hayat",
+      "termStart": "2001-07-25",
+      "termEnd": "2006-07-23",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #6 in source table; source wikitext links name as 'Sardar Sikandar Hayat Khan' (alternative spelling preserved).",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Attique Ahmed",
+      "termStart": "2006-07-24",
+      "termEnd": "2009-01-06",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #7 in source table; source wikitext links name as 'Sardar Attique Ahmed Khan' (alternative spelling preserved).",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Yaqoob Khan",
+      "termStart": "2009-01-07",
+      "termEnd": "2009-10-22",
+      "party": "Independent",
+      "note": "Listed as #8 in source table; source wikitext links name as 'Sardar Muhammad Yaqoob Khan' (alternative spelling preserved).",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Raja Farooq Haider",
+      "termStart": "2009-10-23",
+      "termEnd": "2010-07-29",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #9 in source table.",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Attique Ahmed",
+      "termStart": "2010-07-29",
+      "termEnd": "2011-07-26",
+      "party": "All Jammu and Kashmir Muslim Conference",
+      "note": "Listed as #10 in source table; source wikitext links name as 'Sardar Attique Ahmed Khan' (alternative spelling preserved).",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Chaudhry Abdul Majeed",
+      "termStart": "2011-07-26",
+      "termEnd": "2016-07-30",
+      "party": "Pakistan Peoples Party",
+      "note": "Listed as #11 in source table; source wikitext links name as 'Chaudhry Abdul Majid' (alternative spelling preserved).",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Raja Farooq Haider",
+      "termStart": "2016-07-31",
+      "termEnd": "2021-07-30",
+      "party": "Pakistan Muslim League (N)",
+      "note": "Listed as #12 in source table.",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Sardar Abdul Qayyum Niazi",
+      "termStart": "2021-08-04",
+      "termEnd": "2022-04-14",
+      "party": "Pakistan Tehreek-e-Insaf",
+      "note": "Listed as #13 in source table; source wikitext links name as 'Abdul Qayyum Khan Niazi' (alternative spelling preserved); Took office 4 Aug 2021 per source table; the same page's timeline chart shows 31/07/2021 (internal discrepancy recorded in evidence log).",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Tanveer Ilyas",
+      "termStart": "2022-04-18",
+      "termEnd": "2023-04-11",
+      "party": "Pakistan Tehreek-e-Insaf",
+      "note": "Listed as #14 in source table; Spelled \"Sardar Tanveer Ilyas\" on the 2021 election page (alternative spelling preserved).",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Chaudhry Anwarul Haq",
+      "termStart": "2023-04-20",
+      "termEnd": "2025-11-17",
+      "party": "Pakistan Tehreek-e-Insaf forward bloc",
+      "note": "Listed as #15 in source table; Page timeline chart spells the name \"Chaudhry Anwar-ul-Haq\" (alternative spelling preserved). Party recorded as \"Pakistan Tehreek-e-Insaf forward bloc\" per source table.",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Faisal Mumtaz Rathore",
+      "termStart": "2025-11-17",
+      "termEnd": "2026-08-28",
+      "party": "Pakistan Peoples Party",
+      "note": "Listed as #16 in source table; Ousted via motion of no confidence per source page introduction.",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    },
+    {
+      "name": "Iftikhar Gilani",
+      "termStart": "2026-08-28",
+      "termEnd": null,
+      "party": "Pakistan Muslim League (N)",
+      "note": "Listed as #17 in source table; Incumbent as of retrieval; took office after ousting of Faisal Mumtaz Rathore via motion of no confidence per source page.",
+      "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_Azad_Kashmir"
+    }
+  ]
+}

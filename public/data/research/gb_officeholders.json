@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "title": "GB political officeholders 1975-2026",
+    "retrieved": "2026-12-21",
+    "policy": "Only officeholders documented on pages fetched in this session. null/UNKNOWN when not found - never invented. Alternative spellings preserved in notes. Caretaker officeholders are flagged (party null). Documented fact vs media report distinguished in notes where relevant.",
+    "scope": "Governor and Chief Minister offices exist only from the GB Empowerment and Self-Governance Order 2009 (formation 16 Sep 2009 per Governor infobox; first CM 11 Dec 2009). No pre-2009 chief-executive succession list was found in fetched sources; recorded as UNKNOWN. Task window '1975-2026': pre-2009 era coverage is therefore limited to what fetched sources document.",
+    "currentStatus": {
+      "asOf": "2026-12-21",
+      "governor": "Syed Mehdi Shah (PPP), incumbent since 15 August 2022 per Governor page",
+      "chiefMinister": "Amjad Hussain Azar (PPP), incumbent since 6 July 2026 per Chief Minister page",
+      "assembly": "4th Gilgit-Baltistan Assembly, June 2026 to present (Assembly page). Speaker Imran Nadeem (PPP), Deputy Speaker Malik Kifayatur Rehman (PML(N)), Leader of the Opposition Hafiz Hafeezur Rehman (PML(N)), all elected 22 June 2026."
+    },
+    "nextElectionStatus": {
+      "taskPremise": "Task premise: next GB election 'due 2023, postponed/delayed'. NOT corroborated by fetched sources: no 2023 GB general election is documented on any fetched page; the 3rd Assembly (elected 15 Nov 2020) ran a 5-year term to 24 Nov 2025 (Assembly page 'List of Assemblies': Third Assembly November 2020 to November 2025).",
+      "statusAsOfLate2026": "HELD. The delayed next election took place on 7 June 2026 (2026 Gilgit Baltistan Assembly election). Timeline documented on the 2026 election page: 24 Nov 2025 Assembly completed 5-year tenure, elections due within 60 days, caretaker CM Yar Muhammad appointed; 2 Dec 2025 ECGB set polling for 24 Jan 2026; 18 Dec 2025 ECGB announced delay after consultation with 20 political parties citing harsh weather (Dawn, Jamil Nagri); 11 Apr 2026 ECGB announced new schedule; polls held 7 June 2026; 24 general seats of 33 (6 women + 3 technocrat seats reserved); turnout 57.69%.",
+      "aftermath": "Official results: PPP 10 general seats, PML(N) 6, PTI-supported independents 2, MWM 1, other independents 5 (Dawn). After reserved-seat allotment and re-polls: PPP 15, PML(N) 9, IPP 7, MWM 1, PTI-supported independent 1. PPP-PML(N) power-sharing deal 20 June 2026; Amjad Hussain Azar elected CM unopposed 22 June 2026, sworn in 6 July 2026. Fida Muhammad Nashad (PPP, GBA-9) disqualified by the Supreme Appellate Court on 9 July 2026 before being sworn in; re-polling in GBA-15 and GBA-17 held 12 July 2026. Next election per Assembly infobox: 'No later than 6 August 2031'.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+        "https://en.wikipedia.org/wiki/List_of_members_of_the_3rd_Assembly_of_Gilgit-Baltistan",
+        "https://en.wikipedia.org/wiki/Gilgit-Baltistan_Assembly"
+      ]
+    },
+    "sources": [
+      {
+        "name": "Governor of Gilgit-Baltistan — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Governor_of_Gilgit-Baltistan",
+        "retrieved": "2026-12-21"
+      },
+      {
+        "name": "Chief Minister of Gilgit-Baltistan — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan",
+        "retrieved": "2026-12-21"
+      },
+      {
+        "name": "Gilgit-Baltistan Assembly — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gilgit-Baltistan_Assembly",
+        "retrieved": "2026-12-21"
+      },
+      {
+        "name": "2009 Gilgit-Baltistan Assembly election — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2009_Gilgit-Baltistan_Assembly_election",
+        "retrieved": "2026-12-21"
+      },
+      {
+        "name": "2026 Gilgit Baltistan Assembly election — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2026_Gilgit_Baltistan_Assembly_election",
+        "retrieved": "2026-12-21"
+      },
+      {
+        "name": "List of members of the 3rd Assembly of Gilgit-Baltistan — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_members_of_the_3rd_Assembly_of_Gilgit-Baltistan",
+        "retrieved": "2026-12-21"
+      },
+      {
+        "name": "Gilgit-Baltistan Council — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gilgit-Baltistan_Council",
+        "retrieved": "2026-12-21"
+      }
+    ]
+  },
+  "governors": [
+    {
+      "name": "Qamar Zaman Kaira",
+      "termStart": "16 September 2009",
+      "termEnd": "22 March 2010",
+      "party": "Pakistan Peoples Party",
+      "note": "Acting governor; first holder of the post after GB was granted provincial status under the GB (Empowerment and Self-Governance) Order 2009. Source table lists office 'Entered office 16 Sep 2009'.",
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Shama Khalid",
+      "termStart": "23 March 2010",
+      "termEnd": "16 September 2010",
+      "party": "Pakistan Peoples Party",
+      "note": "Source table gives left-office date 16 September 2010.",
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Wazir Baig",
+      "termStart": "17 September 2010",
+      "termEnd": "26 January 2011",
+      "party": "Pakistan Peoples Party",
+      "note": "Acting governor.",
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Pir Karam Ali Shah",
+      "termStart": "27 January 2011",
+      "termEnd": "15 February 2015",
+      "party": "Pakistan Peoples Party",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Chaudhry Muhammad Barjees Tahir",
+      "termStart": "16 February 2015",
+      "termEnd": "24 November 2015",
+      "party": "Pakistan Muslim League (N)",
+      "note": "Acting governor.",
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Mir Ghazanfar Ali Khan",
+      "termStart": "24 November 2015",
+      "termEnd": "14 September 2018",
+      "party": "Pakistan Muslim League (N)",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Raja Jalal Hussain Maqpoon",
+      "termStart": "30 September 2018",
+      "termEnd": "11 April 2022",
+      "party": "Pakistan Tehreek-e-Insaf",
+      "note": "Governor page table gives left office 11 April 2022; page's own timeline graphic shows term ending 10/04/2022. Joined Istehkam-e-Pakistan Party on 11 Feb 2026 (per 2026 election page timeline).",
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Syed Mehdi Shah",
+      "termStart": "15 August 2022",
+      "termEnd": null,
+      "party": "Pakistan Peoples Party",
+      "note": "Incumbent as of retrieval date per Governor page; still Governor in June-July 2026 per 2026 election page timeline (administered oaths 26 Nov 2025 and 6 July 2026). Previously the 1st Chief Minister of GB.",
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Gilgit-Baltistan"
+    }
+  ],
+  "chiefExecutives": [
+    {
+      "name": "Mir Ghazanfar Ali Khan",
+      "termStart": null,
+      "termEnd": null,
+      "party": "Pakistan Muslim League (Q)",
+      "note": "Only pre-2009 head-of-government-era officeholder documented in fetched sources: the 2009 election page infobox records the office he held immediately before the 2009 election as 'Deputy Chief Executive' (title field) with Mir Ghazanfar Ali Khan as before_election. Term dates not stated.",
+      "source": "https://en.wikipedia.org/wiki/2009_Gilgit-Baltistan_Assembly_election"
+    },
+    {
+      "name": "UNKNOWN",
+      "termStart": null,
+      "termEnd": null,
+      "party": null,
+      "note": "The full pre-2009 'Chief Executive of the Northern Areas' succession (the office was held federally before the 2009 order) is NOT documented in any page fetched this session. 2009 election page Background states only that the Northern Areas were formed in 1970 and 'ruled directly from Islamabad' until the Gilgit-Baltistan Empowerment and Self-Governance Order 2009. Recorded as UNKNOWN per no-fabrication policy.",
+      "source": "https://en.wikipedia.org/wiki/2009_Gilgit-Baltistan_Assembly_election"
+    }
+  ],
+  "chiefMinisters": [
+    {
+      "name": "Syed Mehdi Shah",
+      "termStart": "11 December 2009",
+      "termEnd": "11 December 2014",
+      "party": "Pakistan Peoples Party",
+      "note": "1st CM; elected unopposed 10-11 Dec 2009 per 2009 election page Aftermath. Later Governor of GB (15 Aug 2022-).",
+      "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Sher Jehan Mir",
+      "termStart": "12 December 2014",
+      "termEnd": "26 June 2015",
+      "party": null,
+      "note": "Caretaker chief minister (party field null; source marks office as Caretaker, not party-affiliated). Source page spells name 'Sher Jehan Mir'; Dawn ref cited on page titled 'Sher Jahan Mir appointed GB's caretaker chief minister' (alternative spelling preserved).",
+      "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Hafiz Hafeezur Rehman",
+      "termStart": "26 June 2015",
+      "termEnd": "23 June 2020",
+      "party": "Pakistan Muslim League Nawaz (PML-N)",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Mir Afzal",
+      "termStart": "24 June 2020",
+      "termEnd": "30 November 2020",
+      "party": null,
+      "note": "Caretaker chief minister.",
+      "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Khalid Khurshid",
+      "termStart": "1 December 2020",
+      "termEnd": "4 July 2023",
+      "party": "Pakistan Tehreek-e-Insaf",
+      "note": "Full name on 2020 election page: 'Muhammad Khalid Khurshid Khan'; Assembly page CM table gives entry date 30 November 2020 (variant; CM page says 1 December 2020). Disqualified and de-seated 4 July 2023 by a three-member bench of the GB Chief Court over a fake law degree (allegation proven in court per cited media); PTI government dissolved. Also the winner of GBLA-13 in 2020.",
+      "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Gulbar Khan",
+      "termStart": "13 July 2023",
+      "termEnd": "24 November 2025",
+      "party": "Pakistan Tehreek-e-Insaf (PTI forward bloc per CM page; Assembly page lists PTI)",
+      "note": "Elected CM 13 July 2023 with 19 votes incl. PML(N)/PPP/JUI(F) support and a PTI forward bloc; lost his GBA-18 Diamer-IV seat in the 2026 election.",
+      "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Yar Muhammad",
+      "termStart": "26 November 2025",
+      "termEnd": "5 July 2026",
+      "party": null,
+      "note": "Caretaker chief minister; retired Justice of the GB Chief Court, appointed by PM Shehbaz Sharif and President Asif Ali Zardari after the Assembly completed its 5-year term on 24 Nov 2025; oath administered 26 Nov 2025 by Governor Syed Mehdi Shah. Tribune ref cited on members page styles him 'Justice (retd) Yar Muhammad Khan' (alternative spelling). Assembly page CM table gives left-office date 6 July 2026 (variant; CM page says 5 July 2026). Caretaker cabinet sworn in 6 January 2026.",
+      "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan"
+    },
+    {
+      "name": "Amjad Hussain Azar",
+      "termStart": "6 July 2026",
+      "termEnd": null,
+      "party": "Pakistan People's Party",
+      "note": "Incumbent as of retrieval date. Elected unopposed CM on 22 June 2026 by the 4th Assembly; oath of office administered 6 July 2026 by Governor Syed Mehdi Shah. PPP-PML(N) power-sharing deal announced 20 June 2026; IPP announced support 21 June 2026. Also the documented 2020 winner of GBLA-1 (and per the 2020 page, GBA-4) and Leader of the Opposition 30 Nov 2020 - 13 Jul 2023.",
+      "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Gilgit-Baltistan"
+    }
+  ]
+}

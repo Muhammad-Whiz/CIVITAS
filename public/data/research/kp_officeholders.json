@@ -1,0 +1,783 @@
+{
+  "meta": {
+    "title": "KP political officeholders 1970-2026",
+    "retrieved": "2026-12-21",
+    "policy": "Full registers as documented on the fetched Wikipedia list pages, including pre-1970 NWFP-era entries shown on those pages, caretakers and interval rows (Governor's rule / martial law / office abolished). Names spelled exactly as printed (incl. era names NWFP). Documented conflicts are preserved and flagged, never silently resolved. Dates normalized to ISO where the page gave a complete date; \"UNKNOWN:\" prefix marks unparseable dates.",
+    "sources": [
+      {
+        "name": "Wikipedia: List of chief ministers of Khyber Pakhtunkhwa",
+        "url": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa",
+        "retrieved": "2026-12-21"
+      },
+      {
+        "name": "Wikipedia: Chief Minister of Khyber Pakhtunkhwa",
+        "url": "https://en.wikipedia.org/wiki/Chief_Minister_of_Khyber_Pakhtunkhwa",
+        "retrieved": "2026-12-21"
+      },
+      {
+        "name": "Wikipedia: Governor of Khyber Pakhtunkhwa",
+        "url": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa",
+        "retrieved": "2026-12-21"
+      }
+    ],
+    "conflictNotes": [
+      "2013 caretaker CM: list page prints 'Imran Ahmed Khan Niazi (caretaker)' (20 Mar - 31 May 2013) but the reference cited in the same row is titled 'Justice Tariq Parvez named as K-P interim chief minister' - internal contradiction on the source page, preserved as printed and flagged.",
+      "Current KP executive (as of fetch date 2026-12-21): CM list page infobox says incumbent = 'Governor's rule' since 11 Oct 2026; Chief Minister of KP page infobox says incumbent = Pir Sabir Shah since 10 Dec 2026; Governor page row 34 affiliation cell says 'Governor Rule (October 11 - Present)'. Conflict preserved.",
+      "Governor Faisal Karim Kundi took office: 5 May 2024 (list table) vs 4 May 2024 (page infobox). Both recorded.",
+      "Governor table lists Arbab Sikandar Khan took office 29 Apr 1972 while predecessor Hayat Sherpao's left-office is listed 30 Apr 1972 - overlap preserved as printed."
+    ]
+  },
+  "chiefMinisters": [
+    {
+      "type": "substantive",
+      "tenureNo": "1",
+      "name": "Sahibzada Abdul Qayyum",
+      "party": "United Muslim Nationalist Party",
+      "termStart": "1937-04-01",
+      "termEnd": "1937-09-07",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "2",
+      "name": "Khan Abdul Jabbar Khan",
+      "party": "INC",
+      "termStart": "1937-09-07",
+      "termEnd": "1939-11-10",
+      "note": "first tenure",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "interval",
+      "name": null,
+      "party": null,
+      "termStart": "1939-11-10",
+      "termEnd": "1943-05-25",
+      "note": "Governor's rule (no chief minister; interval row as printed in list table)",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "3",
+      "name": "Sardar Aurang Zeb Khan",
+      "party": "All-India Muslim League",
+      "termStart": "1943-05-25",
+      "termEnd": "1945-03-16",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "4",
+      "name": "Khan Abdul Jabbar Khan",
+      "party": "INC",
+      "termStart": "1945-03-16",
+      "termEnd": "1947-08-22",
+      "note": "second tenure",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "5",
+      "name": "Abdul Qayyum Khan Kashmiri",
+      "party": "PML",
+      "termStart": "1947-08-23",
+      "termEnd": "1953-04-23",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "6",
+      "name": "Sardar Abdur Rashid Khan",
+      "party": "PML",
+      "termStart": "1953-04-23",
+      "termEnd": "1955-07-18",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "7",
+      "name": "Sardar Bahadur Khan",
+      "party": "PML",
+      "termStart": "1955-07-19",
+      "termEnd": "1955-10-14",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "interval",
+      "name": null,
+      "party": null,
+      "termStart": "1955-10-14",
+      "termEnd": "1970-06-30",
+      "note": "Office abolished Province incorporated into West Pakistan (no chief minister; interval row as printed in list table)",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "interval",
+      "name": null,
+      "party": null,
+      "termStart": "1970-07-01",
+      "termEnd": "1972-02-29",
+      "note": "Office vacant under martial-law administration (no chief minister; interval row as printed in list table)",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "8",
+      "name": "Mufti Mahmud",
+      "party": "JUI",
+      "termStart": "1972-03-01",
+      "termEnd": "1973-02-15",
+      "note": "Era name as documented: province was North-West Frontier Province (NWFP) at this time.",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "9",
+      "name": "Sardar Inayatullah Khan Gandapur",
+      "party": "PPP",
+      "termStart": "1973-04-29",
+      "termEnd": "1975-02-16",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "interval",
+      "name": null,
+      "party": null,
+      "termStart": "1975-02-16",
+      "termEnd": "1975-05-03",
+      "note": "Governor's rule (no chief minister; interval row as printed in list table)",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "10",
+      "name": "Nasrullah Khan Khattak",
+      "party": "PPP",
+      "termStart": "1975-05-03",
+      "termEnd": "1977-04-09",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "11",
+      "name": "Muhammad Iqbal Khan Jadoon",
+      "party": "PPP",
+      "termStart": "1977-04-09",
+      "termEnd": "1977-07-05",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "interval",
+      "name": null,
+      "party": null,
+      "termStart": "1977-07-05",
+      "termEnd": "1985-04-07",
+      "note": "Martial-law administration (no chief minister; interval row as printed in list table)",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "12",
+      "name": "Arbab Jehangir Khan",
+      "party": "Independent",
+      "termStart": "1985-04-07",
+      "termEnd": "1988-05-31",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "caretaker",
+      "tenureNo": "–",
+      "name": "Fazle Haq",
+      "party": "Caretaker",
+      "termStart": "1988-05-31",
+      "termEnd": "1988-12-02",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "13",
+      "name": "Aftab Ahmad Sherpao",
+      "party": "PPP",
+      "termStart": "1988-12-02",
+      "termEnd": "1990-08-07",
+      "note": "first tenure",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "14",
+      "name": "Mir Afzal Khan",
+      "party": "IJI",
+      "termStart": "1990-08-07",
+      "termEnd": "1993-07-19",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "caretaker",
+      "tenureNo": "–",
+      "name": "Mufti Muhammad Abbas",
+      "party": "Caretaker",
+      "termStart": "1993-07-20",
+      "termEnd": "1993-10-20",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "15",
+      "name": "Pir Sabir Shah",
+      "party": "PML(N)",
+      "termStart": "1993-10-20",
+      "termEnd": "1994-02-25",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "interval",
+      "name": null,
+      "party": null,
+      "termStart": "1994-02-25",
+      "termEnd": "1994-04-24",
+      "note": "Governor's rule (no chief minister; interval row as printed in list table)",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "16",
+      "name": "Aftab Ahmad Sherpao",
+      "party": "PPP",
+      "termStart": "1994-04-24",
+      "termEnd": "1996-11-12",
+      "note": "second tenure",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "caretaker",
+      "tenureNo": "–",
+      "name": "Raja Sikander Zaman",
+      "party": "Caretaker",
+      "termStart": "1996-11-12",
+      "termEnd": "1997-02-21",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "17",
+      "name": "Mehtab Ahmed Khan",
+      "party": "PML(N)",
+      "termStart": "1997-02-21",
+      "termEnd": "1999-10-12",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "interval",
+      "name": null,
+      "party": null,
+      "termStart": "1999-10-12",
+      "termEnd": "2002-11-30",
+      "note": "Governor's rule and military administration (no chief minister; interval row as printed in list table)",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "18",
+      "name": "Akram Khan Durrani",
+      "party": "JUI(F)",
+      "termStart": "2002-11-30",
+      "termEnd": "2007-10-11",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "caretaker",
+      "tenureNo": "–",
+      "name": "Shamsul Mulk",
+      "party": "Caretaker",
+      "termStart": "2007-10-11",
+      "termEnd": "2008-03-31",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "19",
+      "name": "Haider Khan Hoti",
+      "party": "ANP",
+      "termStart": "2008-03-31",
+      "termEnd": "2013-03-20",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "caretaker",
+      "tenureNo": "–",
+      "name": "Imran Ahmed Khan Niazi",
+      "party": "Caretaker",
+      "termStart": "2013-03-20",
+      "termEnd": "2013-05-31",
+      "note": "Name as printed on the CM list page; the reference cited in the same row is titled 'Justice Tariq Parvez named as K-P interim chief minister' (The Express Tribune, 15 Mar 2013) - internal contradiction on the source page; recorded as printed, flagged as unverified/conflicting.",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "20",
+      "name": "Pervez Khattak",
+      "party": "PTI",
+      "termStart": "2013-05-31",
+      "termEnd": "2018-05-28",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "caretaker",
+      "tenureNo": "–",
+      "name": "Dost Muhammad Khan",
+      "party": "Caretaker",
+      "termStart": "2018-06-06",
+      "termEnd": "2018-08-16",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "21",
+      "name": "Mahmood Khan",
+      "party": "PTI",
+      "termStart": "2018-08-17",
+      "termEnd": "2023-01-21",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "caretaker",
+      "tenureNo": "–",
+      "name": "Muhammad Azam Khan",
+      "party": "Caretaker",
+      "termStart": "2023-01-21",
+      "termEnd": "2023-11-11",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "caretaker",
+      "tenureNo": "–",
+      "name": "Arshad Hussain Shah",
+      "party": "Caretaker",
+      "termStart": "2023-11-12",
+      "termEnd": "2024-03-01",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "22",
+      "name": "Ali Amin Gandapur",
+      "party": "PTI",
+      "termStart": "2024-03-02",
+      "termEnd": "2025-10-15",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "tenureNo": "23",
+      "name": "Sohail Afridi",
+      "party": "PTI",
+      "termStart": "2025-10-15",
+      "termEnd": "2026-10-11",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "interval",
+      "name": null,
+      "party": null,
+      "termStart": "2026-10-11",
+      "termEnd": null,
+      "note": "Infobox of the CM list page states incumbent = 'Governor's rule', incumbent_since 11 October 2026 (after Sohail Afridi's listed term end of 11 October 2026). Conflicting claim on Chief_Minister_of_Khyber_Pakhtunkhwa page lists Pir Sabir Shah as incumbent since 10 December 2026 - unresolved conflict between fetched pages.",
+      "source": "https://en.wikipedia.org/wiki/List_of_chief_ministers_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "conflicting-claim",
+      "name": "Pir Sabir Shah",
+      "party": null,
+      "termStart": "2026-12-10",
+      "termEnd": null,
+      "note": "Infobox of 'Chief Minister of Khyber Pakhtunkhwa' page (fetched 2026-12-21) lists incumbent = Pir Sabir Shah, incumbent_since 10 December 2026. CONFLICTS with the 'List of chief ministers of Khyber Pakhtunkhwa' page infobox (incumbent = Governor's rule since 11 October 2026). Recorded as a documented claim; not corroborated by the CM list table; treat as unverified.",
+      "source": "https://en.wikipedia.org/wiki/Chief_Minister_of_Khyber_Pakhtunkhwa"
+    }
+  ],
+  "governors": [
+    {
+      "type": "substantive",
+      "termNo": "1",
+      "name": "Sir George Cunningham",
+      "party": "Indian Civil Service",
+      "termStart": "1947-08-15",
+      "termEnd": "1948-04-09",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "2",
+      "name": "Sir Ambrose Dundas Flux Dundas",
+      "party": "Indian Civil Service",
+      "termStart": "1948-04-19",
+      "termEnd": "1949-07-16",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "3",
+      "name": "Sahibzada Mohammad Khurshid",
+      "party": "Independent",
+      "termStart": "1949-07-16",
+      "termEnd": "1950-01-14",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "4",
+      "name": "Mohammad Ibrahim Khan Jhagra",
+      "party": "Judiciary",
+      "termStart": "1950-01-14",
+      "termEnd": "1950-02-17",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "5",
+      "name": "Ismail Ibrahim Chundrigar",
+      "party": "Muslim League",
+      "termStart": "1950-02-17",
+      "termEnd": "1951-11-23",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "6",
+      "name": "Khwaja Shahabuddin",
+      "party": "Muslim League",
+      "termStart": "1951-11-24",
+      "termEnd": "1954-11-17",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "7",
+      "name": "Qurban Ali Shah",
+      "party": "Independent",
+      "termStart": "1954-11-17",
+      "termEnd": "1955-10-14",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "interval",
+      "name": null,
+      "party": null,
+      "termStart": "1955-10-14",
+      "termEnd": "1970-07-01",
+      "note": "Provinces merged to form West Pakistan (14 October 1955 – 1 July 1970) (no governor; interval row in list table)",
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "8",
+      "name": "Lt Gen K. M. Azhar",
+      "party": "Presidency of Yahya Khan",
+      "termStart": "1970-07-01",
+      "termEnd": "1971-12-25",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "9",
+      "name": "Hayat Sherpao",
+      "party": "Pakistan Peoples Party",
+      "termStart": "1971-12-25",
+      "termEnd": "1972-04-30",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "10",
+      "name": "Arbab Sikandar Khan",
+      "party": "National Awami Party",
+      "termStart": "1972-04-29",
+      "termEnd": "1973-02-15",
+      "note": "Table lists took office 29 Apr 1972, overlapping predecessor Hayat Sherpao's listed left-office date of 30 Apr 1972 (as printed on page).",
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "11",
+      "name": "Aslam Khattak",
+      "party": "National Awami Party",
+      "termStart": "1973-02-15",
+      "termEnd": "1974-05-24",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "12",
+      "name": "Syed Ghawas",
+      "party": "Pakistan Peoples Party",
+      "termStart": "1974-05-24",
+      "termEnd": "1976-03-01",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "13",
+      "name": "Naseerullah Babar",
+      "party": "Pakistan Peoples Party",
+      "termStart": "1976-03-01",
+      "termEnd": "1977-07-06",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "14",
+      "name": "Abdul Hakeem Khan",
+      "party": "Civil Administration",
+      "termStart": "1977-07-06",
+      "termEnd": "1978-09-17",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "15",
+      "name": "Lt Gen Fazle Haq",
+      "party": "Presidency of Zia-ul-Haq",
+      "termStart": "1978-10-11",
+      "termEnd": "1985-12-12",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "16",
+      "name": "Nawabzada Abdul Ghafoor Khan Hoti",
+      "party": "Jamiat Ulema-e-Islam",
+      "termStart": "1985-12-30",
+      "termEnd": "1986-04-18",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "17",
+      "name": "Syed Usman Ali Shah",
+      "party": "Civil Administration",
+      "termStart": "1986-04-18",
+      "termEnd": "1986-08-27",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "18",
+      "name": "Fida Mohammad Khan",
+      "party": "Pakistan Muslim League (F)",
+      "termStart": "1986-08-27",
+      "termEnd": "1988-06-16",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "19",
+      "name": "Amir Gulistan Janjua",
+      "party": "Independent",
+      "termStart": "1988-06-16",
+      "termEnd": "1993-07-19",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "20",
+      "name": "Khurshid Ali Khan",
+      "party": "Pakistan Peoples Party",
+      "termStart": "1993-07-19",
+      "termEnd": "1996-11-05",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "21",
+      "name": "Arif Bangash",
+      "party": "Independent",
+      "termStart": "1996-11-11",
+      "termEnd": "1999-08-17",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "22",
+      "name": "Miangul Aurangzeb",
+      "party": "Pakistan Muslim League (N)",
+      "termStart": "1999-08-18",
+      "termEnd": "1999-10-21",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "23",
+      "name": "Lt Gen Mohammad Shafiq",
+      "party": "Presidency of Pervez Musharraf",
+      "termStart": "1999-10-21",
+      "termEnd": "2000-08-14",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "24",
+      "name": "Lt Gen Iftikhar Hussain Shah",
+      "party": "Presidency of Pervez Musharraf",
+      "termStart": "2000-08-14",
+      "termEnd": "2005-03-15",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "25",
+      "name": "Khalilur Rehman",
+      "party": "Pakistan Muslim League (Q)",
+      "termStart": "2005-03-15",
+      "termEnd": "2006-05-23",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "26",
+      "name": "Lt Gen Ali Jan Orakzai",
+      "party": "Presidency of Pervez Musharraf",
+      "termStart": "2006-05-24",
+      "termEnd": "2008-01-07",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "27",
+      "name": "Owais Ahmed Ghani",
+      "party": "Independent",
+      "termStart": "2008-01-07",
+      "termEnd": "2011-02-09",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "28",
+      "name": "Syed Masood Kausar",
+      "party": "Pakistan Peoples Party",
+      "termStart": "2011-02-10",
+      "termEnd": "2013-02-10",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "29",
+      "name": "Shaukatullah Khan",
+      "party": "Pakistan Peoples Party",
+      "termStart": "2013-02-10",
+      "termEnd": "2014-04-14",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "30",
+      "name": "Mehtab Ahmed Khan Abbasi",
+      "party": "Pakistan Muslim League (N)",
+      "termStart": "2014-04-15",
+      "termEnd": "2016-02-08",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "31",
+      "name": "Iqbal Zafar Jhagra",
+      "party": "Pakistan Muslim League (N)",
+      "termStart": "2016-02-25",
+      "termEnd": "2018-08-20",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "32",
+      "name": "Shah Farman",
+      "party": "Pakistan Tehreek-e-Insaf",
+      "termStart": "2018-09-05",
+      "termEnd": "2022-04-16",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "33",
+      "name": "Haji Ghulam Ali",
+      "party": "Jamiat Ulema-e-Islam (F)",
+      "termStart": "2022-11-23",
+      "termEnd": "2024-05-04",
+      "note": null,
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "substantive",
+      "termNo": "34",
+      "name": "Faisal Karim Kundi",
+      "party": "Pakistan People’s Party",
+      "termStart": "2024-05-05",
+      "termEnd": null,
+      "note": "Affiliation cell as printed: \"Pakistan People’s Party Governor Rule (October 11 - Present)\" Infobox of same page lists incumbent since 4 May 2024 vs table took-office 5 May 2024; affiliation cell also carries 'Governor Rule (October 11 - Present)' (2026).",
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    },
+    {
+      "type": "note",
+      "name": "Faisal Karim Kundi (infobox date variant)",
+      "party": null,
+      "termStart": "2024-05-04",
+      "termEnd": null,
+      "note": "Governor page infobox lists incumbent Faisal Karim Kundi, incumbent_since 4 May 2024, while the list table row 34 lists took office 5 May 2024 - date discrepancy recorded as found. Infobox also confirms incumbency (term end null).",
+      "source": "https://en.wikipedia.org/wiki/Governor_of_Khyber_Pakhtunkhwa"
+    }
+  ]
+}

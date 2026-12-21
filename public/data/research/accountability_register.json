@@ -1,0 +1,364 @@
+{
+  "meta": {
+    "title": "Documented accountability cases - Northern Pakistan and national officeholders from northern parties",
+    "retrieved": "2026-12-21",
+    "policy": "Allegations documented with sources; classification reflects documented evidence only; conviction, acquittal, suspension and appeal status recorded separately; never equates allegation with guilt.",
+    "classification_legend": {
+      "VERIFIED": "Established by official record (court/ECP/NAB/AGP document) or documented by two or more independent fetched sources",
+      "PARTIALLY VERIFIED": "Core procedural facts (arrest, reference, indictment) documented but final adjudication not documented, or underlying allegation rests on claims of one party",
+      "ALLEGED": "Claim documented but not established",
+      "DISPUTED": "Sources conflict on material facts",
+      "UNKNOWN": "Could not be documented from fetched sources"
+    },
+    "sources": [
+      { "name": "Wikipedia (raw wikitext, multiple articles)", "url": "https://en.wikipedia.org/wiki/Toshakhana_reference_cases_against_Imran_Khan_and_Bushra_Bibi" },
+      { "name": "Wikipedia - Cypher No. I-0678", "url": "https://en.wikipedia.org/wiki/Cypher_No._I-0678" },
+      { "name": "Wikipedia - Al-Qadir Trust case", "url": "https://en.wikipedia.org/wiki/Al-Qadir_Trust_case" },
+      { "name": "Wikipedia - PTI foreign funding case", "url": "https://en.wikipedia.org/wiki/PTI_foreign_funding_case" },
+      { "name": "Wikipedia - Raja Pervez Ashraf", "url": "https://en.wikipedia.org/wiki/Raja_Pervez_Ashraf" },
+      { "name": "Wikipedia - Yousaf Raza Gillani", "url": "https://en.wikipedia.org/wiki/Yousaf_Raza_Gillani" },
+      { "name": "Wikipedia - Imprisonment of Imran Khan", "url": "https://en.wikipedia.org/wiki/Imprisonment_of_Imran_Khan" },
+      { "name": "Wikipedia - Shehbaz Sharif", "url": "https://en.wikipedia.org/wiki/Shehbaz_Sharif" },
+      { "name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2023/8/29/pakistan-court-suspends-imran-khans-conviction-in-big-relief-for-ex-pm" },
+      { "name": "Al Jazeera (Toshakhana-II live blog)", "url": "https://www.aljazeera.com/news/liveblog/2024/1/31/imran-khan-sentencing-live-news-ex-pakistan-pm-wife-jailed-for-14-years" },
+      { "name": "Al Jazeera (Al-Qadir conviction)", "url": "https://www.aljazeera.com/news/2025/1/17/pakistans-ex-pm-imran-khan-wife-sentenced-to-jail-in-corruption-case" },
+      { "name": "Al Jazeera (Shehbaz Sharif arrest)", "url": "https://www.aljazeera.com/news/2020/9/28/pakistan-opposition-leader-arrested-in-corruption-case" },
+      { "name": "BBC News (cipher conviction)", "url": "https://www.bbc.com/news/world-asia-68138591" },
+      { "name": "BBC News (cipher acquittal)", "url": "https://www.bbc.com/news/articles/cx009lq1043o" },
+      { "name": "BBC News (Gillani disqualified)", "url": "https://www.bbc.com/news/world-asia-18506728" },
+      { "name": "The Express Tribune", "url": "https://tribune.com.pk/story/2386284/toshakhana-reference-sent-to-trial-court-for-criminal-proceedings-against-imran" },
+      { "name": "The Express Tribune (PTI funding verdict)", "url": "https://tribune.com.pk/story/2369108/pti-plays-funding-verdict-down-ruling-coalition-says-imran-proven-guilty" },
+      { "name": "Islamabad High Court (primary judgment PDF, W.P. 2998/2022)", "url": "https://mis.ihc.gov.pk/attachments/judgements/148547/1/W.P_No._2998_of_2022__PTI_foreing_funding_case_638109548811026966.pdf" },
+      { "name": "The Hindu (RPP acquittal)", "url": "https://www.thehindu.com/news/international/former-pakistan-pm-raja-pervez-ashraf-acquitted-in-corruption-case/article31920959.ece" },
+      { "name": "Daily Times (Sahiwal RPP acquittal)", "url": "https://dailytimes.com.pk/631917/pervaiz-ashraf-acquitted-in-sahiwal-rental-power-project-case" },
+      { "name": "The Express Tribune (Gillani contempt)", "url": "https://tribune.com.pk/story/370128/pm-contempt-escorted-by-entourage-gilani-walks-to-sc" },
+      { "name": "Pamir Times (Gilgit accountability court)", "url": "https://pamirtimes.net/2013/09/09/nab-court-gilgit-sentences-5-people-involved-big-board-scam" },
+      { "name": "The Express Tribune (NAB AJK arrests)", "url": "https://tribune.com.pk/story/1032063/rental-power-project-case-nab-arrests-son-of-former-ajk-president" },
+      { "name": "The Express Tribune (AJK MLA remand)", "url": "https://tribune.com.pk/story/1042681/rental-power-projects-case-ajk-legislator-sent-to-jail-on-judicial-remand" },
+      { "name": "The Express Tribune (KP audit)", "url": "https://tribune.com.pk/story/2638401/k-p-audit-exposes-billions-in-irregularities" },
+      { "name": "The Express Tribune (May 9 acquittals)", "url": "https://tribune.com.pk/story/2468960/court-acquits-imran-in-two-may-9-cases" },
+      { "name": "The Express Tribune (May 9 GHQ verdict)", "url": "https://tribune.com.pk/story/2596280/atc-sentences-47-pti-leaders-to-10-years-in-may-9-ghq-attack-case" },
+      { "name": "The Express Tribune (Qureshi May 9 acquittal)", "url": "https://tribune.com.pk/story/2614346/atc-acquits-ptis-qureshi-in-another-may-9-case" },
+      { "name": "The Express Tribune (AJK HC disqualification)", "url": "https://tribune.com.pk/story/2411916/ajk-supreme-court-seals-fate-of-former-pm" },
+      { "name": "The Express Tribune (AJK SC quash)", "url": "https://tribune.com.pk/story/2528189/ajk-sc-quashes-ex-pm-tanveer-ilyas-disqualification" },
+      { "name": "The Express Tribune (GB CM disqualified)", "url": "https://tribune.com.pk/story/2424680/g-b-cm-disqualified-over-fake-degree" },
+      { "name": "The Express Tribune (Shehbaz money laundering acquittal timeline)", "url": "https://tribune.com.pk/story/2599132/lhc-throws-out-plea-against-pm-acquittal" },
+      { "name": "The Express Tribune (cipher appeal in SC)", "url": "https://tribune.com.pk/story/2471516/imran-qureshis-acquittals-in-cypher-case-challenged-in-sc" }
+    ]
+  },
+  "cases": [
+    {
+      "caseId": "ACC-001",
+      "subject": "Imran Khan",
+      "subjectRegion": "National (northern origin - PTI, governed Khyber Pakhtunkhwa)",
+      "nature": "Toshakhana reference: failure to disclose and account for state gifts received from foreign heads of state and proceeds of their sale; false statements in asset declarations to the Election Commission of Pakistan under Sections 137/167/173/174 of the Elections Act 2017",
+      "allegedBy": "Pakistan Democratic Movement lawmakers (reference to ECP); Election Commission of Pakistan then sent reference to trial court",
+      "firstDocumentedDate": "2022-08-04",
+      "amount": "Rs21.56 million paid for four retained gifts; ~Rs58 million sale proceeds (as per admission submitted to ECP)",
+      "investigationAuthority": "ECP",
+      "status": "convicted; conviction and 3-year sentence suspended by Islamabad High Court on 29 Aug 2023 with release on bail; appeal outcome not documented in fetched sources",
+      "outcome": "ECP disqualified Khan under Article 63(1)(p) on 21 Oct 2022 and ordered criminal proceedings; Islamabad trial court convicted him of corrupt practices under Section 174 of the Elections Act on 5 Aug 2023, sentenced him to three years imprisonment and fined Rs100,000; IHC suspended conviction and sentence on 29 Aug 2023",
+      "response": "Khan stated gifts were purchased legally from Toshakhana at 50% assessed value (a rate he had himself raised), denied false declaration, said tax filings were prepared by his accountant, and filed an appeal in the IHC on 22 Oct 2022",
+      "classification": "VERIFIED",
+      "sources": [
+        { "name": "Wikipedia - Toshakhana reference cases (raw wikitext)", "url": "https://en.wikipedia.org/wiki/Toshakhana_reference_cases_against_Imran_Khan_and_Bushra_Bibi" },
+        { "name": "The Express Tribune - Toshakhana reference sent to trial court", "url": "https://tribune.com.pk/story/2386284/toshakhana-reference-sent-to-trial-court-for-criminal-proceedings-against-imran" },
+        { "name": "Al Jazeera - IHC suspends conviction", "url": "https://www.aljazeera.com/news/2023/8/29/pakistan-court-suspends-imran-khans-conviction-in-big-relief-for-ex-pm" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-002",
+      "subject": "Imran Khan and Bushra Bibi",
+      "subjectRegion": "National (northern origin - PTI, governed Khyber Pakhtunkhwa)",
+      "nature": "First NAB Toshakhana reference: retention of a jewellery set received from the Saudi crown prince at an undervalued assessment, causing loss to the state treasury",
+      "allegedBy": "National Accountability Bureau",
+      "firstDocumentedDate": "2023-12",
+      "amount": "fine of ~Rs1.5 billion (~USD 5.3 million) as ordered at conviction",
+      "investigationAuthority": "NAB",
+      "status": "convicted (31 Jan 2024, 14 years imprisonment each); 14-year sentence suspended and bail granted by Islamabad High Court on 1 April 2024 (single-source: Wikipedia citing Deccan Herald; not independently corroborated in other fetched sources)",
+      "outcome": "Accountability court convicted and sentenced both accused to 14 years imprisonment and ~Rs1.5 billion fine on 31 Jan 2024; IHC suspended the sentence on 1 April 2024 per Wikipedia-sourced record",
+      "response": "Defence stated acquisition complied with the 2018 Toshakhana policy and payments were based on customs and independent appraiser valuations (as documented in fetched Wikipedia page)",
+      "classification": "VERIFIED",
+      "sources": [
+        { "name": "Wikipedia - Toshakhana reference cases (raw wikitext)", "url": "https://en.wikipedia.org/wiki/Toshakhana_reference_cases_against_Imran_Khan_and_Bushra_Bibi" },
+        { "name": "Al Jazeera - live blog, 31 Jan 2024 sentencing", "url": "https://www.aljazeera.com/news/liveblog/2024/1/31/imran-khan-sentencing-live-news-ex-pakistan-pm-wife-jailed-for-14-years" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-003",
+      "subject": "Imran Khan and Bushra Bibi",
+      "subjectRegion": "National (northern origin - PTI, governed Khyber Pakhtunkhwa)",
+      "nature": "Second NAB Toshakhana reference (Toshakhana-2 / FIA court): sale of Graff and Rolex watches and diamond and gold jewellery without deposit in Toshakhana; a Graff watch valued at Rs100.9 million allegedly sold for Rs20.1 million with appraiser underestimation indicating collusion",
+      "allegedBy": "National Accountability Bureau",
+      "firstDocumentedDate": "2024-07-13",
+      "amount": "Graff watch valued at Rs100.9 million, allegedly sold for Rs20.1 million (NAB inquiry report as reported)",
+      "investigationAuthority": "NAB; trial later transferred to a Federal Investigation Agency (FIA) special court after September 2024 Supreme Court ruling on NAB amendments",
+      "status": "under trial; both accused arrested 13 July 2024; indicted December 2024; Bushra Bibi granted bail by IHC October 2024 and Imran Khan November 2024; no verdict documented in fetched sources",
+      "outcome": "Arrest (13 July 2024), indictment (December 2024) and grant of bail documented; acquittal pleas dismissed 14 Nov 2024; trial ongoing as of last fetched report",
+      "response": "Legal counsel denied allegations, said acquisitions complied with 2018 Toshakhana policy and customs/appraiser valuations, and asserted appraiser Sohaib Abbasi was coerced into altering his statement",
+      "classification": "PARTIALLY VERIFIED",
+      "sources": [
+        { "name": "Wikipedia - Toshakhana reference cases (raw wikitext, citing Dawn 12 Dec 2024 and Express Tribune 13 July 2024)", "url": "https://en.wikipedia.org/wiki/Toshakhana_reference_cases_against_Imran_Khan_and_Bushra_Bibi" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-004",
+      "subject": "Imran Khan and Shah Mahmood Qureshi",
+      "subjectRegion": "National (northern origin - PTI, governed Khyber Pakhtunkhwa)",
+      "nature": "Cipher case: alleged improper retention and public dissemination of a classified diplomatic cable (Cypher No. I-0678) under the Official Secrets Act 1923; FIR by FIA alleging compromise of state security",
+      "allegedBy": "FIA (FIR under Official Secrets Act, August 2023); prosecution by state before special court",
+      "firstDocumentedDate": "2023-08",
+      "amount": null,
+      "investigationAuthority": "FIA",
+      "status": "acquitted: Islamabad High Court acquitted both accused on 3 June 2024, setting aside the 30 Jan 2024 special court conviction of 10 years imprisonment; acquittals challenged by the interior ministry before the Supreme Court on 13-14 June 2024; outcome of that appeal not documented in fetched sources",
+      "outcome": "Special court (in-camera, held inside Adiala Jail) convicted and sentenced both to 10 years on 30 Jan 2024; IHC declared the trial proceedings illegal in Nov 2023 requiring restart (reindiction Dec 2023); Supreme Court had granted post-arrest bail 22 Dec 2023; IHC acquitted both on 3 June 2024",
+      "response": "Khan publicly displayed the document claiming it evidenced a foreign conspiracy to remove his government; PTI leaders have maintained the prosecution was politically motivated; UN working-group findings to that effect are documented in fetched sources (UN characterization, not a court finding)",
+      "classification": "VERIFIED",
+      "sources": [
+        { "name": "Wikipedia - Cypher No. I-0678 (raw wikitext)", "url": "https://en.wikipedia.org/wiki/Cypher_No._I-0678" },
+        { "name": "BBC News - Imran Khan acquitted in state secrets case (3 June 2024)", "url": "https://www.bbc.com/news/articles/cx009lq1043o" },
+        { "name": "BBC News - jailed for 10 years in state secrets case (30 Jan 2024)", "url": "https://www.bbc.com/news/world-asia-68138591" },
+        { "name": "The Express Tribune - acquittals challenged in SC", "url": "https://tribune.com.pk/story/2471516/imran-qureshis-acquittals-in-cypher-case-challenged-in-sc" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-005",
+      "subject": "Imran Khan and Bushra Bibi (with Malik Riaz as co-suspect documented by NAB)",
+      "subjectRegion": "National (northern origin - PTI, governed Khyber Pakhtunkhwa)",
+      "nature": "Al-Qadir Trust case (also called the GBP 190 million NCA case): alleged abuse of authority in the handling of the GBP 190 million UK National Crime Agency settlement returned by Malik Riaz/Bahria Town to Pakistan, and alleged receipt of land for Al-Qadir University in exchange",
+      "allegedBy": "National Accountability Bureau",
+      "firstDocumentedDate": "2019-12-03",
+      "amount": "GBP 190 million (NCA settlement at the core of the allegation)",
+      "investigationAuthority": "NAB",
+      "status": "convicted: accountability court convicted both on 17 Jan 2025 - Khan sentenced to 14 years and fined Rs1 million; Bushra Bibi sentenced to 7 years and fined Rs0.5 million; post-conviction appeal status not documented in fetched sources",
+      "outcome": "NAB arrest of Khan 13 Nov 2023; reference filed 1 Dec 2023; indictment 27 Feb 2024; IHC bail to Khan 15 May 2024; conviction 17 Jan 2025. Earlier 9 May 2023 arrest by Rangers/NAB at IHC was declared unlawful by the Supreme Court on 11 May 2023",
+      "response": "Khan and aides have described the case as politically motivated and lacking evidence of personal gain; aide Zulfi Bukhari publicly alleged he was pressured to testify against Khan (documented January 2025); Supreme Court's 11 May 2023 ruling found the May 2023 arrest unlawful",
+      "classification": "VERIFIED",
+      "sources": [
+        { "name": "Wikipedia - Al-Qadir Trust case (raw wikitext)", "url": "https://en.wikipedia.org/wiki/Al-Qadir_Trust_case" },
+        { "name": "Al Jazeera - conviction 17 Jan 2025", "url": "https://www.aljazeera.com/news/2025/1/17/pakistans-ex-pm-imran-khan-wife-sentenced-to-jail-in-corruption-case" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-006",
+      "subject": "Pakistan Tehreek-e-Insaf (party); Imran Khan named in party-chair certification findings",
+      "subjectRegion": "National (northern origin - PTI, governed Khyber Pakhtunkhwa)",
+      "nature": "PTI prohibited/foreign funding case: alleged receipt of prohibited funds from foreign nationals and companies, non-disclosure of bank accounts (12 of 77 disclosed per ECP scrutiny committee) and false certification under Articles 6 and 13 of the Political Parties Order 2002",
+      "allegedBy": "Election Commission of Pakistan (petitioner Akbar S. Babar, 2014)",
+      "firstDocumentedDate": "2014-11-14",
+      "amount": "ECP scrutiny committee: Rs1.64 billion received vs Rs1.33 billion disclosed; ~Rs31 crore (Rs310 million) concealed; ECP verdict cited prohibited funds from 34 foreign nationals and 351 companies",
+      "investigationAuthority": "ECP",
+      "status": "ECP verdict of 2 Aug 2022 held prohibited funding proven and issued show-cause notice for possible confiscation; Islamabad High Court (W.P. 2998/2022, judgment announced 2 Feb 2023) dismissed PTI's challenge as premature and characterized the ECP Fact Finding Report as tentative findings; confiscation order or federal government action under Article 15 PPO not documented in fetched sources",
+      "outcome": "No criminal conviction; no confiscation order documented; case remained unresolved as of last fetched sources",
+      "response": "PTI stated the verdict proved 'no foreign funding' was established, called it a show-cause notice only; Imran Khan said funds were collected in 2012 before the 2017 law prohibiting foreign funding; PTI announced it would challenge the decision",
+      "classification": "PARTIALLY VERIFIED",
+      "sources": [
+        { "name": "Wikipedia - PTI foreign funding case (raw wikitext)", "url": "https://en.wikipedia.org/wiki/PTI_foreign_funding_case" },
+        { "name": "The Express Tribune - PTI plays funding verdict down", "url": "https://tribune.com.pk/story/2369108/pti-plays-funding-verdict-down-ruling-coalition-says-imran-proven-guilty" },
+        { "name": "Islamabad High Court judgment W.P. 2998/2022 (primary court document)", "url": "https://mis.ihc.gov.pk/attachments/judgements/148547/1/W.P_No._2998_of_2022__PTI_foreing_funding_case_638109548811026966.pdf" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-007",
+      "subject": "Raja Pervez Ashraf (and Shaukat Tareen and eight others in the Sahiwal reference)",
+      "subjectRegion": "National",
+      "nature": "Rental Power Projects (RPP) reference: alleged kickbacks and misuse of authority as minister for water and power in 2008-2009, including approval to raise advance payments to rental power firms from 7% to 14% (~Rs22 billion) with allegedly misleading summary to the Economic Coordination Committee",
+      "allegedBy": "National Accountability Bureau (following Supreme Court direction of 30 March 2012); Supreme Court ordered arrest 15 Jan 2013",
+      "firstDocumentedDate": "2012-03-30",
+      "amount": "~Rs22 billion in advance payments to nine rental power firms (11 NAB references)",
+      "investigationAuthority": "NAB",
+      "status": "acquitted in the Sahiwal Rental Power reference: Islamabad accountability court (Judge Muhammad Bashir) acquitted Raja Pervez Ashraf, Shaukat Tareen and all eight co-accused on 25 June 2020, finding no loss to the national exchequer; final status of other RPP references not documented in fetched sources",
+      "outcome": "NAB arrest warrants for 33 persons including Ashraf (April 2012); SC arrest order (Jan 2013); indictment of Ashraf and six others (16 Jan 2014); acquittal (June 2020) following a plea under the PTI-government NAB amendment ordinance that redefined 'misuse of authority'",
+      "response": "Ashraf denied all charges, categorically denied receiving kickbacks in Supreme Court appearances and offered complete cooperation; contended at acquittal stage there was no evidence of financial benefit and that procedural loopholes could not be called corruption",
+      "classification": "VERIFIED",
+      "sources": [
+        { "name": "Wikipedia - Raja Pervez Ashraf (raw wikitext)", "url": "https://en.wikipedia.org/wiki/Raja_Pervez_Ashraf" },
+        { "name": "The Hindu - Former Pakistan PM Raja Pervez Ashraf acquitted", "url": "https://www.thehindu.com/news/international/former-pakistan-pm-raja-pervez-ashraf-acquitted-in-corruption-case/article31920959.ece" },
+        { "name": "Daily Times - Pervaiz Ashraf acquitted in Sahiwal Rental Power Project case", "url": "https://dailytimes.com.pk/631917/pervaiz-ashraf-acquitted-in-sahiwal-rental-power-project-case" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-008",
+      "subject": "Yousaf Raza Gillani",
+      "subjectRegion": "National",
+      "nature": "Contempt of court: refusal to implement Supreme Court directions to write to Swiss authorities to reopen corruption cases against President Asif Ali Zardari; convicted under Article 63(1)(g) read with Contempt of Court Ordinance 2003 section 5",
+      "allegedBy": "Supreme Court of Pakistan (seven-member bench, Justice Nasirul Mulk)",
+      "firstDocumentedDate": "2012-04-26",
+      "amount": null,
+      "investigationAuthority": "Court",
+      "status": "convicted (26 April 2012, symbolic sentence of detention till rising of the court, ~30 seconds); disqualified as prime minister by the Supreme Court on 19 June 2012 with retrospective effect to the date of conviction",
+      "outcome": "First sitting Pakistani prime minister convicted while in office; SC held he 'ceased to be prime minister and disqualified from membership of parliament on 26 April 2012'; no appeal filed against the conviction (legal team decided against it)",
+      "response": "Gillani maintained he acted to defend the Constitution; accepted the conviction but not the disqualification (argued by counsel Aitzaz Ahsan); refused to step down between April and June 2012",
+      "classification": "VERIFIED",
+      "sources": [
+        { "name": "Wikipedia - Yousaf Raza Gillani (raw wikitext)", "url": "https://en.wikipedia.org/wiki/Yousaf_Raza_Gillani" },
+        { "name": "The Express Tribune - SC convicts Gilani of contempt", "url": "https://tribune.com.pk/story/370128/pm-contempt-escorted-by-entourage-gilani-walks-to-sc" },
+        { "name": "BBC News - Pakistan Supreme Court bans PM Gilani from office", "url": "https://www.bbc.com/news/world-asia-18506728" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-009",
+      "subject": "Syed Sarosh Haider Rizvi, Muhammad Arif Khan, Ahmad Ali, Muhammad Tariq Khan, Abbas Haider Naqvi",
+      "subjectRegion": "GB",
+      "nature": "Gilgit accountability court conviction in the 'Big Board Scam': embezzlement of hundreds of millions of rupees collected from the public across Gilgit-Baltistan by the company 'Big Board Advisory Services' (~Rs180 million / 18 crore collected; Rs40 million fine imposed)",
+      "allegedBy": "National Accountability Bureau (NAB Gilgit); Accountability Court Gilgit (Additional Judge Justice (r) Malik Safdar Khan)",
+      "firstDocumentedDate": "2013-09-09",
+      "amount": "~Rs180 million (18 crore) collected from public; Rs40 million fine imposed at sentencing",
+      "investigationAuthority": "NAB",
+      "status": "convicted: five persons sentenced on 9 Sept 2013 to 8 years rigorous imprisonment each plus Rs40 million fine (default: two more years); court directed NAB to immediately arrest Abbas Haider Naqvi whose bail was cancelled; final appeal status not documented in fetched sources",
+      "outcome": "Conviction and sentences announced 9 Sept 2013; four convicts in custody at verdict",
+      "response": null,
+      "classification": "VERIFIED",
+      "notes": "Documented as the fetched NAB-attached accountability court case in Gilgit-Baltistan. The fetched source documents the convicts as affiliated with a private company; none is identified as a public officeholder. NAB references against GB officeholders (e.g., reported NAB decision to file a reference against former GB health minister Haji Gulbar Khan) could not be verified from fetchable sources and are recorded as UNKNOWN in the evidence log.",
+      "sources": [
+        { "name": "Pamir Times - Gilgit accountability court sentences 5 in Big Board scam", "url": "https://pamirtimes.net/2013/09/09/nab-court-gilgit-sentences-5-people-involved-big-board-scam" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-010",
+      "subject": "Raja Babar Ali Zulqarnain (member, AJK Legislative Assembly; son of former AJK president Raja Zulqarnain Khan)",
+      "subjectRegion": "AJK",
+      "nature": "Rental Power Project (Karkey Karadeniz Elektrik Uretim) reference: alleged corruption and misuse of authority as local representative of the Turkish ship-mounted power plant company contracted with the federal government; NAB reference in accountability court after investigation of Zulqarnain and 27 others",
+      "allegedBy": "National Accountability Bureau",
+      "firstDocumentedDate": "2016-01-21",
+      "amount": null,
+      "investigationAuthority": "NAB",
+      "status": "prosecuted: arrested 21 Jan 2016 at Islamabad High Court premises after bail dismissal; physical remand extended (28 Jan 2016); sent to jail on judicial remand (8 Feb 2016); trial outcome not documented in fetched sources",
+      "outcome": "Pre-arrest bail dismissed by IHC division bench (Justices Shaukat Aziz Siddiqui and Mohsin Akhtar Kayani); remand sequence documented; no verdict, acquittal or conviction found in fetched sources",
+      "response": null,
+      "classification": "PARTIALLY VERIFIED",
+      "sources": [
+        { "name": "The Express Tribune - NAB arrests son of former AJK president", "url": "https://tribune.com.pk/story/1032063/rental-power-project-case-nab-arrests-son-of-former-ajk-president" },
+        { "name": "The Express Tribune - Court extends remand of former AJK president's son", "url": "https://tribune.com.pk/story/1035953/rental-power-case-court-extends-remand-of-former-ajk-presidents-son" },
+        { "name": "The Express Tribune - AJK legislator sent to jail on judicial remand", "url": "https://tribune.com.pk/story/1042681/rental-power-projects-case-ajk-legislator-sent-to-jail-on-judicial-remand" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-011",
+      "subject": "Government of Khyber Pakhtunkhwa (institutional audit finding)",
+      "subjectRegion": "KP",
+      "nature": "Auditor-General of Pakistan Audit Report FY 2024-25 on KP government accounts: expenditures that could not be fully verified, expenditure recorded beyond approved budget, development expenditure recorded under wrong accounting heads, negative Public Account balance, incomplete external loan records",
+      "allegedBy": "Auditor-General of Pakistan (AGP report figures as cited by Adviser to KP Governor Samar Haroon Bilour)",
+      "firstDocumentedDate": "2026-11-03",
+      "amount": "Rs72.46 billion unverifiable expenditure; Rs104.26 billion beyond approved budget; Rs153.68 billion development expenditure incorrectly recorded; Rs39.58 billion negative Public Account balance; Rs98.89 billion incomplete external loan records; Rs51.85 billion unverified foreign-loan payments",
+      "investigationAuthority": "AGP",
+      "status": "audit observations documented; no adjudication, no prosecution and no recovery outcomes documented in fetched sources",
+      "outcome": "Audit report flagged irregularities and accounting discrepancies; call for impartial investigation documented; audit paras are findings of record, not proof of theft (a caution also voiced in fetched reporting commentary)",
+      "response": null,
+      "classification": "VERIFIED",
+      "notes": "Classification reflects that the audit observations exist in an official AGP report as reported by fetched journalism; audit irregularities are not established corruption and no individual guilt is implied.",
+      "sources": [
+        { "name": "The Express Tribune - K-P audit exposes billions in irregularities", "url": "https://tribune.com.pk/story/2638401/k-p-audit-exposes-billions-in-irregularities" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-012",
+      "subject": "Imran Khan; Shah Mahmood Qureshi (May 9, 2023 cases - acquittals)",
+      "subjectRegion": "National (northern origin - PTI, governed Khyber Pakhtunkhwa)",
+      "nature": "Multiple cases arising from the 9 May 2023 unrest (registered at Islamabad's Shahzad Town Police Station under Section 109 PPC; Mughalpura police vehicles arson case, Lahore) against PTI leadership after the 9 May 2023 arrest of Imran Khan triggered nationwide protests",
+      "allegedBy": "Police FIRs prosecuted before ATCs and local courts",
+      "firstDocumentedDate": "2023-05-09",
+      "amount": null,
+      "investigationAuthority": "Court",
+      "status": "acquitted: Imran Khan acquitted in two May 9-related cases (Judicial Magistrate Umar Shabbir, Islamabad, verdict announced 30 May 2024) due to insufficient evidence; Shah Mahmood Qureshi acquitted by an ATC in the May 9 Mughalpura police vehicles arson case (verdict reported 21 June 2026)",
+      "outcome": "Acquittals recorded; numerous other May 9 cases remained pending or decided separately (see ACC-013); full case-by-case disposition not documented in fetched sources",
+      "response": "Defence argued FIRs were registered by unauthorized individuals and no evidence was presented; PTI maintains the cases are politically motivated",
+      "classification": "VERIFIED",
+      "sources": [
+        { "name": "The Express Tribune - Imran acquitted in two more May 9 cases (30 May 2024)", "url": "https://tribune.com.pk/story/2468960/court-acquits-imran-in-two-may-9-cases" },
+        { "name": "The Express Tribune - ATC acquits PTI's Qureshi in another May 9 case (21 June 2026)", "url": "https://tribune.com.pk/story/2614346/atc-acquits-ptis-qureshi-in-another-may-9-case" },
+        { "name": "Wikipedia - Imprisonment of Imran Khan (context)", "url": "https://en.wikipedia.org/wiki/Imprisonment_of_Imran_Khan" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-013",
+      "subject": "47 PTI leaders (including Omar Ayub Khan, Shibli Faraz, Shahbaz Gill, Zulfi Bukhari, Murad Saeed, Zartaj Gul, Hammad Azhar, Kanwal Shauzab, Sheikh Rashid Shafiq)",
+      "subjectRegion": "National (northern origin - PTI, governed Khyber Pakhtunkhwa)",
+      "nature": "May 9 GHQ attack case (RA Bazaar Police Station, Rawalpindi): arson, siege, vandalism, attacks on police and damage to government property at GHQ gate, Hamza Camp, Army Museum and Sixth Road Metro Station; tried in absentia under Section 21-L of the Anti-Terrorism Act after being declared proclaimed offenders",
+      "allegedBy": "Anti-Terrorism Court Rawalpindi (Judge Amjad Ali Shah), prosecution by state (Special Prosecutor Zaheer Shah)",
+      "firstDocumentedDate": "2026-03-07",
+      "amount": "Rs500,000 fine per convict",
+      "investigationAuthority": "Court",
+      "status": "convicted in absentia: ATC sentenced 47 PTI leaders to 10 years imprisonment each plus Rs500,000 fine (verdict reported 7 March 2026); sentences to be voided and retried on merit if accused surrender by 7 May 2026; surrender outcome and appeal status not documented in fetched sources",
+      "outcome": "In-absentia convictions after JIT identified the accused as key suspects; 29 of 47 never appeared after case registration; PTI publicly criticised the verdict as violating principles of justice",
+      "response": "PTI said the verdict 'violated fundamental principles of justice' and represented a regrettable development (as reported)",
+      "classification": "VERIFIED",
+      "notes": "Recorded as a court-case record only. In-absentia convictions carry no finding on guilt of accused who never faced trial in person; the surrender mechanism is documented.",
+      "sources": [
+        { "name": "The Express Tribune - ATC sentences 47 PTI leaders to 10 years in May 9 GHQ attack case (7 March 2026)", "url": "https://tribune.com.pk/story/2596280/atc-sentences-47-pti-leaders-to-10-years-in-may-9-ghq-attack-case" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-014",
+      "subject": "Sardar Tanveer Ilyas Khan (then Prime Minister of Azad Jammu and Kashmir)",
+      "subjectRegion": "AJK",
+      "nature": "Disqualification for contempt of court by the AJK High Court after public criticism of the judiciary (remarks on stay orders affecting a Saudi-funded education project and court orders on tobacco factories alleged to be involved in tax evasion) - recorded here because the task sought disqualification of AJK/GB officeholders; this disqualification was by a court, not by the Election Commission",
+      "allegedBy": "AJK High Court (full bench); AJK Supreme Court on appeal",
+      "firstDocumentedDate": "2023-04-11",
+      "amount": null,
+      "investigationAuthority": "Court",
+      "status": "disqualified by AJK High Court on 11 April 2023 (two years, from assembly membership and public office) for contempt; AJK Supreme Court refused stay (14 April 2023); AJK Supreme Court quashed the disqualification on 13 Feb 2025, terminated the sentence and restored election eligibility after one month",
+      "outcome": "First AJK prime minister removed by disqualification; disqualification subsequently overturned by AJK Supreme Court in February 2025",
+      "response": "Ilyas tendered an unconditional apology in the High Court ('places himself at the mercy of the court'); CJ noted he had admitted making the remarks; counsel argued he was not given opportunity to clarify statements",
+      "classification": "VERIFIED",
+      "sources": [
+        { "name": "The Express Tribune - AJK Supreme Court seals fate of former PM (14 April 2023)", "url": "https://tribune.com.pk/story/2411916/ajk-supreme-court-seals-fate-of-former-pm" },
+        { "name": "The Express Tribune - AJK SC quashes ex-PM Tanveer Ilyas' disqualification (13 Feb 2025)", "url": "https://tribune.com.pk/story/2528189/ajk-sc-quashes-ex-pm-tanveer-ilyas-disqualification" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-015",
+      "subject": "Khalid Khurshid Khan (then Chief Minister of Gilgit-Baltistan; PTI regional president)",
+      "subjectRegion": "GB",
+      "nature": "Disqualification over allegedly obtaining a bar council lawyer's licence on the basis of a fake degree (petitioner claimed the degree was not verified by the University of London and that the Higher Education Commission had declared it fake) - recorded here as a documented disqualification of a GB officeholder; by the GB Chief Court, not by the Election Commission",
+      "allegedBy": "GB Chief Court (three-member bench, Judge Inayatur Rahman), on petition by PPP's Ghulam Shahzad Agha (counsel Amjad Hussain)",
+      "firstDocumentedDate": "2023-07-04",
+      "amount": null,
+      "investigationAuthority": "Court",
+      "status": "disqualified by GB Chief Court on 4 July 2023 as chief minister for five years; appeal plans documented but appeal outcome not documented in fetched sources; HRCP annual report (fetched via search, not fetched page) lists disqualification among factors of 2023 political instability in GB",
+      "outcome": "Disqualification triggered immediate no-confidence motion in GB Assembly and change of government (Haji Gulbar Khan elected CM July 2023); subsequent appeal outcome not documented",
+      "response": "Khurshid told party workers not to worry and that the next chief minister would also be of PTI; indicated he would await the detailed verdict to file an appeal in the G-B Supreme Appellate Court; side claims (e.g., Axact-obtained US degree) reported via counsel statements",
+      "classification": "PARTIALLY VERIFIED",
+      "notes": "The court disqualification is documented (VERIFIED as an official act); the underlying degree allegation rests on petitioner-side assertions (HEC declaration) quoted in reporting; classified PARTIALLY VERIFIED accordingly.",
+      "sources": [
+        { "name": "The Express Tribune - G-B CM disqualified over fake degree (4 July 2023)", "url": "https://tribune.com.pk/story/2424680/g-b-cm-disqualified-over-fake-degree" }
+      ],
+      "retrieved": "2026-12-21"
+    },
+    {
+      "caseId": "ACC-016",
+      "subject": "Shehbaz Sharif (and sons Hamza Shehbaz and Suleman Shehbaz)",
+      "subjectRegion": "National",
+      "nature": "Money laundering and corruption case: FIA booked Shehbaz Sharif and sons under Sections 419, 420, 468, 471, 34 and 109 of the Prevention of Corruption Act read with Sections 3/4 of the Anti-Money Laundering Act 2010; NAB separately pursued assets-beyond-means and money laundering references (NAB-cited figure Rs7,328 million)",
+      "allegedBy": "FIA (Nov 2020 booking); NAB (arrest Sept 2020)",
+      "firstDocumentedDate": "2020-09-28",
+      "amount": "Rs7,328 million (NAB, per Wikipedia-fetched record); Rs16 billion (case figure cited in Tribune-fetched LHC reporting) - sources conflict, both recorded",
+      "investigationAuthority": "NAB / FIA",
+      "status": "acquitted: special court acquitted Shehbaz Sharif and Hamza in October 2022 (no probability of conviction even if prosecution evidence was recorded); Suleman acquitted July 2023; Lahore High Court in March 2026 threw out a plea challenging the acquittals, noting FIA never appealed",
+      "outcome": "Arrest 28 Sept 2020 from LHC premises after bail rejection; LHC bail in money laundering case 14 April 2021; acquittals (Oct 2022, July 2023); LHC dismissed challenge to acquittal (reported 25 March 2026); NAB money-laundering/asset figures remain unreconciled across sources",
+      "response": "Shehbaz Sharif denied all charges, contending the assets NAB probed were in relatives' names with no connection to him; PML-N spokesperson Marriyum Aurangzeb called the allegations false and the arrest politically motivated",
+      "classification": "VERIFIED",
+      "notes": "Recorded because Shehbaz Sharif is a national officeholder from a major northern-operations party per the project's lead list. The helicopter-misuse case named in the lead list could NOT be verified from fetchable sources and is deliberately excluded (see evidence log).",
+      "sources": [
+        { "name": "Wikipedia - Shehbaz Sharif (raw wikitext)", "url": "https://en.wikipedia.org/wiki/Shehbaz_Sharif" },
+        { "name": "Al Jazeera - Pakistan opposition leader arrested in corruption case (28 Sept 2020)", "url": "https://www.aljazeera.com/news/2020/9/28/pakistan-opposition-leader-arrested-in-corruption-case" },
+        { "name": "The Express Tribune - LHC throws out plea against PM acquittal (25 March 2026)", "url": "https://tribune.com.pk/story/2599132/lhc-throws-out-plea-against-pm-acquittal" }
+      ],
+      "retrieved": "2026-12-21"
+    }
+  ]
+}

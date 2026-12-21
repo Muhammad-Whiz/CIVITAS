@@ -62,3 +62,6 @@ db/*.db
 db/
 backups/
 download/
+
+# secret hygiene (token-bearing session log)
+/worklog.md
