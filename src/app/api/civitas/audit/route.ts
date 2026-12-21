@@ -66,6 +66,9 @@ export async function GET(request: Request) {
     const kpPk2024 = await rowFile(RESEARCH_FILES[8]);
     const kpOff = await readJson<KpOfficeFile>("research/" + RESEARCH_FILES[9], {});
     const acc = await readJson<AccFile>("research/" + RESEARCH_FILES[10], {});
+    // ---- Prime Ministers of Pakistan (1973-2026) register ----
+    type PmFile = { elected?: unknown[]; caretakers?: unknown[]; keyFacts?: unknown[] };
+    const pmHistory = await readJson<PmFile>("research/pm_history.json", {});
     const officeholderCount =
       (ajkOff.presidents?.length ?? 0) + (ajkOff.primeMinisters?.length ?? 0) +
       (gbOff.governors?.length ?? 0) + (gbOff.chiefExecutives?.length ?? 0) + (gbOff.chiefMinisters?.length ?? 0) +
@@ -77,9 +80,14 @@ export async function GET(request: Request) {
     const accCases = acc.cases ?? [];
     const accByClass = (cls: string) => accCases.filter((c) => c.classification === cls).length;
     const research = {
-      registers: RESEARCH_FILES.length,
+      registers: RESEARCH_FILES.length + 1,
       constituencyResultRows: constituencyRows,
       officeholders: officeholderCount,
+      primeMinisters: {
+        elected: pmHistory.elected?.length ?? 0,
+        caretakers: pmHistory.caretakers?.length ?? 0,
+        keyFacts: pmHistory.keyFacts?.length ?? 0,
+      },
       partyTotalsSets: [ajkLa2021.partyTotals?.length ?? 0, gbLa2020.partyTotals?.length ?? 0],
       accountability: {
         cases: accCases.length,
