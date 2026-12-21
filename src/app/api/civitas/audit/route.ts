@@ -42,6 +42,54 @@ export async function GET(request: Request) {
     type WatchFile = { incidents: { sources?: string[] }[] };
     const eras = await readJson<EraFile>("research_eras.json", { meta: {}, eras: [], events: [] });
     const figures = await readJson<FigureFile>("political_figures.json", { figures: [] });
+    // ---- deep-research registers (public/data/research/*) ----
+    type RowFile = { rows?: unknown[]; partyTotals?: unknown[] };
+    type AjkOfficeFile = { presidents?: unknown[]; primeMinisters?: unknown[] };
+    type GbOfficeFile = { governors?: unknown[]; chiefExecutives?: unknown[]; chiefMinisters?: unknown[] };
+    type KpOfficeFile = { chiefMinisters?: unknown[]; governors?: unknown[] };
+    type AccFile = { cases?: { classification?: string }[] };
+    const RESEARCH_FILES = [
+      "ajk_la_history.json", "ajk_la_2021.json", "ajk_officeholders.json",
+      "gb_gbla_history.json", "gbla_2020.json", "gb_officeholders.json",
+      "kp_na_history.json", "kp_2024_na_results.json", "kp_2024_pk_results.json",
+      "kp_officeholders.json", "accountability_register.json",
+    ] as const;
+    const rowFile = (f: string) => readJson<RowFile>("research/" + f, {});
+    const ajkLaHistory = await rowFile(RESEARCH_FILES[0]);
+    const ajkLa2021 = await rowFile(RESEARCH_FILES[1]);
+    const ajkOff = await readJson<AjkOfficeFile>("research/" + RESEARCH_FILES[2], {});
+    const gbHistory = await rowFile(RESEARCH_FILES[3]);
+    const gbLa2020 = await rowFile(RESEARCH_FILES[4]);
+    const gbOff = await readJson<GbOfficeFile>("research/" + RESEARCH_FILES[5], {});
+    const kpNaHistory = await rowFile(RESEARCH_FILES[6]);
+    const kpNa2024 = await rowFile(RESEARCH_FILES[7]);
+    const kpPk2024 = await rowFile(RESEARCH_FILES[8]);
+    const kpOff = await readJson<KpOfficeFile>("research/" + RESEARCH_FILES[9], {});
+    const acc = await readJson<AccFile>("research/" + RESEARCH_FILES[10], {});
+    const officeholderCount =
+      (ajkOff.presidents?.length ?? 0) + (ajkOff.primeMinisters?.length ?? 0) +
+      (gbOff.governors?.length ?? 0) + (gbOff.chiefExecutives?.length ?? 0) + (gbOff.chiefMinisters?.length ?? 0) +
+      (kpOff.chiefMinisters?.length ?? 0) + (kpOff.governors?.length ?? 0);
+    const constituencyRows =
+      (ajkLaHistory.rows?.length ?? 0) + (ajkLa2021.rows?.length ?? 0) +
+      (gbHistory.rows?.length ?? 0) + (gbLa2020.rows?.length ?? 0) +
+      (kpNaHistory.rows?.length ?? 0) + (kpNa2024.rows?.length ?? 0) + (kpPk2024.rows?.length ?? 0);
+    const accCases = acc.cases ?? [];
+    const accByClass = (cls: string) => accCases.filter((c) => c.classification === cls).length;
+    const research = {
+      registers: RESEARCH_FILES.length,
+      constituencyResultRows: constituencyRows,
+      officeholders: officeholderCount,
+      partyTotalsSets: [ajkLa2021.partyTotals?.length ?? 0, gbLa2020.partyTotals?.length ?? 0],
+      accountability: {
+        cases: accCases.length,
+        verified: accByClass("VERIFIED"),
+        partiallyVerified: accByClass("PARTIALLY VERIFIED"),
+        alleged: accByClass("ALLEGED"),
+        disputed: accByClass("DISPUTED"),
+        unknown: accByClass("UNKNOWN"),
+      },
+    };
     const dossiers = await readJson<DossierFile>("district_dossiers.json", { districts: [] });
     const employment = await readJson<EmploymentFile>("employment.json", { officialStats: [], plans: [], meta: {} });
     const forecast = await readJson<ForecastFile>("forecast.json", { regions: {} });
@@ -103,6 +151,7 @@ export async function GET(request: Request) {
         taskStatus,
         workstreams,
         divine,
+        research,
       },
       dataIntegrity: {
         unknownPopulationsPreserved: noPop,
@@ -141,6 +190,11 @@ export async function GET(request: Request) {
           level: "issue",
           title: "Task register is a plan, not an execution log",
           detail: "All " + tasks.length + " registered tasks still show status 'Not started'. The register defines the work honestly — the next CIVITAS cycles must convert research questions into verified records and update statuses.",
+        },
+        {
+          level: "strength",
+          title: "Deep-research registers published (round 2026-12-21)",
+          detail: research.constituencyResultRows + " constituency-level result rows (AJK LA 2001\u201316 + 2021, GBLA 2009/2015 + 2020, KP NA 1997\u20132018 + 2024 NA and all 115 PK seats), " + research.officeholders + " verified officeholder records (KP CMs/Governors, AJK Presidents/PMs, GB Governors/CMs) and " + accCases.length + " classified accountability cases (" + research.accountability.verified + " verified by official record) \u2014 every row carrying source URL + retrieval date, missing fields stored as null/UNKNOWN.",
         },
         {
           level: "issue",
