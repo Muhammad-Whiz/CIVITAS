@@ -9,14 +9,15 @@ Every figure carries a source, a reference year and a confidence level. What is 
 | Module | What it does |
 |---|---|
 | **Overview** | Regional baseline: 3 administrations, 45.63M people, verified political status |
-| **Live Map** | 60 district polygons (UN OCHA HDX COD-AB) · 158 settlements · election layer · infra landmarks |
+| **Live Map** | 60 district polygons (UN OCHA HDX COD-AB) · 494 settlements · election layer · infra landmarks |
 | **Politics** | ECP-sourced electoral dossiers: KP 2024 (PTI 93/115, Governor's Rule), AJK 2026 (PML(N) 31/53), GB 2020 (PTI 22/33) · accountability chain PROMISE → VERIFIED RESULT |
 | **Party Growth** | Data-driven win-people planner: district opportunity index (published formula), 12 organising plays with KPIs, district playbooks, ethics floor |
-| **Cities** | 158-settlement register: Wikidata coordinates, published populations with years, point-in-polygon district join |
+| **Cities** | 494-settlement register: Wikidata coordinates, published populations with years, point-in-polygon district join |
 | **Districts** | 60 district profiles: census series 1981→2023, literacy, growth, boundaries |
 | **Infrastructure** | Assets & budgets: functional-output scoring, allocation ≠ expenditure rules |
 | **Plans** | 6-month and 5-year programmes with scenarios |
 | **Research** | 2,000-task master register across workstreams |
+| **PM Register** | Prime Ministers of Pakistan 1973–2026: 16 elected + 8 caretakers — names, parties, tenures, home districts, NA constituencies (`data/research/pm_history.json`) |
 | **AI Analyst** | Answers strictly from the dataset |
 | **Audit** | Machine-generated live audit: coverage, data integrity, methodology compliance, findings |
 | **Documents** | Source PDFs & registers (founder research pack, task registers, core dataset) |
