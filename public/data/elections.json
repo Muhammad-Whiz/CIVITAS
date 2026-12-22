@@ -1,6 +1,6 @@
 {
   "meta": {
-    "retrieved": "2026-12-17 (initial) + 2026-12-18 (GB 2026 verification cycle) + 2026-12-22 (GB LG phase-1 postponement; KP governor's-rule floor statement)",
+    "retrieved": "2026-12-17 (initial) + 2026-12-18 (GB 2026 verification cycle) + 2026-12-22 (GB LG phase-1 postponement; KP governor's-rule floor statement) + 2026-12-22 (Dawn-verified GB LG fourth postponement + 2027 simultaneous-polls decision; JAAC sit-in end-date correction to 6 Dec; AJK government note added)",
     "retrieval_method": "Live web retrieval (Wikipedia tables citing ECP / official results; GB 2020 page, AJK 2021 page, AJK 2026 page, KP 2024 provincial election page)",
     "note": "PTI contested 2024 KP general election on independent tickets (bat symbol barred). AJK 2026: PTI boycotted. District-level seats are aggregated by ECP district of constituency. GB 2026: election verified as HELD on 7 Jun 2026 (re-polling 12 Jul); caretaker period Nov 2025 - Jun 2026 confirmed."
   },
@@ -636,6 +636,8 @@
     "key_change": "PML-N +23 seats vs 2021; PPP -15; PTI 32 seats -> 0 via boycott",
     "source": "Wikipedia \"2026 Azad Kashmiri general election\" results table, retrieved live 2026-12-17",
     "confidence": "high",
+    "government_note": "PML(N) formed the government; PM Iftikhar Gilani (17th AJK PM) in office since 2026-08-28 after the no-confidence ouster of Faisal Mumtaz Rathore (PPP)",
+    "government_note_source": "Wikipedia 'Prime Minister of Azad Kashmir' officeholders table (retrieved 2026-12-21); Daily Times / AP via Newsday, 28 Aug 2026 (elected with 30 of 44 votes present)",
     "re_polling_schedule": {
       "polling_day": "2027-01-31",
       "constituencies": 7,
@@ -698,11 +700,11 @@
       "withdrawal": "2026-07-07",
       "symbols": "2026-07-08"
     },
-    "history": "Initially announced for 2026-02-14 after a 20+ year gap; delayed; re-announced 3 Jun 2026 with 2 Aug polling. Municipal corporation elections for Gilgit, Skardu and Chilas reported for 2026-12-05 under a revised schedule (medium confidence). Phase-1 polling (5 Dec 2026) subsequently postponed; editorial pressure for a firm date (retrieved 2026-12-22).",
-    "status_dec2026": "Phase 1 (municipal corporations Gilgit, Chilas, Skardu) due 5 Dec 2026 was POSTPONED without a firm replacement date (editorial: 'Gilgit-Baltistan local polls need a firm date'); outcome/results data not yet in register (unknown stays unknown).",
-    "source": "Dunya News (full schedule); Pamir Times ('after 22-year gap', polling day); The High Asia; ibex media (initial Feb-14 announcement) (retrieved 2026-12-19); Thursday Times editorial 'Gilgit-Baltistan local polls need a firm date' (retrieved 2026-12-22, medium-high confidence)",
+    "history": "Initially announced for 2026-02-14 after a 20+ year gap; delayed; re-announced 3 Jun 2026 with 2 Aug polling. Municipal corporation elections for Gilgit, Skardu and Chilas reported for 2026-12-05 under a revised schedule (medium confidence). Phase-1 polling (5 Dec 2026) subsequently postponed — verified by Dawn (1 Dec 2026) as the FOURTH postponement overall, decided 30 Nov 2026 at a meeting chaired by CM Amjad Hussain; all local government polls to be held simultaneously in 2027, no date announced.",
+    "status_dec2026": "Phase 1 (municipal corporations Gilgit, Chilas, Skardu, due 5 Dec 2026) POSTPONED for the fourth time (decision 30 Nov 2026, verified by Dawn 1 Dec 2026); all local government polls to be held simultaneously in 2027 — no replacement date announced; PML-N (GB opposition) announced a boycott and a postponement petition is pending before the GB Chief Court.",
+    "source": "Dunya News (full schedule); Pamir Times ('after 22-year gap', polling day); The High Asia; ibex media (initial Feb-14 announcement) (retrieved 2026-12-19); Thursday Times editorial 'Gilgit-Baltistan local polls need a firm date' (retrieved 2026-12-22, medium-high confidence); Dawn 'GB local polls hit by fourth postponement' (dawn.com/news/2048233, 1 Dec 2026, full text read) + Dawn 'GB local govt elections may delay again' (dawn.com/news/2048012, 30 Nov 2026, full text read) (retrieved 2026-12-22)",
     "confidence": "high",
-    "retrieved": " + 2026-12-22 (phase-1 postponement)"
+    "retrieved": "2026-06-03 (initial) + 2026-12-22 (fourth-postponement verification; 2027 simultaneous-polls decision)"
   },
   "gb_2026_by_elections": {
     "election": "GBA-09 (Skardu-III) Assembly by-election",

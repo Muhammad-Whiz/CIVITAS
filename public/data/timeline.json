@@ -201,35 +201,35 @@
   },
   {
     "date": "2026-12-01",
-    "event": "GB local government phase-1 elections (due 5 Dec in Gilgit, Chilas, Skardu) postponed",
+    "event": "GB local government phase-1 elections (due 5 Dec in Gilgit, Chilas, Skardu) postponed for the fourth time",
     "location": "GB",
-    "consequence": "First municipal polls in ~20 years slip again; editorial demands a firm date instead of another postponement; no replacement date on record at retrieval (unknown stays unknown).",
-    "source": "Thursday Times editorial 'Gilgit-Baltistan local polls need a firm date' (thursdaytimes.com, 1 Dec 2026, retrieved 2026-12-22)",
-    "confidence": "medium-high (single-outlet editorial reporting a postponement; corroborating notification not retrieved)"
+    "consequence": "Decision taken 30 Nov 2026 at a meeting chaired by CM Amjad Hussain; CEC Raja Shahbaz Khan's revised schedule (15 Oct 2026) had phase-1 on 5 Dec 2026 and district councils, municipal committees and union councils in April 2027; all LG polls now to be held simultaneously in 2027 with no date announced; PML-N (GB opposition) announced a boycott and a postponement petition is pending before the GB Chief Court; first municipal polls in ~22 years remain unscheduled.",
+    "source": "Dawn 'GB local polls hit by fourth postponement' (dawn.com/news/2048233, 1 Dec 2026, full text read); Dawn 'GB local govt elections may delay again' (dawn.com/news/2048012, 30 Nov 2026, full text read); Thursday Times editorial (retrieved 2026-12-22)",
+    "confidence": "high (national daily, full text verified)"
   },
   {
-    "date": "2026-12-05",
-    "event": "Municipal corporation elections in Gilgit, Skardu and Chilas under revised GB schedule",
-    "location": "Gilgit, Skardu, Chilas (GB)",
-    "consequence": "Coverage reported only via syndicated regional-media posts; seat/ward outcomes not in register (unknown).",
-    "source": "Pamir Times syndication; ibex media syndication (two independent social posts) (retrieved 2026-12-19)",
-    "confidence": "medium"
+    "date": "2026-12-06",
+    "event": "JAAC six-month sit-in in AJK ends after Rawalakot talks",
+    "location": "AJK",
+    "consequence": "Announcement by JKJAAC leader Umar Nazir Kashmiri; protest movement began 7 Jun 2026; Al Jazeera reports apparent calm masks lingering tensions; AJK govt had reinstated 177 cases against JAAC members on 11 Jun",
+    "source": "Dawn (dawn.com/news/2049533, 6 Dec 2026, retrieved 2026-12-22); Al Jazeera analysis 15 Dec 2026; Wikipedia '2026 Azad Kashmir protests'; The Current (retrieved 2026-12-18)",
+    "confidence": "high (Dawn, direct read)"
   },
   {
     "date": "2026-12-08",
     "event": "Parliament approves two-month extension of Governor's Rule in KP",
     "location": "KP",
-    "consequence": "Governor's rule (imposed 11 Oct 2026, CM Sohail Afridi removed) extended to 11 Feb 2027; one further extension possible up to 11 Apr 2027 under Article 234 Federal ministers (Tariq Fazal Chaudhry) state the KP Assembly will be restored with limited powers after six months but CM Sohail Afridi will not return to office (Dawn; Express Tribune; Business Recorder, retrieved 2026-12-21)",
-    "source": "Dawn ('KP Assembly to be restored after governor's rule, but not PTI government' - minister); Business Express (two-month extension of proclamation issued 11 Oct 2026 under Article 234(1)); The Nation (effect from 11 Dec 2026) (retrieved 2026-12-19); Dawn news/2052308 ('Afridi won't be CM after governor's rule ends'); Express Tribune story/2646205; Business Recorder news/40454305 (retrieved 2026-12-21)",
+    "consequence": "Governor's rule (imposed 11 Oct 2026, CM Sohail Afridi removed) extended to 11 Feb 2027; one further extension possible up to 11 Apr 2027 under Article 234 Federal ministers (Tariq Fazal Chaudhry) state the KP Assembly will be restored with limited powers after six months but CM Sohail Afridi will not return to office (Dawn; Express Tribune; Business Recorder, retrieved 2026-12-21) PTI chairman's petition against governor's rule and emergency is pending before the Peshawar High Court — replies sought from the Governor, Speaker and the Centre; no ruling as of retrieval (2026-12-22).",
+    "source": "Dawn ('KP Assembly to be restored after governor's rule, but not PTI government' - minister); Business Express (two-month extension of proclamation issued 11 Oct 2026 under Article 234(1)); The Nation (effect from 11 Dec 2026) (retrieved 2026-12-19); Dawn news/2052308 ('Afridi won't be CM after governor's rule ends'); Express Tribune story/2646205; Business Recorder news/40454305 (retrieved 2026-12-21); Dawn dawn.com/news/2037576 (16 Oct 2026) + Daily Times (14 Oct 2026) for PHC petition status (retrieved 2026-12-22)",
     "confidence": "high"
   },
   {
-    "date": "2026-12-09",
-    "event": "JAAC six-month sit-in in AJK formally ends",
+    "date": "2026-12-15",
+    "event": "PM Shehbaz Sharif announces AJK education package on Muzaffarabad visit",
     "location": "AJK",
-    "consequence": "Announcement by JKJAAC leader Umar Nazir Kashmiri; protest movement began 7 Jun 2026; Al Jazeera reports apparent calm masks lingering tensions; AJK govt had reinstated 177 cases against JAAC members on 11 Jun",
-    "source": "Al Jazeera analysis 15 Dec 2026; Wikipedia '2026 Azad Kashmir protests'; The Current (retrieved 2026-12-18)",
-    "confidence": "medium"
+    "consequence": "25,000 Chromebooks/laptops and scholarships announced for AJK students during the federal PM's Muzaffarabad visit; follows the AJK government's Rs 15bn 100-day action plan unveiled 26 Nov 2026.",
+    "source": "Dawn (15 Dec 2026); Express Tribune story/2645722 (15 Dec 2026, retrieved 2026-12-22)",
+    "confidence": "high (national dailies)"
   },
   {
     "date": "2026-12-19",

@@ -9797,11 +9797,364 @@
           32.266667
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q5687557",
+        "name": "Hazara",
+        "type": "village",
+        "region": "KP",
+        "district": "Swat",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.3,
+          34.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q6318705",
+        "name": "Jutial",
+        "type": "neighborhood",
+        "region": "GB",
+        "district": "Gilgit",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.358333,
+          35.908333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q7188339",
+        "name": "Phulra",
+        "type": "village",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.055937,
+          34.334867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q19459200",
+        "name": "Jalkhand",
+        "type": "village",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.9391,
+          35.0012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q20707351",
+        "name": "Lajbook",
+        "type": "village",
+        "region": "KP",
+        "district": "Lower Dir",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.901389,
+          34.959444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q48814645",
+        "name": "Batakundi",
+        "type": "village",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.776389,
+          34.926944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q55616072",
+        "name": "Kitkot",
+        "type": "village",
+        "region": "KP",
+        "district": "Bajaur",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.333333,
+          34.833333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q96064296",
+        "name": "Burawai",
+        "type": "village",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.867778,
+          34.940556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q104852959",
+        "name": "Attaki",
+        "type": "neighborhood",
+        "region": "KP",
+        "district": "Charsadda",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.583318,
+          34.20544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q109461970",
+        "name": "Bisian",
+        "type": "village",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.3425,
+          34.462222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q120883200",
+        "name": "Bhangi Khan Mughal Khel",
+        "type": "village",
+        "region": "KP",
+        "district": "Bannu",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.750683,
+          32.872754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q123144153",
+        "name": "Khanzad Mughal Khel",
+        "type": "village",
+        "region": "KP",
+        "district": "Bannu",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.737864,
+          32.87683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q124540692",
+        "name": "Kotli Gujjran",
+        "type": "village",
+        "region": "AJK",
+        "district": "Bhimber",
+        "districtMapMethod": "P131 direct containment in verified tehsil (tehsils.geojson)",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.051389,
+          33.188611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q125422815",
+        "name": "Shakoshal",
+        "type": "village",
+        "region": "GB",
+        "district": "Nagar",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.75319,
+          36.24354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q137590980",
+        "name": "Ghazikot",
+        "type": "village",
+        "region": "KP",
+        "district": "Buner",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.616847,
+          34.279253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Q15983470",
+        "name": "Kanshian",
+        "type": "village",
+        "region": "KP",
+        "district": "Mansehra",
+        "population": null,
+        "populationYear": null,
+        "popConfidence": null,
+        "coordSource": "Wikidata P625 (retrieved 2026-12-22)",
+        "retrieved": "2026-12-22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.4,
+          34.5333
+        ]
+      }
     }
   ],
   "meta": {
     "counts": {
-      "settlements": 478
+      "settlements": 494
     },
     "lastExpanded": "2026-12-22"
   }
